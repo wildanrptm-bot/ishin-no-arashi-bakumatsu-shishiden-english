@@ -13,6 +13,7 @@ Also here: a "%s %s" string for the two view words of the Group Details list (th
 COM:8015d294 is shared with these grids, where the first %s is a colour escape).
 """
 import struct
+import sys
 
 import asm
 import progstr
@@ -23,6 +24,7 @@ END = vwf.CAVE + 0x400
 PEN = 0x800a3ef0
 GAP = 10                         # pixels between two names in a row
 WIDTH = 288                      # right edge of the text rectangle used by the Japanese layout
+PITCH = 16                       # pixels between two rows
 
 # (name, keys, first row x, other rows x, first y, rows allowed)
 HOT = ['COM:%08x' % (0x8015e660 + 8 * i) for i in range(7)]
@@ -37,6 +39,13 @@ GRIDS = [
     ('sights', SIGHTS, 62, 62, 0x1e, 4),          # the "Specialities" label is at y 0x66
     ('spec', SPEC, 66, 18, 0x66, 7),
 ]
+
+# The names of a grid are flowed into rows; Indonesian is wider than English in places, so a grid that no
+# longer fits at the Japanese settings is tried again with tighter gaps between the names, and then with
+# one more row at a smaller pitch (the block keeps its height: 0x66 + 14 * 7 = 0x66 + 16 * 7 - 2).
+# (gap, rows, pitch); the first entry of a grid is its normal look.
+TIGHT = {'spec': [(GAP, 7, PITCH), (8, 7, PITCH), (6, 7, PITCH), (4, 7, PITCH),
+                  (6, 8, 14), (4, 8, 14), (2, 8, 14)]}
 
 # COM sites: (vaddr, clean word, new) with 'jal:<stub>' resolved to the cave address
 SITES = [
@@ -63,26 +72,114 @@ def english():
     return progstr.resolved(progstr.load_tl(), rows), {r['key']: r['jp'] for r in rows}
 
 
-def flow(keys, x0, x1, y0, rows, en, jp):
-    """[(x, y)] for the names in order; raises when they need more rows than allowed."""
-    out, x, row = [], x0, 0
+def widths(keys, en, jp):
+    """pixels needed by each name, in order"""
+    out = []
     for k in keys:
         if k not in jp:
             raise ValueError('grid: %s is not a program string' % k)
-        w = progstr.px(en[k]) if k in en else 12 * len(jp[k])
+        out.append(progstr.px(en[k]) if k in en else 12 * len(jp[k]))
+    return out
+
+
+def greedy(ws, x0, x1, rows, gap):
+    """(x, row) per name, one row after another in order; None when they do not fit (the Japanese look)."""
+    out, x, row = [], x0, 0
+    for w in ws:
         if x + w > WIDTH and x > (x1 if row else x0):
             row, x = row + 1, x1
         if row >= rows or x + w > WIDTH:
-            raise ValueError('grid: %r does not fit (%s)' % (en.get(k, jp[k]), k))
-        out.append((x & ~1, y0 + 16 * row))
-        x += w + GAP
+            return None
+        out.append((x, row))
+        x += w + gap
     return out
+
+
+def even(ws, x0, x1, rows, gap):
+    """(x, row) per name with the rows filled as evenly as the two left edges allow (None when they do
+    not fit): where the Japanese-style fill leaves a row too empty, this packs the names tighter."""
+    n, caps = len(ws), [WIDTH - x0] + [WIDTH - x1] * (rows - 1)
+    memo = {}
+
+    def solve(i, r):
+        """best possible 'fullest row' for ws[i:] in r rows, None when they do not fit"""
+        if i == n:
+            return 0.0
+        if r == 0:
+            return None
+        if (i, r) in memo:
+            return memo[(i, r)]
+        cap, used, best = caps[rows - r], 0.0, None
+        for j in range(i, n):
+            used += ws[j] + (gap if j > i else 0)
+            if used > cap:
+                break
+            sub = solve(j + 1, r - 1)
+            if sub is not None and (best is None or max(used / cap, sub) < best):
+                best = max(used / cap, sub)
+        memo[(i, r)] = best
+        return best
+
+    if solve(0, rows) is None:
+        return None
+    line, i, r = [], 0, rows
+    while i < n:
+        cap, used, pick = caps[rows - r], 0.0, None
+        for j in range(i, n):
+            used += ws[j] + (gap if j > i else 0)
+            if used > cap:
+                break
+            sub = solve(j + 1, r - 1)
+            if sub is not None and (pick is None or max(used / cap, sub) <= pick[0]):
+                pick = (max(used / cap, sub), j)          # ties: the fullest row, for the tightest look
+        if pick is None:
+            return None
+        line += [rows - r] * (pick[1] + 1 - i)
+        i, r = pick[1] + 1, r - 1
+    out, x, row = [], x0, 0
+    for w, rr in zip(ws, line):
+        if rr != row:
+            row, x = rr, x0 if rr == 0 else x1
+        out.append((x, row))
+        x += w + gap
+    return out
+
+
+def place(keys, x0, x1, y0, rows, en, jp, gap=GAP, pitch=PITCH, method=greedy):
+    """[(x, y)] for the names in order, or None when this method does not fit them in `rows` rows."""
+    line = method(widths(keys, en, jp), x0, x1, rows, gap)
+    return None if line is None else [(x & ~1, y0 + pitch * r) for x, r in line]
+
+
+def room(name, keys, x0, x1, y0, rows, en, jp):
+    """What a grid would need, printed when it does not fit (shorten these names in tl/progstr)."""
+    ws = widths(keys, en, jp)
+    cap = (WIDTH - x0) + (WIDTH - x1) * (rows - 1) - GAP * (len(ws) - rows)
+    out = ["grid '%s' does not fit: the %d names need %d px of text, the %d rows hold %d px"
+           % (name, len(ws), sum(ws), rows, cap),
+           '  the widest ones (px):']
+    for k, w in sorted(zip(keys, ws), key=lambda kw: -kw[1])[:10]:
+        out.append('    %3d  %s  (%s)' % (w, en.get(k, jp.get(k, '?')), k))
+    return '\n'.join(out)
+
+
+def fit(name, keys, x0, x1, y0, rows, en, jp):
+    """([(x, y)], gap, pitch): the roomiest setting of this grid that fits; raises with the report.
+    The Japanese-style fill is tried first (so a grid that does not need help looks untouched), then the
+    evenly filled rows, then the next setting of TIGHT."""
+    for gap, r, pitch in TIGHT.get(name, [(GAP, rows, PITCH)]):
+        for method in (greedy, even):
+            pos = place(keys, x0, x1, y0, r, en, jp, gap, pitch, method)
+            if pos is not None:
+                return pos, gap, pitch
+    raise ValueError(room(name, keys, x0, x1, y0, rows, en, jp))
 
 
 def blob():
     """(bytes at AT, labels)"""
     en, jp = english()
-    tables = [(name, flow(keys, x0, x1, y0, rows, en, jp)) for name, keys, x0, x1, y0, rows in GRIDS]
+    tables = [(name, fit(name, keys, x0, x1, y0, rows, en, jp)[0])
+              for name, keys, x0, x1, y0, rows in GRIDS]
     code_len = 4 * (3 * len(tables) + 6)
     labels, data, at = {}, b'', AT + code_len
     for name, pos in tables:
@@ -125,9 +222,19 @@ def patch(files):
 
 if __name__ == '__main__':
     en, jp = english()
+    bad = False
     for name, keys, x0, x1, y0, rows in GRIDS:
         print(name)
-        for k, (x, y) in zip(keys, flow(keys, x0, x1, y0, rows, en, jp)):
-            print('  %3d %3d  %s' % (x, y, en.get(k, jp[k])))
+        try:
+            pos, gap, pitch = fit(name, keys, x0, x1, y0, rows, en, jp)
+        except ValueError as e:
+            print(e)
+            bad = True
+            continue
+        for k, w, (x, y) in zip(keys, widths(keys, en, jp), pos):
+            print('  %3d %3d  %3d px  %s' % (x, y, w, en.get(k, jp[k])))
+        print('  gap %d, pitch %d' % (gap, pitch))
+    if bad:
+        sys.exit(1)
     b, labels = blob()
     print('%d bytes at %#x; %s' % (len(b), AT, ', '.join('%s %#x' % kv for kv in labels.items())))
