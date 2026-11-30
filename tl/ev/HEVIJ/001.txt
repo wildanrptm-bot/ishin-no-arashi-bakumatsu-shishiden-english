@@ -1,485 +1,485 @@
 @0
-Training as a disciple of the Shieikan in Edo.
+Berlatih sebagai murid Shieikan di Edo.
 
 @1
-Train in swordsmanship.
+Berlatih ilmu pedang.
 
 @3
-Men!
+Kalian!
 
 @4
-Ugh...\nI-I yield!
+Ugh...\nA-aku menyerah!
 
 @6
-Hey, Toshi-san.\nYou look in good form.
+Hei, Toshi-san.\nKau tampak dalam kondisi bagus.
 
 @7
-Nah, same as always.
+Ah, sama seperti biasa.
 
 @8
-No, no. Lately you've been improving fast, Toshi-san.
+Tidak, tidak. Belakangan kau maju pesat, Toshi-san.
 
 @9
-Then, Hijikata-san, I'd like the next bout with you.
+Kalau begitu, Hijikata-san, aku ingin pertandingan berikutnya denganmu.
 
 @10
-Hm, a bout with Sōji...
+Hm, pertandingan dengan Sōji...
 
 @11
-Accept\nDecline
+Terima\nTolak
 
 @12
-All right.
+Baiklah.
 
 @13
-Ready?\nThen... here I come!
+Siap?\nKalau begitu... kuserang!
 
 @14
-Ouch... oh dear, you got me.
+Aduh... astaga, kena aku.
 
 @15
-Oh! Well done, Toshi-san.\nTo take a point off Sōji, that's no small thing.
+Oh! Bagus sekali, Toshi-san.\nMengambil satu poin dari Sōji bukan hal kecil.
 
 @16
-Don't let it go to your head, though.\nKeep training just like this.
+Tapi jangan sampai besar kepala.\nTeruslah berlatih seperti ini.
 
 @17
-Tch... what a strike.\nGive that boy a sword and he becomes another person.
+Cih... serangan yang hebat.\nBeri anak itu pedang dan ia berubah jadi orang lain.
 
 @18
-Phew, that was close.
+Fiuh, hampir saja.
 
 @19
-Close? Hardly...\nYou brushed me off without even trying.
+Hampir? Tidak juga...\nKau menangkisku tanpa sungguh berusaha.
 
 @20
-Oh, really, Hijikata-san. You always pull such a scary face.
+Ah, Hijikata-san. Kau selalu memasang wajah begitu seram.
 
 @21
-Toshi-san still needs more effort, that's all. From now on you must train with more spirit.
+Toshi-san masih perlu lebih berusaha, itu saja. Mulai sekarang kau harus berlatih dengan lebih semangat.
 
 @22
-No...\nI'll rest a while.
+Tidak...\nAku akan beristirahat sebentar.
 
 @23
-Oh, honestly, talking like an old man.
+Oh, sungguh, bicara seperti orang tua.
 
 @24
-What, worn out already?\nThat's no way to be.
+Apa, sudah lelah?\nItu bukan sikap yang baik.
 
 @25
-Toshi-san still needs more effort. From now on you must train with more spirit.
+Toshi-san masih perlu lebih berusaha. Mulai sekarang kau harus berlatih dengan lebih semangat.
 
 @26
-Yes. I'll do it without being told.
+Ya. Akan kulakukan tanpa disuruh.
 
 @28
-(Right. I still have to sharpen my skill.)
+(Benar. Aku masih harus mengasah keahlianku.)
 
 @29
-(For the time being, I'll throw myself into training at the dōjō...)
+(Untuk sementara, aku akan menenggelamkan diri dalam latihan di dōjō...)
 
 @30
-Hey, Toshi-san.\nAny good news going around?
+Hei, Toshi-san.\nAda kabar baik beredar?
 
 @31
-I was about to ask you. Strange sicknesses, shortages... it's grim everywhere you look.
+Justru itu yang hendak kutanyakan. Penyakit aneh, kelangkaan barang... muram di mana-mana.
 
 @32
-Is that so? That's a worry.\nBut times like these are just when a samurai should train hard.
+Begitukah? Itu mengkhawatirkan.\nTapi masa seperti inilah saat samurai harus berlatih keras.
 
 @33
-Well, never mind that. Have you been anywhere lately, Toshi-san?
+Yah, sudahlah. Kau sudah ke mana saja belakangan ini, Toshi-san?
 
 @35
-I see. Training is fine, but go out now and then to clear your head.
+Begitu. Latihan itu baik, tapi pergilah sesekali untuk menyegarkan pikiran.
 
 @36
-You know Edo well, Toshi-san, but it is quite large. Why not find a good school and try some study?
+Kau tahu Edo dengan baik, Toshi-san, tapi kota ini cukup luas. Kenapa tidak mencari sekolah bagus dan mencoba belajar?
 
 @37
-I don't think I'm suited to study, but maybe something good will turn up. I'll wander about now and then.
+Kurasa aku tak cocok belajar, tapi mungkin ada sesuatu yang baik muncul. Akan kuberkeliling sesekali.
 
 @38
-Yes, do. The dōjō is having a hard time, too.\nBring back some way to make money.
+Ya, lakukanlah. Dōjō pun sedang sulit.\nBawalah pulang cara mencari uang.
 
 @39
-Right. Understood, Kondō-san.
+Baik. Mengerti, Kondō-san.
 
 @40
-I see. Toshi-san, you might find a good school to study at, and meet people too. A samurai needs learning as well.
+Begitu. Toshi-san, kau mungkin menemukan sekolah bagus untuk belajar, dan bertemu orang juga. Samurai pun butuh ilmu.
 
 @41
-Study isn't for me.\nBut I'll stroll around a bit, to clear my head too.
+Belajar bukan untukku.\nTapi akan kuberjalan-jalan sedikit, untuk menyegarkan pikiran juga.
 
 @46
-Ah, Hijikata-san.\nHow are your spirits?
+Ah, Hijikata-san.\nBagaimana semangatmu?
 
 @47
-Oh, Yamanami-san.\nYou seem in fine spirits yourself.
+Oh, Yamanami-san.\nKau sendiri tampak bersemangat.
 
 @48
-Well, I just met an old comrade from the Hokushin school. We discussed the state of the times at length.
+Yah, aku baru bertemu kawan lama dari aliran Hokushin. Kami membicarakan keadaan zaman panjang lebar.
 
 @49
-Do you ever debate such things, Hijikata-san?
+Apakah kau pernah membahas hal seperti itu, Hijikata-san?
 
 @50
-"No, I'm not interested."\n"A little."
+"Tidak, aku tak berminat."\n"Sedikit."
 
 @51
-That won't do...\nMen like us, shishi, must debate vigorously for the sake of the nation.
+Itu tak baik...\nOrang seperti kita, shishi, harus berdebat dengan gencar demi bangsa.
 
 @52
-For that you must gather information for debate at inns, taverns, and, if you have acquaintances, at the domain residences.
+Untuk itu kau harus mengumpulkan informasi untuk berdebat di penginapan, kedai, dan bila punya kenalan, di kediaman han.
 
 @53
-Me, a shishi?\nI'll take your advice with thanks, but talk of sonnō and sabaku doesn't interest me much.
+Aku, shishi?\nAkan kuterima nasihatmu dengan terima kasih, tapi omongan sonnō dan sabaku tak terlalu menarik bagiku.
 
 @54
-I see. Perhaps it is of no use to one who cannot grasp the loyalist spirit. Then, excuse me.
+Begitu. Mungkin itu tak berguna bagi orang yang tak bisa memahami semangat loyalis. Kalau begitu, permisi.
 
 @55
-Honestly, putting on airs as a loyalist patriot.\nWhat does debate ever change in this country?
+Sungguh, berlagak seperti patriot loyalis.\nApa yang pernah diubah perdebatan di negeri ini?
 
 @56
-Oh, how unexpected.\nI had thought you had no interest in such things.
+Oh, tak kusangka.\nKupikir kau tak berminat pada hal seperti itu.
 
 @57
-Well, only as much as any man talks.
+Yah, hanya sebatas omongan lelaki biasa.
 
 @58
-I see. But now is a time of peril for the nation.\nIt is important to talk with shishi from all over.
+Begitu. Tapi sekarang zaman berbahaya bagi bangsa.\nPenting untuk berbicara dengan shishi dari seluruh negeri.
 
 @59
-For that you must gather information at inns, taverns, and, if you have acquaintances, at the domain residences.
+Untuk itu kau harus mengumpulkan informasi di penginapan, kedai, dan bila punya kenalan, di kediaman han.
 
 @60
-Yes, I will.\nThank you for the advice.
+Ya, akan kulakukan.\nTerima kasih atas nasihatnya.
 
 @65
-Hello, Hijikata-san.\nHow are your spirits?
+Halo, Hijikata-san.\nBagaimana semangatmu?
 
 @66
-Oh, Sōji.\nWhat's the point of asking after my spirits?
+Oh, Sōji.\nApa gunanya menanyakan semangatku?
 
 @67
-Oh, Hijikata-san, you're always so sharp-tongued.\nSomeday your mouth will stay crooked.
+Oh, Hijikata-san, kau selalu bermulut tajam.\nSuatu hari mulutmu akan bengkok permanen.
 
 @68
-Anyway, do you meet people outside the dōjō, Hijikata-san?
+Bagaimanapun, apakah kau bertemu orang di luar dōjō, Hijikata-san?
 
 @69
-"No, not much."\n"I've met a few."
+"Tidak, tidak banyak."\n"Aku sudah bertemu beberapa."
 
 @70
-Yamanami-san goes out quite a lot looking for people. Shouldn't you go out and not lose to him, Hijikata-san?
+Yamanami-san cukup sering keluar mencari orang. Bukankah kau juga harus keluar agar tak kalah, Hijikata-san?
 
 @71
-What are you saying?\nHe's him and I'm me. It's nothing to do with me.
+Apa yang kau katakan?\nDia dia dan aku aku. Tak ada hubungannya denganku.
 
 @72
-But people gather in Edo from all over. I think you should meet all sorts of people while you can.
+Tapi orang berkumpul di Edo dari seluruh negeri. Kurasa kau sebaiknya bertemu berbagai orang selama masih bisa.
 
 @73
-I heard that if you gather information at places like eating houses, you can hear rumours about people nearby.
+Kudengar bila kau mengumpulkan informasi di tempat seperti rumah makan, kau bisa mendengar desas-desus tentang orang di sekitarmu.
 
 @74
-And if you visit their house and they won't let you in, you keep searching in front of it. They'll come out sooner or later.
+Dan bila kau mengunjungi rumah mereka dan mereka tak membiarkanmu masuk, teruslah mencari di depannya. Cepat atau lambat mereka akan keluar.
 
 @75
-Well, I'll take your advice, Sōji, with thanks.\nBut don't bring up that man.
+Yah, akan kuterima nasihatmu, Sōji, dengan terima kasih.\nTapi jangan sebut orang itu.
 
 @76
-Yes, yes, I'll be careful.\nYou fret over such trifles, Hijikata-san.\nWell then.
+Ya, ya, aku akan berhati-hati.\nKau terlalu mengkhawatirkan hal sepele, Hijikata-san.\nKalau begitu.
 
 @77
-Is that so?\nHow surprising. You never seemed interested in other people.
+Begitukah?\nSungguh mengejutkan. Kau tak pernah tampak tertarik pada orang lain.
 
 @78
-It isn't a woman, is it?
+Bukan perempuan, kan?
 
 @79
-What are you saying?\nEven I have a debate or two.
+Apa yang kau katakan?\nBahkan aku punya satu dua bahan perdebatan.
 
 @80
-Hee hee, is that so? Well, if you say so, I'll believe you.
+Hee hee, begitukah? Yah, bila kau bilang begitu, kupercaya.
 
 @81
-By the way, I heard that if you gather information at places like eating houses, you can hear rumours about people nearby.
+Ngomong-ngomong, kudengar bila kau mengumpulkan informasi di tempat seperti rumah makan, kau bisa mendengar desas-desus tentang orang di sekitarmu.
 
 @82
-And if you visit their house and they won't let you in, you keep searching in front of it. They'll come out sooner or later.
+Dan bila kau mengunjungi rumah mereka dan mereka tak membiarkanmu masuk, teruslah mencari di depannya. Cepat atau lambat mereka akan keluar.
 
 @83
-You stopped me just to say that?\nWell, I'll take your advice, Sōji, with thanks.
+Kau menghentikanku hanya untuk bilang itu?\nYah, akan kuterima nasihatmu, Sōji, dengan terima kasih.
 
 @84
-Not at all. Do your best, Hijikata-san.
+Sama sekali tidak. Lakukan yang terbaik, Hijikata-san.
 
 @89
-Hey, Toshi-san!
+Hei, Toshi-san!
 
 @91
-I'd like you to go with Okita to Hino for outside training. Will you?
+Aku ingin kau pergi dengan Okita ke Hino untuk latihan di luar. Mau?
 
 @94
-I won't.
+Aku tidak mau.
 
 @95
-Hm? What's wrong, is it inconvenient?
+Hm? Ada apa, tidak sempat?
 
 @96
-There you go being wilful again. You just don't feel like it, do you? Come on, Hijikata-san, let's go.
+Kau keras kepala lagi. Kau hanya sedang tak ingin, kan? Ayo, Hijikata-san, mari pergi.
 
 @98
-All right, let's go.
+Baiklah, ayo pergi.
 
 @99
-I'm not going.
+Aku tidak ikut.
 
 @100
-I see... With Okita alone the students will be begging for mercy again, so I'll ask Heisuke.
+Begitu... Dengan Okita saja murid-murid akan minta ampun lagi, jadi akan kuminta Heisuke.
 
 @101
-Do that.
+Lakukanlah.
 
 @102
-The place is the usual one, the Satō family's dōjō in Hino Village.
+Tempatnya yang biasa, dōjō keluarga Satō di Desa Hino.
 
 @103
-I know, I know. Then we'll be off.
+Aku tahu, aku tahu. Kalau begitu kami berangkat.
 
 @104
-Visit the Satō house in Hino.
+Kunjungi rumah Satō di Hino.
 
 @105
-Hijikata-san, how long are you going to sit around?\nLet's hurry to Hino.
+Hijikata-san, sampai kapan kau akan duduk-duduk?\nMari bergegas ke Hino.
 
 @106
-Ah...\nThat's right.\nLet's go.
+Ah...\nBenar.\nAyo pergi.
 
 @107
-Hijikata-san, how long are you going to wander about?\nLet's get going.
+Hijikata-san, sampai kapan kau akan berkeliling?\nMari kita berangkat.
 
 @108
-Right.\nTime we went.
+Benar.\nSudah waktunya kita pergi.
 
 @109
-Toshi and Okita-kun. Good of you to come.
+Toshi dan Okita-kun. Bagus kalian datang.
 
 @110
-Well, you two again.
+Nah, kalian berdua lagi.
 
 @111
-Gen-san, you're here too.
+Gen-san, kau juga di sini.
 
 @112
-I'll take Gen-san on...
+Aku akan melawan Gen-san...
 
 @113
-Hey, hey, spare me that. My body wouldn't hold out.
+Hei, hei, ampuni aku. Tubuhku tak akan tahan.
 
 @114
-Is that so? Then I'll take on the students...
+Begitukah? Kalau begitu aku akan melawan para murid...
 
 @115
-Eeek!
+Iik!
 
 @116
-Gen-san, want to go a round with me?
+Gen-san, mau satu ronde denganku?
 
 @117
-I hear even Kondō-san is amazed at how much you've improved lately, Toshi-san. Come, let me see the results.
+Kudengar bahkan Kondō-san kagum betapa majunya kau belakangan ini, Toshi-san. Ayo, tunjukkan hasilnya.
 
 @118
-Gen-san, don't overdo it.
+Gen-san, jangan berlebihan.
 
 @119
-No, I yield! I'm no match for you!
+Tidak, aku menyerah! Aku bukan lawanmu!
 
 @120
-If you lose to me, you've a long way to go yet.
+Bila kau kalah dariku, jalanmu masih panjang.
 
 @123
-Opening!
+Mulai!
 
 @124
 Gwaah!!
 
 @126
-Eek! H-help!
+Iik! T-tolong!
 
 @127
-Okita-kun, let them off now.
+Okita-kun, hentikan sekarang.
 
 @128
-What? We've only just started.
+Apa? Kita baru saja mulai.
 
 @129
-You've only just started, and the students are already beaten to pieces?
+Baru saja mulai, dan murid-murid sudah babak belur?
 
 @130
-Ugh, ow, ow...
+Ugh, aduh, aduh...
 
 @131
-And I went so easy on them.
+Padahal aku sudah sangat mengalah.
 
 @132
-Let's leave it there for today.
+Mari kita sudahi sampai di sini hari ini.
 
 @133
-Give my regards to Kondō-san.
+Sampaikan salamku pada Kondō-san.
 
 @134
-Say, Toshi-san. Won't you take me to Edo too? I want to train in earnest at Kondō-san's place.
+Katakan, Toshi-san. Maukah kau membawaku ke Edo juga? Aku ingin berlatih sungguh-sungguh di tempat Kondō-san.
 
 @135
-Gen-san? Are you sure?
+Gen-san? Kau yakin?
 
 @136
-Why not? The more training partners, the more fun.
+Kenapa tidak? Semakin banyak rekan latihan, semakin menyenangkan.
 
 @137
-Oh, all right.
+Oh, baiklah.
 
 @138
-Then let's go back to the Shieikan.
+Kalau begitu mari kembali ke Shieikan.
 
 @139
-Return to the Shieikan.
+Kembali ke Shieikan.
 
 @141
 ...Okita.
 
 @144
-We're being followed.
+Kita diikuti.
 
 @145
-...Oh, so we are.
+...Oh, benar.
 
 @146
-Men from the Suzaku-kan. Out for revenge for the other day.
+Orang-orang Suzaku-kan. Keluar untuk balas dendam hari itu.
 
 @147
-Persistent lot. What shall we do?
+Kawanan yang keras kepala. Apa yang harus kita lakukan?
 
 @148
-Face them\nWithdraw for now
+Hadapi mereka\nMundur dulu
 
 @149
-If they want a fight, we'll meet them.
+Bila mereka ingin bertarung, kita hadapi.
 
 @150
-Hey... they seem set on it.
+Hei... mereka tampaknya sudah bulat.
 
 @151
-Run!
+Lari!
 
 @152
-They're chasing us.
+Mereka mengejar kita.
 
 @153
-Don't look back, run to the stable over there!
+Jangan menoleh, lari ke kandang kuda di sana!
 
 @154
-What a mess!
+Kacau sekali!
 
 @155
-Two nimble ones...
+Dua orang lincah...
 
 @156
-They've taken the bait. We'll meet them behind the stable.
+Mereka termakan umpan. Kita hadapi di belakang kandang kuda.
 
 @158
-The next ones are coming!
+Yang berikutnya datang!
 
 @159
-We managed to beat them.
+Kita berhasil mengalahkan mereka.
 
 @160
-Yes. But this won't be the end of it.
+Ya. Tapi ini bukan akhirnya.
 
 @161
-Damn! Run for it!
+Sial! Lari!
 
 @162
-No choice.
+Tak ada pilihan.
 
 @163
-Gen-san, are you all right?
+Gen-san, kau tak apa-apa?
 
 @164
-Yes, just about.
+Ya, nyaris.
 
 @165
-(They'll pay for this.)
+(Mereka akan menerima balasannya.)
 
 @167
-A fight, a fight!
+Perkelahian, perkelahian!
 
 @168
-That's...!
+Itu...!
 
 @169
-Hah, this is a public road! Your turf, my foot!
+Hah, ini jalan umum! Wilayahmu, katamu!
 
 @170
-What, you bastard... you want to fight?!
+Apa, kau bajingan... mau berkelahi?!
 
 @171
-Heh, my old belly wound's been aching and I was spoiling for a fight!
+Heh, luka lama di perutku sudah ngilu dan aku sedang mencari perkelahian!
 
 @172
-...That idiot.
+...Si bodoh itu.
 
 @173
 Yaaaah!
 
 @174
-Break it up\nJoin in\nWatch
+Pisahkan\nIkut bertarung\nTonton
 
 @175
 Sanosuke!
 
 @176
-Who's that?!
+Siapa itu?!
 
 @178
-Stop it.
+Hentikan.
 
 @179
-Hey! This is our fight, don't interfere!
+Hei! Ini perkelahian kami, jangan ikut campur!
 
 @180
-I'm telling you for your own good.
+Kukatakan ini untuk kebaikanmu sendiri.
 
 @181
-You bastard!
+Dasar bajingan!
 
 @182
-...Now you've only fanned the flames.
+...Sekarang kau hanya menambah api.
 
 @184
 Hijikata-san?!
 
 @185
-What, a friend of his?
+Apa, kawannya?
 
 @186
-No need to worry. I'm enough on my own.
+Tak perlu khawatir. Aku cukup sendiri.
 
 @187
-I'm not joining in out of worry for you.
+Aku tidak ikut karena khawatir padamu.
 
 @188
-Heh! So we both love a brawl.
+Heh! Jadi kita berdua suka berkelahi.
 
 @189
-Wait, damn you!
+Tunggu, sialan!
 
 @190
-Die!
+Mati!
 
 @191
 Raaaaah!
@@ -488,10 +488,10 @@ Raaaaah!
 Ha ha ha! Haaah!
 
 @195
-Eek! I-I can't touch him!
+Iik! A-aku tak bisa menyentuhnya!
 
 @196
-Hah! Pathetic!
+Hah! Menyedihkan!
 
 @197
 ...Sanosuke.
@@ -500,158 +500,158 @@ Hah! Pathetic!
 Oh! Hijikata-san!
 
 @199
-Still hot-blooded as ever.
+Masih berdarah panas seperti biasa.
 
 @200
 Heh heh.
 
 @201
-Wait, damn you!
+Tunggu, sialan!
 
 @203
-Over here! Take care of them!
+Ke sini! Tangani mereka!
 
 @204
-These two?
+Dua orang ini?
 
 @205
-Heh heh, prepare yourselves!
+Heh heh, bersiaplah!
 
 @206
-Oh, they've got friends.
+Oh, mereka punya kawan.
 
 @207
-(Five... what now?)
+(Lima... bagaimana sekarang?)
 
 @208
-Gutless rōnin? Bring as many as you like, they're not worth a fart.
+Rōnin tak bernyali? Bawa sebanyak yang kau mau, mereka tak sepadan.
 
 @209
-Oh, that's brave talk.
+Oh, bicara berani.
 
 @210
-I'll kill you! Draw!
+Akan kubunuh kau! Hunus!
 
 @211
-Pardon me!
+Permisi!
 
 @213
 ...!?
 
 @214
-I'll lend a hand!
+Aku akan membantu!
 
 @215
-...Who's that?
+...Siapa itu?
 
 @216
-No idea.
+Tak tahu.
 
 @217
-If the constables come, it'll be trouble. Scatter.
+Bila polisi datang, akan repot. Berpencar.
 
 @218
-Tch, scatter!
+Cih, berpencar!
 
 @219
-Huh? Where's that man from just now?
+Eh? Di mana orang tadi?
 
 @221
-Vanished. Who on earth was he?
+Hilang. Siapa sebenarnya dia?
 
 @222
-Oh... what a magnificent view!
+Oh... pemandangan yang luar biasa!
 
 @224
-..."The falling dew"
+..."Embun yang jatuh"
 
 @225
-(Hmm, next...)
+(Hmm, berikutnya...)
 
 @226
-"Rising first"\n"By the hedge"
+"Terbit lebih dulu"\n"Di tepi pagar"
 
 @227
-"The spring moon"\n"Rice blossoms"
+"Bulan musim semi"\n"Bunga padi"
 
 @229
-...Not quite right.
+...Kurang tepat.
 
 @230
-The falling dew,\nrising first:\nrice blossoms.
+Embun yang jatuh\nterbit lebih dulu:\nbunga padi.
 
 @231
-...Yes, a masterpiece.
+...Ya, mahakarya.
 
 @232
-Style rose by 1!
+Gaya naik 1!
 
 @233
-Pardon me.
+Permisi.
 
 @234
-Hm, you are...
+Hm, kau...
 
 @235
-Oh, we meet again.
+Oh, kita bertemu lagi.
 
 @236
-Why are you here?
+Kenapa kau di sini?
 
 @237
-I should ask you that. I have business with the master of this dōjō, Kondō-dono.
+Justru itu yang harus kutanyakan. Aku ada urusan dengan tuan dōjō ini, Kondō-dono.
 
 @238
-I'm a disciple here.
+Aku murid di sini.
 
 @239
-Oh, is that so.
+Oh, begitukah.
 
 @240
-Why, if it isn't Saitō-kun! When did you come to Edo?
+Nah, bukankah itu Saitō-kun! Kapan kau datang ke Edo?
 
 @241
-I arrived only a few days ago. And as it happens, I ran into this gentleman just now.
+Aku baru tiba beberapa hari lalu. Dan kebetulan, aku bertemu orang ini tadi.
 
 @242
-Then you two already know each other.
+Jadi kalian sudah saling kenal.
 
 @243
-Only by sight.
+Hanya tahu muka.
 
 @244
-This is Saitō Hajime-kun of Akashi; he's been travelling the provinces. We hit it off when I went to Ueno, and he promised to join our school.
+Ini Saitō Hajime-kun dari Akashi; ia berkeliling provinsi. Kami cocok saat aku ke Ueno, dan ia berjanji bergabung dengan aliran kami.
 
 @248
-Is Kondō-dono in?
+Kondō-dono ada?
 
 @250
-I am Saitō of Akashi.
+Aku Saitō dari Akashi.
 
 @251
-(Akashi... a guest from afar.)
+(Akashi... tamu dari jauh.)
 
 @252
-Why, if it isn't Saitō-kun! When did you come to Edo?
+Nah, bukankah itu Saitō-kun! Kapan kau datang ke Edo?
 
 @253
-Only a few days ago. And so I came to call here first.
+Baru beberapa hari lalu. Dan karena itu aku datang berkunjung ke sini lebih dulu.
 
 @255
-Thank you for having me.
+Terima kasih telah menerimaku.
 
 @257
-Let me introduce Saitō Hajime-kun. He has been travelling the provinces; we hit it off when I went to Ueno, and I got him to promise to join our school.
+Kuperkenalkan Saitō Hajime-kun. Ia berkeliling provinsi; kami cocok saat aku ke Ueno, dan kubujuk ia berjanji bergabung dengan aliran kami.
 
 @260
-He wields a mighty blade. A man to count on.
+Ia memegang pedang yang hebat. Orang yang bisa diandalkan.
 
 @265
-Say, Toshi-san.\nI'm going on to the Shieikan now.
+Katakan, Toshi-san.\nAku akan ke Shieikan sekarang.
 
 @266
-Oh, wait for me.\nI'm coming too.
+Oh, tunggu aku.\nAku ikut.
 
 @267
-Hijikata-san, don't roam about too much either; come back to the Shieikan early.
+Hijikata-san, jangan terlalu banyak berkeliling juga; pulanglah ke Shieikan lebih awal.
 
