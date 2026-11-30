@@ -398,155 +398,155 @@ Nah, nah. Pemilik penginapan sudah minta maaf.
 Nah, nah. Pemilik penginapan sudah minta maaf.
 
 @215
-Are you making a fool of me too?!
+Kau mempermainkanku juga?!
 
 @216
-Draw! I'll show you my Shintō Munen-ryū!
+Hunus! Akan kutunjukkan Shintō Munen-ryū-ku!
 
 @217
-(This is bad.)
+(Ini buruk.)
 
 @218
-Run away\nDraw your sword\nPersuade him sincerely
+Kabur\nHunus pedang\nBujuk dia dengan tulus
 
 @219
-Please calm down. Let's talk this over.
+Tolong tenang. Mari kita bicarakan.
 
 @220
-Hey. Draw your sword!
+Hei. Hunus pedangmu!
 
 @221
-(It is not getting through at all...)
+(Sama sekali tidak mempan...)
 
 @222
-Run away\nDraw your sword
+Kabur\nHunus pedang
 
 @223
-(I have no wish to die in a place like this.)
+(Aku tak ingin mati di tempat seperti ini.)
 
 @224
-(I have no wish to die in a place like this.)
+(Aku tak ingin mati di tempat seperti ini.)
 
 @225
-Hey, don't run!
+Hei, jangan lari!
 
 @226
-Very well, then...
+Baiklah kalau begitu...
 
 @227
-Sensei! What are you doing in a place like this?!
+Sensei! Apa yang Tuan lakukan di tempat seperti ini?!
 
 @228
-Come, let's go back.
+Ayo, mari kembali.
 
 @229
 Ugh...
 
 @230
-It seems it did not come to a fight.
+Tampaknya tidak sampai berkelahi.
 
 @231
-Oh, S2-kun! Won't you join us?
+Oh, S2-kun! Maukah kau bergabung dengan kami?
 
 @232
-Oh, S2-kun! Won't you join us?
+Oh, S2-kun! Maukah kau bergabung dengan kami?
 
 @233
-Oh, S2-kun! Won't you join us?
+Oh, S2-kun! Maukah kau bergabung dengan kami?
 
 @234
-Oh, S2-kun! Won't you join us?
+Oh, S2-kun! Maukah kau bergabung dengan kami?
 
 @235
-I'm sorry for the trouble Sensei caused you. Forget it and have a drink with us, won't you?
+Maaf atas kerepotan yang dibuat Sensei. Lupakan saja dan minum bersama kami, mau?
 
 @236
-Yes\nNo, thank you
+Ya\nTidak, terima kasih
 
 @237
-I have other business...
+Ada urusan lain...
 
 @238
-I see... What a pity.
+Begitu... Sayang sekali.
 
 @239
-Then, if I may.
+Kalau begitu, izinkan aku.
 
 @240
 Zzz... zzz...
 
 @241
-He has fallen asleep...
+Ia tertidur...
 
 @242
-I am truly sorry about that, S2-kun.
+Aku sungguh menyesal soal itu, S2-kun.
 
 @243
-Not at all.
+Sama sekali tidak.
 
 @244
-Even so, he is in quite a rough mood.
+Meski begitu, suasana hatinya cukup kasar.
 
 @245
-Well, there is a lot behind it.
+Yah, ada banyak hal di belakangnya.
 
 @246
-We are about to join the Rōshigumi.
+Kami akan bergabung dengan Rōshigumi.
 
 @247
-The Rōshigumi?
+Rōshigumi?
 
 @248
-For the shōgun's visit to Kyōto, they are recruiting rōshi to sweep out the sonnō-jōi rōnin who infest the capital.
+Untuk kunjungan shōgun ke Kyōto, mereka merekrut rōshi untuk menyapu bersih rōnin sonnō-jōi yang membanjiri ibu kota.
 
 @249
-Kiyokawa Hachirō-dono and the shogunate retainer Yamaoka Tesshū-dono are at its centre.
+Kiyokawa Hachirō-dono dan pengikut keshogunan Yamaoka Tesshū-dono ada di pusatnya.
 
 @250
-I see.
+Begitu.
 
 @251
-Oh, I know. Why don't you join us?
+Oh, aku tahu. Kenapa kau tidak bergabung dengan kami?
 
 @253
-I have other business...
+Ada urusan lain...
 
 @254
-I don't know what it is, but this will surely be more interesting!
+Aku tak tahu apa itu, tapi ini pasti lebih menarik!
 
 @255
-And I admire the nerve it took to draw on Sensei!
+Dan aku kagum pada nyali yang kau punya untuk menghunus pedang pada Sensei!
 
 @258
-I see... What a pity.
+Begitu... Sayang sekali.
 
 @259
-I will join too!
+Aku ikut juga!
 
 @261
-These are our comrades. I want you all to get along.
+Ini kawan-kawan kita. Aku ingin kalian semua rukun.
 
 @265
-I will tell Sensei when he wakes.
+Akan kukatakan pada Sensei saat ia bangun.
 
 @266
-We assemble on the 1st of next month at Denzū-in in Koishikawa.
+Kita berkumpul tanggal 1 bulan depan di Denzū-in di Koishikawa.
 
 @267
-Don't be late!
+Jangan terlambat!
 
 @268
-Go to Denzū-in in Koishikawa in the 2nd month
+Pergi ke Denzū-in di Koishikawa pada bulan 2
 
 @269
-S2-sama, you work hard every day.
+S2-sama, Tuan bekerja keras setiap hari.
 
 @270
-Once in a while, it is good to relax at a restaurant or the like.
+Sesekali, baik juga bersantai di restoran atau semacamnya.
 
 @271
-Once in a while, it is good to relax in Asakusa or the like.
+Sesekali, baik juga bersantai di Asakusa atau semacamnya.
 
 @274
-Sorry about this.
+Maaf soal ini.
 
