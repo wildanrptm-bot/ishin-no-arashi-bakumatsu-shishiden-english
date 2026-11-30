@@ -1,347 +1,347 @@
 @0
-Is Sakamoto Ryōma here?
+Apa Sakamoto Ryōma ada di sini?
 
 @1
-I'm Ryōma, but... Kaho-san!!
+Aku Ryōma, tapi... Kaho-san!!
 
 @4
-Chōshū's troops have finally gone to war in Kyōto.
+Pasukan Chōshū akhirnya berperang di Kyōto.
 
 @7
-Fire!!
+Tembak!!
 
 @8
-All troops, charge!!
+Semua pasukan, serbu!!
 
 @9
-The enemy is wavering! Now! Advance, advance!
+Musuh goyah! Sekarang! Maju, maju!
 
 @10
-Hm? What's that...?
+Hm? Apa itu...?
 
 @11
-That's Kijima-don, so strong in battle. He's truly like a demon god.
+Itu Kijima-don, begitu kuat bertempur. Ia benar-benar seperti dewa perang.
 
 @12
-Oh! That must be the commander of the Satsuma thieves!
+Oh! Itu pasti komandan pencuri Satsuma!
 
 @13
-Satsuma will back you. Men of Aizu, pull yourselves together, hey!
+Satsuma akan mendukungmu. Orang-orang Aizu, tegakkan dirimu, hei!
 
 @14
-Kill every one of the Satsuma thieves! Charge!
+Bunuh setiap pencuri Satsuma! Serbu!
 
 @15
-It ended in a crushing defeat by Satsuma and Aizu... Kusaka Genzui-sama, Kijima Matabei-sama, Maki Izumi-sama and countless others fell in battle...
+Berakhir dengan kekalahan telak oleh Satsuma dan Aizu... Kusaka Genzui-sama, Kijima Matabei-sama, Maki Izumi-sama, dan tak terhitung lainnya gugur dalam pertempuran...
 
 @16
-...Why do they rush to their deaths like that?!
+...Kenapa mereka bergegas menuju kematian begitu?!
 
 @17
-Chōshū has been branded an enemy of the Court, and some say it is only a matter of time before the domain is abolished.
+Chōshū ditandai sebagai musuh Istana, dan kata sebagian orang hanya soal waktu sebelum han itu dibubarkan.
 
 @18
-What about Nakaoka and Kurata...?
+Bagaimana dengan Nakaoka dan Kurata...?
 
 @19
-I don't know...
+Aku tak tahu...
 
 @20
-...What a terrible thing...
+...Betapa mengerikannya...
 
 @21
-The shishi thought of nothing but Japan... and so many young lives were taken.
+Para shishi hanya memikirkan Jepang... dan begitu banyak nyawa muda melayang.
 
 @23
-I can no longer stay in Chōshū.
+Aku tak bisa lagi tinggal di Chōshū.
 
 @24
-Why?
+Kenapa?
 
 @25
-Takasugi-sama said...
+Takasugi-sama bilang...
 
 @26
-Takasugi-san did?
+Takasugi-san bilang begitu?
 
 @27
-Now that we have been branded enemies of the Court, he can no longer guarantee the safety of the Five Nobles. He told me it was dangerous and that I should go home.
+Karena kita telah ditandai musuh Istana, ia tak bisa lagi menjamin keselamatan Lima Bangsawan. Katanya berbahaya dan aku sebaiknya pulang.
 
 @32
 Hm.
 
 @33
-Please take me with you.
+Kumohon bawa aku serta.
 
 @34
-What? ...Kaho-san?
+Apa? ...Kaho-san?
 
 @35
-From now on, always... I want to be at your side, Sakamoto-sama.
+Mulai sekarang, selalu... aku ingin berada di sisimu, Sakamoto-sama.
 
 @36
-"I feel the same"\n"I can't"
+"Aku pun merasa sama"\n"Aku tak bisa"
 
 @37
-Kaho-san... that makes me happy.
+Kaho-san... aku senang mendengarnya.
 
 @39
-I want to be with you too, Kaho-san.
+Aku pun ingin bersamamu, Kaho-san.
 
 @40
 Sakamoto-sama...!!
 
 @41
-But I still don't know what tomorrow holds for me, so it will be hard on you.
+Tapi aku masih tak tahu apa yang akan terjadi besok, jadi kau akan kesusahan.
 
 @42
-I don't mind that in the least!
+Aku sama sekali tak keberatan!
 
 @43
-That... I can't do.
+Itu... tak bisa kulakukan.
 
 @45
-I don't know about tomorrow either. It may even be more dangerous than staying with the Five Nobles. Beside a man like me, you'd need more lives than you have.
+Aku pun tak tahu soal besok. Bahkan mungkin lebih berbahaya daripada tinggal bersama Lima Bangsawan. Di sisi lelaki sepertiku, kau butuh lebih dari satu nyawa.
 
 @46
-I don't mind!
+Aku tak keberatan!
 
 @47
-You may not mind, Kaho-san, but I do.
+Kau mungkin tak keberatan, Kaho-san, tapi aku keberatan.
 
 @49
-I have work I must do. I believe it is a great task that the realm, that Japan, needs.
+Ada pekerjaan yang harus kulakukan. Aku percaya itu tugas besar yang dibutuhkan negeri ini, Jepang.
 
 @50
-If I had to weigh reforming the world against you, Kaho-san, I'm not sure I could give you up. Even if it made me fail in the great cause, I wouldn't regret it.
+Bila harus menimbang antara membenahi dunia dan dirimu, Kaho-san, aku tak yakin bisa melepaskanmu. Bahkan bila itu membuatku gagal dalam perkara besar, aku tak akan menyesal.
 
 @51
-But I cannot allow myself to be that man now. For the sake of my comrades who died full of regret too... do you understand?
+Tapi aku tak boleh membiarkan diriku menjadi lelaki itu sekarang. Demi kawan-kawanku yang mati penuh penyesalan juga... kau mengerti?
 
 @53
-...Yes.
+...Ya.
 
 @55
-I understand. Then... take care of yourself...
+Aku mengerti. Kalau begitu... jaga dirimu...
 
 @57
 Ryō-san.
 
 @58
-What is it?
+Ada apa?
 
 @59
-Do you know Saigō of Satsuma?
+Kau kenal Saigō dari Satsuma?
 
 @60
-"Yes"\n"No"
+"Kenal"\n"Tidak"
 
 @61
-I do know him.
+Aku kenal dia.
 
 @62
-Then this will be quick. Take this and go meet him.
+Kalau begitu cepat. Bawa ini dan temuilah dia.
 
 @63
-No.
+Tidak.
 
 @64
-He's practically the commander in chief of the Satsuma warriors.
+Ia praktis panglima tertinggi para samurai Satsuma.
 
 @66
-Well, I want you to go and meet this Saigō.
+Nah, aku ingin kau menemui Saigō ini.
 
 @67
-"Understood"\n"I'd rather not"
+"Mengerti"\n"Aku lebih suka tidak"
 
 @69
-I don't much feel like it.
+Aku agak tak berminat.
 
 @70
-I understand you can't forgive Satsuma for betraying the loyalists and driving them out, but you simply must meet him.
+Aku paham kau tak bisa memaafkan Satsuma karena mengkhianati kaum loyalis dan mengusir mereka, tapi kau harus menemuinya.
 
 @72
-The shogunate has given the order for the Chōshū Expedition. Its main force is the Satsuma army under Saigō.
+Keshogunan telah memberi perintah Ekspedisi Chōshū. Pasukan utamanya adalah pasukan Satsuma di bawah Saigō.
 
 @73
-The Chōshū Expedition!
+Ekspedisi Chōshū!
 
 @74
-I want you to persuade him to settle it peacefully somehow.
+Aku ingin kau membujuknya menyelesaikannya dengan damai entah bagaimana.
 
 @75
-I've asked him myself, but Saigō seems set on crushing Chōshū so it never rises again.
+Aku sendiri sudah memintanya, tapi Saigō tampaknya bertekad menghancurkan Chōshū agar tak bangkit lagi.
 
 @76
-If Chōshū dies... the shogunate rules the realm.
+Bila Chōshū mati... keshogunan menguasai negeri.
 
 @77
-I never imagined the rift between Satsuma and Chōshū ran so deep.
+Aku tak pernah membayangkan jurang antara Satsuma dan Chōshū sedalam ini.
 
 @78
-Understood. I'll meet Saigō.
+Mengerti. Aku akan menemui Saigō.
 
 @79
-Saigō should be at the Satsuma residence in Kyōto. I'm counting on you.
+Saigō seharusnya ada di kediaman Satsuma di Kyōto. Aku mengandalkanmu.
 
 @80
-Visit Saigō Takamori at the Satsuma residence in Kyōto
+Kunjungi Saigō Takamori di kediaman Satsuma, Kyōto
 
 @82
-Who goes there?
+Siapa di situ?
 
 @83
-I'm Sakamoto. I'd like to see Saigō-san, on Katsu-sensei's introduction.
+Aku Sakamoto. Aku ingin menemui Saigō-san, dengan pengantar Katsu-sensei.
 
 @84
-Oh, Sakamoto-san! Please, come in, come in.
+Oh, Sakamoto-san! Silakan, silakan masuk.
 
 @85
-Oh, so you are Sakamoto-san. Understood, please come in.
+Oh, jadi kau Sakamoto-san. Mengerti, silakan masuk.
 
 @89
-...Does Satsuma mean to destroy Chōshū?
+...Apakah Satsuma berniat menghancurkan Chōshū?
 
 @90
-Chōshū fired on the Imperial Palace. They are enemies of the Court.
+Chōshū menembaki Istana Kaisar. Mereka musuh Istana.
 
 @91
-I'm asking what you really think.
+Aku bertanya apa pendapatmu yang sebenarnya.
 
 @93
-This is what people say.
+Begitulah kata orang.
 
 @94
-Seeing Chōshū about to take the lead of the sonnō-jōi movement in Kyōto, Satsuma, long at odds with it, thought this would never do. Left alone, a Mōri shogunate would replace the Tokugawa one.
+Melihat Chōshū hendak memimpin gerakan sonnō-jōi di Kyōto, Satsuma yang lama berselisih dengannya berpikir itu tak boleh terjadi. Bila dibiarkan, keshogunan Mōri akan menggantikan keshogunan Tokugawa.
 
 @95
-Well, this is awkward. You say the same thing as Nakaoka-san.
+Yah, ini canggung. Kau bicara hal yang sama dengan Nakaoka-san.
 
 @96
-Nakaoka did?!
+Nakaoka sudah?!
 
 @97
-He asked when Satsuma had turned to the shogunate's side. Whether we had joined hands with the shogunate, Chōshū's enemy, because the enemy of an enemy is a friend...
+Ia bertanya sejak kapan Satsuma berpihak ke keshogunan. Apakah kami bergandengan tangan dengan keshogunan, musuh Chōshū, karena musuh dari musuh adalah kawan...
 
 @98
-Am I wrong?
+Apakah aku salah?
 
 @100
-...I will hear you out. ...Kōsuke-don.
+...Akan kudengar. ...Kōsuke-don.
 
 @101
-Understood.
+Mengerti.
 
 @102
-Won't you understand?
+Maukah kau mengerti?
 
 @104
-I'll leave it there for today. Think this over a little more.
+Kucukupkan sampai di sini hari ini. Pikirkan lagi sedikit.
 
 @105
-...That coup was decided by some of the house elders and Lord Hisamitsu while I was away.
+...Kudeta itu diputuskan sebagian tetua rumah dan Tuan Hisamitsu saat aku pergi.
 
 @106
-But Chōshū's recklessness was more than anyone could overlook.
+Tapi kecerobohan Chōshū lebih dari yang bisa diabaikan siapa pun.
 
 @107
-Saigō-san, once the common enemy Chōshū is destroyed, will Satsuma do the shogunate's bidding?
+Saigō-san, setelah musuh bersama Chōshū dihancurkan, apakah Satsuma akan menuruti keshogunan?
 
 @108
-Satsuma will remain as it has been. We will not do the shogunate's bidding.
+Satsuma akan tetap seperti adanya. Kami tak akan menuruti keshogunan.
 
 @109
-But if Chōshū, the standard-bearer of sonnō-jōi, dies, the other domains will fall in behind the shogunate. To a shogunate sure of itself, Satsuma, the one that never bends, would be a real thorn.
+Tapi bila Chōshū, pembawa panji sonnō-jōi, mati, han-han lain akan berbaris di belakang keshogunan. Bagi keshogunan yang sudah yakin, Satsuma yang tak pernah membungkuk akan menjadi duri besar.
 
 @110
 Hm.
 
 @111
-However great Satsuma is, it cannot make enemies of all the lords of the land, so it can no longer throw its weight around as it has.
+Betapa pun hebat Satsuma, ia tak bisa memusuhi semua tuan di negeri ini, jadi ia tak bisa lagi berlagak seperti biasa.
 
 @113
-How would the foreigners look upon a Japan like that?
+Bagaimana orang asing memandang Jepang seperti itu?
 
 @115
-If a timid shogunate speaks for Japan, they could ask for no easier mark to deceive. Before long this country will be eaten alive by foreigners and become like the Qing.
+Bila keshogunan penakut yang bicara atas nama Jepang, tak ada sasaran yang lebih mudah ditipu. Tak lama lagi negeri ini akan dimakan hidup-hidup orang asing dan menjadi seperti Qing.
 
 @116
-Chōshū is a strong domain. That spirit, reckless courage even, will be a powerful ally when we face the shogunate and the foreigners.
+Chōshū han yang kuat. Semangat itu, bahkan keberanian nekat, akan menjadi sekutu kuat saat kita menghadapi keshogunan dan orang asing.
 
 @117
-Japan has three hundred lords, but only Satsuma and Chōshū have such nerve. Don't you agree?
+Jepang punya tiga ratus tuan, tapi hanya Satsuma dan Chōshū yang punya nyali seperti itu. Bukankah begitu?
 
 @118
-...True, Chōshū is strong. Kijima Matabei-don was a truly strong man too.
+...Benar, Chōshū kuat. Kijima Matabei-don pun lelaki yang benar-benar kuat.
 
 @119
-Keeping that Chōshū alive is for Satsuma's sake, and in the end for Japan's.
+Menjaga Chōshū tetap hidup itu demi Satsuma, dan akhirnya demi Jepang.
 
 @120
 ...Hmm.
 
 @121
-That is all I came for today. Forgive the intrusion.
+Itu saja yang kubawa hari ini. Maaf mengganggu.
 
 @122
-Who goes there?
+Siapa di situ?
 
 @123
-I'm Sakamoto. I'd like to see Saigō-san, on Katsu-sensei's introduction.
+Aku Sakamoto. Aku ingin menemui Saigō-san, dengan pengantar Katsu-sensei.
 
 @124
-Saigō-don is at the Satsuma residence in Nakagyō.
+Saigō-don ada di kediaman Satsuma di Nakagyō.
 
 @125
-Ryōma-dono, you have a visitor.
+Ryōma-dono, kau ada tamu.
 
 @126
-Sakamoto-sama, you have a visitor.
+Sakamoto-sama, kau ada tamu.
 
 @128
-Nakaoka! You're alive!
+Nakaoka! Kau hidup!
 
 @129
-Shh! I'm using an alias now: Ishikawa Seinosuke.
+Ssst! Aku memakai nama samaran sekarang: Ishikawa Seinosuke.
 
 @130
-Ishikawa, then.
+Ishikawa, kalau begitu.
 
 @131
-The shogunate has at last ordered the Chōshū Expedition. The lords of Chūgoku and Kyūshū have marched against it. On top of that, the four-nation fleet shelled Shimonoseki, and Chōshū was truly on the brink of ruin.
+Keshogunan akhirnya memerintahkan Ekspedisi Chōshū. Para tuan Chūgoku dan Kyūshū maju menyerangnya. Lebih dari itu, armada empat negeri membombardir Shimonoseki, dan Chōshū benar-benar di ambang kehancuran.
 
 @133
-But open war with the shogunate's army was narrowly avoided. A Satsuma staff officer named Saigō is said to have argued strongly for lenient treatment of Chōshū.
+Tapi perang terbuka dengan pasukan keshogunan hampir berhasil dihindari. Seorang staf Satsuma bernama Saigō katanya berargumen keras demi perlakuan lunak terhadap Chōshū.
 
 @134
-Is that true?
+Benarkah?
 
 @135
-Of course the shogunate meant to crush Chōshū completely. But it couldn't ignore the wishes of Satsuma, the strongest tozama domain, which had finally come over to its side.
+Tentu keshogunan berniat menghancurkan Chōshū sepenuhnya. Tapi ia tak bisa mengabaikan keinginan Satsuma, han tozama terkuat, yang akhirnya berpihak padanya.
 
 @136
-They accepted the heads of the three sonnō-jōi house elders of Chōshū as proof that Chōshū had submitted.
+Mereka menerima kepala tiga tetua rumah sonnō-jōi Chōshū sebagai bukti Chōshū telah menyerah.
 
 @138
-I suppose even Satsuma realised that if Chōshū were completely dead, the shogunate's spear would turn on itself.
+Kurasa bahkan Satsuma sadar bila Chōshū benar-benar mati, ujung tombak keshogunan akan berbalik padanya sendiri.
 
 @139
-It seems Saigō-san understood too.
+Tampaknya Saigō-san pun mengerti.
 
 @140
-But Chōshū's government is now entirely in the hands of small-minded, pro-shogunate men.
+Tapi pemerintahan Chōshū kini sepenuhnya di tangan orang-orang berpikiran sempit yang pro-keshogunan.
 
 @142
-Conservative fools who can't stand commoners bearing arms. They even ordered Takasugi-san's Kiheitai disbanded.
+Orang-orang konservatif bodoh yang tak tahan rakyat jelata membawa senjata. Mereka bahkan memerintahkan Kiheitai Takasugi-san dibubarkan.
 
 @143
-...Are the Chōshū loyalists all safe?
+...Apa para loyalis Chōshū semua aman?
 
 @144
-Takasugi-san is said to have fled to Kyūshū. No one has known where Katsura-san is since the Ikedaya Incident.
+Takasugi-san katanya lari ke Kyūshū. Tak ada yang tahu di mana Katsura-san sejak Peristiwa Ikedaya.
 
 @146
-I'm going back to Chōshū. With Maki-dono dead, someone has to hold together the runaway rōnin sheltering in Chōshū.
+Aku kembali ke Chōshū. Dengan Maki-dono gugur, seseorang harus menampung rōnin pelarian yang berlindung di Chōshū.
 
 @148
 Katsu-sensei!
@@ -350,221 +350,221 @@ Katsu-sensei!
 Ryō-san...
 
 @151
-It's the worst possible turn...
+Ini perkembangan terburuk...
 
 @152
-What happened?
+Apa yang terjadi?
 
 @153
-...What did you say?!
+...Apa katamu?!
 
 @154
-Yes... the Kōbe Naval Training Institute is to be closed.
+Ya... Institut Latihan Angkatan Laut Kōbe akan ditutup.
 
 @155
-Wh-why...?
+K-kenapa...?
 
 @156
-It came out that Tosa rōnin who had deserted the Naval Training Institute took part in the Ikedaya meeting and the Kinmon Incident.
+Terungkap bahwa rōnin Tosa yang membelot dari Institut Latihan Angkatan Laut ikut dalam pertemuan Ikedaya dan Peristiwa Kinmon.
 
 @157
-The shogunate council is furious, asking whether the naval school in Kōbe is training soldiers to overthrow the shogunate...
+Dewan keshogunan murka, menanyakan apakah sekolah angkatan laut di Kōbe melatih prajurit untuk meruntuhkan keshogunan...
 
 @159
-I've been dismissed as Navy Commissioner too and have to go back to Edo. This time I can't take you and the others along.
+Aku pun diberhentikan sebagai Komisaris Angkatan Laut dan harus kembali ke Edo. Kali ini aku tak bisa membawa kau dan yang lain.
 
 @161
-Don't worry about me, the worst they'll do is confine me to my house.
+Jangan khawatirkan aku, paling buruk mereka menahanku di rumah.
 
 @163
-It's you and the others I worry about. Rely on Saigō of Satsuma. Apart from Satsuma, there's nowhere you can shelter from the shogunate.
+Kau dan yang lain yang kukhawatirkan. Andalkan Saigō dari Satsuma. Selain Satsuma, tak ada tempat kau berlindung dari keshogunan.
 
 @165
-The man who succeeds me as commissioner, Oguri, is a tricky customer.
+Orang yang menggantikanku sebagai komisaris, Oguri, orang yang licik.
 
 @166
-Once he has crushed Chōshū, he'll come for Satsuma. Make sure Saigō understands that.
+Setelah ia menghancurkan Chōshū, ia akan mengejar Satsuma. Pastikan Saigō paham itu.
 
 @167
-We may not meet again.
+Mungkin kita tak bertemu lagi.
 
 @169
-Don't give up on the navy. You're the only one I can entrust my dream to. Don't you die on me.
+Jangan menyerah pada angkatan laut. Hanya kau yang bisa kupercayai mimpiku. Jangan mati.
 
 @171
-Visit Saigō Takamori at the Satsuma residence in Kyōto
+Kunjungi Saigō Takamori di kediaman Satsuma, Kyōto
 
 @172
-Then I'll go to Satsuma, as Sensei advised.
+Kalau begitu aku ke Satsuma, seperti saran Sensei.
 
 @173
-True, at this point Satsuma is the only one we can rely on, but...
+Benar, pada titik ini Satsuma satu-satunya yang bisa kita andalkan, tapi...
 
 @174
-I don't want to go to treacherous Satsuma! If we go anywhere, it's Chōshū!
+Aku tak mau pergi ke Satsuma yang berkhianat! Kalau pergi ke suatu tempat, Chōshū tempatnya!
 
 @175
-If we survived by clinging to Satsuma, we could never face the Chōshū shishi who died in the Kinmon Incident!
+Bila kita bertahan dengan menempel pada Satsuma, kita tak akan pernah bisa menghadap para shishi Chōshū yang mati di Peristiwa Kinmon!
 
 @176
-In Satsuma we could act while escaping the shogunate's eyes.
+Di Satsuma kita bisa bertindak sambil lolos dari mata keshogunan.
 
 @177
-I'll follow Ryōma-san.
+Aku ikut Ryōma-san.
 
 @178
-I will follow Ryōma-dono's judgement.
+Aku akan mengikuti penilaian Ryōma-dono.
 
 @179
-Satsuma... can't be trusted...
+Satsuma... tak bisa dipercaya...
 
 @180
-This is no time to say you dislike Satsuma. In Chōshū we can't get a ship. We couldn't carry on with the navy.
+Bukan waktunya bilang tak suka Satsuma. Di Chōshū kita tak bisa mendapat kapal. Kita tak bisa melanjutkan angkatan laut.
 
 @181
-Rely on Satsuma\nGo to Chōshū
+Andalkan Satsuma\nPergi ke Chōshū
 
 @182
-Let's rely on Satsuma.
+Mari kita andalkan Satsuma.
 
 @183
-...All right.
+...Baiklah.
 
 @184
-No objection from me.
+Tak ada bantahan dariku.
 
 @185
-All that remains is whether Saigō will take us in.
+Sisanya hanya apakah Saigō mau menerima kami.
 
 @186
-He should be at the Satsuma residence in Kyōto. I'll go and settle it.
+Ia seharusnya ada di kediaman Satsuma di Kyōto. Aku akan pergi menyelesaikannya.
 
 @187
-Let's go to Chōshū.
+Mari kita ke Chōshū.
 
 @188
-Sakamoto-san, are you set on dying?
+Sakamoto-san, kau bertekad mati?
 
 @189
-What are we to do...
+Apa yang harus kita lakukan...
 
 @191
-Everyone...
+Semua...
 
 @192
-"Let's rely on Satsuma after all"\n"Die with me"
+"Mari kita andalkan Satsuma"\n"Matilah bersamaku"
 
 @193
-I can't let you all die... Let's rely on Satsuma.
+Aku tak bisa membiarkan kalian semua mati... Mari kita andalkan Satsuma.
 
 @194
-...All right.
+...Baiklah.
 
 @195
-No objection from me.
+Tak ada bantahan dariku.
 
 @196
-All that remains is whether Saigō will take us in.
+Sisanya hanya apakah Saigō mau menerima kami.
 
 @197
-He should be at the Satsuma residence in Kyōto. I'll go and settle it.
+Ia seharusnya ada di kediaman Satsuma di Kyōto. Aku akan pergi menyelesaikannya.
 
 @198
-Die with me.
+Matilah bersamaku.
 
 @200
-Let's do it!
+Ayo lakukan!
 
 @201
-Hey, hey, you can't be serious...
+Hei, hei, kau pasti bercanda...
 
 @202
-Visit Saigō Takamori at the Satsuma residence in Kyōto
+Kunjungi Saigō Takamori di kediaman Satsuma, Kyōto
 
 @204
-What is it? You look so fierce.
+Ada apa? Kau tampak galak sekali.
 
 @208
 Hm? Oryō.
 
 @209
-Come on, let's go.
+Ayo, kita pergi.
 
 @210
-Right.
+Baik.
 
 @211
-That is... the captain of the Shinsengumi's First Unit, famous all over town.
+Itu... kapten Unit Pertama Shinsengumi, terkenal di seluruh kota.
 
 @213
-Okita-han, they call him... Usually he's an innocent sort who plays with children and stray dogs, though.
+Okita-han, sebutan mereka... Biasanya ia orang lugu yang bermain dengan anak-anak dan anjing liar, sih.
 
 @214
-Hm. The girl with him is rather pretty too. She looks kind-hearted... Ow, ow!
+Hm. Gadis yang bersamanya pun cantik. Ia tampak baik hati... Aduh, aduh!
 
 @215
-Honestly!
+Sudahlah!
 
 @216
-But once he draws his sword, they say his skill is that of a genius and he cuts down rōnin without mercy. I was terrified to think what might happen.
+Tapi begitu ia menghunus pedang, kata mereka keahliannya seperti jenius dan ia menebas rōnin tanpa belas. Aku ngeri membayangkan apa yang mungkin terjadi.
 
 @217
-He's apparently not so tactless as to draw his sword with a woman on his arm.
+Tampaknya ia tak begitu tak tahu sopan sampai menghunus pedang dengan perempuan di lengannya.
 
 @218
-Still, a pity about the man... what good does cutting down rōnin do now?
+Tetap saja, sayang lelaki itu... apa gunanya menebas rōnin sekarang?
 
 @219
-Is Saigō-san in?
+Apa Saigō-san ada?
 
 @220
-Please wait.
+Mohon tunggu.
 
 @221
-The naval school in Kōbe is to be closed.
+Sekolah angkatan laut di Kōbe akan ditutup.
 
 @222
-Yes. I heard from Katsu-san.
+Ya. Kudengar dari Katsu-san.
 
 @223
-The students will return to their domains, but we runaways, who cannot, will be left on the road.
+Para murid akan kembali ke han mereka, tapi kami, para pelarian, yang tak bisa, akan ditinggal di jalan.
 
 @224
-Having fought the British, our domain keenly felt the need for Western warships. Satsuma wants your navigation skills, Sakamoto-san.
+Setelah bertempur melawan Britania, han kami sangat merasakan kebutuhan kapal perang Barat. Satsuma menginginkan keahlian navigasimu, Sakamoto-san.
 
 @225
-Of course, I will teach you.
+Tentu, akan kuajari kalian.
 
 @226
-(I'm not too confident, though...)
+(Aku tak begitu yakin, sih...)
 
 @227
-Of course, I will teach you.
+Tentu, akan kuajari kalian.
 
 @228
-Sakamoto-san, you are welcome.
+Sakamoto-san, kau diterima.
 
 @229
-I'm in your hands.
+Aku di bawah bimbinganmu.
 
 @230
-Kyōto is dangerous. For a while, please use the domain's residence in Ōsaka.
+Kyōto berbahaya. Untuk sementara, gunakanlah kediaman han di Ōsaka.
 
 @231
-Is Saigō-san in?
+Apa Saigō-san ada?
 
 @232
-Saigō-don is at the Satsuma residence in Nakagyō.
+Saigō-don ada di kediaman Satsuma di Nakagyō.
 
 @236
-Yes.
+Ya.
 
 @237
-Oryō, lend me your lap.
+Oryō, pinjamkan pangkuanmu.
 
 @240
-...How dull.
+...Membosankan.
 
 @241
-The Kōbe Naval Training Institute has been closed.
+Institut Latihan Angkatan Laut Kōbe telah ditutup.
 
