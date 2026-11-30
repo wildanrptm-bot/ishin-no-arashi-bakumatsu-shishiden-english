@@ -1,183 +1,183 @@
 @0
-Oh, it's Takasugi-san.
+Oh, ini Takasugi-san.
 
 @1
-Takasugi-san, what are you doing?
+Takasugi-san, apa yang kau lakukan?
 
 @2
-S2-kun? Don't startle me like that.
+S2-kun? Jangan mengagetkan aku begitu.
 
 @3
-There's someone there.
+Ada seseorang di sana.
 
 @4
-Try speaking to him\nWalk away
+Coba sapa dia\nPergi saja
 
 @5
-I want no part in any trouble.
+Aku tak ingin terlibat masalah apa pun.
 
 @6
-Pardon me, but...
+Maaf, tapi...
 
 @7
-Hm? Who are you?
+Hm? Kau siapa?
 
 @9
-Oh! I've heard of you! The name's Takasugi.
+Oh! Aku pernah dengar tentangmu! Namaku Takasugi.
 
 @10
-Hm. I've heard that name somewhere...
+Hm. Aku pernah dengar nama itu di suatu tempat...
 
 @11
-The name's Takasugi.
+Namaku Takasugi.
 
 @12
-You're a sonnō shishi too, aren't you?
+Kau juga shishi sonnō, bukan?
 
 @14
-I'm visiting the graves of my friends from the Shōka Sonjuku.
+Aku mengunjungi makam kawan-kawanku dari Shōka Sonjuku.
 
 @15
-These fellows and I used to be called the Four Heavenly Kings of the school... How I miss those days...
+Aku dan orang-orang ini dulu disebut Empat Raja Langit sekolah itu... Betapa kurindukan masa itu...
 
 @16
-(Takasugi-san, in tears?)
+(Takasugi-san, menangis?)
 
 @17
-Kusaka and Irie fell in battle in Kyōto, and Toshimaro was cut down by the Shinsengumi at the Ikedaya.
+Kusaka dan Irie gugur dalam pertempuran di Kyōto, dan Toshimaro ditebas Shinsengumi di Ikedaya.
 
 @18
-Every one of them died with his work half done.
+Mereka semua mati dengan pekerjaan baru separuh jalan.
 
 @19
-They called me the unruly ox, yet I'm the one who survived while they're gone. Ironic, isn't it?
+Mereka menyebutku lembu liar, tapi akulah yang bertahan sementara mereka sudah tiada. Ironis, bukan?
 
 @20
-I hear that every one of them met a noble end...
+Kudengar mereka semua menemui akhir yang mulia...
 
 @21
-Toshimaro-san died as a true samurai should...
+Toshimaro-san mati sebagaimana samurai sejati...
 
 @22
-I took part in the battle at Kyōto myself.
+Aku sendiri ikut dalam pertempuran di Kyōto.
 
 @23
-I hear both of them met noble ends.
+Kudengar keduanya menemui akhir yang mulia.
 
 @25
-Their will, and Shōin-sensei's will...
+Kehendak mereka, dan kehendak Shōin-sensei...
 
 @26
-To save Japan from the foreigners who have set their sights on her, we will smash that rotten shogunate.
+Untuk menyelamatkan Jepang dari orang asing yang telah membidiknya, kita akan menghancurkan keshogunan busuk itu.
 
 @27
-I have strong allies in Katsura, Itō, Inoue and Yamagata... *cough*, *cough*... I do...
+Aku punya sekutu kuat di Katsura, Itō, Inoue, dan Yamagata... *uhuk*, *uhuk*... memang...
 
 @28
 Takasugi-san!
 
 @29
-You've caught me at a bad moment.
+Kau menangkapku saat waktu yang buruk.
 
 @30
-Blood on your hand!
+Darah di tanganmu!
 
 @31
-Yes, it's consumption.
+Ya, ini TBC.
 
 @33
-Don't you ever tell anyone.
+Jangan pernah katakan pada siapa pun.
 
 @34
-Are you all right?
+Kau tak apa-apa?
 
 @35
-Don't worry about it, S2-kun.
+Jangan khawatir, S2-kun.
 
 @36
 Oh, S2-dono.
 
 @37
-Pardon me. Are you not the renowned S2-dono?
+Maaf. Bukankah kau S2-dono yang termasyhur?
 
 @38
-I am, but... who are you?
+Benar, tapi... kau siapa?
 
 @39
-Forgive my late introduction. I am Tsukigata Senzō.
+Maafkan perkenalan terlambatku. Aku Tsukigata Senzō.
 
 @43
-It seems the Chōshū domain government has submitted to the shogunate's army. As things stand, Chōshū may be abolished or have its lands greatly reduced.
+Tampaknya pemerintahan Han Chōshū telah tunduk pada pasukan keshogunan. Dengan keadaan ini, Chōshū mungkin dihapuskan atau wilayahnya banyak dikurangi.
 
 @45
-Fortunately, Saigō-dono of Satsuma, who is also a staff officer of the Chōshū expeditionary army, has come to Kokura. I hear Satsuma has given up on the Union of Court and Shogunate too, and the sonnō faction is rising there.
+Untungnya, Saigō-dono dari Satsuma, yang juga perwira staf pasukan ekspedisi Chōshū, telah datang ke Kokura. Kudengar Satsuma pun telah meninggalkan Persatuan Istana dan Keshogunan, dan faksi sonnō di sana bangkit.
 
 @46
-I intend to petition Saigō-dono to treat Chōshū leniently.
+Aku berniat memohon pada Saigō-dono agar memperlakukan Chōshū dengan lunak.
 
 @48
-...Can it be done?
+...Bisakah itu dilakukan?
 
 @53
-(S2-han, a word.)
+(S2-han, sebentar.)
 
 @54
-What is it?
+Ada apa?
 
 @55
-A radical rōnin who fled Higo is hiding here.
+Seorang rōnin radikal yang kabur dari Higo bersembunyi di sini.
 
 @57
-I'll keep watch here. S2-han, you go and fetch the Vice-Commander.
+Aku akan berjaga di sini. S2-han, kau pergi jemput Wakil Komandan.
 
 @59
-The Ogawa-tei in Gion, is it!
+Ogawa-tei di Gion, ya!
 
 @60
-Yes. Yamazaki-san is keeping watch.
+Ya. Yamazaki-san sedang berjaga.
 
 @61
-Right, move out!
+Baik, bergerak!
 
 @71
-Renown rose by 15!
+Nama besar naik 15!
 
 @92
-Hm? That's Sakamoto-san!
+Hm? Itu Sakamoto-san!
 
 @94
-Oh, S2-san! You've come to Kyōto too?
+Oh, S2-san! Kau datang ke Kyōto juga?
 
 @95
-At last we're going to ally Satsuma and Chōshū. S2-san, you worked hard for the loyalist coalition, so I want you to be part of this.
+Akhirnya kita akan menyekutukan Satsuma dan Chōshū. S2-san, kau telah bekerja keras untuk koalisi loyalis, jadi aku ingin kau menjadi bagian dari ini.
 
 @97
-I see. Well, if that's how it is.
+Begitu. Yah, kalau begitu.
 
 @98
-Persuade the pro-shogunate domains to back the Emperor
+Bujuk han-han pro-keshogunan agar mendukung Kaisar
 
 @99
-Working for the shogunate to return rule to the Emperor
+Bekerja agar keshogunan mengembalikan kekuasaan pada Kaisar
 
 @100
-Persuade the pro-war domains to moderation
+Bujuk han-han pro-perang agar bersikap moderat
 
 @101
-Working to overthrow the shogunate by force
+Bekerja menumbangkan keshogunan dengan kekerasan
 
 @102
-Persuade the moderate domains to favour war
+Bujuk han-han moderat agar memihak perang
 
 @104
-Working towards a union of the shogunate, Court and great domains
+Bekerja menuju persekutuan keshogunan, Istana, dan han-han besar
 
 @105
-Persuade the pro-war domains to moderation
+Bujuk han-han pro-perang agar bersikap moderat
 
 @106
-Working to establish a centralised shogunate state
+Bekerja mendirikan negara keshogunan tersentralisasi
 
 @107
-Persuade the moderate domains to favour war
+Bujuk han-han moderat agar memihak perang
 
