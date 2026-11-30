@@ -1,516 +1,516 @@
 @2
-Vice-Commander, might I have a moment?
+Wakil Komandan, bolehkah aku mengganggu sebentar?
 
 @4
-No, it's about Takeda-han. I've been asked about something rather odd.
+Tidak, ini soal Takeda-han. Aku ditanya sesuatu yang agak aneh.
 
 @5
 Takeda Kanryūsai?
 
 @6
-I shouldn't say it too loudly, but it seems that gentleman has a fondness for boys...
+Aku tak seharusnya bicara terlalu keras, tapi tampaknya tuan itu menyukai anak laki-laki...
 
 @8
-Magoshi-kun, one of the men, says Takeda-han keeps pressing his attentions on him, and he doesn't know what to do...
+Magoshi-kun, salah satu anggota, bilang Takeda-han terus melancarkan perhatiannya padanya, dan ia tak tahu harus bagaimana...
 
 @9
-Is that true?
+Benarkah?
 
 @10
-Of course I have no firm proof. But if a rumour like that spreads through the corps, what then?
+Tentu aku tak punya bukti pasti. Tapi bila desas-desus begitu menyebar di korps, bagaimana?
 
 @11
-Hm... call Magoshi-kun in.
+Hm... panggil Magoshi-kun.
 
 @12
-I've heard the outline from Yamazaki-kun... Is it true?
+Aku sudah mendengar garis besarnya dari Yamazaki-kun... Benarkah?
 
 @13
-...Yes. At first he only said he would take me to Shimabara.
+...Ya. Awalnya ia hanya bilang akan membawaku ke Shimabara.
 
 @14
-I declined, as I had no interest, but every time he saw me he said a real man can't be like that, so I reluctantly went along.
+Aku menolak, karena tak tertarik, tapi setiap kali melihatku ia bilang lelaki sejati tak boleh begitu, jadi aku terpaksa ikut.
 
 @16
-In the end I spent the night without growing close to the geisha he introduced me to, but ever since then...
+Akhirnya aku bermalam tanpa menjadi dekat dengan geisha yang ia perkenalkan, tapi sejak itu...
 
 @17
-Takeda Kanryūsai began pressing you persistently...
+Takeda Kanryūsai mulai mendesakmu terus-menerus...
 
 @19
-And?
+Dan?
 
 @20
-...Pardon?
+...Maaf?
 
 @21
-Did you become his?
+Apakah kau menjadi miliknya?
 
 @22
-O-of course not! I have no such inclination!
+T-tentu tidak! Aku tak punya kecenderungan begitu!
 
 @24
-Understood. You may go.
+Mengerti. Kau boleh pergi.
 
 @26
-Hijikata-san, what was that all about?
+Hijikata-san, tadi soal apa?
 
 @27
-Nothing.
+Bukan apa-apa.
 
 @28
-Oh, how dreadful, between men.
+Oh, mengerikan sekali, antara sesama lelaki.
 
 @29
-Okita! You were listening?!
+Okita! Kau mendengarkan?!
 
 @30
-Ah, you fell for it. So it was about Takeda-san after all.
+Ah, kau termakan tipuanku. Jadi memang soal Takeda-san.
 
 @32
-Does everyone know?
+Semua orang tahu?
 
 @33
-It's still only rumour, but it seems to have spread quite far already.
+Masih desas-desus saja, tapi tampaknya sudah menyebar cukup jauh.
 
 @34
-...A tricky one to deal with. I'll watch for a while.
+...Sulit ditangani. Akan kuwaspadai dulu.
 
 @35
-Don't blame me if Magoshi-kun strays from the proper path.
+Jangan salahkan aku bila Magoshi-kun menyimpang dari jalan yang benar.
 
 @36
-But since nothing of the sort has actually happened, it will be hard to say it to Takeda-kun. I'm no good at this kind of talk.
+Tapi karena hal semacam itu belum benar-benar terjadi, akan sulit mengatakannya pada Takeda-kun. Aku tak pandai bicara begitu.
 
 @37
-True... you can't very well say it, can you?
+Benar... kau memang tak bisa mengatakannya, ya?
 
 @38
-Hey, Hijikata-san.\nHow are you doing?
+Hei, Hijikata-san.\nBagaimana kabarmu?
 
 @39
-Oh, Sanosuke.\nYou're in high spirits.
+Oh, Sanosuke.\nKau bersemangat sekali.
 
 @40
-Ah, I hear a child was born. Congratulations.
+Ah, kudengar anakmu lahir. Selamat.
 
 @41
-Yeah, that's right.\nHe's called Shigeru.\nI'm going to raise him into a fine warrior like me.
+Ya, benar.\nNamanya Shigeru.\nAku akan membesarkannya menjadi pejuang hebat sepertiku.
 
 @42
-I think you should settle down too, Hijikata-san.\nHave a child, you'll see.\nYour way of thinking will change.
+Kurasa kau pun sebaiknya menetap, Hijikata-san.\nPunya anak, kau akan tahu.\nCara berpikirmu akan berubah.
 
 @43
-Heh... settle down?\nI've never given it a thought.
+Heh... menetap?\nTak pernah terlintas.
 
 @44
-That's why people call you a demon and a viper behind your back.
+Itu sebabnya orang menyebutmu iblis dan ular berbisa di belakangmu.
 
 @45
-Hijikata-san is a gentle man underneath.\nI've always thought so.
+Hijikata-san sebenarnya orang yang lembut.\nItu yang selalu kupikir.
 
 @46
-Don't be daft, I'm a demon.\nI'm not gentle. Fighting is the only way I know to live.
+Jangan bodoh, aku iblis.\nAku tidak lembut. Bertarung satu-satunya cara hidup yang kukenal.
 
 @47
-...Well, that's fine too.\nYou're strong, Hijikata-san.
+...Yah, itu juga tak apa.\nKau kuat, Hijikata-san.
 
 @48
-Heh...\nYou're oddly talkative today.\nDoes a child change a man that much?
+Heh...\nKau aneh sekali banyak bicara hari ini.\nApakah anak mengubah orang sebanyak itu?
 
 @49
-Yes, it does.\nYou realise there are things you can't replace.
+Ya, benar.\nKau sadar ada hal-hal yang tak bisa digantikan.
 
 @50
-So what does he look like? Is he cute?\nHe's your son, so who knows.
+Jadi bagaimana rupanya? Lucu?\nDia anakmu, jadi siapa tahu.
 
 @51
-What are you saying?\nHe's so cute I could eat him up.
+Apa katamu?\nIa begitu lucu sampai ingin kumakan.
 
 @52
-Cute enough to eat, eh...\nMaybe so...
+Lucu sampai ingin dimakan, ya...\nMungkin begitu...
 
 @53
-Hey, what's this, Harada is going to eat a child?\nDon't, Harada. Even Kishimojin repented in the end.
+Hei, apa ini, Harada mau memakan anak?\nJangan, Harada. Bahkan Kishimojin akhirnya bertobat.
 
 @54
-...I said I'm not going to eat him.
+...Sudah kubilang aku tak akan memakannya.
 
 @55
-Hey, Harada, absolutely not!\nHey! Where are you going, Harada?!
+Hei, Harada, sama sekali tidak boleh!\nHei! Mau ke mana kau, Harada?!
 
 @56
-Toshi-san. The Shinsengumi has been ordered to guard Sanjō Bridge in Kawaramachi.
+Toshi-san. Shinsengumi diperintahkan menjaga Jembatan Sanjō di Kawaramachi.
 
 @57
-Sanjō Bridge?
+Jembatan Sanjō?
 
 @58
-The notice board on the bridge, setting out Chōshū's crimes, keeps getting smashed by sonnō rōshi. Even when a new board goes up, it is soon blacked out or thrown into the river.
+Papan pengumuman di jembatan, yang memuat kejahatan Chōshū, terus dihancurkan rōshi sonnō. Bahkan ketika papan baru dipasang, segera dicoret atau dibuang ke sungai.
 
 @59
-If we don't know who is doing it, we'll have to catch them in the act of smashing it.
+Bila kita tak tahu siapa pelakunya, kita harus menangkapnya saat sedang menghancurkannya.
 
 @60
-That's what I thought, so I have men watching it disguised as vagrants.\nI've kept the others waiting around Kawaramachi so they can turn out the moment word comes.
+Itu juga yang kupikirkan, jadi kusiapkan orang mengawasinya menyamar sebagai gelandangan.\nYang lain kunanti-nanti di sekitar Kawaramachi agar bisa langsung bergerak begitu ada kabar.
 
 @61
-Hm. You've arranged it well, Kondō-san.
+Hm. Kau mengaturnya dengan baik, Kondō-san.
 
 @62
-Coming from you, Toshi-san, that feels good. Will you go too?
+Mendengar itu darimu, Toshi-san, rasanya menyenangkan. Kau mau ikut juga?
 
 @63
-Understood. I'll head to Kawaramachi at once.
+Mengerti. Aku akan segera ke Kawaramachi.
 
 @64
-Head to Kawaramachi.
+Pergi ke Kawaramachi.
 
 @65
-Ah, Vice-Commander.
+Ah, Wakil Komandan.
 
 @66
-Still not found?
+Belum ditemukan juga?
 
 @68
-Ah, Vice-Commander.
+Ah, Wakil Komandan.
 
 @69
-Still not found?
+Belum ditemukan juga?
 
 @72
-The culprit has appeared! Harada-san and the others are on their way now!
+Pelakunya muncul! Harada-san dan yang lain sedang dalam perjalanan!
 
 @73
-The culprit has appeared! Harada-san and the others are on their way now!
+Pelakunya muncul! Harada-san dan yang lain sedang dalam perjalanan!
 
 @74
-Right, let's go!
+Baik, ayo!
 
 @75
-There he is!
+Itu dia!
 
 @76
-Quite a few of them.
+Cukup banyak jumlahnya.
 
 @79
-Ah, men of the Shinsengumi. I am Shibusawa, a retainer of the Hitotsubashi house.
+Ah, orang-orang Shinsengumi. Aku Shibusawa, pengikut keluarga Hitotsubashi.
 
 @80
-Is this Ōsawa's hideout?
+Apakah ini persembunyian Ōsawa?
 
 @82
-Let's go in.
+Ayo masuk.
 
 @83
-Ōsawa Genjirō! Surrender quietly!
+Ōsawa Genjirō! Menyerahlah dengan tenang!
 
 @84
-What did you say?! I'll cut you down instead! Men!
+Apa katamu?! Justru akan kutebas kau! Orang-orang!
 
 @88
-You've been a great help. I'll make the report to the Shoshidai from our side.
+Kalian telah banyak membantu. Aku akan menyampaikan laporan pada Shoshidai dari pihak kami.
 
 @89
-Toshi-san, rejoice! They say they will make us direct retainers of the shogunate!
+Toshi-san, bergembiralah! Kata mereka mereka akan menjadikan kita pengikut langsung keshogunan!
 
 @91
-I think it would be best to decline that politely.
+Kurasa sebaiknya kita menolaknya dengan sopan.
 
 @92
-Itō-kun... what are you saying?
+Itō-kun... apa katamu?
 
 @93
-For the Shinsengumi to prove its loyalty to the cause of jōi, there is plainly no way now but to cut its ties with the shogunate.
+Agar Shinsengumi membuktikan kesetiaannya pada cita-cita jōi, jelas tak ada jalan sekarang selain memutus ikatan dengan keshogunan.
 
 @94
-That is a strange thing to say. The shogunate holds military authority entrusted to it by the Imperial Court. What is wrong with serving it?
+Itu ucapan yang aneh. Keshogunan memegang kekuasaan militer yang dipercayakan Istana Kaisar. Apa salahnya mengabdi padanya?
 
 @95
-The shogunate has sold its soul to the Western barbarians and is opening the country bit by bit, and voices condemning it are spreading through the land. Sonnō and opposition to the shogunate are now the common view of the realm.
+Keshogunan telah menjual jiwanya pada orang barbar Barat dan membuka negeri sedikit demi sedikit, dan suara yang mencela itu menyebar di seluruh negeri. Sonnō dan menentang keshogunan kini menjadi pandangan umum di seluruh negeri.
 
 @96
-Outrageous!
+Keterlaluan!
 
 @97
-No.\nThe shogunate has weakened to the point that it cannot stand against even the combined strength of the lords, let alone the foreigners.
+Tidak.\nKeshogunan telah melemah sampai tak bisa menahan bahkan kekuatan gabungan para tuan, apalagi orang asing.
 
 @98
-If you think of Japan's future, it would be better to give up on the shogunate.
+Bila kau memikirkan masa depan Jepang, lebih baik menyerah pada keshogunan.
 
 @99
-Out of the question, we can't do that!
+Tidak mungkin, kita tak bisa begitu!
 
 @100
-Hijikata-kun, are you of the same mind as Kondō-dono?
+Hijikata-kun, apakah kau sependapat dengan Kondō-dono?
 
 @101
-...We are nothing but samurai. I know little of the righteousness of jōi, but I believe I know the righteousness of a warrior.
+...Kami tak lebih dari samurai. Aku sedikit tahu soal kebenaran jōi, tapi kukira aku tahu kebenaran seorang pejuang.
 
 @102
-So you mean to hold to sabaku, is that it?
+Jadi maksudmu kau tetap pada sabaku, begitu?
 
 @103
-It comes to that.
+Ujung-ujungnya begitu.
 
 @104
-We are a band sworn to serve the country as rōshi to the last. Our aim was never our own advancement.
+Kami adalah kumpulan yang bersumpah mengabdi pada negeri sebagai rōshi sampai akhir. Tujuan kami tak pernah kemajuan kami sendiri.
 
 @105
-No, no, as shogunate retainers we can do even greater work.
+Tidak, tidak, sebagai pengikut keshogunan kita bisa berbuat lebih besar.
 
 @106
-...I am opposed.
+...Aku menentang.
 
 @107
-Hm... what do you say, Toshi-san?
+Hm... bagaimana pendapatmu, Toshi-san?
 
 @108
-I leave it to the Commander's judgement.
+Kuserahkan pada penilaian Komandan.
 
 @112
-How about becoming Itō's disciple for a while?
+Bagaimana kalau menjadi murid Itō untuk sementara?
 
 @114
-Something about them bothers me. That faction looks likely to make a move before long... call it my hunch.
+Ada yang menggangguku soal mereka. Faksi itu tampaknya akan bergerak sebelum lama... sebutlah firasatku.
 
 @115
-...Understood. I'll try it.
+...Mengerti. Akan kucoba.
 
 @116
-Vice-Commander!
+Wakil Komandan!
 
 @117
-Magoshi-kun, what is it?
+Magoshi-kun, ada apa?
 
 @118
-Actually...
+Sebenarnya...
 
 @120
-Surely not...!
+Jangan-jangan...!
 
 @121
-N-no, that's not it!
+B-bukan, bukan begitu!
 
 @122
-I saw Takeda-san coming out of the Satsuma residence on Nishikikōji in Nakagyō.
+Aku melihat Takeda-san keluar dari kediaman Satsuma di Nishikikōji, Nakagyō.
 
 @123
-What...
+Apa...
 
 @124
-You're saying Takeda-kun is in secret contact with Satsuma? It's not a made-up story?
+Kau bilang Takeda-kun berhubungan rahasia dengan Satsuma? Itu bukan cerita karangan?
 
 @125
-It's true! He shows his face there often, so if you look into it you'll know at once!
+Itu benar! Ia sering muncul di sana, jadi bila kau selidiki kau akan langsung tahu!
 
 @127
-Kondō-san, it seems Takeda-kun has ties with Satsuma.
+Kondō-san, tampaknya Takeda-kun punya hubungan dengan Satsuma.
 
 @128
-What?! Hmm... he's lost his standing lately, so he's turned against us out of spite!
+Apa?! Hmm... kedudukannya jatuh belakangan ini, jadi ia berbalik melawan kita karena dendam!
 
 @130
-...We can't leave this be!
+...Ini tak bisa dibiarkan!
 
 @132
-Call Takeda-kun. Let's gather the officers too.
+Panggil Takeda-kun. Mari kumpulkan para perwira juga.
 
 @133
-Well, well, Takeda-kun, Takeda-kun!
+Nah, nah, Takeda-kun, Takeda-kun!
 
 @134
-Yes? What is it?
+Ya? Ada apa?
 
 @135
-Truly joyous news! Come, have a drink.
+Kabar sungguh menggembirakan! Ayo, minum.
 
 @136
-...? What... is the joyous news, pray?
+...? Apa... kabar menggembirakan itu, mohon?
 
 @137
-Everyone, listen. Takeda-kun is soon to leave the Shinsengumi and enter the Satsuma residence.
+Semua, dengar. Takeda-kun akan segera meninggalkan Shinsengumi dan masuk kediaman Satsuma.
 
 @141
-W-w-what are you saying?!
+A-a-apa katamu?!
 
 @142
-No need to hide it, I've heard everything. They say you go in and out of the Satsuma residence often.
+Tak perlu menyembunyikannya, aku sudah dengar semua. Kata mereka kau sering keluar masuk kediaman Satsuma.
 
 @145
-I-I only went into enemy territory on my own initiative, to gain information on Satsuma for the Shinsengumi...
+A-aku hanya masuk wilayah musuh atas inisiatifku sendiri, untuk mendapat informasi tentang Satsuma bagi Shinsengumi...
 
 @146
-Ha ha ha. We have spent years together as comrades, after all. Let's have no secrets now.
+Ha ha ha. Kita sudah bertahun-tahun menjadi kawan, bukan. Jangan ada rahasia sekarang.
 
 @147
-N-no, I...
+T-tidak, aku...
 
 @148
-A celebration of Takeda-kun's great advancement. Everyone, drink up. Come, Takeda-kun, empty your cup too.
+Perayaan kemajuan besar Takeda-kun. Semua, minum. Ayo, Takeda-kun, kosongkan cangkirmu juga.
 
 @149
-No, I, I...
+Tidak, aku, aku...
 
 @150
-It's a farewell drink. It makes no sense if the guest of honour doesn't drink.
+Ini minuman perpisahan. Tak masuk akal bila tamu kehormatan tak minum.
 
 @151
-Th-then, just a little.
+K-kalau begitu, sedikit saja.
 
 @153
-Come, one more cup.
+Ayo, satu cangkir lagi.
 
 @154
-Spare me...
+Ampuni aku...
 
 @155
-Now, now.
+Nah, nah.
 
 @156
-I've overdone it... hic. I shall take my leave.
+Aku kebanyakan... hik. Aku permisi.
 
 @157
-Ah, Takeda-kun is finally off to the Satsuma residence. Saitō-kun, Shinohara-kun, see him off.
+Ah, Takeda-kun akhirnya berangkat ke kediaman Satsuma. Saitō-kun, Shinohara-kun, antar dia.
 
 @158
-N-no, I c-can manage a-alone, tru-truly.
+T-tidak, a-aku b-bisa sendiri, sungguh-sungguh.
 
 @159
-Your footing is unsteady.\nWalking alone on a night road is dangerous.\nCome, let's go.
+Kakimu tak stabil.\nBerjalan sendiri di jalan malam berbahaya.\nAyo, pergi.
 
 @162
-Hic... he-help...
+Hik... t-tolong...
 
 @163
-It's done.
+Sudah selesai.
 
 @165
-Well done.
+Kerja bagus.
 
 @166
-Vice-Commander, you have a visitor.
+Wakil Komandan, ada tamu.
 
 @169
-Kotsuru! What is it?
+Kotsuru! Ada apa?
 
 @170
-Rōshi have gathered at the Tachibana and seem to be plotting something wicked!
+Rōshi berkumpul di Tachibana dan tampaknya merancang sesuatu yang jahat!
 
 @172
-They leave for the western provinces today, hurry!
+Mereka berangkat ke provinsi barat hari ini, cepat!
 
 @173
-Believe her\nDo not believe her
+Percayai dia\nJangan percayai dia
 
 @174
-Right, we turn out!
+Baik, kita bergerak!
 
 @175
-Official inspection!
+Pemeriksaan resmi!
 
 @176
-Tch, they've sniffed us out! I'm slipping away, I leave the rest to you.
+Cih, mereka mengendus kita! Aku menyelinap pergi, sisanya kuserahkan padamu.
 
 @178
-Stop!
+Berhenti!
 
 @179
-Their leader has got away...
+Pemimpin mereka lolos...
 
 @180
-...Damn!
+...Sial!
 
 @181
-What sort of wickedness?
+Kejahatan macam apa?
 
 @182
-Eh? I don't know that, but...
+Eh? Aku tak tahu itu, tapi...
 
 @183
-I'll have the scouts stay alert in any case. If they find anything, we'll act.
+Aku akan tetap meminta para pengintai waspada. Bila mereka menemukan sesuatu, kita bertindak.
 
 @184
-But they're leaving Kyōto any moment now!
+Tapi mereka akan meninggalkan Kyōto sebentar lagi!
 
 @185
-But I can't move the men lightly on the strength of such a tale.
+Tapi aku tak bisa menggerakkan pasukan dengan mudah hanya karena cerita begitu.
 
 @187
-I understand... I'm sorry for the trouble.
+Aku mengerti... maaf telah merepotkan.
 
 @188
-Hijikata-san! A rōnin.
+Hijikata-san! Seorang rōnin.
 
 @189
-What do you want? Shinsengumi scum.
+Apa maumu? Sampah Shinsengumi.
 
 @190
-...Shall we?
+...Mau kita?
 
 @191
-Well, he certainly seems willing.
+Yah, ia tampaknya memang mau.
 
 @193
-It's Saitō-san.
+Itu Saitō-san.
 
 @194
-You there, rōnin. You are suspicious, so you will come to headquarters.
+Kau di situ, rōnin. Kau mencurigakan, jadi kau akan ikut ke markas.
 
 @195
-What do you want? Shinsengumi scum.
+Apa maumu? Sampah Shinsengumi.
 
 @196
-Sōji, I'll lend a hand.
+Sōji, aku akan membantu.
 
 @199
-You there, rōnin. You are suspicious, so please come to headquarters.
+Kau di situ, rōnin. Kau mencurigakan, jadi silakan ikut ke markas.
 
 @200
-What do you want? Shinsengumi scum.
+Apa maumu? Sampah Shinsengumi.
 
 @205
-The Hongan-ji is asking us to move the Shinsengumi's headquarters.
+Hongan-ji meminta kita memindahkan markas Shinsengumi.
 
 @206
-They say they'll build us a bigger headquarters than this one at Fudōdō.\nAnd they'll pay for it, of course.
+Kata mereka mereka akan membangunkan markas yang lebih besar dari ini di Fudōdō.\nDan tentu mereka yang membayar.
 
 @207
-Move to Fudōdō\nDo not move
+Pindah ke Fudōdō\nJangan pindah
 
 @208
-Let's take it with thanks.
+Mari terima dengan terima kasih.
 
 @209
-The Shinsengumi's strength rose by 15!
+Kekuatan Shinsengumi naik 15!
 
 @211
-The Shinsengumi's morale rose by 5!
+Semangat Shinsengumi naik 5!
 
 @212
-No need. Their scheme to drive us out is plain to see.
+Tak perlu. Rencana mereka mengusir kita jelas terlihat.
 
 @219
-What's the point of buying them if nobody can use them?
+Apa gunanya membelinya bila tak ada yang bisa memakainya?
 
 @220
-...Then I'll buy swords.
+...Kalau begitu aku akan membeli pedang.
 
 @221
-The Shinsengumi's armament rose by 4!
+Persenjataan Shinsengumi naik 4!
 
 @226
-We need more men. Let's recruit.
+Kita butuh lebih banyak orang. Ayo rekrut.
 
 @229
-What's the point of buying them if nobody can use them?
+Apa gunanya membelinya bila tak ada yang bisa memakainya?
 
 @230
-No, it never hurts to be prepared.
+Tidak, bersiap-siap tak pernah merugikan.
 
 @231
-The Shinsengumi's armament rose by 7!
+Persenjataan Shinsengumi naik 7!
 
 @233
-The Shinsengumi's morale rose by 5!
+Semangat Shinsengumi naik 5!
 
