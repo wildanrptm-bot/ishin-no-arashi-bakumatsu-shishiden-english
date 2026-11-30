@@ -1,248 +1,248 @@
 @0
-I met Gotō-dono of Tosa today. They say Lord Yōdō of Tosa is pushing a scheme called the Return of Rule to the Emperor. Apparently the idea is to have the shogunate give up its authority of its own accord.
+Hari ini aku bertemu Gotō-dono dari Tosa. Kata mereka Tuan Yōdō dari Tosa mendorong rencana bernama Pengembalian Kekuasaan kepada Kaisar. Tampaknya idenya adalah membuat keshogunan menyerahkan kekuasaannya atas kemauannya sendiri.
 
 @1
-Give up its authority, you say?
+Menyerahkan kekuasaannya, katamu?
 
 @2
-Toshi-san, it seems the situation is less favourable to the shogunate than I thought. With Satsuma and Chōshū allied and the Chōshū Expedition ending in failure, public opinion is starting to lean towards sonnō.
+Toshi-san, tampaknya keadaan kurang menguntungkan keshogunan daripada dugaanku. Dengan Satsuma dan Chōshū bersekutu dan Ekspedisi Chōshū berakhir gagal, opini publik mulai condong ke sonnō.
 
 @4
-If Satsuma and Chōshū draw in the western domains and make war on the shogunate, there seems little hope of winning.
+Bila Satsuma dan Chōshū menarik han-han barat dan berperang melawan keshogunan, tampaknya kecil harapan menang.
 
 @5
-To protect His Highness, the only way is to act at once. I think siding with Gotō-dono's idea may be best for the shogunate too.
+Untuk melindungi Yang Mulia, satu-satunya jalan adalah bertindak segera. Kurasa memihak gagasan Gotō-dono mungkin yang terbaik bagi keshogunan juga.
 
 @6
-Kondō-san, get a grip. If you don't show a firm face, the men will waver.
+Kondō-san, tegakkan dirimu. Bila kau tak menunjukkan wajah tegas, pasukan akan goyah.
 
 @7
-Y-yes.
+Y-ya.
 
 @8
-Things being as they are, there's no point clinging to the shape of the shogunate. Even with the Court at the head, the Tokugawa house is still the greatest power among the lords.
+Dengan keadaan begini, tak ada gunanya berpegang pada bentuk keshogunan. Bahkan dengan Istana di puncak, keluarga Tokugawa tetap kekuatan terbesar di antara para tuan.
 
 @9
-Anyway, we mustn't give Satsuma and Chōshū a pretext for war. We have to buy time to get ready.
+Bagaimanapun, kita tak boleh memberi Satsuma dan Chōshū dalih untuk berperang. Kita harus membeli waktu untuk bersiap.
 
 @12
-You've gone right back to talking the way you did in your brawling days.
+Kau kembali bicara seperti masa-masa jawara jalananmu.
 
 @14
-No, I'm relieved. When you pick a fight, Toshi-san, you never stay beaten.
+Tidak, aku lega. Bila kau mencari gara-gara, Toshi-san, kau tak pernah tinggal kalah.
 
 @15
-I'd like to think so.
+Kuharap begitu.
 
 @17
-I'm going to see Gotō-dono of Tosa now. Will you come, Toshi-san?
+Aku akan menemui Gotō-dono dari Tosa sekarang. Mau ikut, Toshi-san?
 
 @20
-Nagai-dono. Then I leave it to you.
+Nagai-dono. Kalau begitu kuserahkan padamu.
 
 @21
-Ah, Gotō-dono! Is your business with Nagai-dono done? Hm?
+Ah, Gotō-dono! Apakah urusan Tuan dengan Nagai-dono sudah selesai? Hm?
 
 @24
-Sakamoto, from the wanted notice! The arch-villain plotting to overthrow the shogunate, why is he here?!
+Sakamoto, dari surat buronan! Penjahat besar yang merancang menumbangkan keshogunan, kenapa ia ada di sini?!
 
 @27
-He is an important guest. The arrest order is cancelled, so the Shinsengumi is forbidden to lay a hand on Sakamoto-kun.
+Ia tamu penting. Perintah penangkapan dibatalkan, jadi Shinsengumi dilarang menyentuh Sakamoto-kun.
 
 @32
-Kondō-dono. I am truly sorry, but I am in a hurry, so another time.
+Kondō-dono. Aku sungguh menyesal, tapi aku sedang terburu-buru, jadi lain kali saja.
 
 @35
-I'll pass. I leave the negotiating to you, Kondō-san.
+Aku lewat. Perundingannya kuserahkan padamu, Kondō-san.
 
 @36
-I see. Very well.
+Begitu. Baiklah.
 
 @37
-The Shinsengumi's morale fell by 5!
+Semangat Shinsengumi turun 5!
 
 @38
-Toshi-san. The shogunate has finally come to an end...
+Toshi-san. Keshogunan akhirnya sampai pada akhirnya...
 
 @39
-Nah, this is where the real fight begins.
+Nah, di sinilah perjuangan sebenarnya dimulai.
 
 @40
-It seems Sakamoto Ryōma is at the Ōmiya. The Mimawarigumi has already begun to move, though.
+Tampaknya Sakamoto Ryōma ada di Ōmiya. Tapi Mimawarigumi sudah mulai bergerak.
 
 @41
-But if we are to fight Itō and his men, I'd like to save our strength.
+Tapi bila kita harus menghadapi Itō dan orang-orangnya, aku ingin menghemat tenaga kita.
 
 @42
-"Sakamoto first."\n"Itō first."
+"Sakamoto dulu."\n"Itō dulu."
 
 @43
-Sakamoto is the arch-leader of the anti-shogunate faction. Taking him down comes first.
+Sakamoto adalah pemimpin besar faksi anti-keshogunan. Menjatuhkannya lebih dulu.
 
 @44
-So it does. Right, let's head for the Ōmiya.
+Benar juga. Baik, mari menuju Ōmiya.
 
 @45
-Head to the Ōmiya in Fushimi.
+Pergi ke Ōmiya di Fushimi.
 
 @46
-First we deal with the traitors in our own ranks. We have to secure our footing.
+Dulu kita tangani pengkhianat di barisan sendiri. Kita harus mengamankan pijakan.
 
 @47
-Hm... true.
+Hm... benar.
 
 @48
-Toshi-san, let's go!
+Toshi-san, ayo!
 
 @54
-Nakaoka Shintarō has died!
+Nakaoka Shintarō telah tewas!
 
 @56
-Vice-Commander.
+Wakil Komandan.
 
 @57
-Saitō-kun, you're back!
+Saitō-kun, kau sudah kembali!
 
 @59
-You found something?
+Kau menemukan sesuatu?
 
 @60
-Itō's faction is planning to assassinate Commander Kondō. There is almost no doubt.
+Faksi Itō merencanakan membunuh Komandan Kondō. Nyaris tak ada keraguan.
 
 @61
-What?! ...Damn them!
+Apa?! ...Sialan mereka!
 
 @62
-It's come at last... we have to strike before they do.
+Akhirnya datang juga... kita harus menyerang sebelum mereka.
 
 @63
-Call Ōishi-kun.
+Panggil Ōishi-kun.
 
 @65
-Kondō-san, there is something I need you to do as well...
+Kondō-san, ada sesuatu yang perlu kau lakukan juga...
 
 @66
-Phew. Persuading Kondō took so long I've had a drop too much. Still, even that blockhead has finally begun to see which way the times are going.
+Fiuh. Membujuk Kondō makan waktu lama sampai aku kebanyakan minum. Tetap saja, bahkan orang keras kepala itu akhirnya mulai melihat ke mana zaman bergerak.
 
 @67
-Heh heh... at this rate I might have steered the Shinsengumi as I pleased without splitting off at all, hic.
+Heh heh... dengan begini mungkin aku bisa mengarahkan Shinsengumi sesukaku tanpa memisahkan diri sama sekali, hik.
 
 @68
-Well, that is, if it weren't for that snake of a man...
+Yah, itu kalau bukan karena lelaki ular itu...
 
 @70
 Heh heh...
 
 @71
-...Die!
+...Mati!
 
 @72
-Y-you traitorous brutes!
+K-kalian pengkhianat brengsek!
 
 @73
-Itō-dono! Forgive me!
+Itō-dono! Ampuni aku!
 
 @74
 Gaah!!
 
 @75
-Good. Leave the body where it lies. We'll lie in wait for his comrades when they come to collect it.
+Bagus. Biarkan jenazahnya di situ. Kita akan menunggu kawan-kawannya datang mengambilnya.
 
 @76
-Vice-Commander.
+Wakil Komandan.
 
 @77
-Saitō-kun, you're back!
+Saitō-kun, kau sudah kembali!
 
 @79
-You found something?
+Kau menemukan sesuatu?
 
 @80
-Itō's faction is planning to assassinate Commander Kondō. There is almost no doubt.
+Faksi Itō merencanakan membunuh Komandan Kondō. Nyaris tak ada keraguan.
 
 @81
-What?! ...Damn them!
+Apa?! ...Sialan mereka!
 
 @82
-It's come at last... we have to strike before they do.
+Akhirnya datang juga... kita harus menyerang sebelum mereka.
 
 @83
-What?! Saitō Hajime was a spy?!
+Apa?! Saitō Hajime adalah mata-mata?!
 
 @84
-Then the plot to kill Kondō was known all along?
+Jadi rencana membunuh Kondō sudah diketahui sejak awal?
 
 @85
-Impossible...
+Tidak mungkin...
 
 @87
-There's no avoiding a fight.
+Pertempuran tak bisa dihindari.
 
 @88
-Hmph, it was bound to end like this. I've been ready since we left the corps. Now we simply fight with honour!
+Hmph, memang sudah pasti berakhir begini. Aku sudah siap sejak kita meninggalkan korps. Sekarang kita bertempur dengan kehormatan!
 
 @91
-All right, let's do this!\nI'd like to take either Kondō or Hijikata down with me!
+Baiklah, ayo lakukan!\nAku ingin membawa Kondō atau Hijikata bersamaku!
 
 @92
-Heh, quite right! The more company on the road to hell, the livelier!
+Heh, tepat sekali! Makin banyak teman di jalan ke neraka, makin ramai!
 
 @94
-The Shinsengumi's strength fell by 2!
+Kekuatan Shinsengumi turun 2!
 
 @95
-The Shinsengumi's morale fell by 5!
+Semangat Shinsengumi turun 5!
 
 @96
-It seems some men deserted to Itō's faction.
+Tampaknya beberapa orang desersi ke faksi Itō.
 
 @97
-The Shinsengumi's strength fell by 3!
+Kekuatan Shinsengumi turun 3!
 
 @98
-The Shinsengumi's morale fell by 5!
+Semangat Shinsengumi turun 5!
 
 @99
-Vice-Commander!\nShinohara's body is nowhere to be found!
+Wakil Komandan!\nJenazah Shinohara tak ditemukan di mana pun!
 
 @101
-I was sure I cut him down...\nWhen did he get away?
+Aku yakin telah menebasnya...\nKapan ia lolos?
 
 @102
-What?! Itō-dono is...?!
+Apa?! Itō-dono...?!
 
 @103
-Ugh... damn it all!
+Ugh... sialan semuanya!
 
 @104
-We can't let our leader's remains be disgraced! Let's hurry to Aburanokōji at once!
+Kita tak boleh membiarkan jenazah pemimpin kita ternoda! Cepat ke Aburanokōji!
 
 @105
-...Wait, this is a trap. That man always works this way, I'm certain!
+...Tunggu, ini jebakan. Orang itu selalu bekerja begitu, aku yakin!
 
 @106
-...Wait, this is a trap, isn't it? That man always works this way, I'm certain!
+...Tunggu, ini jebakan, bukan? Orang itu selalu bekerja begitu, aku yakin!
 
 @107
-Hmph, I know that perfectly well. We're already resolved. Now we simply fight with honour, so as not to stain our end!
+Hmph, aku tahu betul itu. Kita sudah bertekad. Sekarang kita bertempur dengan kehormatan, agar akhir kita tak ternoda!
 
 @110
-All right, time to make up our minds! I'd like to take either Kondō or Hijikata down with me!
+Baiklah, saatnya membulatkan tekad! Aku ingin membawa Kondō atau Hijikata bersamaku!
 
 @111
-Heh, quite right! The more company on the road to hell, the livelier!
+Heh, tepat sekali! Makin banyak teman di jalan ke neraka, makin ramai!
 
 @113
-The Shinsengumi's strength fell by 2!
+Kekuatan Shinsengumi turun 2!
 
 @114
-The Shinsengumi's morale fell by 5!
+Semangat Shinsengumi turun 5!
 
 @115
-Vice-Commander!\nShinohara's body is nowhere to be found!
+Wakil Komandan!\nJenazah Shinohara tak ditemukan di mana pun!
 
 @117
-I was sure I cut him down...\nWhen did he get away?
+Aku yakin telah menebasnya...\nKapan ia lolos?
 
 @118
 Hijikata-dono.
@@ -251,146 +251,146 @@ Hijikata-dono.
 Matsudaira-dono.
 
 @121
-I am Matsudaira Tarō, a shogunate retainer.
+Aku Matsudaira Tarō, pengikut keshogunan.
 
 @122
-Please read this.
+Tolong baca ini.
 
 @123
-...A Western book on military science?
+...Buku ilmu militer Barat?
 
 @124
-Satsuma and Chōshū have already finished modernising their armies along Western lines. But the shogunate's forces are by no means behind. Before long, battles fought with swords will be a thing of the past.
+Satsuma dan Chōshū sudah selesai memodernkan pasukan mereka menurut cara Barat. Tapi pasukan keshogunan sama sekali tidak tertinggal. Sebelum lama, pertempuran dengan pedang akan menjadi masa lalu.
 
 @125
-Why give this to me?
+Kenapa memberikan ini padaku?
 
 @126
-Well, why indeed. It just struck me that I'd like to see you command a modern army.
+Yah, memang kenapa ya. Tiba-tiba terpikir aku ingin melihatmu memimpin pasukan modern.
 
 @128
-Miura Kyūtarō of the Kishū Domain is suspected of killing Sakamoto and is said to be targeted by the Kaientai and the Tosa men. He has asked us for a bodyguard, and...
+Miura Kyūtarō dari Han Kishū dicurigai membunuh Sakamoto dan dikatakan menjadi sasaran Kaientai dan orang-orang Tosa. Ia meminta pengawal pada kita, dan...
 
 @129
-Go myself\nSend someone
+Pergi sendiri\nKirim orang
 
 @130
-I'll go. Saitō-kun, come with me.
+Aku akan pergi. Saitō-kun, ikut aku.
 
 @131
-I'll go. Someone fetch Saitō-kun.
+Aku akan pergi. Seseorang panggil Saitō-kun.
 
 @132
-Ah, men of the Shinsengumi! I'm counting on you!
+Ah, orang-orang Shinsengumi! Aku mengandalkan kalian!
 
 @133
-Here they come!
+Mereka datang!
 
 @134
-Miura Kyūtarō! Prepare yourself!
+Miura Kyūtarō! Siapkan dirimu!
 
 @135
-Y-you saved me...
+K-kalian menyelamatkanku...
 
 @139
-Saitō-kun, can you do it?
+Saitō-kun, kau bisa?
 
 @140
-Leave it to me.
+Serahkan padaku.
 
 @141
-Understood, I'll send someone.\nSaitō-kun would be best.
+Mengerti, akan kukirim orang.\nSaitō-kun yang terbaik.
 
 @142
-I've obtained some alarming information from the Kyōto Shoshidai's scouts.
+Aku memperoleh informasi mengkhawatirkan dari para pengintai Shoshidai Kyōto.
 
 @143
-They say Satsuma is gathering rōshi in Edo and having them commit acts of destruction. The aim seems to be to provoke the shogunate.
+Kata mereka Satsuma mengumpulkan rōshi di Edo dan menyuruh mereka melakukan perusakan. Tujuannya tampaknya memancing keshogunan.
 
 @144
-They mean to start a war by any means and bring the Tokugawa house down.
+Mereka berniat memulai perang dengan cara apa pun dan menumbangkan keluarga Tokugawa.
 
 @145
-Yes. They'll make the shogunate strike first so it can be branded an enemy of the Court, then use an imperial edict to punish it to bring the lords over to their side.
+Ya. Mereka akan membuat keshogunan menyerang lebih dulu agar bisa dicap musuh Istana, lalu memakai titah kaisar untuk menghukumnya dan menarik para tuan ke pihak mereka.
 
 @146
-Truly, they are foul to the end!
+Sungguh, mereka busuk sampai akhir!
 
 @147
-...If Saigō and Ōkubo are behind it, eight or nine times out of ten it will go as scripted.
+...Bila Saigō dan Ōkubo ada di belakangnya, delapan atau sembilan dari sepuluh akan berjalan sesuai skenario.
 
 @148
-If the shogunate loses this war, that's the end of the line for us too.
+Bila keshogunan kalah dalam perang ini, itu juga akhir bagi kita.
 
 @149
-Can we win?
+Bisakah kita menang?
 
 @150
-As things stand, if Edo's hatamoto, who know nothing of war, are lured all the way to Kyōto, we'll most likely lose.
+Dengan keadaan sekarang, bila hatamoto Edo yang tak tahu apa-apa soal perang dipancing sampai ke Kyōto, kemungkinan besar kita kalah.
 
 @153
-Where are Saigō and Ōkubo?
+Di mana Saigō dan Ōkubo?
 
 @154
-They seem to be busy working on the Court. Almost certainly the Satsuma residence in Nakagyō...
+Mereka tampaknya sibuk mengurus Istana. Nyaris pasti di kediaman Satsuma, Nakagyō...
 
 @155
-How many troops are in the residence?
+Berapa banyak pasukan di kediaman itu?
 
 @156
-Most of the retainers seem to have moved to Fushimi in preparation for the domain troops coming up to Kyōto, but...
+Sebagian besar pengikut tampaknya sudah pindah ke Fushimi sebagai persiapan pasukan han yang naik ke Kyōto, tapi...
 
 @157
-Surely not!
+Jangan-jangan!
 
 @158
-...It is one way.
+...Itu salah satu cara.
 
 @159
-If we can cut down the two of them in good time, we can break the war party's spine. We could wait for Tosa and the other moderates to recover ground before war begins.
+Bila kita bisa menebas keduanya tepat waktu, kita bisa mematahkan tulang punggung faksi perang. Kita bisa menunggu Tosa dan kaum moderat lain merebut kembali posisi sebelum perang dimulai.
 
 @160
-Th-that's reckless. None of us would come back alive!
+I-itu nekat. Tak satu pun dari kita akan kembali hidup!
 
 @161
-Raid the Satsuma residence\nToo reckless, give it up
+Serbu kediaman Satsuma\nTerlalu nekat, batalkan
 
 @162
-There's no use clinging to life now.
+Tak ada gunanya berpaut pada hidup sekarang.
 
 @163
-But!
+Tapi!
 
 @164
-If we lose here, we'll have to live out our lives as enemies of the Court.
+Bila kita kalah di sini, kita harus hidup sebagai musuh Istana.
 
 @166
-The difference is dying now or a few months later. This is the one chance to find life in the midst of death. Am I wrong?
+Bedanya hanya mat sekarang atau beberapa bulan lagi. Ini satu-satunya kesempatan menemukan hidup di tengah kematian. Apakah aku salah?
 
 @167
 Toshi-san...
 
 @168
-The Shinsengumi came this far only because of you, Toshi-san.
+Shinsengumi sampai sejauh ini hanya karena kau, Toshi-san.
 
 @169
-All right, I leave everything to you. I entrust my life to you, Toshi-san.
+Baiklah, kuserahkan semuanya padamu. Kupercayakan hidupku padamu, Toshi-san.
 
 @170
-Kondō-san. I can't guarantee the life you've entrusted to me. But this I promise.
+Kondō-san. Aku tak bisa menjamin hidup yang kau percayakan padaku. Tapi ini kujanjikan.
 
 @171
-I'll make you the last hero to be remembered in Japan's histories.
+Aku akan menjadikanmu pahlawan terakhir yang dikenang dalam sejarah Jepang.
 
 @172
-...That is enough. It is all a warrior could wish for!
+...Itu sudah cukup. Itulah semua yang bisa diinginkan seorang pejuang!
 
 @173
-...Is it too reckless?
+...Apakah terlalu nekat?
 
 @174
-Yes, the shogunate isn't certain to lose yet.
+Ya, keshogunan belum pasti kalah.
 
 @179
-I'll buy swords.
+Aku akan membeli pedang.
 
