@@ -2,28 +2,28 @@
 Guh!
 
 @1
-Hmph! That's nothing!
+Hmph! Itu bukan apa-apa!
 
 @2
 Gohh!
 
 @3
-Sano, are you all right!!
+Sano, kau tak apa-apa!!
 
 @4
-D-damn you!
+S-sialan kau!
 
 @5
-Sano, stay back!
+Sano, mundur!
 
 @6
-Hah, hah... Heh, a fight this good, and you want me at the back?
+Hah, hah... Heh, pertarungan sebaik ini, dan kau mau aku di belakang?
 
 @7
-Heh, look at the state of me.
+Heh, lihat keadaanku.
 
 @8
-...This time it's goodbye... Hijikata... sa...
+...Kali ini perpisahan... Hijikata... sa...
 
 @9
 Sanosuke!!

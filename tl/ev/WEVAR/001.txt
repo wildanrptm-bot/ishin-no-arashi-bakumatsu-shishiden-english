@@ -1,30 +1,30 @@
 @0
-I will hold them here! Everyone, get downstairs!
+Akan kutahan mereka di sini! Semua, turun ke bawah!
 
 @1
-What are you saying! You are a man who must not die!
+Apa katamu! Kau orang yang tak boleh mati!
 
 @2
-Grrr! Run, and wait for another day...
+Grrr! Lari, dan tunggu hari lain...
 
 @3
 Gahh!!
 
 @4
-Ah... ugh... this is the end.
+Ah... ugh... ini akhirnya.
 
 @5
 Sensei...!!
 
 @6
-Ugh!\nS-so strong!
+Ugh!\nK-kuat sekali!
 
 @7
-Nuooh!\nI will not die for nothing!!
+Nuooh!\nAku tak akan mati sia-sia!!
 
 @8
 Ugh, grrr...!
 
 @9
-Come!!
+Ayo!!
 

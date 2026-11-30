@@ -1,12 +1,12 @@
 @0
-This ship carries a Gatling gun. Take the ship before they get it working!
+Kapal ini membawa senapan Gatling. Rebut kapalnya sebelum mereka bisa memakainya!
 
 @1
-The Gatling gun is ready!
+Senapan Gatling siap!
 
 @2
-Good, fire!
+Bagus, tembak!
 
 @3
-No good, we can't win like this! Fall back!
+Tidak berhasil, kita tak bisa menang begini! Mundur!
 
