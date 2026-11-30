@@ -1,603 +1,603 @@
 @0
-Kondō-san, a rōnin-looking fellow has come with a challenge from another school!
+Kondō-san, orang yang tampak seperti rōnin datang membawa tantangan dari aliran lain!
 
 @1
-Which dōjō is it?
+Dōjō mana?
 
 @2
-Need you ask?
+Perlu ditanyakan?
 
 @3
-...The Suzaku-kan.
+...Suzaku-kan.
 
 @4
-They say they'll come here next month.
+Kata mereka mereka akan datang ke sini bulan depan.
 
 @5
-Hm. If they can't win in real fights, they mean to shame us in a bamboo-sword match?
+Hm. Bila tak bisa menang dalam perkelahian sungguhan, mereka bermaksud mempermalukan kita dalam pertandingan pedang bambu?
 
 @6
-They take us for fools.
+Mereka menganggap kita bodoh.
 
 @7
-They want each side to send five representatives.
+Mereka ingin masing-masing pihak mengirim lima wakil.
 
 @8
-Even so, who at our dōjō is strong with the bamboo sword?
+Meski begitu, siapa di dōjō kita yang kuat dengan pedang bambu?
 
 @9
-Kondō-san, as master of the dōjō, can't be allowed to lose on any account.
+Kondō-san, sebagai tuan dōjō, tak boleh kalah apa pun alasannya.
 
 @10
-Then first Okita, then Hijikata-san...
+Kalau begitu pertama Okita, lalu Hijikata-san...
 
 @11
-Yamanami-kun, you hold the Hokushin full licence, don't you?
+Yamanami-kun, kau memegang lisensi penuh Hokushin, bukan?
 
 @12
-No, I...
+Tidak, aku...
 
 @13
-What's the matter?
+Ada apa?
 
 @14
-I'm sorry, but I have a prior engagement...
+Maaf, tapi aku sudah punya urusan lain...
 
 @15
-Hmph, no doubt a most important one. Then let Tōdō-kun, who holds the Hokushin mokuroku, take his place.
+Hmph, pasti urusan yang sangat penting. Kalau begitu biar Tōdō-kun, yang memegang mokuroku Hokushin, menggantikannya.
 
 @16
-Of course! What about Sanosuke?
+Tentu saja! Bagaimana dengan Sanosuke?
 
 @17
-Me, I came up through the spear, after all.
+Aku, kan, dari tombak, bukan pedang.
 
 @18
-Where's Gen-san gone? How about Gen-san?
+Gen-san ke mana? Bagaimana dengan Gen-san?
 
 @19
-Huh? He isn't here?
+Hah? Ia tidak ada di sini?
 
 @20
-Gen-san, is it...
+Gen-san, ya...
 
 @22
-Hmm, how about Saitō-kun?
+Hmm, bagaimana dengan Saitō-kun?
 
 @23
-Yes. I don't mind.
+Ya. Aku tak keberatan.
 
 @24
-That makes four... we need one more.
+Itu empat... kita butuh satu lagi.
 
 @25
-Let's ask the Saitō dōjō for a helper, as we always do.
+Mari kita minta bantuan dari dōjō Saitō, seperti biasa.
 
 @26
-That's the only way. Toshi-san, sorry, but could you go and make the arrangements with the Renpeikan in Banchō-Iida?
+Itu satu-satunya cara. Toshi-san, maaf, tapi bisakah kau pergi mengaturnya dengan Renpeikan di Banchō-Iida?
 
 @29
-Visit the Renpeikan in Banchō-Iida.
+Kunjungi Renpeikan di Banchō-Iida.
 
 @30
-...No.
+...Tidak.
 
 @31
-Oh, have it your way. Toshi-san hates asking favours of people.
+Oh, terserah kau. Toshi-san membenci meminta bantuan orang.
 
 @32
-Yamanami-kun, Tōdō-kun, could you two go instead?
+Yamanami-kun, Tōdō-kun, bisakah kalian berdua pergi saja?
 
 @34
-He'll be standing in for me, after all, so I'll bring back a man worthy of it.
+Ia akan menggantikanku, jadi aku akan membawa orang yang sepadan.
 
 @35
-Ah, from the Shieikan... Hijikata-kun, if I remember!
+Ah, dari Shieikan... Hijikata-kun, kalau tak salah ingat!
 
 @36
-Another match with another school? You always have a hard time of it.
+Pertandingan lagi dengan aliran lain? Kau selalu susah payah.
 
 @37
-Hmm, Katsura-kun would surely win, but he's back in his domain now.
+Hmm, Katsura-kun pasti akan menang, tapi ia sudah kembali ke hannya sekarang.
 
 @38
-Ah, I know. There's a good man.
+Ah, aku tahu. Ada orang bagus.
 
 @39
-He isn't one of my pupils, but a man of the same school happens to be here for outside training. He holds the full licence.
+Ia bukan muridku, tapi orang dari aliran yang sama kebetulan ada di sini untuk latihan luar. Ia memegang lisensi penuh.
 
 @40
-Nagakura-kun! Hey, Nagakura-kun!
+Nagakura-kun! Hei, Nagakura-kun!
 
 @41
-Yes, sir!
+Ya, Tuan!
 
 @43
-Would you go as a helper for a match with another school?
+Maukah kau menjadi bantuan untuk pertandingan dengan aliran lain?
 
 @44
-Eh, a match with another school?
+Eh, pertandingan dengan aliran lain?
 
 @45
-I'd like you to help these gentlemen's dōjō. It's called the Shieikan. I have an agreement with its master, Kondō-kun: whenever they have a match with another school, we send a helper.
+Aku ingin kau membantu dōjō tuan-tuan ini. Namanya Shieikan. Aku punya kesepakatan dengan tuannya, Kondō-kun: setiap kali mereka bertanding dengan aliran lain, kami mengirim bantuan.
 
 @46
-Hmm, sounds fun. I'll take it!
+Hmm, kedengarannya menyenangkan. Aku terima!
 
 @47
-I'll be there on the day of the match. See you then.
+Aku akan hadir pada hari pertandingannya. Sampai jumpa.
 
 @51
-Oh, found him.
+Oh, ketemu.
 
 @53
-I've been looking for you, Hijikata-san. So this is where you were.
+Aku mencarimu, Hijikata-san. Ternyata kau di sini.
 
 @54
-What is it, Sōji? Has something happened?
+Ada apa, Sōji? Terjadi sesuatu?
 
 @55
-Don't "what is it" me! The match with the Suzaku-kan is about to begin. Let's hurry back.
+Jangan "ada apa" padaku! Pertandingan dengan Suzaku-kan hampir mulai. Ayo cepat kembali.
 
 @56
-While you weren't showing your face at the dōjō, the Suzaku-kan lot challenged us to a match.
+Sementara kau tak memperlihatkan batang hidung di dōjō, kawanan Suzaku-kan menantang kita bertanding.
 
 @57
-Hmph. If they can't win in real fights, they mean to shame us in a bamboo-sword match.
+Hmph. Bila tak bisa menang dalam perkelahian sungguhan, mereka bermaksud mempermalukan kita dalam pertandingan pedang bambu.
 
 @58
-That's about it, I think. And the day of the match is near. Please hurry.
+Kira-kira begitu. Dan hari pertandingannya sudah dekat. Cepatlah.
 
 @59
-Oh, you've come, Toshi-san.
+Oh, kau datang, Toshi-san.
 
 @60
-At last the Suzaku-kan makes its appearance. Are you ready?
+Akhirnya Suzaku-kan muncul. Kalian siap?
 
 @61
-Whenever you like.
+Kapan pun kau mau.
 
 @62
-And Nagakura-dono of the Renpeikan?
+Dan Nagakura-dono dari Renpeikan?
 
 @63
-Yes, sir!
+Ya, Tuan!
 
 @64
-Good, everyone's here. Everybody, just win, whatever it takes.
+Bagus, semua sudah hadir. Semua, menangkan saja, apa pun caranya.
 
 @65
-Leave it to me!
+Serahkan padaku!
 
 @66
-Don't I get to fight?
+Aku tidak boleh bertarung?
 
 @67
-Gen-san!? You came?
+Gen-san!? Kau datang?
 
 @68
-"You came?" What's that? I'm Kondō-san's disciple too.
+"Kau datang?" Apa itu? Aku juga murid Kondō-san.
 
 @69
-No, there's no need for you to fight this time, Gen-san. Please just watch at your ease.
+Tidak, kali ini kau tak perlu bertarung, Gen-san. Cukup tonton dengan santai.
 
 @70
-Is that so? Then I'll do that.
+Begitukah? Kalau begitu akan kulakukan.
 
 @72
-The contest is five bouts: first, second, centre, vice-captain and captain!
+Pertandingannya lima babak: pertama, kedua, tengah, wakil kapten, dan kapten!
 
 @73
-For the Shieikan, first bout: Tōdō Heisuke!
+Untuk Shieikan, babak pertama: Tōdō Heisuke!
 
 @74
-Vanguard Sensei, I'm counting on you!
+Sensei barisan depan, kusandarkan harapan padamu!
 
 @76
-Winner! Shieikan, Tōdō!
+Pemenang! Shieikan, Tōdō!
 
 @77
-Well done, Heisuke!
+Bagus, Heisuke!
 
 @78
-Good, a lucky start. Follow Heisuke's lead!
+Bagus, awal yang beruntung. Ikuti jejak Heisuke!
 
 @79
-Second bout: Saitō Hajime!
+Babak kedua: Saitō Hajime!
 
 @81
-Winner! Shieikan, Saitō!
+Pemenang! Shieikan, Saitō!
 
 @82
-He's strong... who on earth is that man?
+Ia kuat... siapa sebenarnya orang itu?
 
 @83
-Well, I never heard he was at any particularly famous dōjō.
+Yah, kudengar ia tak ada di dōjō terkenal mana pun.
 
 @84
-Surely he isn't self-taught?
+Jangan-jangan ia belajar sendiri?
 
 @85
-Who knows.
+Siapa tahu.
 
 @86
-Centre bout: Okita Sōji!
+Babak tengah: Okita Sōji!
 
 @87
-With Okita next, it's as good as settled.
+Dengan Okita berikutnya, hampir pasti selesai.
 
 @88
-No, no. We win all five, so the Suzaku-kan lot can never show their faces in the street again.
+Tidak, tidak. Kita menang kelima babak, jadi kawanan Suzaku-kan tak akan pernah berani memperlihatkan muka di jalan lagi.
 
 @89
-Ha ha, that's the spirit!
+Ha ha, semangat sekali!
 
 @90
-I'm off, then.
+Kalau begitu aku berangkat.
 
 @91
-Winner! Shieikan, Okita!
+Pemenang! Shieikan, Okita!
 
 @92
-It's over already?
+Sudah selesai?
 
 @93
-That was a bit of a struggle.
+Tadi agak susah juga.
 
 @94
-...What struggle?
+...Susah apa?
 
 @95
-Vice-captain: Nagakura Shinpachi!
+Wakil kapten: Nagakura Shinpachi!
 
 @96
-Nagakura-dono, I leave it to you.
+Nagakura-dono, kuserahkan padamu.
 
 @98
-Now our helper makes his entrance.
+Sekarang bantuan kita masuk.
 
 @99
-...Who's that?
+...Siapa itu?
 
 @100
-A swordsman of the Shintō Munen-ryū.
+Pendekar Shintō Munen-ryū.
 
 @101
-Let's see what he can do.
+Mari lihat kemampuannya.
 
 @102
-Winner! Shieikan, Nagakura!
+Pemenang! Shieikan, Nagakura!
 
 @103
-He's good.
+Ia bagus.
 
 @104
-That's a Munen-ryū full licence for you...
+Itulah lisensi penuh Munen-ryū...
 
 @105
-His swordwork is clean.
+Gerak pedangnya bersih.
 
 @106
-Good, win the captain's bout and it's a clean sweep. After challenging us and losing every bout, they won't be able to walk the streets of Edo.
+Bagus, menangkan babak kapten dan hasilnya bersih semua. Setelah menantang kita dan kalah di setiap babak, mereka tak akan bisa berjalan di jalan Edo.
 
 @107
-But if they win the captain's bout, they can still save a little face. They'll come in earnest.
+Tapi bila mereka menang di babak kapten, mereka masih bisa menyelamatkan sedikit muka. Mereka akan tampil sungguh-sungguh.
 
 @108
-Shieikan, captain: Hijikata Toshizō!
+Shieikan, kapten: Hijikata Toshizō!
 
 @109
-I'm counting on you, Toshi-san. Finish them off.
+Kusandarkan padamu, Toshi-san. Habisi mereka.
 
 @110
-Suzaku-kan, captain: Ueda Umanosuke!
+Suzaku-kan, kapten: Ueda Umanosuke!
 
 @112
-I don't know him... was he at the Suzaku-kan?
+Aku tak kenal dia... apa ia dari Suzaku-kan?
 
 @113
-I've heard of him. Until he lost to Sakamoto Ryōma of the Hokushin school the other day, he was a man whose swordsmanship was famed in Edo. They probably hired him as a helper.
+Aku pernah dengar. Sampai ia kalah dari Sakamoto Ryōma dari aliran Hokushin beberapa hari lalu, ia orang yang keahlian pedangnya termasyhur di Edo. Mereka mungkin menyewanya sebagai bantuan.
 
 @114
-They think the same way we do, then.
+Jadi mereka berpikir sama seperti kita.
 
 @115
-Don't let your guard down.
+Jangan lengah.
 
 @116
-Yes! A clean sweep!
+Ya! Bersih semua!
 
 @117
-Toshi-san! Well done!
+Toshi-san! Bagus sekali!
 
 @118
-Winning a bamboo-sword match is nothing to boast about.
+Menang pertandingan pedang bambu bukan hal untuk dibanggakan.
 
 @119
-No, no. A dōjō's reputation rises precisely by winning matches like this.
+Tidak, tidak. Nama dōjō justru naik karena memenangkan pertandingan seperti ini.
 
 @120
-Hmm, hmm, too bad.
+Hmm, hmm, sayang sekali.
 
 @121
-Well, as a match, we won. Don't worry about it.
+Yah, sebagai pertandingan, kita menang. Jangan dipikirkan.
 
 @123
-Nagakura-dono, you saved us.
+Nagakura-dono, kau menyelamatkan kami.
 
 @124
-Not at all. I'm ashamed to have shown you such clumsy swordsmanship.
+Sama sekali tidak. Aku malu memperlihatkan pedang seceroboh itu.
 
 @125
-A small token, if you will. Please accept it.
+Sedikit tanda terima kasih. Terimalah.
 
 @126
-No, no, I must decline. In return, I have a favour to ask.
+Tidak, tidak, aku harus menolak. Sebagai gantinya, ada satu permintaanku.
 
 @127
-A favour?
+Permintaan?
 
 @128
-Would you let me stay here?
+Maukah kau membiarkanku tinggal di sini?
 
 @130
-I was amazed to see your swordsmanship. Forgive me, but I'd honestly never heard of this dōjō, so I never imagined such men were here.
+Aku kagum melihat pedang kalian. Maafkan aku, tapi sejujurnya aku belum pernah mendengar dōjō ini, jadi tak pernah membayangkan ada orang seperti kalian di sini.
 
 @131
-You flatter us. Bamboo-sword matches are this dōjō's great weakness.
+Kau menjilat kami. Pertandingan pedang bambu adalah kelemahan besar dōjō ini.
 
 @132
 Heh heh heh...
 
 @134
-And in a real fight?
+Dan dalam perkelahian sungguhan?
 
 @136
-Well?
+Bagaimana?
 
 @137
-...We yield to no other school.
+...Kami tak kalah dari aliran mana pun.
 
 @138
-That's just it.
+Itulah masalahnya.
 
 @140
-Your strikes all assume a real blade.
+Semua serangan kalian mengandaikan bilah sungguhan.
 
 @141
-Swordsmanship these days chases technique alone, and so has become as gorgeous as a dance but useless in a real fight. I want to train in true swordsmanship.
+Ilmu pedang zaman sekarang hanya mengejar teknik, dan karena itu menjadi seindah tarian tapi tak berguna dalam perkelahian sungguhan. Aku ingin berlatih ilmu pedang sejati.
 
 @142
 Ha ha ha ha ha!
 
 @143
-Nagakura-dono, that is exactly the sword this dōjō aims at.
+Nagakura-dono, itulah pedang yang dituju dōjō ini.
 
 @144
-I thought as much.
+Kuduga begitu.
 
 @145
-Very well, we welcome you as a guest.
+Baiklah, kami menyambutmu sebagai tamu.
 
 @146
-No, no, that won't do.\nI would rather be a mere disciple and take the lowest seat among you.
+Tidak, tidak, itu tak baik.\nAku lebih suka menjadi murid biasa dan menempati kursi paling bawah di antara kalian.
 
 @147
-In truth, half the instructors here are little more than lodgers.\nBeing a guest earns no special treatment.
+Sebenarnya, separuh pengajar di sini tak lebih dari penumpang.\nMenjadi tamu tak memberi perlakuan khusus.
 
 @148
-I see. In that case, I look forward to training with you.
+Begitu. Kalau begitu aku menantikan latihan bersama kalian.
 
 @149
-Do you have a moment?
+Ada waktu sebentar?
 
 @151
-Which dōjō is making the biggest name for itself in Edo now, would you say?
+Dōjō mana yang paling membuat nama di Edo sekarang, menurutmu?
 
 @152
-Not the Shieikan, that's for sure!
+Bukan Shieikan, itu pasti!
 
 @153
-Surely one of the Three Great Dōjō.
+Pasti salah satu dari Tiga Dōjō Besar.
 
 @154
-Momonoi Shunzō's Shigakukan, perhaps.
+Shigakukan-nya Momonoi Shunzō, mungkin.
 
 @155
-No, it has to be Saitō Yakurō's Renpeikan. They say Katsura Kogorō, who used to be head of the school there, is the finest swordsman in Japan.
+Tidak, pasti Renpeikan-nya Saitō Yakurō. Kata mereka Katsura Kogorō, yang dulu kepala sekolah di sana, adalah pendekar terbaik di Jepang.
 
 @156
-Sakamoto of the Hokushin school beat that Katsura in a challenge match.
+Sakamoto dari aliran Hokushin mengalahkan Katsura itu dalam pertandingan tantangan.
 
 @157
-They say that was because Sakamoto used a trick. In a fair fight, Katsura-kun would win however many times they met.
+Kata mereka itu karena Sakamoto memakai akal-akalan. Dalam pertarungan adil, Katsura-kun akan menang berapa kali pun mereka bertemu.
 
 @158
-Still, there's no denying the Chiba school has many talents. Kiyokawa Hachirō, from the main Genbukan, is now a famous man across the country.
+Tetap saja, tak bisa dimungkiri aliran Chiba punya banyak orang berbakat. Kiyokawa Hachirō, dari Genbukan pusat, kini orang terkenal di seluruh negeri.
 
 @159
-What do you think, Toshi-san?
+Bagaimana menurutmu, Toshi-san?
 
 @160
-What's the use of asking?
+Apa gunanya bertanya?
 
 @161
-At this rate we'll end up as obscure country swordsmen who never amount to anything.
+Bila begini terus kita akan menjadi pendekar desa tak terkenal yang tak pernah jadi apa-apa.
 
 @163
-What must we do for this Shieikan to win a name that outshines the Three Great Dōjō?
+Apa yang harus kita lakukan agar Shieikan ini meraih nama yang melebihi Tiga Dōjō Besar?
 
 @164
-There must be a way\nI'm not interested
+Pasti ada jalannya\nAku tak berminat
 
 @165
-Kondō-san, what does the Tennen Rishin-ryū have that other schools lack?
+Kondō-san, apa yang dimiliki Tennen Rishin-ryū yang tak dimiliki aliran lain?
 
 @166
-Strength in real combat, of course.
+Kekuatan dalam pertempuran sungguhan, tentu saja.
 
 @167
-But a match can't prove that.
+Tapi pertandingan tak bisa membuktikannya.
 
 @169
-With the world falling into disorder, now's our chance to show our strength.
+Dengan dunia jatuh ke kekacauan, sekarang kesempatan kita menunjukkan kekuatan.
 
 @170
-What, cut down a foreigner to make a splash?
+Apa, menebas orang asing untuk mencari nama?
 
 @171
-We'd only be caught and that'd be the end. Never mind, the shogunate is in peril, and our chance will surely come soon.
+Kita hanya akan tertangkap dan tamat. Sudahlah, keshogunan dalam bahaya, dan kesempatan kita pasti segera datang.
 
 @172
-I've no interest in the fame the Three Great Dōjō built on bamboo-sword matches. A sword is only a sword if it can cut a man in a real fight.
+Aku tak berminat pada nama yang dibangun Tiga Dōjō Besar dari pertandingan pedang bambu. Pedang hanya pedang bila bisa menebas orang dalam perkelahian sungguhan.
 
 @174
-Once war breaks out, they'll see our strength whether they like it or not.\nIn times like these, that isn't so far off.
+Begitu perang pecah, mereka akan melihat kekuatan kita mau tak mau.\nDi masa seperti ini, itu tak jauh lagi.
 
 @175
-Looks like the cholera is going around again.
+Tampaknya kolera sedang merebak lagi.
 
 @176
-Really? How awful.
+Benarkah? Mengerikan.
 
 @177
-It's a disease the foreigners brought in, isn't it?
+Itu penyakit yang dibawa orang asing, kan?
 
 @178
-Don't worry. In your case, the sickness will run away from you.
+Jangan khawatir. Dalam kasusmu, penyakitnya akan lari darimu.
 
 @180
-Snow?
+Salju?
 
 @182
-"The morning snow"...
+"Salju pagi"...
 
 @184
-"No sign of cold"\n"Shows how busy"
+"Tak ada tanda dingin"\n"Menunjukkan betapa sibuk"
 
 @185
-"This morning's snow"\n"Tenma-chō"
+"Salju pagi ini"\n"Tenma-chō"
 
 @187
-...Rubbish.
+...Sampah.
 
 @188
-The morning snow\nshows how busy\nTenma-chō is.
+Salju pagi\nmenunjukkan betapa sibuknya\nTenma-chō.
 
 @189
-...Hm, not a bad little piece.
+...Hm, bukan karya kecil yang buruk.
 
 @191
-Hijikata-san, trouble!
+Hijikata-san, ada masalah!
 
 @193
-It seems Tōdō-kun and Inoue-san saw something while they were out training.
+Tampaknya Tōdō-kun dan Inoue-san melihat sesuatu saat latihan di luar.
 
 @195
-Huff, huff. Those Suzaku-kan men have hired a pack of thugs and are heading along the Kōshū Road to Edo!
+Hah, hah. Orang-orang Suzaku-kan itu menyewa gerombolan preman dan menuju Edo lewat Jalan Kōshū!
 
 @196
-What!
+Apa!
 
 @197
-Wheeze, wheeze. They must mean to attack the Shieikan!
+Hah, hah. Mereka pasti berniat menyerang Shieikan!
 
 @198
-So they've finally stopped caring what means they use.
+Jadi akhirnya mereka tak peduli cara apa pun yang dipakai.
 
 @199
-Hmph. No need to wait. We'll go to them.
+Hmph. Tak perlu menunggu. Kita datangi mereka.
 
 @200
-It's war, then.
+Jadi perang, ya.
 
 @201
 Whoo!
 
 @202
-Let's split into two units. Kondō-san leads one, I lead the other.
+Mari kita bagi dua satuan. Kondō-san memimpin satu, aku yang lain.
 
 @203
-Right. First unit: Okita, Nagakura-kun, Saitō-kun!
+Benar. Satuan pertama: Okita, Nagakura-kun, Saitō-kun!
 
 @206
-Shall we?
+Mari kita mulai?
 
 @207
-Second unit: Gen-san, Yamanami-kun, Tōdō-kun, Harada-kun!
+Satuan kedua: Gen-san, Yamanami-kun, Tōdō-kun, Harada-kun!
 
 @208
-I'm itching for a fight.
+Tanganku gatal ingin bertarung.
 
 @209
-Very well.
+Baiklah.
 
 @210
-Leave it to me!
+Serahkan padaku!
 
 @211
-Heh heh heh, I'll cut them to pieces!
+Heh heh heh, akan kucincang mereka!
 
 @212
-Toshi-san, which unit do you want?
+Toshi-san, kau mau di satuan mana?
 
 @213
-First unit: Okita, Nagakura, Saitō\nSecond unit: Inoue, Yamanami, Tōdō, Harada
+Satuan pertama: Okita, Nagakura, Saitō\nSatuan kedua: Inoue, Yamanami, Tōdō, Harada
 
 @214
-Good, get ready! We march!
+Bagus, bersiaplah! Kita berangkat!
 
 @215
-Oh!\nHijikata-san, that...
+Oh!\nHijikata-san, itu...
 
 @216
 Hm!
 
 @217
-There they are! Get them!
+Itu mereka! Tangkap!
 
 @218
-Gah! The Shieikan!!
+Gah! Shieikan!!
 
 @219
-Kondō-san, how is it over there?!
+Kondō-san, bagaimana di sana?!
 
 @220
-We've just about finished them!
+Kami hampir menyelesaikan mereka!
 
 @221
-Eeek! W-we're no match for them!
+Iik! K-kami bukan lawan mereka!
 
 @222
-Ha ha ha! Learned your lesson?
+Ha ha ha! Sudah dapat pelajaran?
 
 @223
-That's the end of the Suzaku-kan.
+Itulah akhir Suzaku-kan.
 
 @224
-...Somehow, it feels a little lonely.
+...Entah kenapa, terasa sedikit sepi.
 
 @225
-Ha ha ha, lonely, is it? True, they made a perfect brawling partner!
+Ha ha ha, sepi, ya? Benar, mereka rekan berkelahi yang sempurna!
 
 @226
-Tch... impossible!
+Cih... mustahil!
 
 @227
-We're done here! Coming over now!
+Kami selesai di sini! Aku datang sekarang!
 
 @228
-Tch! The tide is against us. Pull out!
+Cih! Arusnya melawan kita. Mundur!
 
 @229
-...We managed to snatch a win.
+...Kita berhasil meraih kemenangan.
 
 @230
-That should quiet them down.
+Itu seharusnya membuat mereka diam.
 
 @231
-Let's hope so.
+Kuharap begitu.
 
 @237
-Maybe I'll drop in at the Shieikan for a change.
+Mungkin aku akan mampir ke Shieikan sekali-sekali.
 
