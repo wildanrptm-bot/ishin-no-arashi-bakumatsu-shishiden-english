@@ -1,344 +1,344 @@
 @1
-Vice-Commander, the Commander is asking for you.\nPlease return to headquarters at once.
+Wakil Komandan, Komandan memanggil Tuan.\nMohon segera kembali ke markas.
 
 @2
-What is it?\nHas something happened?
+Ada apa?\nTerjadi sesuatu?
 
 @3
-I wasn't told the reason for the summons, but Itō-dono said he wished to speak to all the officers, so I suppose it concerns that...
+Alasan pemanggilan tak diberitahukan padaku, tapi Itō-dono bilang ingin bicara pada semua perwira, jadi kurasa soal itu...
 
 @5
-Hijikata-san, please return to headquarters at once.
+Hijikata-san, mohon segera kembali ke markas.
 
 @6
-What is it?\nHas something happened?
+Ada apa?\nTerjadi sesuatu?
 
 @7
-Itō-san insists he must speak to all the Shinsengumi officers.
+Itō-san bersikeras harus bicara pada semua perwira Shinsengumi.
 
 @9
-(Itō, what are you scheming?)
+(Itō, apa yang kau rencanakan?)
 
 @10
-Patrol and gather information.\n(Priority areas: Kamigyō, Nakagyō, Shimogyō, Shimabara)
+Patroli dan kumpulkan informasi.\n(Area prioritas: Kamigyō, Nakagyō, Shimogyō, Shimabara)
 
 @14
-...If you are to become direct retainers of the shogunate, we cannot act together with you.
+...Bila kalian menjadi pengikut langsung keshogunan, kami tak bisa bertindak bersama kalian.
 
 @16
-For us, to serve the shogunate is itself an act against the way of the warrior.
+Bagi kami, mengabdi pada keshogunan itu sendiri adalah tindakan melawan jalan pejuang.
 
 @17
-What nonsense is this?!
+Omong kosong apa ini?!
 
 @18
-We are not like you!
+Kami tidak seperti kalian!
 
 @19
-...What do you mean?
+...Apa maksudmu?
 
 @20
-We who left our domains have already forsaken one lord. To become direct retainers of the Tokugawa now would betray the samurai's duty never to serve two masters!
+Kami yang meninggalkan han kami telah meninggalkan seorang tuan. Menjadi pengikut langsung Tokugawa sekarang berarti mengkhianati kewajiban samurai untuk tak pernah mengabdi dua tuan!
 
 @22
-In the beginning we joined the Shinsengumi as masterless rōshi, to accomplish the great work of jōi. Not to become the shogunate's lackeys.
+Pada awalnya kami bergabung dengan Shinsengumi sebagai rōshi tanpa tuan, untuk mewujudkan karya besar jōi. Bukan untuk menjadi kaki tangan keshogunan.
 
 @23
-But... you would be hatamoto.
+Tapi... kalian akan menjadi hatamoto.
 
 @24
-We hold no such ambition.
+Kami tak punya ambisi begitu.
 
 @25
-...Then what do you intend to do?
+...Lalu apa yang akan kalian lakukan?
 
 @26
-In that case, we shall split the Shinsengumi and form a new body.
+Kalau begitu, kami akan memecah Shinsengumi dan membentuk badan baru.
 
 @27
-You mean to leave the corps, then?
+Maksudmu kalian akan meninggalkan korps, begitu?
 
 @28
-Not at all. Outside the corps, we shall be a separate force cooperating with the Shinsengumi. It is by no means a desertion.
+Sama sekali tidak. Di luar korps, kami akan menjadi pasukan terpisah yang bekerja sama dengan Shinsengumi. Itu bukan desersi.
 
 @30
-Are all of you of one mind with Itō-kun?
+Apakah kalian semua sependapat dengan Itō-kun?
 
 @31
-...Just so.
+...Begitulah.
 
 @36
-So be it. We cannot share life and death with men we cannot call comrades.
+Jadilah begitu. Kami tak bisa berbagi hidup dan mati dengan orang yang tak bisa disebut kawan.
 
 @37
-May I take it that you have given your consent?
+Bolehkah kuanggap kalian telah memberi izin?
 
 @38
-As you wish.
+Terserah kalian.
 
 @39
-Then... if you will excuse us.
+Kalau begitu... kami permisi.
 
 @41
-The "Goryō Guard" has been formed.\nThe Shinsengumi's strength fell by 3!
+"Pasukan Pengawal Goryō" telah dibentuk.\nKekuatan Shinsengumi turun 3!
 
 @46
-That man, surely...
+Orang itu, pasti...
 
 @47
-...Who are you?
+...Siapa kau?
 
 @48
-Official business. We're searching the place.
+Urusan resmi. Kami akan memeriksa tempat ini.
 
 @49
-V-Vice-Com...!!
+W-Wakil Kom...!!
 
 @51
-No leaving the corps without permission... You remember that?
+Tak boleh keluar dari korps tanpa izin... Kau ingat itu?
 
 @53
-Toshi-san, word has come from above! From today we are direct retainers of the shogunate!
+Toshi-san, kabar datang dari atas! Mulai hari ini kita pengikut langsung keshogunan!
 
 @54
-That's all well and good, but...
+Itu bagus juga, tapi...
 
 @55
-What's the matter? Be a little happier about it!
+Ada apa? Bergembiralah sedikit!
 
 @56
-If we leave Itō's faction at large, one man after another will desert the Shinsengumi. We'll lose control of the corps.
+Bila kita biarkan faksi Itō berkeliaran, satu demi satu orang akan meninggalkan Shinsengumi. Kita akan kehilangan kendali atas korps.
 
 @57
-Hm. So we have to cut them down, do we...
+Hm. Jadi kita harus menebas mereka, begitu...
 
 @58
-Commander! A rank-and-file man on patrol near the Satsuma residence was killed!
+Komandan! Seorang prajurit biasa yang berpatroli di dekat kediaman Satsuma terbunuh!
 
 @59
-What?! Who did it?!
+Apa?! Siapa pelakunya?!
 
 @60
-Tomiyama Yahei, who left the corps the other day.
+Tomiyama Yahei, yang kemarin meninggalkan korps.
 
 @61
-Grr, this is Itō's doing!
+Grr, ini perbuatan Itō!
 
 @63
-They struck first. Then let's meet them head-on, no holding back.
+Mereka menyerang lebih dulu. Kalau begitu mari hadapi mereka langsung, tanpa menahan diri.
 
 @64
-Gentlemen.
+Tuan-tuan.
 
 @65
-Yamazaki-kun, what is it?
+Yamazaki-kun, ada apa?
 
 @66
-Sano Shimenosuke and others are going in and out of the Protector of Kyōto's residence.
+Sano Shimenosuke dan yang lain keluar masuk kediaman Pelindung Kyōto.
 
 @68
-Some who can't accept being taken on as shogunate retainers have appealed to the Aizu Domain, asking to leave the corps.
+Beberapa yang tak bisa menerima diangkat sebagai pengikut keshogunan telah mengajukan permohonan pada Han Aizu, meminta meninggalkan korps.
 
 @69
-Grr, acting on their own behind our backs...
+Grr, bertindak sendiri di belakang kita...
 
 @70
-Toshi-san, what shall we do?
+Toshi-san, apa yang harus kita lakukan?
 
 @71
-Cut them down\nLeave them be
+Tebas mereka\nBiarkan mereka
 
 @72
-No leaving the corps without permission. The corps code cannot be bent.
+Tak boleh keluar dari korps tanpa izin. Kode korps tak bisa dibengkokkan.
 
 @74
-You tried a clever little trick.
+Kau mencoba akal-akalan kecil.
 
 @75
-Th-there is a just reason for this.
+A-ada alasan yang adil untuk ini.
 
 @76
-Arguments are no use to the Shinsengumi. You know that well enough.
+Bantahan tak berguna bagi Shinsengumi. Kau cukup tahu itu.
 
 @77
-Ugh, d-damn you!
+Ugh, s-sialan kau!
 
 @79
-Sorry for the disturbance. There was a traitor to the authorities within the corps, so we dealt with him.
+Maaf atas keributannya. Ada pengkhianat terhadap pemerintah di dalam korps, jadi kami menanganinya.
 
 @81
-Excuse us.
+Permisi.
 
 @82
-Tch, we failed...
+Cih, kita gagal...
 
 @83
-Well, no matter. There's nothing they can do.
+Yah, tak apa. Mereka tak bisa berbuat apa-apa.
 
 @84
-I'm about to attend the council of the shōgun's kin domains. Will you come along, Toshi-san?
+Aku akan menghadiri dewan han kerabat shōgun. Mau ikut, Toshi-san?
 
 @86
-The domains no longer have the strength to spare for a campaign against Satsuma.
+Han-han tak lagi punya kekuatan tersisa untuk kampanye melawan Satsuma.
 
 @87
-The shogunate no longer has the ability to handle the country's problems.
+Keshogunan tak lagi punya kemampuan menangani masalah negeri.
 
 @89
-Hm? Kondō-kun, have you some view to offer?
+Hm? Kondō-kun, kau punya pandangan yang ingin disampaikan?
 
 @90
-Then... with respect, I shall speak.
+Kalau begitu... dengan hormat, aku akan bicara.
 
 @91
-Hmm. That is sound.
+Hmm. Itu masuk akal.
 
 @94
-I'll pass.
+Aku lewat.
 
 @95
-I see. Then I leave the rest to you.
+Begitu. Kalau begitu sisanya kuserahkan padamu.
 
 @96
-Shinsengumi? What is your business?
+Shinsengumi? Apa urusanmu?
 
 @97
-I wish to see Lord Sanjō.
+Aku ingin menghadap Tuan Sanjō.
 
 @99
-And what business brings you today?
+Dan urusan apa yang membawamu hari ini?
 
 @100
-I come to petition for the continuation of the policy of Union of Court and Shogunate within the Imperial Palace.
+Aku datang memohon kelanjutan kebijakan Persatuan Istana dan Keshogunan di dalam Istana Kaisar.
 
 @102
-Hm. The Court has not the slightest thought of blaming the shogunate or the Tokugawa house and confronting them.
+Hm. Istana sama sekali tak berniat menyalahkan keshogunan atau keluarga Tokugawa dan menentang mereka.
 
 @103
-I beg your kind consideration.
+Aku mohon pertimbangan baik Tuan.
 
 @104
-Well, I shall consider it.
+Yah, akan kupikirkan.
 
 @105
-...I beg your kind consideration.
+...Aku mohon pertimbangan baik Tuan.
 
 @107
-Kotsuru-san has been carried off by a Higo rōnin.
+Kotsuru-san telah diculik seorang rōnin Higo.
 
 @108
-What?!
+Apa?!
 
 @109
-He says to come alone to the Sanjō riverbank...
+Katanya datang sendiri ke tepi sungai Sanjō...
 
 @111
-Head to the Sanjō riverbank in Kawaramachi.
+Pergi ke tepi sungai Sanjō di Kawaramachi.
 
 @112
-Wait here.
+Tunggu di sini.
 
 @114
-Well, he actually came.
+Nah, ia benar-benar datang.
 
 @115
-Damn you, you brought friends.
+Sialan kau, kau membawa kawan.
 
 @116
-Hijikata-sama! Run!
+Hijikata-sama! Lari!
 
 @117
-Take your hands off the woman.
+Lepaskan tanganmu dari perempuan itu.
 
 @118
-Ha ha ha, right on cue.
+Ha ha ha, tepat pada waktunya.
 
 @119
-You must die. Here and now I'll avenge my comrades who fell with their goals unfulfilled!
+Kau harus mati. Di sini, sekarang, akan kubalas kawan-kawanku yang gugur tanpa mencapai cita-cita!
 
 @120
-Vengeance for Shintarō-sama! Prepare yourself!
+Balas dendam untuk Shintarō-sama! Siapkan dirimu!
 
 @121
 Guooh!
 
 @122
-Haa, haa...
+Hah, hah...
 
 @123
 Kotsuru...
 
 @126
-..."Vengeance," you said.
+..."Balas dendam," katamu.
 
 @128
-Your late husband?
+Suamimu yang telah tiada?
 
 @129
-...I must apologise to you.
+...Aku harus meminta maaf padamu.
 
 @131
-Too bad. Die!
+Sayang sekali. Mati!
 
 @132
 Aah!
 
 @135
-Tch! Reinforcements? Pull out!
+Cih! Bala bantuan? Mundur!
 
 @136
-Don't let them escape! Take every last one!
+Jangan biarkan mereka lolos! Tangkap semuanya!
 
 @140
-...You've seen me at my worst.
+...Kau telah melihatku dalam keadaanku yang terburuk.
 
 @141
-No, no!
+Tidak, tidak!
 
 @144
-I must apologise to you.
+Aku harus meminta maaf padamu.
 
 @146
-That man killed my late husband, Shintarō-sama. And I dragged you into it...
+Lelaki itu membunuh mendiang suamiku, Shintarō-sama. Dan aku menyeretmu ke dalamnya...
 
 @147
-...You used me.
+...Kau memanfaatkanku.
 
 @149
-It was all an act?
+Itu semua sandiwara?
 
 @151
-...Of course, at first I meant to get help from anyone at all. I gave up everything and came to Kyōto only to find that man...
+...Tentu saja, awalnya aku berniat meminta bantuan siapa saja. Aku meninggalkan segalanya dan datang ke Kyōto hanya untuk menemukan lelaki itu...
 
 @152
-But meeting you threw it all off course.
+Tapi bertemu denganmu mengacaukan semuanya.
 
 @153
-...Each time we met, I felt painfully how my heart was drifting from Shintarō-sama and being drawn to you.
+...Setiap kali kita bertemu, aku merasakan dengan perih bagaimana hatiku menjauh dari Shintarō-sama dan tertarik padamu.
 
 @155
-Was I really such a heartless woman, I wondered...
+Apakah aku benar-benar perempuan tak berperasaan seperti itu, pikirku...
 
 @156
-I could not face Shintarō-sama... I only wanted to escape that guilt, at least by striking that man down...
+Aku tak sanggup menghadapi Shintarō-sama... Aku hanya ingin melarikan diri dari rasa bersalah itu, setidaknya dengan menebas lelaki itu...
 
 @157
-Revenge meant nothing! All I want is to be your woman!
+Balas dendam tak berarti apa-apa! Yang kuinginkan hanyalah menjadi perempuanmu!
 
 @158
-I am so afraid of myself, so terribly afraid!
+Aku sangat takut pada diriku sendiri, sangat takut!
 
 @159
 Kotsuru!!
 
 @161
-Enough, stop blaming yourself. You have suffered enough.
+Cukup, berhenti menyalahkan diri sendiri. Kau sudah cukup menderita.
 
 @162
 Hijikata-sama...
 
 @163
-Nothing binds you any more. Forget it all and be mine.
+Tak ada lagi yang mengikatmu. Lupakan semuanya dan jadilah milikku.
 
 @164
 Ah, ah...!!
@@ -347,5 +347,5 @@ Ah, ah...!!
 Hijikata-sama...!
 
 @171
-I'll buy weapons.
+Aku akan membeli senjata.
 
