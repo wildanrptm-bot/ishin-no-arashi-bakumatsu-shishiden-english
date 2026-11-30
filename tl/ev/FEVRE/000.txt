@@ -1,486 +1,486 @@
 @0
-The 3rd month of Bunkyū 2 (1862).
+Bulan 3 Bunkyū 2 (1862).
 
 @1
-Train in swordsmanship and study to improve your abilities
+Berlatih ilmu pedang dan belajar untuk meningkatkan kemampuan
 
 @3
-As the sonnō-jōi movement gathers strength, Kyōto is becoming the stage for patriots who grieve for the nation.
+Saat gerakan sonnō-jōi menguat, Kyōto menjadi panggung bagi para patriot yang bersedih atas nasib negeri.
 
 @4
-Active as a rōnin of the sonnō faction
+Aktif sebagai rōnin faksi sonnō
 
 @5
-Since the death of the Tairō Ii Naosuke, the shogunate's authority has been badly shaken, and it can no longer hold back the rising sonnō-jōi forces.
+Sejak wafatnya Tairō Ii Naosuke, wibawa keshogunan terguncang hebat, dan ia tak lagi bisa menahan kekuatan sonnō-jōi yang bangkit.
 
 @6
-Active as a rōnin of the sabaku faction
+Aktif sebagai rōnin faksi sabaku
 
 @7
-Excuse me, sir.
+Permisi, Tuan.
 
 @9
-Is this your first time in Edo?
+Apakah ini pertama kalinya Tuan ke Edo?
 
 @10
-"Yes"\n"No"
+"Ya"\n"Tidak"
 
 @12
-Oh, never mind.
+Oh, sudahlah.
 
 @13
-Pardon me.
+Maafkan aku.
 
 @14
-Then shall I show you around?
+Kalau begitu, bolehkah kutunjukkan kelilingnya?
 
 @15
-No, thank you\nPlease do
+Tidak, terima kasih\nSilakan
 
 @16
-Thank you, but...
+Terima kasih, tapi...
 
 @18
-Then, if you will excuse me.
+Kalau begitu, permisi.
 
 @19
-In that case, I shall take you up on it!
+Kalau begitu, aku terima tawarannya!
 
 @20
-Let us go at once!
+Mari kita pergi sekarang!
 
 @21
-First, this is Tsukiji, where I keep my inn.
+Pertama, ini Tsukiji, tempat penginapanku.
 
 @22
-The shogunate's naval school is here.
+Sekolah angkatan laut keshogunan ada di sini.
 
 @23
-Next, let us go to the castle.
+Berikutnya, mari ke kastil.
 
 @24
-This is Edo Castle.
+Ini Kastil Edo.
 
 @25
-Domain residences stand all around the castle. There are some around Akasaka, too.
+Kediaman han berdiri di sekeliling kastil. Ada juga beberapa di sekitar Akasaka.
 
 @26
-This is Nihonbashi.
+Ini Nihonbashi.
 
 @27
-There is a dōjō of the Hokushin Ittō-ryū here, which is the talk of the town these days. I recommend it for sword training.
+Ada dōjō Hokushin Ittō-ryū di sini, yang jadi bahan pembicaraan belakangan ini. Kurekomendasikan untuk latihan pedang.
 
 @28
-This is Koishikawa.
+Ini Koishikawa.
 
 @29
-There are some fine schools here, and famous temples too.
+Ada beberapa sekolah bagus di sini, dan kuil-kuil termasyhur juga.
 
 @30
-Last of all, here is Asakusa.
+Terakhir, ini Asakusa.
 
 @31
-It is just the place to relax.
+Tempat yang tepat untuk bersantai.
 
 @32
-That was a quick tour, but I will answer one question for you.
+Tur itu singkat, tapi akan kujawab satu pertanyaan untukmu.
 
 @33
-"Where can I train in swordsmanship?"\n"Where can I study?"\n"Where can I meet many people?"
+"Di mana aku bisa berlatih ilmu pedang?"\n"Di mana aku bisa belajar?"\n"Di mana aku bisa bertemu banyak orang?"
 
 @34
-For a dōjō, I think the one in Nihonbashi is the best.
+Untuk dōjō, kurasa yang di Nihonbashi yang terbaik.
 
 @35
-There are also big dōjō in Tsukiji and Banchō-Iida.
+Ada juga dōjō besar di Tsukiji dan Banchō-Iida.
 
 @36
-And for something a little different, there is a dōjō called the Shieikan in Ushigome.
+Dan untuk sesuatu yang agak lain, ada dōjō bernama Shieikan di Ushigome.
 
 @37
-It is a country style of swordsmanship, but they seem to teach practical fighting.
+Itu aliran pedang gaya desa, tapi mereka tampaknya mengajarkan pertarungan praktis.
 
 @38
-Around here, I would recommend the Shōheizaka Academy in Koishikawa.
+Di sekitar sini, kurekomendasikan Akademi Shōheizaka di Koishikawa.
 
 @39
-I hear the Tekijuku in Ōsaka is well spoken of, too.
+Kudengar Tekijuku di Ōsaka juga banyak dipuji.
 
 @40
-Well, when in trouble, the best thing is to ask the locals.
+Yah, saat dalam kesulitan, yang terbaik adalah bertanya pada penduduk setempat.
 
 @41
-That is a hard question.
+Itu pertanyaan sulit.
 
 @42
-Plenty of people come and go at the schools and dōjō.
+Banyak orang keluar masuk sekolah dan dōjō.
 
 @43
-Well, ordinarily I would think they are at the domain residences.
+Yah, biasanya kukira mereka ada di kediaman han.
 
 @44
-It might be a good idea to go out to Kyōto, too.
+Mungkin ide bagus juga pergi ke Kyōto.
 
 @45
-Forgive my poor guiding.
+Maafkan tuntunan yang buruk ini.
 
 @46
-Oh, and these days there are manslayers about who call their killings Tenchū.
+Oh, dan belakangan ini ada pembunuh yang menyebut pembunuhan mereka Tenchū.
 
 @47
-Perhaps you should start with sword training. Having the name of a big dōjō behind you is a great help.
+Mungkin kau sebaiknya mulai dengan latihan pedang. Punya nama dōjō besar di belakangmu sangat membantu.
 
 @48
-Well then, I take my leave.
+Baiklah, aku permisi.
 
 @49
-Excuse me, sir.
+Permisi, Tuan.
 
 @51
-Is this your first time in Kyōto?
+Apakah ini pertama kalinya Tuan ke Kyōto?
 
 @52
-"Yes"\n"No"
+"Ya"\n"Tidak"
 
 @53
-Ah, so that is it.
+Ah, jadi begitu.
 
 @54
-Oh, it is nothing.
+Oh, bukan apa-apa.
 
 @55
-Well then, pardon me.
+Kalau begitu, maafkan aku.
 
 @56
-Then shall I show you around?
+Kalau begitu, bolehkah kutunjukkan kelilingnya?
 
 @57
-No, thank you\nPlease do
+Tidak, terima kasih\nSilakan
 
 @58
-Thank you, but...
+Terima kasih, tapi...
 
 @60
-Well then, pardon me.
+Kalau begitu, maafkan aku.
 
 @61
-In that case, I shall take you up on it!
+Kalau begitu, aku terima tawarannya!
 
 @62
-Well then, let us be off.
+Baiklah, mari kita berangkat.
 
 @63
-First, this is Kawaramachi, where I keep my inn.
+Pertama, ini Kawaramachi, tempat penginapanku.
 
 @64
-Perhaps because the Chōshū residence is here, you see many imperial loyalists about.
+Mungkin karena kediaman Chōshū ada di sini, kau banyak melihat kaum loyalis kaisar.
 
 @65
-Next, let us go to the Imperial Palace.
+Berikutnya, mari ke Istana Kaisar.
 
 @66
-This is the Imperial Palace.
+Ini Istana Kaisar.
 
 @67
-Around the Palace stand the mansions of the court nobles.
+Di sekeliling Istana berdiri rumah-rumah bangsawan istana.
 
 @68
-This is Nijō Castle.
+Ini Kastil Nijō.
 
 @69
-It holds the shogunate's buildings.
+Di sini ada bangunan-bangunan keshogunan.
 
 @70
-This is Nakagyō, the biggest district in all of Kyōto.
+Ini Nakagyō, distrik terbesar di seluruh Kyōto.
 
 @71
-The residences of Satsuma and others are there too.
+Kediaman Satsuma dan lain-lain juga ada di sana.
 
 @72
-And if you get hurt or fall ill, go to a doctor in Nakagyō.
+Dan bila kau terluka atau sakit, pergilah ke dokter di Nakagyō.
 
 @73
-Last of all, this is Gion.
+Terakhir, ini Gion.
 
 @74
-The street is lined with famous restaurants.
+Jalannya berjajar restoran termasyhur.
 
 @75
-And further west in Shimabara there are plenty of restaurants too.
+Dan lebih ke barat di Shimabara ada banyak restoran juga.
 
 @76
-That was a quick tour, but I will answer one question for you.
+Tur itu singkat, tapi akan kujawab satu pertanyaan untukmu.
 
 @77
-"Where can I train in swordsmanship?"\n"Where can I study?"\n"Where can I meet many people?"
+"Di mana aku bisa berlatih ilmu pedang?"\n"Di mana aku bisa belajar?"\n"Di mana aku bisa bertemu banyak orang?"
 
 @78
-For a dōjō, going to Edo is best.
+Untuk dōjō, pergi ke Edo yang terbaik.
 
 @79
-They are famous there as the Three Great Dōjō of Edo.
+Di sana mereka termasyhur sebagai Tiga Dōjō Besar Edo.
 
 @80
-The Three Great Dōjō?
+Tiga Dōjō Besar?
 
 @81
-They are the Genbukan of the Hokushin Ittō-ryū, the Renpeikan of the Shintō Munen-ryū and the Shigakukan of the Kyōshin Meichi-ryū.
+Yaitu Genbukan dari Hokushin Ittō-ryū, Renpeikan dari Shintō Munen-ryū, dan Shigakukan dari Kyōshin Meichi-ryū.
 
 @82
-Around here, the Tekijuku in Ōsaka is the famous one.
+Di sekitar sini, Tekijuku di Ōsaka yang termasyhur.
 
 @83
-And I hear talk of the Shōheizaka Academy in Edo as well.
+Dan kudengar orang membicarakan Akademi Shōheizaka di Edo juga.
 
 @84
-Well, when in trouble, it is best to ask the locals.
+Yah, saat dalam kesulitan, yang terbaik adalah bertanya pada penduduk setempat.
 
 @85
-That is a hard question.
+Itu pertanyaan sulit.
 
 @86
-You often see samurai going in and out of the schools and dōjō.
+Kau sering melihat samurai keluar masuk sekolah dan dōjō.
 
 @87
-Well, ordinarily I would think they are at the domain residences...
+Yah, biasanya kukira mereka ada di kediaman han...
 
 @88
-Looking around Nakagyō or Kawaramachi might be best.
+Mungkin paling baik melihat-lihat di Nakagyō atau Kawaramachi.
 
 @89
-Forgive my poor guiding.
+Maafkan tuntunan yang buruk ini.
 
 @90
-Oh, and these days there are manslayers about who call their killings Tenchū.
+Oh, dan belakangan ini ada pembunuh yang menyebut pembunuhan mereka Tenchū.
 
 @91
-Perhaps you should start with sword training. Having the name of a big dōjō behind you is a great help!
+Mungkin kau sebaiknya mulai dengan latihan pedang. Punya nama dōjō besar di belakangmu sangat membantu!
 
 @92
-Well then, thank you for your patience.
+Baiklah, terima kasih atas kesabaranmu.
 
 @96
-Oh! A Black Ship!
+Oh! Kapal Hitam!
 
 @98
-They really are huge, just as people say.
+Benar-benar besar, seperti kata orang.
 
 @100
-Shogunate officials are keeping watch.
+Pejabat keshogunan sedang mengawasi.
 
 @102
-Excuse me...
+Permisi...
 
 @103
-Hm? Who are you?
+Hm? Kau siapa?
 
 @106
-Now I can look at the ship in peace... Hm?
+Sekarang aku bisa melihat kapal itu dengan tenang... Hm?
 
 @109
-Truly amazing.
+Sungguh menakjubkan.
 
 @111
-It has gone...
+Kapal itu sudah pergi...
 
 @112
-I don't know where it's bound, but I'll help myself to a ride.
+Aku tak tahu tujuannya, tapi aku akan menumpang diam-diam.
 
 @115
-Ignore him\n"I'm a porter"
+Abaikan dia\n"Aku kuli angkut"
 
 @117
-This is no place for a penniless rōnin like you!
+Ini bukan tempat bagi rōnin miskin sepertimu!
 
 @129
-(Stowing away is a serious crime if I am found out... Better give it up.)
+(Menumpang gelap adalah kejahatan berat bila ketahuan... Lebih baik kubatalkan.)
 
 @130
-(Seeing foreign lands might be good... Right, I will sneak aboard!)
+(Melihat negeri asing mungkin bagus... Baiklah, aku akan menyelinap naik!)
 
 @132
-Oh, it is moving, it is moving!
+Oh, bergerak, bergerak!
 
 @134
-So this is the Qing Empire. The harbour is full of Western warships.
+Jadi ini Kekaisaran Qing. Pelabuhannya penuh kapal perang Barat.
 
 @136
-Are those little boats Qing ships? They would never stand up to Western warships... just like Japan!
+Apakah perahu kecil itu kapal Qing? Mereka tak akan pernah bisa melawan kapal perang Barat... sama seperti Jepang!
 
 @139
-Me?
+Aku?
 
 @140
-Oh, S2? Is that you, S2?!
+Oh, S2? Itu kau, S2?!
 
 @143
-I wanted to see how things are abroad, so I slipped in among the dock hands at Nagasaki and sneaked aboard.
+Aku ingin melihat keadaan di luar negeri, jadi aku menyelinap di antara para kuli dermaga di Nagasaki dan naik diam-diam.
 
 @148
-I am only a porter.
+Aku hanya kuli angkut.
 
 @149
-I'm not going to do anything to you. But the way you walk is plainly a swordsman's.
+Aku tak akan berbuat apa-apa padamu. Tapi caramu berjalan jelas seorang pendekar pedang.
 
 @154
-If I have been found out, there is nothing for it... I am just a rōshi.
+Bila aku sudah terbongkar, tak ada jalan lain... Aku hanya seorang rōshi.
 
 @155
-What? Why is a rōnin in a place like this?
+Apa? Kenapa rōnin ada di tempat seperti ini?
 
 @156
-I wanted to see how things are abroad...
+Aku ingin melihat keadaan di luar negeri...
 
 @164
-Yes, I would be glad to.
+Ya, dengan senang hati.
 
 @166
-Up to me?
+Terserah padaku?
 
 @167
-No, there is something else I want to see.
+Tidak, ada hal lain yang ingin kulihat.
 
 @168
-I see... Then I'll come along with you.
+Begitu... Kalau begitu aku akan ikut denganmu.
 
 @171
-What a coincidence! S2, come along, come along!
+Betapa kebetulan! S2, ikut, ikut!
 
 @173
-You are from Chōshū? Do you know Katsura-san?
+Kau dari Chōshū? Kau kenal Katsura-san?
 
 @175
-And I am acquainted with Kusaka-san as well!
+Dan aku juga kenal Kusaka-san!
 
 @177
-What a small world!
+Dunia memang sempit!
 
 @178
-I am S1 M1.
+Aku S1 M1.
 
 @179
-What a coincidence! S2, come along, come along!
+Betapa kebetulan! S2, ikut, ikut!
 
 @180
-I am S1 M1.
+Aku S1 M1.
 
 @181
-Hm, I have heard that name.
+Hm, aku pernah mendengar nama itu.
 
 @183
-Come along, come along! S2-kun!
+Ayo, ayo! S2-kun!
 
 @184
-S2-kun, let's go!
+S2-kun, ayo!
 
 @185
-So we cannot go inside the city walls.
+Jadi kita tak bisa masuk ke dalam tembok kota.
 
 @186
-That's right.
+Benar.
 
 @187
-But this is terrible. What a way for the people here to live!
+Tapi ini mengerikan. Betapa cara hidup orang-orang di sini!
 
 @189
-Did they have a jōi movement in Qing too?
+Apakah mereka punya gerakan jōi di Qing juga?
 
 @190
-Yes, I have heard there was a force called the Taiping that drove out foreigners and sought to overthrow the Qing government.
+Ya, kudengar ada kekuatan bernama Taiping yang mengusir orang asing dan hendak menumbangkan pemerintahan Qing.
 
 @191
-...That is the same as the jōi and anti-shogunate movement in Japan today.
+...Itu sama dengan gerakan jōi dan anti-keshogunan di Jepang sekarang.
 
 @196
-Oh! Look at all those warships!!
+Oh! Lihat semua kapal perang itu!!
 
 @198
-Swords and Japanese cannon would be no match for them.
+Pedang dan meriam Jepang tak akan bisa melawan mereka.
 
 @202
-What a magnificent building. What a difference from the houses where the Qing people live.
+Bangunan yang luar biasa. Betapa berbeda dari rumah-rumah tempat orang Qing tinggal.
 
 @203
-It is beyond all measure. It shows how much the Western powers are earning.
+Ini melampaui segala ukuran. Ini menunjukkan betapa besar yang diperoleh kekuatan Barat.
 
 @204
-All the servants are Qing people...
+Semua pelayannya orang Qing...
 
 @210
-Never mind that... S2-kun, if Japan stays as it is, it will end up like Qing...
+Sudahlah itu... S2-kun, bila Jepang tetap begini, ia akan berakhir seperti Qing...
 
 @212
-Having seen Shanghai, I judge that jōi against the great powers is impossible.
+Setelah melihat Shanghai, aku menilai jōi melawan kekuatan besar itu mustahil.
 
 @213
-Yet without jōi and overthrowing the shogunate, the country will perish! So what are we to do? What is your view?
+Namun tanpa jōi dan menumbangkan keshogunan, negeri ini akan binasa! Jadi apa yang harus kita lakukan? Bagaimana pendapatmu?
 
 @214
-Overthrow the shogunate\nReform the shogunate\nFight to the death\nWe need warships\nGive up
+Tumbangkan keshogunan\nReformasi keshogunan\nBertempur sampai mati\nKita butuh kapal perang\nMenyerah
 
 @215
-We must overthrow the shogunate!
+Kita harus menumbangkan keshogunan!
 
 @216
-Yes, indeed! A shogunate that wags its tail at the Western nations is no different from the Qing government!
+Ya, memang! Keshogunan yang mengibas-ngibaskan ekor pada negeri Barat tak berbeda dari pemerintahan Qing!
 
 @217
-We must reform the rotten shogunate!
+Kita harus mereformasi keshogunan yang busuk!
 
 @218
-You're too soft, S2-kun! The shogunate has no future!
+Kau terlalu lembut, S2-kun! Keshogunan tak punya masa depan!
 
 @220
-...A desperate plan, but it is one way.
+...Rencana nekat, tapi itu salah satu cara.
 
 @221
-If not only the samurai but all the people were to throw away their lives and fight, the foreigners would take fright and might change their attitude a little.
+Bila bukan hanya samurai tapi seluruh rakyat membuang nyawa dan bertempur, orang asing akan ketakutan dan mungkin sedikit mengubah sikap mereka.
 
 @222
-We have no choice but to build up warships and cannon!
+Kita tak punya pilihan selain membangun kapal perang dan meriam!
 
 @224
-...I do not know, but with Japan surrounded by sea, a strong navy is the only way to defend the country.
+...Aku tak tahu, tapi karena Jepang dikelilingi laut, angkatan laut yang kuat satu-satunya cara membela negeri.
 
 @232
-If you feel the same, let's give that rotten shogunate the shock of its life!
+Bila kau merasa sama, mari beri keshogunan busuk itu kejutan terbesar dalam hidupnya!
 
 @236
-Never mind that... S2-kun, if Japan stays as it is, it will end up like Qing...
+Sudahlah itu... S2-kun, bila Jepang tetap begini, ia akan berakhir seperti Qing...
 
 @238
-Having seen Shanghai, I judge that jōi against the great powers is impossible.
+Setelah melihat Shanghai, aku menilai jōi melawan kekuatan besar itu mustahil.
 
 @239
-Yet without jōi and overthrowing the shogunate, the country will perish! So what are we to do? What is your view?
+Namun tanpa jōi dan menumbangkan keshogunan, negeri ini akan binasa! Jadi apa yang harus kita lakukan? Bagaimana pendapatmu?
 
 @240
-Overthrow the shogunate\nReform the shogunate\nFight to the death\nWe need warships\nGive up
+Tumbangkan keshogunan\nReformasi keshogunan\nBertempur sampai mati\nKita butuh kapal perang\nMenyerah
 
 @241
-We must overthrow the shogunate!
+Kita harus menumbangkan keshogunan!
 
 @242
-Yes, indeed! A shogunate that wags its tail at the Western nations is no different from the Qing government!
+Ya, memang! Keshogunan yang mengibas-ngibaskan ekor pada negeri Barat tak berbeda dari pemerintahan Qing!
 
 @243
-We must reform the rotten shogunate!
+Kita harus mereformasi keshogunan yang busuk!
 
 @244
-You're too soft, S2-kun! The shogunate has no future!
+Kau terlalu lembut, S2-kun! Keshogunan tak punya masa depan!
 
 @246
-...A desperate plan, but it is one way.
+...Rencana nekat, tapi itu salah satu cara.
 
 @247
-If not only the samurai but all the people were to throw away their lives and fight, the foreigners would take fright and might change their attitude a little.
+Bila bukan hanya samurai tapi seluruh rakyat membuang nyawa dan bertempur, orang asing akan ketakutan dan mungkin sedikit mengubah sikap mereka.
 
 @248
-We have no choice but to build up warships and cannon!
+Kita tak punya pilihan selain membangun kapal perang dan meriam!
 
 @250
-...I do not know, but with Japan surrounded by sea, a strong navy is the only way to defend the country.
+...Aku tak tahu, tapi karena Jepang dikelilingi laut, angkatan laut yang kuat satu-satunya cara membela negeri.
 
 @258
-If you feel the same, let's give that rotten shogunate the shock of its life!
+Bila kau merasa sama, mari beri keshogunan busuk itu kejutan terbesar dalam hidupnya!
 
