@@ -67,7 +67,7 @@ PROG:80011410	Memungkinkanmu menyiapkan sake. Hati-hati bila kau tak tahan minum
 PROG:80011448	Siapkan Sake
 PROG:80011458	Tindakan Ii Naosuke melahirkan kekuatan anti-keshogunan, dan pembunuhannya pun merusak wibawa keshogunan.
 PROG:800114c4	Wafatnya Ii Naosuke
-PROG:800114d4	Manifes pembunuh mengecam perjanjian tanpa kehendak kaisar dan penindasan shishi, tapi belum menolak keshogunan.
+PROG:800114d4	Manifes para pembunuh mengecam perjanjian tanpa kehendak kaisar dan penindasan shishi, tapi belum menolak keshogunan.
 PROG:80011534	Alasan Tairō Diserang
 PROG:80011544	Shishi sonnō-jōi dari Satsuma dan Mito menyerang Ii Naosuke di luar Gerbang Sakuradamon saat ia menuju kastil, lalu menebasnya.
 PROG:8001158c	Peristiwa Sakuradamon

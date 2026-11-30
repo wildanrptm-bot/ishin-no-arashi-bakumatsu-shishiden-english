@@ -130,7 +130,7 @@ PROG:8001472c	Rōshigumi meninggalkan tujuan semula, dan sebagian besar anggotan
 PROG:80014770	Rōshigumi Kembali ke Edo
 PROG:80014784	Atas usul Kiyokawa Hachirō, dibentuk Rōshigumi yang disetujui keshogunan dari rōnin di sekitar Edo.
 PROG:800147d0	Rōshigumi Dibentuk
-PROG:800147e4	Berbahaya bila pasukan keshogunan masuk Kyōto, jadi atas perintah shōgun Ogasawara Nagamichi dan orangnya ditahan di luar.
+PROG:800147e4	Berbahaya bila pasukan keshogunan masuk Kyōto, jadi atas perintah shōgun Ogasawara Nagamichi dan anak buahnya ditahan di luar.
 PROG:80014840	Pasukan Keshogunan Gagal Masuk
 PROG:80014854	Kapal perang akan dikirim menyerang Satsuma dan Chōshū, dan ada pula rencana menyerang Kyōto.
 PROG:800148a0	Serang Satsuma dan Chōshū
