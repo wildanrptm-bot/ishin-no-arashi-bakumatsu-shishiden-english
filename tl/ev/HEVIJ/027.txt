@@ -1,330 +1,330 @@
 @0
-Toshi-san. The Shinsengumi has been ordered to guard the shōgun. After a short rest, we enter Edo.
+Toshi-san. Shinsengumi diperintahkan menjaga shōgun. Setelah istirahat sebentar, kita masuk Edo.
 
 @1
-Staying in Edo to guard the shōgun.
+Tinggal di Edo untuk menjaga shōgun.
 
 @2
-Wait in Edo.
+Tunggu di Edo.
 
 @4
-I have rented a room at the Uekin in Ushigome. Okita-dono will recuperate there.
+Aku telah menyewa kamar di Uekin di Ushigome. Okita-dono akan memulihkan diri di sana.
 
 @6
-Toshi-san, good news.
+Toshi-san, kabar baik.
 
 @7
-Preparing to march out as the Kōyō Chinbutai.
+Bersiap berangkat sebagai Kōyō Chinbutai.
 
 @8
-Wait in Edo.
+Tunggu di Edo.
 
 @10
-Kondō-san, where have you been?
+Kondō-san, dari mana saja kau?
 
 @11
-Edo Castle. I went to see Katsu-dono of the shogunate.
+Kastil Edo. Aku menemui Katsu-dono dari keshogunan.
 
 @13
-The shōgun has already left the castle and is in confinement. He has given up entirely on defending the shogunate's lands by force.
+Shōgun telah meninggalkan kastil dan menjalani pengasingan. Ia sama sekali menyerah membela tanah keshogunan dengan kekerasan.
 
 @15
-Tosa troops under Itagaki Taisuke are advancing along the Nakasendō toward Kōfu. At this rate the million koku of Kai will fall to the imperial army without a fight.
+Pasukan Tosa di bawah Itagaki Taisuke bergerak sepanjang Nakasendō menuju Kōfu. Dengan begini sejuta koku Kai akan jatuh ke pasukan kaisar tanpa pertempuran.
 
 @17
-He says that if the Shinsengumi takes on this defence as the Kōyō Chinbutai, he will give us half of it. Overnight we'd be great daimyō of five hundred thousand koku.
+Katanya bila Shinsengumi mengambil alih pertahanan ini sebagai Kōyō Chinbutai, ia akan memberikan separuhnya. Dalam sekejap kita jadi daimyō besar lima ratus ribu koku.
 
 @18
-...Not bad.
+...Tidak buruk.
 
 @19
-We'll need some time to prepare, recruiting troops and the rest.
+Kita butuh waktu untuk bersiap, merekrut pasukan dan sebagainya.
 
 @20
-The men are worn out from all the moving. They should rest for a few days.
+Pasukan letih karena terus berpindah. Mereka sebaiknya beristirahat beberapa hari.
 
 @21
-Sōji, how are you feeling?
+Sōji, bagaimana perasaanmu?
 
 @22
-Yes... so-so.
+Ya... lumayan.
 
 @23
-Oh, that's right, I hear Kondō-san is to become a daimyō.\nHe says he'll give me thirty thousand koku, heh heh.
+Oh, benar, kudengar Kondō-san akan menjadi daimyō.\nKatanya ia akan memberiku tiga puluh ribu koku, heh heh.
 
 @24
-The shogunate has no future, so daimyō or not means nothing. But a goal lifts the men's morale.
+Keshogunan tak punya masa depan, jadi daimyō atau bukan tak berarti. Tapi tujuan mengangkat semangat pasukan.
 
 @25
-I wish I could go too.
+Kuharap aku bisa ikut juga.
 
 @26
-...Anyway, right now you need to get well.
+...Bagaimanapun, sekarang kau harus sembuh dulu.
 
 @28
-...\nThe headquarters is awfully quiet today...
+...\nMarkas sepi sekali hari ini...
 
 @29
-Hey, where has everyone gone?
+Hei, ke mana semua orang?
 
 @30
-They said they were heading out to the Shinagawa-rō in Honjo-Fukagawa.
+Kata mereka mereka pergi ke Shinagawa-rō di Honjo-Fukagawa.
 
 @32
 Ah, Hijikata-san!
 
 @33
-Oh, Toshi-san, you came too! Today the whole place is booked for the Shinsengumi.
+Oh, Toshi-san, kau datang juga! Hari ini seluruh tempat dipesan untuk Shinsengumi.
 
 @35
-Don't make that face, it's one last fling in this world. In this situation it's the quickest way to raise the men's spirits.
+Jangan memasang wajah begitu, ini pesta terakhir di dunia ini. Dalam keadaan begini ini cara tercepat mengangkat semangat pasukan.
 
 @36
-I've recruited men. Weapons and money have been issued, and we're fully prepared. At last we set out for Kōfu!
+Aku sudah merekrut orang. Senjata dan uang telah dibagikan, dan kita siap sepenuhnya. Akhirnya kita berangkat ke Kōfu!
 
 @37
-Back in Hino for the first time in five years. It feels like yesterday, and yet like ages ago.
+Kembali ke Hino untuk pertama kalinya dalam lima tahun. Rasanya seperti kemarin, tapi juga seperti sudah lama sekali.
 
 @38
-Kondō-san, I hear you've become a daimyō. And with the rank of junior councillor, too. Hino talks of nothing else.
+Kondō-san, kudengar kau menjadi daimyō. Dan dengan pangkat dewan junior juga. Hino tak membicarakan hal lain.
 
 @39
-Ha ha ha. That is a story for after we win the battle.
+Ha ha ha. Itu cerita untuk setelah kita memenangkan pertempuran.
 
 @40
-How is Gen-san?
+Bagaimana Gen-san?
 
 @42
-In the last battle... he died a splendid death.
+Di pertempuran terakhir... ia mati dengan gagah.
 
 @44
-...I see.
+...Begitu.
 
 @45
-Kondō-dono, please take us to Kōfu with you!
+Kondō-dono, bawalah kami ke Kōfu bersamamu!
 
 @46
-Oh, you'll come with us!
+Oh, kalian akan ikut dengan kami!
 
 @47
-We of the Kasuga Unit will serve you well!
+Kami dari Satuan Kasuga akan mengabdi dengan baik!
 
 @48
-Marching out as the Kōyō Chinbutai.
+Berangkat sebagai Kōyō Chinbutai.
 
 @49
-Wait in Hino.
+Tunggu di Hino.
 
 @51
-Toshi-san, it's about time we set out.
+Toshi-san, sudah waktunya kita berangkat.
 
 @52
-I see an army ahead!
+Aku melihat pasukan di depan!
 
 @53
-What?! What's this?
+Apa?! Ada apa ini?
 
 @54
-...Surely not!
+...Jangan-jangan!
 
 @55
-They're firing!
+Mereka menembak!
 
 @56
-Enemy?!
+Musuh?!
 
 @57
-The Shinsengumi was defeated...
+Shinsengumi dikalahkan...
 
 @58
-With the arrival of modern warfare, even the band of swordsmen who had boasted of being the strongest of the Bakumatsu lost its reason to exist.
+Dengan datangnya perang modern, bahkan kumpulan pendekar pedang yang membanggakan diri terkuat di Bakumatsu kehilangan alasan keberadaannya.
 
 @59
-It seems the imperial army has already entered Kōfu!
+Tampaknya pasukan kaisar sudah memasuki Kōfu!
 
 @63
-To think the imperial army would advance this fast...
+Tak kusangka pasukan kaisar maju secepat ini...
 
 @64
-...We have no choice but to retreat.
+...Kita tak punya pilihan selain mundur.
 
 @66
-The Kōyō Chinbutai is defeated and returns to Edo.
+Kōyō Chinbutai dikalahkan dan kembali ke Edo.
 
 @67
-Return to the infantry headquarters.
+Kembali ke markas infanteri.
 
 @69
-...This is no time to be wandering about.\nLet's go back to the Uekin for now.
+...Ini bukan waktunya berkeliaran.\nMari kembali ke Uekin dulu.
 
 @70
-The imperial army has Edo tightly surrounded...
+Pasukan kaisar mengepung Edo dengan ketat...
 
 @71
-Wasn't the reason that Katsu fellow sent us to Kōshū in the first place that the Shinsengumi's name stood in the way of a peaceful negotiation with the imperial army?
+Bukankah alasan orang Katsu itu mengirim kita ke Kōshū sejak awal adalah karena nama Shinsengumi menghalangi perundingan damai dengan pasukan kaisar?
 
 @72
-So they got rid of us neatly.
+Jadi mereka menyingkirkan kita dengan rapi.
 
 @73
 Kondō-san, Hijikata-san!
 
 @74
-Hm?\nNagakura-kun and Harada-kun...
+Hm?\nNagakura-kun dan Harada-kun...
 
 @75
-Let's go to Ōshū!
+Ayo ke Ōshū!
 
 @76
 Ōshū?
 
 @77
-I've already spoken to our comrades in Edo. I think we can gather several dozen.
+Aku sudah bicara dengan kawan-kawan kita di Edo. Kurasa kita bisa mengumpulkan beberapa lusin.
 
 @79
-You decided what becomes of us without a word to me?
+Kalian memutuskan nasib kita tanpa sepatah kata padaku?
 
 @81
-Now that I've been raised to daimyō rank, you are as good as my retainers. I can't have you acting before you've spoken to me.
+Karena aku telah diangkat ke pangkat daimyō, kalian praktis pengikutku. Aku tak bisa membiarkan kalian bertindak sebelum bicara padaku.
 
 @83
-Absurd! Since the founding we've worked together as comrades! If we'd wanted to serve a second master now, we'd never have gone through all this in the first place!
+Keterlaluan! Sejak berdiri kita bekerja bersama sebagai kawan! Bila kami ingin mengabdi pada tuan kedua sekarang, kami tak akan melewati semua ini sejak awal!
 
 @84
-Bah! Things being what they are, this isn't the Shinsengumi or anything else any more. We're back to being individuals, that's all. We'll do as we please.
+Bah! Dengan keadaan begini, ini bukan Shinsengumi atau apa pun lagi. Kita kembali menjadi individu, itu saja. Kami akan melakukan sesuka kami.
 
 @85
-Thank you for looking after me for so long. Farewell!
+Terima kasih telah menjagaku selama ini. Selamat tinggal!
 
 @87
-...Kondō-san. I know you're feeling sour, but if you throw it in, it's over.
+...Kondō-san. Aku tahu kau sedang muram, tapi bila kau menyerah, semuanya habis.
 
 @88
-I've somehow grown weary of it all.
+Entah kenapa aku sudah lelah dengan semuanya.
 
 @89
-What happened to the spirit you had when we set out for Kōshū?
+Ke mana semangat yang kau punya saat kita berangkat ke Kōshū?
 
 @90
-Our time has already passed.
+Zaman kita sudah lewat.
 
 @91
-What are you saying? The interesting part starts now.
+Apa katamu? Bagian yang menarik baru dimulai sekarang.
 
 @93
-I'm going to surrender.
+Aku akan menyerah.
 
 @94
-...Surrender?
+...Menyerah?
 
 @95
-The shogunate is gone now.
+Keshogunan sudah tiada sekarang.
 
 @96
-Don't. You'd be going off to die for nothing.
+Jangan. Kau hanya akan pergi mati sia-sia.
 
 @97
-Things having come to this, death is our fate sooner or later.
+Dengan keadaan begini, kematian adalah takdir kita cepat atau lambat.
 
 @98
-There are still the domains of Ōu and Echigo! Even among the shogunate retainers there are those who haven't lost the will to fight! We can still fight!
+Masih ada han-han Ōu dan Echigo! Bahkan di antara pengikut keshogunan ada yang belum kehilangan kehendak bertempur! Kita masih bisa bertempur!
 
 @99
-Is there any hope of winning?
+Apakah ada harapan menang?
 
 @100
-It isn't about winning or losing! It's about how you carry through your own convictions!
+Ini bukan soal menang atau kalah! Ini soal bagaimana kau menegakkan keyakinanmu sendiri!
 
 @101
-I don't want to fight and be branded a rebel.
+Aku tak ingin bertempur dan dicap pemberontak.
 
 @102
-...When you're on the rise you show more strength than anyone, but on the way down you're hopeless.
+...Saat sedang naik kau menunjukkan kekuatan melebihi siapa pun, tapi saat menurun kau tak ada harapan.
 
 @103
-Listen. "Imperial army" and "rebel army" are only temporary guises. Chōshū was a rebel army until just the other day. And what are they now?
+Dengar. "Pasukan kaisar" dan "pasukan pemberontak" hanya sebutan sementara. Chōshū adalah pasukan pemberontak sampai kemarin. Dan sekarang mereka apa?
 
 @105
-You fight as long as there's a chance. No! Even without one, dying for the path you believe in is the way of the samurai, isn't it?
+Kau bertempur selama masih ada peluang. Tidak! Bahkan tanpa peluang, mati demi jalan yang kau yakini adalah jalan samurai, bukan?
 
 @106
-...I've had enough.
+...Aku sudah cukup.
 
 @107
-Kondō-san, don't go!
+Kondō-san, jangan pergi!
 
 @108
-No. On this one, even if it's you, Toshi-san, I won't be moved. I can't fight a battle I know I'll lose.
+Tidak. Dalam hal ini, bahkan kau, Toshi-san, tak bisa mengubah pikiranku. Aku tak bisa bertempur dalam pertempuran yang kuyakini akan kalah.
 
 @109
-...Come to think of it, Kondō Isami, Commander of the Shinsengumi, may have been a false image you created, Toshi-san.
+...Kalau dipikir-pikir, Kondō Isami, Komandan Shinsengumi, mungkin hanya citra palsu yang kau ciptakan, Toshi-san.
 
 @111
-I'm grateful. It looks like I'll manage to leave my name in the history books. Only, spare me being written there as an enemy of the Court.
+Aku bersyukur. Tampaknya aku masih bisa meninggalkan namaku dalam buku sejarah. Hanya, jangan sampai aku tertulis di sana sebagai musuh Istana.
 
 @112
-I choose the grace of giving up cleanly over the stubbornness of keeping to the way of the samurai.
+Aku memilih keanggunan menyerah dengan bersih daripada keras kepala mempertahankan jalan samurai.
 
 @114
-So long, Toshi-san.
+Selamat tinggal, Toshi-san.
 
 @115
 ...!!
 
 @116
-Kondō Isami, Commander of the Shinsengumi, surrendered alone to the imperial army under the name Ōkubo Yamato.
+Kondō Isami, Komandan Shinsengumi, menyerah sendirian pada pasukan kaisar dengan nama Ōkubo Yamato.
 
 @117
-A few days later it was decided that Edo Castle would be surrendered, and the organisation called the shogunate was almost completely erased.
+Beberapa hari kemudian diputuskan Kastil Edo akan diserahkan, dan organisasi bernama keshogunan hampir dihapus sepenuhnya.
 
 @118
-The curtain had risen here on Hijikata Toshizō's lonely battle.
+Tirai pun terangkat di sini bagi pertempuran sunyi Hijikata Toshizō.
 
 @119
-Hijikata-san. What will you do now?
+Hijikata-san. Apa yang akan kau lakukan sekarang?
 
 @121
-I'm thinking of going to Ōshū.
+Aku berpikir pergi ke Ōshū.
 
 @122
-Go to Ōshū\nGo to Echigo\nStay in Edo
+Pergi ke Ōshū\nPergi ke Echigo\nTinggal di Edo
 
 @123
-I'm going to Ōshū too. In any case, let's head for Aizu.
+Aku pun akan ke Ōshū. Bagaimanapun, mari menuju Aizu.
 
 @124
-I'll head for Echigo and seek help from the Nagaoka Domain.
+Aku akan menuju Echigo dan meminta bantuan Han Nagaoka.
 
 @125
-...I see. Then this is goodbye.
+...Begitu. Kalau begitu ini perpisahan.
 
 @127
-Take this...
+Bawa ini...
 
 @128
-?\nThis is... Kanesada!?
+?\nIni... Kanesada!?
 
 @129
-It's a sword with ties to the Aizu Domain. Take it along with you.
+Itu pedang yang punya ikatan dengan Han Aizu. Bawalah bersamamu.
 
 @131
-Take care.
+Jaga dirimu.
 
 @132
-I'll stay in Edo.
+Aku akan tinggal di Edo.
 
 @133
-...I see. Then this is goodbye.
+...Begitu. Kalau begitu ini perpisahan.
 
 @135
-Take this...
+Bawa ini...
 
 @136
-?\nThis is... Kanesada!?
+?\nIni... Kanesada!?
 
 @137
-It's a sword with ties to the Aizu Domain. Take it along with you.
+Itu pedang yang punya ikatan dengan Han Aizu. Bawalah bersamamu.
 
 @139
-Take care.
+Jaga dirimu.
 
