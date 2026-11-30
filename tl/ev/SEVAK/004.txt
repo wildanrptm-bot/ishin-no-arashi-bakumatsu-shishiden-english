@@ -1,299 +1,299 @@
 @1
-Ryōma, are you ready?
+Ryōma, kau siap?
 
 @2
-Yes.
+Ya.
 
 @3
-Then let's go.
+Kalau begitu ayo pergi.
 
 @4
-Ryōma, so this is where you were.
+Ryōma, ternyata kau di sini.
 
 @5
-Yes.
+Ya.
 
 @6
-We'll be late for the match. Let's go.
+Kita akan terlambat ke pertandingan. Ayo.
 
 @7
-Ah, Sakamoto-kun! You're late!
+Ah, Sakamoto-kun! Kau terlambat!
 
 @8
 Katsura-san.
 
 @9
-Heh, you're calm. ...I'll be waiting in the final.
+Heh, kau tenang sekali. ...Aku akan menunggumu di final.
 
 @10
-Don't expect too much.
+Jangan berharap berlebihan.
 
 @11
-Ryō-san, we've come to cheer you on.
+Ryō-san, kami datang menyemangatimu.
 
 @12
-Please be sure to win.
+Pastikan kau menang.
 
 @13
-Oh dear, I can't afford to lose early on.
+Ya ampun, aku tak boleh kalah di awal.
 
 @14
-Ryōma, get ready. The first round is right away.
+Ryōma, bersiaplah. Ronde pertama sebentar lagi.
 
 @15
-What a rush.
+Tergesa-gesa sekali.
 
 @16
-Your opponent is Ueda Umanosuke of this dōjō. He's famous for his courage. Don't let your guard down.
+Lawanmu Ueda Umanosuke dari dōjō ini. Ia terkenal karena keberaniannya. Jangan lengah.
 
 @17
-I know.
+Aku tahu.
 
 @18
-Both contestants, step forward.
+Kedua peserta, maju.
 
 @19
-A solid win to start, as it should be.
+Kemenangan mantap di awal, sebagaimana mestinya.
 
 @20
-Only natural for Sakamoto-sama.
+Wajar bagi Sakamoto-sama.
 
 @21
-Oh, he lost.
+Oh, ia kalah.
 
 @22
-A match is a fickle thing.
+Pertandingan memang tak bisa ditebak.
 
 @23
-Excuses are unseemly.
+Alasan itu tak pantas.
 
 @25
-The Final
+Final
 
 @26
-Match Results
+Hasil Pertandingan
 
 @27
-Champion! Katsura Kogorō of Chōshū, Shintō Munen-ryū!
+Juara! Katsura Kogorō dari Chōshū, Shintō Munen-ryū!
 
 @28
-As expected.
+Sudah kuduga.
 
 @29
-...Ryō-san, shall we go home?
+...Ryō-san, mau pulang?
 
 @30
-...Yes.
+...Ya.
 
 @31
-Ryōma! Do your best!
+Ryōma! Berusahalah!
 
 @32
-Izō! Are you Tosa's representative too?
+Izō! Kau juga wakil Tosa?
 
 @33
-Not me. Takechi-san isn't entering, so I can't either.
+Bukan aku. Takechi-san tak ikut, jadi aku pun tak bisa.
 
 @34
-I see...
+Begitu...
 
 @35
-But I want to. I wanted to... If I had, I'd have thrashed those men of other domains...
+Tapi aku ingin. Aku ingin... Seandainya ikut, akan kuhajar orang-orang han lain itu...
 
 @37
-Ryōma, I won't forgive you if you lose. D-do your very best!
+Ryōma, aku tak akan memaafkanmu kalau kalah. B-berusahalah sekuat tenaga!
 
 @38
-Well... I'll do what I can.
+Yah... akan kucoba semampuku.
 
 @39
-The second round begins!
+Ronde kedua dimulai!
 
 @40
-Good, good, that's it.
+Bagus, bagus, begitu.
 
 @41
-Not yet. There is still the next bout.
+Belum. Masih ada babak berikutnya.
 
 @42
-Hmm, no good.
+Hmm, tidak bagus.
 
 @43
-Oh, he has lost already?
+Oh, ia sudah kalah?
 
 @44
-There's always someone better out there.
+Selalu ada yang lebih tinggi di luar sana.
 
 @45
-The Final
+Final
 
 @46
-Match Results
+Hasil Pertandingan
 
 @47
-Champion! Katsura Kogorō of Chōshū, Shintō Munen-ryū!
+Juara! Katsura Kogorō dari Chōshū, Shintō Munen-ryū!
 
 @48
-As I thought, Katsura won.
+Seperti kuduga, Katsura menang.
 
 @49
-...Ryō-san, shall we go home?
+...Ryō-san, mau pulang?
 
 @50
-...Yes.
+...Ya.
 
 @51
-Go, go, Sakamoto! Put your spirit into it, Ryōma!
+Ayo, ayo, Sakamoto! Keluarkan semangatmu, Ryōma!
 
 @52
-What's this?
+Apa ini?
 
 @53
-I brought every Tosa man in Edo! If you show us anything shameful, they'll beat you black and blue!
+Kubawa seluruh orang Tosa di Edo! Kalau kau memalukan, akan mereka hajar habis-habisan!
 
 @54
-My, what a lively cheering section.
+Ya ampun, pendukung yang riuh sekali.
 
 @55
-Nobody asked for this...
+Tak ada yang minta ini...
 
 @56
-Third round!
+Ronde ketiga!
 
 @57
-Well done, Ryō-san!
+Bagus, Ryō-san!
 
 @58
-No, the real fight starts now.
+Tidak, pertarungan sebenarnya baru mulai sekarang.
 
 @59
-Argh, what a shame!
+Argh, sayang sekali!
 
 @60
-I've let them down.
+Aku mengecewakan mereka.
 
 @61
-That's how it goes. Fortune was not with you.
+Begitulah. Keberuntungan tak berpihak padamu.
 
 @62
-The Final
+Final
 
 @63
-Match Results
+Hasil Pertandingan
 
 @64
-Champion! Katsura Kogorō of Chōshū, Shintō Munen-ryū!
+Juara! Katsura Kogorō dari Chōshū, Shintō Munen-ryū!
 
 @65
-As expected.
+Sudah kuduga.
 
 @66
-Ryō-san, let's go home.
+Ryō-san, ayo pulang.
 
 @67
-I can't face my fellow Tosa men.
+Aku tak berani menghadapi sesama orang Tosa.
 
 @68
-That's it, that's it, Sakamoto!
+Itu dia, itu dia, Sakamoto!
 
 @69
-D-don't lose! Cut him down!
+J-jangan kalah! Tabas dia!
 
 @70
-(How embarrassing...)
+(Memalukan sekali...)
 
 @71
-The semi-finals begin now!
+Semifinal dimulai sekarang!
 
 @72
-Sakamoto Ryōma of Tosa against Mori Yōzō of Aizu.
+Sakamoto Ryōma dari Tosa melawan Mori Yōzō dari Aizu.
 
 @73
-Yes! He's in the final!
+Ya! Ia masuk final!
 
 @74
-Yes!
+Ya!
 
 @75
-I'm worn out.
+Aku lelah.
 
 @76
-Ryōma, you seem in good form.
+Ryōma, kau tampak dalam kondisi bagus.
 
 @77
-Not really.
+Tidak juga.
 
 @78
-Katsura is strong. Don't lose.
+Katsura kuat. Jangan kalah.
 
 @79
-All I can do is try.
+Yang bisa kulakukan hanya berusaha.
 
 @80
-The Final
+Final
 
 @81
-Match Results
+Hasil Pertandingan
 
 @82
-Champion! Katsura Kogorō of Chōshū, Shintō Munen-ryū!
+Juara! Katsura Kogorō dari Chōshū, Shintō Munen-ryū!
 
 @83
-Katsura-san, so you won after all.
+Katsura-san, jadi kau yang menang.
 
 @84
-No, only because my opponent Mori-dono was tired from his hard fight with you, Sakamoto-kun.
+Tidak, hanya karena lawanku Mori-dono kelelahan setelah bertarung keras denganmu, Sakamoto-kun.
 
 @85
-You've a smooth tongue, you.
+Lidahmu licin sekali.
 
 @86
-Go all the way!
+Sampai akhir!
 
 @87
-Beat Katsura!!
+Kalahkan Katsura!!
 
 @88
-Now, the final begins!
+Nah, final dimulai!
 
 @89
-Katsura Kogorō of Chōshū, Shintō Munen-ryū!
+Katsura Kogorō dari Chōshū, Shintō Munen-ryū!
 
 @90
-Sakamoto-kun, you've come at last.
+Sakamoto-kun, akhirnya kau datang.
 
 @91
-Sakamoto Ryōma of Tosa, Hokushin Ittō-ryū!
+Sakamoto Ryōma dari Tosa, Hokushin Ittō-ryū!
 
 @92
-Go easy on me.
+Ringankanlah pukulanmu.
 
 @93
-Best of three in the final! Both contestants, step forward!
+Tiga poin di final! Kedua peserta, maju!
 
 @94
-He did it, he did it! He's the champion!
+Ia berhasil, ia berhasil! Ia juara!
 
 @95
 ...Sakamoto-sama!
 
 @96
-Argh! So close!
+Argh! Hampir saja!
 
 @97
-He was so close!
+Hampir sekali!
 
 @99
-He really is strong.
+Ia memang kuat.
 
 @100
-No, you are too, Sakamoto-kun. It's been a long time since I met such a strong opponent.
+Tidak, kau juga, Sakamoto-kun. Sudah lama aku tak bertemu lawan sekuat ini.
 
 @101
-You've a smooth tongue, you.
+Lidahmu licin sekali.
 
 @102
-Well then, I'll take my leave. I look forward to crossing swords again.
+Kalau begitu, aku permisi. Kuharap kita bisa bersilang pedang lagi.
 
 @103
 ...
@@ -305,386 +305,386 @@ Well then, I'll take my leave. I look forward to crossing swords again.
 ...Ryō-san?
 
 @107
-...Hm? Oh, sorry. It's nothing.
+...Hm? Oh, maaf. Tidak apa-apa.
 
 @108
 Sakamoto-sama!
 
 @109
-Whoa!
+Wah!
 
 @110
-Honestly, look at you... Be a man and pull yourself together!
+Sungguh, lihat dirimu... Jadilah lelaki dan tegakkan kepalamu!
 
 @111
-Ha ha... Still, there's always someone better.
+Ha ha... Tapi memang selalu ada yang lebih tinggi.
 
 @112
-Whump!
+Plak!
 
 @113
-Hm? A hand towel?
+Hm? Handuk?
 
 @114
-If you can't win today, then resolve to win tomorrow! With a faint heart like that, you'll never beat Katsura-sama!
+Kalau hari ini tak bisa menang, bulatkan tekad untuk menang besok! Dengan hati lemah begitu, kau tak akan pernah mengalahkan Katsura-sama!
 
 @115
-Hey, Sana!
+Hei, Sana!
 
 @116
-Honestly... wipe off your sweat before you catch a chill.
+Sungguh... usap keringatmu sebelum kedinginan.
 
 @117
-Sana-san, the towel... she's gone.
+Sana-san, handuknya... ia pergi.
 
 @118
-Sorry, Ryō-san. Please go easy on her. She must have been terribly frustrated.
+Maaf, Ryō-san. Tolong maklumi dia. Pasti ia sangat kecewa.
 
 @119
 Eh? ...Ah.
 
 @120
-Ryōma! Well done!
+Ryōma! Bagus sekali!
 
 @121
-Yeah! Sakamoto of Tosa is champion!
+Ya! Sakamoto dari Tosa juara!
 
 @122
-Whooo! Ryōma! You won, you won!
+Huuu! Ryōma! Kau menang, kau menang!
 
 @123
-Quiet down.
+Tenanglah.
 
 @124
-You're strong, Sakamoto-kun. You got me. A complete defeat.
+Kau kuat, Sakamoto-kun. Kau mengalahkanku. Kekalahan total.
 
 @125
-A match is a fickle thing. I just happened to win.
+Pertandingan memang tak bisa ditebak. Aku hanya kebetulan menang.
 
 @126
-Champion! Sakamoto Ryōma of Tosa, Hokushin Ittō-ryū!
+Juara! Sakamoto Ryōma dari Tosa, Hokushin Ittō-ryū!
 
 @132
-Ryōma, your training in Edo will be over in a little while.
+Ryōma, latihanmu di Edo akan berakhir sebentar lagi.
 
 @135
-Ryō-san, before you leave Edo, let's settle which of us is better.
+Ryō-san, sebelum kau meninggalkan Edo, mari kita pastikan siapa di antara kita yang lebih baik.
 
 @136
-With you, Jū-san?
+Denganmu, Jū-san?
 
 @137
-You might say it's your graduation test. I want to see the fruits of your training too.
+Bisa dibilang ini ujian kelulusanmu. Aku pun ingin melihat buah latihanmu.
 
 @138
-I'll do it\nI can't
+Aku mau\nAku tak bisa
 
 @139
-...I will.
+...Aku mau.
 
 @140
-Please excuse me from that.
+Maafkan aku, tak bisa.
 
 @141
-Why? Not confident? Or the opposite?
+Kenapa? Tak yakin? Atau sebaliknya?
 
 @142
-The opposite?
+Sebaliknya?
 
 @143
-Don't hold back out of kindness. Go all out.
+Jangan menahan diri karena sungkan. Keluarkan semua.
 
 @144
-I'll do it\nI can't
+Aku mau\nAku tak bisa
 
 @145
-...Let's do it.
+...Ayo kita lakukan.
 
 @146
-I don't want to fight Jū-san.
+Aku tak ingin bertarung dengan Jū-san.
 
 @148
-Sakamoto-sama... why?
+Sakamoto-sama... kenapa?
 
 @149
-Well, all right. Forget the whole thing. Don't let it bother you, either of you.
+Yah, baiklah. Lupakan semuanya. Jangan kau pikirkan, kalian berdua.
 
 @150
-I'm sorry.
+Aku minta maaf.
 
 @151
-Good, best of three. Both of you, give it everything.
+Bagus, tiga poin. Kalian berdua, keluarkan semuanya.
 
 @152
-Ryōma, you have trained well! I grant you the full licence!
+Ryōma, kau telah berlatih dengan baik! Kuberikan lisensi penuh!
 
 @153
-The full licence...
+Lisensi penuh...
 
 @154
-I've nothing more to teach you. The rest is up to you.
+Tak ada lagi yang bisa kuajarkan padamu. Sisanya terserah kau.
 
 @155
-Jūtarō, you saved face.
+Jūtarō, kau menyelamatkan muka.
 
 @156
-...Yes, somehow.
+...Ya, entah bagaimana.
 
 @157
-Ryōma, well done too. It was a good bout.
+Ryōma, kau pun bagus. Pertarungan yang bagus.
 
 @158
-Ryōma. Today is your last special training.
+Ryōma. Hari ini latihan khususmu yang terakhir.
 
 @159
-The final one?
+Yang terakhir?
 
 @161
-...Yes, sir!
+...Ya, Tuan!
 
 @187
-Tsk! You need more training.
+Cih! Kau perlu lebih banyak latihan.
 
 @188
-Ryōma. The way of the sword is deeper than you know.
+Ryōma. Jalan pedang lebih dalam dari yang kau tahu.
 
 @190
-...Enough.
+...Cukup.
 
 @196
-Ryō-san, something has come for you from the Tosa domain office. Come to the dōjō.
+Ryō-san, ada kiriman untukmu dari kantor han Tosa. Datanglah ke dōjō.
 
 @197
-Sorry for the trouble, Jū-san.
+Maaf merepotkanmu, Jū-san.
 
 @198
-Ryōma, there you are. A summons from the Tosa residence.
+Ryōma, ternyata kau di sini. Ada panggilan dari kediaman Tosa.
 
 @199
-An order to return home, then.
+Berarti perintah pulang.
 
 @200
-Sakamoto Ryōma, gōshi of Tosa Domain
+Sakamoto Ryōma, gōshi Han Tosa
 
 @201
-You are to end your stay in Edo by the 10th month of Ansei 5. Further, you are to return to Kōchi in Tosa by the 12th month of the following year, Ansei 6.
+Kau harus mengakhiri masa tinggalmu di Edo pada bulan 10 Ansei 5. Selanjutnya, kau harus kembali ke Kōchi, Tosa, pada bulan 12 tahun berikutnya, Ansei 6.
 
 @202
-Yamauchi Yōdō, Lord of Tosa
+Yamauchi Yōdō, Tuan Tosa
 
 @203
-Can't you somehow stay on in Edo?
+Tak bisakah kau bertahan di Edo dengan suatu cara?
 
 @204
-Impossible. A domain order is absolute; defy it and you're a criminal.
+Mustahil. Perintah han itu mutlak; melanggarnya kau jadi penjahat.
 
 @205
-Hmm, they say the shogunate has at last begun arresting the sonnō-jōi shishi... maybe our work as shishi will only get harder in Edo.
+Hmm, kata orang keshogunan akhirnya mulai menangkap shishi sonnō-jōi... mungkin pekerjaan kita sebagai shishi di Edo akan makin berat.
 
 @206
-Work?
+Pekerjaan?
 
 @207
-I can't speak lightly of it now. I'll tell you someday.
+Aku tak bisa bicara ringan soal itu sekarang. Suatu hari akan kuceritakan.
 
 @208
-Are you going back to Tosa too?
+Kau juga akan pulang ke Tosa?
 
 @209
-No, I still have things to do in Edo. Until I return, I leave Tosa to you.
+Tidak, masih ada yang harus kulakukan di Edo. Sampai aku kembali, Tosa kuserahkan padamu.
 
 @210
-Leave it to me\nLeave what?
+Serahkan padaku\nSerahkan apa?
 
 @211
-Leave it to me.
+Serahkan padaku.
 
 @212
-What should I do?
+Apa yang harus kuperbuat?
 
 @213
-Study first. Learning will show you the way by itself.
+Belajarlah dulu. Ilmu akan menunjukkan jalannya sendiri.
 
 @214
-Is that how it works?
+Begitukah caranya?
 
 @215
-Well then, take care on the road.
+Kalau begitu, hati-hati di jalan.
 
 @216
-Finish your sword training and leave Edo by the 30th of the 10th month, 1858
+Selesaikan latihan pedangmu dan tinggalkan Edo sebelum tanggal 30 bulan 10, 1858
 
 @217
-So you're finally off.
+Jadi akhirnya kau berangkat.
 
 @218
-Thank you for everything.
+Terima kasih atas segalanya.
 
 @220
-Take care on the road.
+Hati-hati di jalan.
 
 @221
-Edo will be lonely without you, Ryō-san.
+Edo akan sepi tanpamu, Ryō-san.
 
 @223
-Be sure to come back to Edo someday.
+Pastikan kau kembali ke Edo suatu hari.
 
 @224
-Yes, I will.
+Ya, akan kukembali.
 
 @225
-Come, Sana, say something too.
+Ayo, Sana, katakan sesuatu juga.
 
 @227
-Say something kind\nSay something spiteful
+Katakan yang baik\nKatakan yang menyakitkan
 
 @228
-Sana-san, take care of yourself.
+Sana-san, jagalah dirimu.
 
 @229
-I... cannot look at your face, Sakamoto-sama.
+Aku... tak bisa menatap wajahmu, Sakamoto-sama.
 
 @230
-I'll come to Edo again.
+Aku akan datang ke Edo lagi.
 
 @231
-You promise?
+Kau janji?
 
 @232
-I promise.
+Kujanjikan.
 
 @233
-Find a husband quickly, or no one will take you.
+Cepat cari suami, nanti tak ada yang mau menerimamu.
 
 @234
-! ...You'd do better to worry about yourself!
+! ...Sebaiknya kau urus dirimu sendiri!
 
 @235
-Keep well, everyone. Master, live a long life.
+Jagalah dirimu, semua. Guru, panjanglah umurmu.
 
 @236
-Heh, I'm not about to kick the bucket yet.
+Heh, aku belum mau mati kok.
 
 @237
-Well then.
+Kalau begitu.
 
 @238
-Keep well.
+Jagalah dirimu.
 
 @239
-Give my regards to your sister Otome.
+Sampaikan salamku pada kakakmu Otome.
 
 @240
-Be sure to come back!
+Pastikan kau kembali!
 
 @241
-Ryōma, you have a visitor.
+Ryōma, ada tamu.
 
 @242
-A visitor?
+Tamu?
 
 @243
-Are you Sakamoto Ryōma, gōshi of Tosa?
+Kau Sakamoto Ryōma, gōshi Tosa?
 
 @244
-Who are you?
+Kau siapa?
 
 @245
-Insolent! Your leave to stay in Edo ran out long ago. We have orders to haul you home if we must. Submit quietly.
+Kurang ajar! Izin tinggalmu di Edo sudah habis lama. Kami diperintahkan menyeretmu pulang bila perlu. Serahkan diri dengan tenang.
 
 @246
-Understood\nShut up
+Mengerti\nDiam kau
 
 @247
-What a fuss.
+Repot sekali.
 
 @248
-Take him away!
+Bawa dia pergi!
 
 @249
-What a noisy bunch.
+Berisik sekali.
 
 @250
-Wh-what... t-take this man away!
+A-apa... b-bawa orang ini pergi!
 
 @251
-Hold on a moment!
+Tunggu sebentar!
 
 @252
-Y-you'd defy us?
+K-kau menentang kami?
 
 @253
-I'm only saying my goodbyes.
+Aku hanya mau berpamitan.
 
 @254
-Everyone, thank you for everything.
+Semua, terima kasih atas segalanya.
 
 @255
-Ryōma... take care.
+Ryōma... jagalah dirimu.
 
 @256
-Ryō-san! Be sure to come back to Edo someday!
+Ryō-san! Pastikan kau kembali ke Edo suatu hari!
 
 @258
-...Take care of yourselves.
+...Jagalah dirimu.
 
 @260
-Come on, move!
+Ayo, jalan!
 
 @261
-Hey. You don't mean to march along with me all the way to Kōchi, do you?
+Hei. Kau tak berniat berbaris bersamaku sampai Kōchi, kan?
 
 @262
-Of course.
+Tentu saja.
 
 @263
-Do as you like\nSpare me
+Terserah kau\nAmpuni aku
 
 @264
-Do what you like.
+Terserah kau.
 
 @265
-Don't be absurd. By the domain's order I only have to be back by the end of this year, don't I?
+Jangan konyol. Menurut perintah han aku hanya harus kembali sebelum akhir tahun ini, bukan?
 
 @266
-...Well, I might look the other way.
+...Yah, mungkin aku pura-pura tak melihat.
 
 @267
-What is it? You want money?
+Ada apa? Kau mau uang?
 
 @268
-Give 50 ryō\nDon't give
+Beri 50 ryō\nJangan beri
 
 @269
-I've no money for rotten officials.
+Aku tak punya uang untuk pejabat busuk.
 
 @270
-What did you say!
+Apa katamu!
 
 @271
-Talking to myself. Pay it no mind.
+Bicara sendiri. Tak usah dipikir.
 
 @272
-Stop muttering and keep walking!
+Berhenti bergumam dan jalan terus!
 
 @273
-Here, travel money. Take it and get out of my sight.
+Ini, uang jalan. Ambil dan enyahlah dari pandanganku.
 
 @274
-Insolent fellow... oh, very well. I'll turn a blind eye this once.
+Orang kurang ajar... oh, baiklah. Kali ini kupejamkan mata.
 
 @275
-...is what I'd say, if I had any money.
+...itu yang akan kukatakan, seandainya aku punya uang.
 
 @276
-You mock me! Shut up and walk!
+Kau mempermainkanku! Diam dan jalan!
 
 @277
-Phew, we've finally arrived.
+Fiuh, akhirnya kita sampai.
 
 @278
-Hm? S-Sakamoto! He's gone! Where is he?!
+Hm? S-Sakamoto! Ia hilang! Di mana dia?!
 
 @279
-Sorry, but I'll do as I please until the deadline.
+Maaf, tapi aku akan berbuat sesukaku sampai tenggat.
 
