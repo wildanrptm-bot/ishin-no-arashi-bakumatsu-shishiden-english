@@ -21,6 +21,17 @@ This repository contains the English text and the tools that build the patch.
 It does **not** contain the game, any of its data, or the Japanese script — you need
 your own copy of the game.
 
+## Indonesian translation (terjemahan Indonesia)
+
+This branch turns the English text into **Indonesian**: the files in `tl/` hold Indonesian while
+`tools/build.py` builds the patch exactly as before. `docs/id/README.md` has the style rules, the
+glossary and the workflow; `docs/id/PROGRESS.md` shows how much of each file is done, and
+`tools/idcheck.py` checks keys, escapes, format strings and pixel widths against the English at
+commit `dced384`.
+
+Status: the menus, town spots, shop and persuasion card text, save/load and the title and
+character creation screens are translated; the event scripts (the three stories) are next.
+
 ## Screenshots
 
 | | | |

@@ -1,164 +1,164 @@
 @0
-Hey.
+Hei.
 
 @2
-Over here.
+Di sini.
 
 @3
-...Just a beggar.
+...Cuma pengemis.
 
 @4
-Hey, Sakamoto-kun!
+Hei, Sakamoto-kun!
 
 @5
 Hm? K-Katsura-san?!
 
 @6
-Shh!!
+Ssst!!
 
 @8
-Well, well...
+Nah, nah...
 
 @9
-That's a splendid disguise.
+Penyamaran yang bagus.
 
 @10
-You're careless. Walking about so boldly is dangerous.
+Kau ceroboh. Berjalan begitu mencolok itu berbahaya.
 
 @12
-It seems the Chōshū army is marching on Kyōto. After the Ikedaya, they could no longer hold back the hotheads.
+Tampaknya pasukan Chōshū sedang bergerak ke Kyōto. Setelah Ikedaya, mereka tak bisa lagi menahan orang-orang berdarah panas.
 
 @13
-So it will be war.
+Jadi akan terjadi perang.
 
 @14
-I will do all I can to settle things peacefully until the last moment.
+Aku akan melakukan segala cara untuk menyelesaikannya secara damai sampai saat terakhir.
 
 @15
-That'll be hard.
+Itu akan sulit.
 
 @16
-Kusaka-san, where are you off to?
+Kusaka-san, kau mau ke mana?
 
 @17
-Need you ask? To stop Kijima-dono.
+Perlu kau tanyakan? Menghentikan Kijima-dono.
 
 @19
 Kijima-dono!
 
 @20
-Oh, Kusaka! Have you come as well?!
+Oh, Kusaka! Kau pun datang?!
 
 @21
-Let me petition the Court to pardon Chōshū. Until then, I beg you to hold off the march!
+Izinkan aku memohon pada Istana untuk mengampuni Chōshū. Sampai saat itu, kumohon tahan dulu pasukannya!
 
 @22
-Still spouting such soft nonsense! Are those court lackeys men who listen to reason?!
+Masih mengoceh omong kosong lunak begitu! Apakah para kaki tangan Istana itu orang yang mendengar alasan?!
 
 @23
-Kijima-dono, that is exactly what they want!
+Kijima-dono, justru itulah yang mereka inginkan!
 
 @25
-Kusaka, since when did you become such a coward?!\nNow, to remove the traitors around the throne, Satsuma and Aizu, and set His Majesty's seat at ease, what is there to hesitate over?!
+Kusaka, sejak kapan kau jadi pengecut begitu?!\nNah, untuk menyingkirkan para pengkhianat di sekitar takhta, Satsuma dan Aizu, dan menenangkan hati Yang Mulia, apa yang perlu diragukan?!
 
 @26
-If we cause a disturbance at the Imperial Palace, we will be branded enemies of the Court!
+Bila kita membuat kerusuhan di Istana Kaisar, kita akan dicap musuh Istana!
 
 @27
-Enough, enough! I'll go even if I go alone! Destroy the Satsuma thieves and Aizu villains!
+Cukup, cukup! Aku akan pergi bahkan bila sendiri! Hancurkan pencuri Satsuma dan bajingan Aizu!
 
 @28
-Kijima-dono! Maki-sensei, please stop Kijima-dono!
+Kijima-dono! Maki-sensei, tolong hentikan Kijima-dono!
 
 @29
-...I will march as well.
+...Aku pun akan bergerak.
 
 @30
 Maki-dono?!
 
 @31
-Sitting on our hands like this, we only wither away.\nTo break this deadlock, whatever the outcome, we have no choice but to act.
+Duduk diam begini, kita hanya merana.\nUntuk memecah kebuntuan ini, apa pun hasilnya, kita tak punya pilihan selain bertindak.
 
 @32
-It's reckless! And to turn troops against the Imperial Court...
+Itu nekat! Dan menggerakkan pasukan melawan Istana Kaisar...
 
 @33
-Even if the form is that of Ashikaga Takauji, what matters is that the heart is that of Kusunoki Masashige.
+Bahkan bila bentuknya seperti Ashikaga Takauji, yang penting hatinya seperti Kusunoki Masashige.
 
 @34
 !! ...
 
 @35
-(No good... nothing I say is any use now.)
+(Sia-sia... apa pun yang kukatakan sekarang tak ada gunanya.)
 
 @36
-It's hopeless... no one can stop them now.
+Sia-sia... tak ada yang bisa menghentikan mereka sekarang.
 
 @37
-If the Chōshū army fights, all we can do is charge in.
+Bila pasukan Chōshū bertempur, yang bisa kita lakukan hanyalah menyerbu bersama.
 
 @38
-Fight together\nDon't fight
+Bertempur bersama\nJangan bertempur
 
 @39
-I'll fight too! Let me join your Yūgekitai!
+Aku pun akan bertempur! Izinkan aku bergabung dengan Yūgekitai-mu!
 
 @40
-Oh, of course!
+Oh, tentu saja!
 
 @41
-Nakaoka... don't die!
+Nakaoka... jangan mati!
 
 @42
-...Right!
+...Baik!
 
 @51
-Ryōma, this is bad! Kijima-dono has fallen in battle!
+Ryōma, ini buruk! Kijima-dono gugur dalam pertempuran!
 
 @53
-We've lost! Let's retreat!
+Kita kalah! Mari mundur!
 
 @54
-Chōshū was defeated.
+Chōshū dikalahkan.
 
 @55
-They attacked with terrifying fury and for a time closed in on the Imperial Palace, but in the end the hopeless difference in numbers decided the day.
+Mereka menyerang dengan amukan yang mengerikan dan untuk sementara mendekati Istana Kaisar, tapi akhirnya selisih jumlah yang tak tertanggulangi menentukan segalanya.
 
 @57
-The fierce commander Kijima Matabei fell in battle.
+Komandan gagah berani Kijima Matabei gugur dalam pertempuran.
 
 @58
-How bitter...!
+Betapa pahitnya...!
 
 @59
-Kusaka, Irie and the other leading pupils of Shōin took their own lives.
+Kusaka, Irie, dan murid-murid terkemuka Shōin lainnya mengakhiri nyawa mereka sendiri.
 
 @60
-Maki Izumi, who led the rōshi Yūgekitai, killed himself on Mt. Tennō.
+Maki Izumi, yang memimpin Yūgekitai para rōshi, bunuh diri di Gunung Tennō.
 
 @61
-After this battle, a complete victory for the shogunate, still harsher trials would fall upon Chōshū.
+Setelah pertempuran ini, kemenangan mutlak keshogunan, cobaan yang lebih keras lagi akan menimpa Chōshū.
 
 @62
-...It was Kijima-dono and I who urged the march. The blame for throwing away so many fine men, Kusaka-dono, Irie-dono and the rest, lies heavy on me.
+...Kijima-dono dan akulah yang mendesak pasukan bergerak. Salahku karena membuang begitu banyak orang baik, Kusaka-dono, Irie-dono, dan yang lain.
 
 @63
 Maki-dono!
 
 @64
-Kijima-dono met a magnificent death in battle. I too will make this my place to die.
+Kijima-dono menemui kematian yang gemilang dalam pertempuran. Aku pun akan menjadikan ini tempat matiku.
 
 @65
-Maki-dono! It's the pursuit force... S-Shinsengumi!
+Maki-dono! Itu pasukan pengejar... S-Shinsengumi!
 
 @66
-Oh?! That place looks just like the terrain in the military books! Right, I'll lure them in there and scatter the pursuers.
+Oh?! Tempat itu tampak persis seperti medan di buku-buku ilmu perang! Baiklah, akan kupancing mereka ke sana dan kucerai-beraikan para pengejar.
 
 @67
-That should have scattered them a little. Let's go!
+Itu seharusnya sudah cukup mencerai-beraikan mereka. Ayo!
 
 @68
-Sakamoto-kun, you must live! I leave the rest to you!
+Sakamoto-kun, kau harus hidup! Sisanya kuserahkan padamu!
 
 @69
 Maki-dono?!
@@ -170,23 +170,23 @@ Guh...!!
 Maki-dono!!
 
 @72
-Chōshū was defeated.
+Chōshū dikalahkan.
 
 @73
-They attacked with terrifying fury and for a time closed in on the Imperial Palace, but in the end the hopeless difference in numbers decided the day.
+Mereka menyerang dengan amukan yang mengerikan dan untuk sementara mendekati Istana Kaisar, tapi akhirnya selisih jumlah yang tak tertanggulangi menentukan segalanya.
 
 @75
-The fierce commander Kijima Matabei fell in battle.
+Komandan gagah berani Kijima Matabei gugur dalam pertempuran.
 
 @76
-How bitter...!
+Betapa pahitnya...!
 
 @77
-Kusaka, Irie and the other leading pupils of Shōin took their own lives.
+Kusaka, Irie, dan murid-murid terkemuka Shōin lainnya mengakhiri nyawa mereka sendiri.
 
 @78
-Maki Izumi, who led the rōshi Yūgekitai, killed himself on Mt. Tennō.
+Maki Izumi, yang memimpin Yūgekitai para rōshi, bunuh diri di Gunung Tennō.
 
 @79
-After this battle, a complete victory for the shogunate, still harsher trials would fall upon Chōshū.
+Setelah pertempuran ini, kemenangan mutlak keshogunan, cobaan yang lebih keras lagi akan menimpa Chōshū.
 

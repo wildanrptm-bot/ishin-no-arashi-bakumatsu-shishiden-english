@@ -1,258 +1,258 @@
 @0
-Carrying out Katsu Kaishū's request in Fukui, Echizen
+Menjalankan permintaan Katsu Kaishū di Fukui, Echizen
 
 @1
-Visit Mitsuoka Hachirō in Fukui
+Temui Mitsuoka Hachirō di Fukui
 
 @3
-Is Mitsuoka-dono at home?
+Apa Mitsuoka-dono ada di rumah?
 
 @4
-Yes, what can I do for you? Hm? You are...
+Ya, ada yang bisa saya bantu? Hm? Kau adalah...
 
 @5
-It's been a while.
+Sudah lama tak bertemu.
 
 @6
-Ah! Katsu-dono's disciple! What brings you all the way here? ...Ah, is it about the funds for that navy?
+Ah! Murid Katsu-dono! Ada apa kau sampai ke sini? ...Ah, soal dana untuk angkatan laut itu?
 
 @7
-I come on Katsu Kaishū's orders. My name is Sakamoto.
+Aku datang atas perintah Katsu Kaishū. Namaku Sakamoto.
 
 @8
-I am Mitsuoka, a retainer of the Fukui Domain. What brings you all the way here? ...Ah, is it about the funds for that navy?
+Aku Mitsuoka, pengikut Han Fukui. Ada apa kau sampai ke sini? ...Ah, soal dana untuk angkatan laut itu?
 
 @10
-I'm sorry, but let us speak of that later. I have a guest at the moment.
+Maaf, tapi mari kita bicarakan itu nanti. Aku sedang ada tamu.
 
 @11
-Oh, pay no attention to me. So you are Katsu-dono's disciple?
+Oh, jangan hiraukan aku. Jadi kau murid Katsu-dono?
 
 @13
-Allow me to introduce you. This is Yokoi Shōnan-dono of the Kumamoto Domain, who has come to our domain as a financial adviser.
+Izinkan aku memperkenalkan. Ini Yokoi Shōnan-dono dari Han Kumamoto, yang datang ke han kami sebagai penasihat keuangan.
 
 @14
-Pleased to meet you. ...About what you were saying, the finances of this Fukui Domain are in as grave a crisis as the shogunate's.
+Senang berkenalan. ...Soal yang kau bicarakan tadi, keuangan Han Fukui ini dalam krisis separah keshogunan.
 
 @15
-I am ashamed to say so, but if we spoke of paying for a navy that our domain doesn't even own, the other senior retainers would very likely rise up against it.
+Aku malu mengatakannya, tapi bila kita bicara soal membiayai angkatan laut yang bahkan tak dimiliki han kami, para pejabat tinggi lain kemungkinan besar akan menentangnya.
 
 @16
-Persuade\nAccept it
+Bujuk\nTerima saja
 
 @17
-But the only way to save Japan from this crisis is to build up a navy.
+Tapi satu-satunya cara menyelamatkan Jepang dari krisis ini adalah membangun angkatan laut.
 
 @18
-Hm... That is true.
+Hm... Itu benar.
 
 @19
-A great domain like Echizen, begrudging a mere 5,000 ryō? If it means Japan is reborn, that's cheap!
+Han besar seperti Echizen, berat mengeluarkan 5.000 ryō saja? Bila itu berarti Jepang lahir kembali, itu murah!
 
 @20
-F-five thousand ryō?! Hmm...
+L-lima ribu ryō?! Hmm...
 
 @21
-...I suppose so.
+...Sepertinya begitu.
 
 @22
-...Then there is nothing for it but for Sakamoto-dono to ask Lord Shungaku in person.
+...Kalau begitu tak ada jalan lain selain Sakamoto-dono meminta sendiri pada Tuan Shungaku.
 
 @23
-Yes, it will be difficult, I think... but we will back you.
+Ya, itu akan sulit, kurasa... tapi kami akan mendukungmu.
 
 @24
-Persuade Matsudaira Yoshinaga at Fukui Castle
+Bujuk Matsudaira Yoshinaga di Kastil Fukui
 
 @25
-We are busy at the moment. Samurai of other domains may not enter.
+Kami sedang sibuk. Samurai dari han lain tak boleh masuk.
 
 @26
-I am the messenger of Katsu-dono, a shogunate retainer.
+Aku utusan Katsu-dono, pejabat keshogunan.
 
 @27
-No. Without the introduction of a retainer of this domain, you cannot enter.
+Tidak. Tanpa pengantar pejabat han ini, kau tak boleh masuk.
 
 @28
-Sakamoto-dono, please come in.
+Sakamoto-dono, silakan masuk.
 
 @29
-Then we will go too...
+Kalau begitu kami ikut...
 
 @30
-Oh, Ryōma! It's been a long time!
+Oh, Ryōma! Sudah lama!
 
 @31
-It has been a while, my lord. Today I have come because I have a favour to ask.
+Sudah lama, Tuanku. Hari ini aku datang karena ada permintaan.
 
 @32
-My lord.
+Tuanku.
 
 @33
-What is it, Mitsuoka? ...Hm? And who is this?
+Ada apa, Mitsuoka? ...Hm? Dan siapa ini?
 
 @34
-This is Sakamoto Ryōma-dono, Katsu-dono's disciple.
+Ini Sakamoto Ryōma-dono, murid Katsu-dono.
 
 @35
-Ah, so you are Sakamoto-kun. Awa-dono told me a great deal about you.
+Ah, jadi kau Sakamoto-kun. Awa-dono banyak bercerita tentangmu.
 
 @36
-Today I have come because I have a favour to ask.
+Hari ini aku datang karena ada permintaan.
 
 @37
-...Come now, drop the stiff greetings. I know. It's about money, isn't it?
+...Sudahlah, buang sapaan kaku itu. Aku tahu. Soal uang, bukan?
 
 @39
-But you see, my domain is in difficulty too. However much it is for Japan, my retainers won't accept paying money for something that brings no direct profit to our domain.
+Tapi begini, hanku pun dalam kesulitan. Betapa pun ini demi Jepang, para pengikutku tak akan menerima pengeluaran uang untuk sesuatu yang tak mendatangkan untung langsung bagi han kami.
 
 @41
-What are you saying, my lord? Far from bringing no profit, the Fukui Domain stands to make a huge fortune!
+Apa katamu, Tuanku? Bukannya tak mendatangkan untung, Han Fukui justru bisa memperoleh kekayaan besar!
 
 @42
-A huge fortune??
+Kekayaan besar??
 
 @43
-It is a great mistake to think a navy exists only for war. Used well, it becomes a tool that produces enormous wealth.
+Adalah kesalahan besar menganggap angkatan laut hanya untuk perang. Bila dipakai dengan baik, ia menjadi alat yang menghasilkan kekayaan luar biasa.
 
 @44
-What, enormous wealth?!
+Apa, kekayaan luar biasa?!
 
 @45
-(...So that's his approach!)
+(...Jadi itu pendekatannya!)
 
 @46
-We trade with the Black Ships! In fact, that is exactly how foreign merchants make their piles of money, isn't it?
+Kita berdagang dengan Kapal Hitam! Sebenarnya, begitulah cara pedagang asing menumpuk kekayaan mereka, bukan?
 
 @47
-...I see!
+...Begitu!
 
 @48
-They make their money through an organisation called a company. We mean to do it that way too.
+Mereka mencari uang melalui organisasi bernama perusahaan. Kami pun bermaksud begitu.
 
 @49
-A c-company...?
+P-perusahaan...?
 
 @50
 Oh!
 
 @51
-In short, a share of the profit goes straight to the Fukui Domain as the one who put up the funds. The more we of the navy earn, the more you earn too.
+Singkatnya, sebagian keuntungan langsung masuk ke Han Fukui sebagai pihak yang menaruh dana. Semakin banyak kami, pihak angkatan laut, menghasilkan, semakin banyak pula yang kau dapat.
 
 @52
-Even after the loan has been paid back in full?
+Bahkan setelah pinjamannya lunas sepenuhnya?
 
 @53
-As long as the company turns a profit! By my reckoning, the Fukui Domain can go on receiving money from now on without lifting a finger!
+Selama perusahaannya untung! Menurut hitunganku, Han Fukui bisa terus menerima uang mulai sekarang tanpa mengangkat jari!
 
 @54
-Is that true?
+Benarkah?
 
 @55
-For a mere 5,000 ryō, a pittance, Lord Shungaku can not only become the patron of the navy that saves Japan, but a very rich man in the future!
+Dengan hanya 5.000 ryō, jumlah yang sepele, Tuan Shungaku bukan hanya bisa menjadi pelindung angkatan laut yang menyelamatkan Jepang, tapi juga orang yang sangat kaya kelak!
 
 @56
-...Pff! Wahahaha! Everything he says is on such a grand scale! Five thousand ryō, a pittance, he says!
+...Pff! Wahahaha! Semua ucapannya berskala besar sekali! Lima ribu ryō, katanya sepele!
 
 @57
 Heh.
 
 @58
-This is fun, Mitsuoka!
+Ini menyenangkan, Mitsuoka!
 
 @59
-Y-yes, my lord!
+Y-ya, Tuanku!
 
 @60
-Listening to this man, the worries of my domain seem terribly small.
+Mendengar orang ini, kekhawatiran hanku tampak begitu kecil.
 
 @61
-Then...?
+Jadi...?
 
 @62
-Very well, take your 5,000 ryō! The Echizen Fukui Domain will sink or swim together with your navy!!
+Baiklah, ambillah 5.000 ryō-mu! Han Echizen Fukui akan tenggelam atau berenang bersama angkatan lautmu!!
 
 @63
-Thank you very much!!
+Terima kasih banyak!!
 
 @64
-Splendid indeed! We weren't needed at all!
+Luar biasa! Kami sama sekali tak diperlukan!
 
 @65
-Now, quickly deliver this draft to Katsu-dono.
+Nah, cepat antar rancangan ini pada Katsu-dono.
 
 @66
-I thank you both!
+Aku berterima kasih pada kalian berdua!
 
 @67
-(By now he must be waiting impatiently at Nijō Castle.)
+(Sekarang ia pasti menunggu dengan tak sabar di Kastil Nijō.)
 
 @68
-I am sorry, but I cannot meet your expectations.
+Maaf, tapi aku tak bisa memenuhi harapanmu.
 
 @70
-We were no help to you.
+Kami tak berguna bagimu.
 
 @71
-I feel I've let Katsu-dono down.
+Aku merasa telah mengecewakan Katsu-dono.
 
 @72
-Not at all...
+Sama sekali tidak...
 
 @73
-(By now he must be waiting impatiently at Nijō Castle...)
+(Sekarang ia pasti menunggu dengan tak sabar di Kastil Nijō...)
 
 @74
-Report to Katsu Kaishū at Nijō Castle in Kyōto
+Lapor pada Katsu Kaishū di Kastil Nijō, Kyōto
 
 @75
-Ryōma, you're back! How did it go?
+Ryōma, kau sudah kembali! Bagaimana hasilnya?
 
 @76
-...Here!
+...Ini!
 
 @77
-A draft for 5,000 ryō! You did it!
+Rancangan untuk 5.000 ryō! Kau berhasil!
 
 @78
-Leave it to me!
+Serahkan padaku!
 
 @79
-Yes! Now we can finally get started!
+Ya! Sekarang kita akhirnya bisa mulai!
 
 @80
-Well done, Ryōma! Have a good long rest!
+Kerja bagus, Ryōma! Beristirahatlah lama-lama!
 
 @81
-It didn't work out...
+Tidak berhasil...
 
 @82
-I-I see... Damn! I'll have to run around raising funds.
+B-begitu... Sial! Aku harus berkeliling mengumpulkan dana.
 
 @85
 ...Ah! Manjūya!
 
 @87
-It's me. Manjūya, from the manjū shop.
+Ini aku. Manjūya, dari toko manjū.
 
 @88
 Chōjirō?!
 
 @89
-Yes!
+Ya!
 
 @90
-What's the matter?
+Ada apa?
 
 @91
-Katsu-sensei says, what are you up to? The naval school in Kōbe is ready, so come quickly.
+Katsu-sensei bilang, kau sedang apa? Sekolah angkatan laut di Kōbe sudah siap, jadi cepat datang.
 
 @92
-It's built already?! ...Hm? Why you, though?
+Sudah dibangun?! ...Hm? Kenapa kau yang datang?
 
 @93
-Heh heh, I've joined the naval school too.
+Heh heh, aku juga sudah masuk sekolah angkatan laut.
 
 @94
-Is that right! Let's work at it together!
+Begitukah! Mari kita bekerja sama!
 

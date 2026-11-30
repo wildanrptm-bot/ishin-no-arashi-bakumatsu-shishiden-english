@@ -1,1010 +1,1010 @@
 @0
-Persuade Saigō in Kyōto
+Bujuk Saigō di Kyōto
 
 @1
-Please, Sakamoto-san, this way.
+Kumohon, Sakamoto-san, lewat sini.
 
 @2
-Sakamoto-san! Thank goodness you're safe!
+Sakamoto-san! Syukurlah kau selamat!
 
 @3
-You are a wanted man, and the Kyōto-Ōsaka area is dangerous.
+Kau orang buronan, dan wilayah Kyōto-Ōsaka berbahaya.
 
 @4
-I want to see Saigō-don.
+Aku ingin menemui Saigō-don.
 
 @6
-Understood. This way, please.
+Mengerti. Lewat sini, silakan.
 
 @7
-Oh, Kōsuke-don. Roast sweet potatoes, is it?
+Oh, Kōsuke-don. Ubi panggang, ya?
 
 @8
-Ah, Sakamoto-san. Will you have one?
+Ah, Sakamoto-san. Mau satu?
 
 @9
-Looks good. I'll take one.
+Kelihatannya enak. Aku ambil satu.
 
 @10
-Is this the time to be eating that stuff? We must see Saigō-don at once!
+Inikah waktunya makan begituan? Kita harus segera menemui Saigō-don!
 
 @11
-I won't let "that stuff" pass.
+Aku tak akan membiarkan "begituan" lewat begitu saja.
 
 @12
-Ah, no...
+Ah, bukan...
 
 @13
-Satsuma folk do love their sweet potatoes.
+Orang Satsuma memang sangat menyukai ubi.
 
 @14
-It's not a matter of taste. Rice is hard to grow in Satsuma, so sweet potatoes are our staple.
+Bukan soal selera. Padi sulit tumbuh di Satsuma, jadi ubi adalah makanan pokok kami.
 
 @15
-But eating sweet potatoes in Kyōto gets us mocked as "potato samurai", so our domain troops are fed rice.
+Tapi makan ubi di Kyōto membuat kami diejek "samurai ubi", jadi pasukan han kami diberi nasi.
 
 @16
-Ha ha, Satsuma runs Kyōto's politics single-handed. It can hardly do its work if people call it potatoes.
+Ha ha, Satsuma menjalankan politik Kyōto sendirian. Sulit bekerja bila orang menyebutnya ubi.
 
 @17
-This year the harvest at home failed too, and with the present troubles rice prices around Kyōto are soaring. The cost of sending troops to the capital is no small matter.
+Tahun ini panen di kampung pun gagal, dan dengan masalah sekarang harga beras di sekitar Kyōto melonjak. Biaya mengirim pasukan ke ibu kota bukan soal kecil.
 
 @18
 Ah! Saigō-don!
 
 @19
-I truly am sorry about that.
+Sungguh aku minta maaf soal itu.
 
 @20
-Saigō-don, explain yourself!
+Saigō-don, jelaskan dirimu!
 
 @21
-Well, that is...
+Yah, itu...
 
 @22
-Now, Shintarō, go easy. Satsuma has its reasons too.
+Nah, Shintarō, jangan keras. Satsuma pun punya alasan.
 
 @23
-So it's the lord and the conservatives after all?
+Jadi memang karena tuan dan kaum konservatif?
 
 @25
-Let me ask again. You do favour an alliance with Chōshū, don't you, Saigō-don?
+Kutanya sekali lagi. Kau mendukung aliansi dengan Chōshū, bukan, Saigō-don?
 
 @26
-Of course.
+Tentu.
 
 @27
-...But Chōshū bears a grudge against me.
+...Tapi Chōshū menyimpan dendam padaku.
 
 @28
-I see... True. Given how Chōshū men feel now, Shimonoseki would be like walking alone into enemy land for Saigō-don.
+Begitu... Benar. Mengingat perasaan orang Chōshū sekarang, Shimonoseki sama seperti berjalan sendiri ke tanah musuh bagi Saigō-don.
 
 @29
-The Satsuma-Chōshū talks will be held here in Kyōto. Will that do?
+Perundingan Satsuma-Chōshū akan diadakan di sini, di Kyōto. Boleh?
 
 @31
 Saigō-don!
 
 @32
-Understood. I will try to persuade Lord Hisamitsu once more!
+Mengerti. Akan kucoba membujuk Tuan Hisamitsu sekali lagi!
 
 @33
-Thank you! Saigō-don, we are in your debt!
+Terima kasih! Saigō-don, kami berutang budi padamu!
 
 @34
-You need not thank me, Nakaoka-san. It is I who should be grateful.
+Tak perlu berterima kasih, Nakaoka-san. Akulah yang seharusnya bersyukur.
 
 @35
-Still, this time Kyōto is as good as enemy land to Chōshū. Satsuma must promise to keep them safe...
+Tetap saja, kali ini Kyōto sama seperti tanah musuh bagi Chōshū. Satsuma harus berjanji menjaga keselamatan mereka...
 
 @36
-I will guard them with my life.
+Akan kujaga mereka dengan nyawaku.
 
 @37
-Oh, right... There's one favour I'd like to ask of you, Saigō-don...
+Oh, benar... Ada satu permintaan yang ingin kusampaikan padamu, Saigō-don...
 
 @38
-What would that be?
+Apa itu?
 
 @39
-Chōshū has no weapons now. Even if it tried to buy them, the foreign powers in league with the shogunate refuse to deal with it.
+Chōshū tak punya senjata sekarang. Bahkan bila ingin membelinya, kekuatan asing yang bersekutu dengan keshogunan menolak berurusan dengannya.
 
 @41
-So I want the Kameyama Shachū to borrow Satsuma's name, buy weapons and warships, and sell them to Chōshū!
+Jadi aku ingin Kameyama Shachū meminjam nama Satsuma, membeli senjata dan kapal perang, lalu menjualnya ke Chōshū!
 
 @43
-May we use Satsuma's name?
+Bolehkah kami memakai nama Satsuma?
 
 @44
-Ha ha, so that was it. The Shachū's Satsuma name was lent to you, Sakamoto-san. Use it freely.
+Ha ha, jadi itu maksudnya. Nama Satsuma milik Shachū memang dipinjamkan padamu, Sakamoto-san. Pakailah dengan bebas.
 
 @45
-Good, that sets the stage. Once the weapons are arranged, I'll bring Chōshū's representative to Kyōto.
+Bagus, panggung sudah disiapkan. Begitu senjata diurus, akan kubawa wakil Chōshū ke Kyōto.
 
 @46
-Let's go back to Chōshū at once and report to Katsura-san.
+Ayo kembali ke Chōshū sekarang juga dan lapor pada Katsura-san.
 
 @47
-Report to Katsura Kogorō in Hagi
+Lapor pada Katsura Kogorō di Hagi
 
 @48
-Let me think on it a little longer.
+Biarlah kupikirkan sedikit lebih lama.
 
 @49
-I'll come again, so please reconsider by then.
+Aku akan datang lagi, jadi pertimbangkanlah sampai saat itu.
 
 @50
-Katsura-san. I have the consent for buying the weapons.
+Katsura-san. Aku mendapat persetujuan untuk membeli senjata.
 
 @51
-Ah, splendid!
+Ah, bagus sekali!
 
 @53
-This is Ōmura Masujirō-dono, who will be chief of staff of Chōshū's army in the coming war against the shogunate.
+Ini Ōmura Masujirō-dono, yang akan menjadi kepala staf pasukan Chōshū dalam perang mendatang melawan keshogunan.
 
 @55
-This is Sakamoto-kun, who will procure the weapons.
+Ini Sakamoto-kun, yang akan mengurus senjatanya.
 
 @56
-Oh, is that so?
+Oh, begitukah?
 
 @57
-As you know, with our present strength we have no hope of beating the shogunate.
+Seperti kau tahu, dengan kekuatan kita sekarang tak ada harapan mengalahkan keshogunan.
 
 @58
-How many guns would we need?
+Berapa banyak senapan yang kita butuhkan?
 
 @59
-However many we have, we lack soldiers to use them.
+Sebanyak apa pun senjatanya, kita kekurangan prajurit untuk memakainya.
 
 @61
-Then... are you saying Chōshū will lose?
+Jadi... maksudmu Chōshū akan kalah?
 
 @62
-We will lose, I think...
+Kita akan kalah, kurasa...
 
 @63
 Ō-Ōmura-dono!!
 
 @64
-Don't panic. There is one way to win.
+Jangan panik. Ada satu cara untuk menang.
 
 @65
-What is it?!
+Apa itu?!
 
 @66
-Getting new-model rifles.
+Mendapatkan senapan model baru.
 
 @67
-New-model rifles?
+Senapan model baru?
 
 @68
-The Minie rifle.
+Senapan Minie.
 
 @69
 Minie?
 
 @70
-The latest breech-loader. It fires ten shots in the time the shogunate's Gewehr fires one.
+Pemuatan belakang terbaru. Ia menembak sepuluh kali dalam waktu Gewehr keshogunan menembak sekali.
 
 @71
-So with that gun, one Chōshū soldier is worth ten shogunate soldiers!
+Jadi dengan senapan itu, satu prajurit Chōshū setara sepuluh prajurit keshogunan!
 
 @72
-No, more than that. The Minie's longer range makes it stronger still. Against the other domains' matchlocks, there would be no contest at all.
+Bukan, lebih dari itu. Jangkauan Minie yang lebih jauh membuatnya lebih kuat lagi. Melawan senapan sumbu han lain, tak akan ada tandingannya.
 
 @73
-Right, let's buy up those new rifles! How many?
+Benar, ayo beli senapan baru itu! Berapa banyak?
 
 @74
-Five thousand at least. But beyond ten thousand we'd have no men to use them.
+Paling sedikit lima ribu. Tapi di atas sepuluh ribu kita tak punya orang untuk memakainya.
 
 @75
-Five to ten thousand, then.
+Kalau begitu lima sampai sepuluh ribu.
 
 @76
-Not all five thousand need be new models, but buy more new ones than old.
+Tak semua lima ribu harus model baru, tapi beli yang baru lebih banyak dari yang lama.
 
 @77
-Hm, understood.
+Hm, mengerti.
 
 @78
-Wait!!
+Tunggu!!
 
 @80
-We want warships too!
+Kami ingin kapal perang juga!
 
 @81
 Takasugi-kun!!
 
 @82
-Takasugi-san, it's been a while!!
+Takasugi-san, sudah lama!!
 
 @83
-Ah, Sakamoto-kun. While you're at it, get us a steamship!
+Ah, Sakamoto-kun. Sekalian, carikan kami kapal uap!
 
 @85
-This is Takasugi-kun, who commands Chōshū's navy. Though he's terribly weak to seasickness.
+Ini Takasugi-kun, yang memimpin angkatan laut Chōshū. Walau ia sangat payah mabuk laut.
 
 @86
-Ha ha, just like my teacher Katsu-sensei.
+Ha ha, sama seperti guruku Katsu-sensei.
 
 @87
-Sakamoto-kun, is it? While you're at it, get us a steamship!
+Sakamoto-kun, ya? Sekalian, carikan kami kapal uap!
 
 @88
-You bought one on your own the other day!
+Kau sudah membelinya sendiri hari itu!
 
 @89
-The shogunate's naval power is overwhelming. We need one more warship, whatever it takes.
+Kekuatan angkatan laut keshogunan luar biasa. Kita butuh satu kapal perang lagi, apa pun caranya.
 
 @90
-The money...
+Uangnya...
 
 @91
-If Chōshū loses, that's the end. If it wins, we'll manage somehow.
+Bila Chōshū kalah, habislah. Bila menang, kita atur entah bagaimana.
 
 @92
-But we lack crew. Even training them in a rush, I doubt they'd be ready before the shogunate attacks...
+Tapi kita kekurangan kru. Bahkan bila dilatih tergesa-gesa, aku ragu mereka siap sebelum keshogunan menyerang...
 
 @93
-We'll run them ourselves\n...
+Kami yang akan mengoperasikannya\n...
 
 @94
-What if we run them ourselves?
+Bagaimana bila kami yang mengoperasikannya?
 
 @95
-What, Chōshū's ships?
+Apa, kapal Chōshū?
 
 @96
-The Kameyama Shachū needs as many trading ships as it can get for now. In return, we'll fight as part of Chōshū's army in the war against the shogunate.
+Kameyama Shachū butuh sebanyak mungkin kapal dagang untuk sekarang. Sebagai gantinya, kami akan bertempur sebagai bagian pasukan Chōshū dalam perang melawan keshogunan.
 
 @97
-Oh! Excellent idea!
+Oh! Gagasan bagus!
 
 @98
 Takasugi-kun!
 
 @100
-Why not let Sakamoto-kun and his men run them?
+Kenapa tidak biarkan Sakamoto-kun dan orang-orangnya yang mengoperasikannya?
 
 @101
-What, Chōshū's ships?
+Apa, kapal Chōshū?
 
 @102
-Sakamoto-kun's Shachū needs as many trading ships as it can get for now. In return, they fight as part of Chōshū's army in the war against the shogunate.
+Shachū Sakamoto-kun butuh sebanyak mungkin kapal dagang untuk sekarang. Sebagai gantinya, mereka bertempur sebagai bagian pasukan Chōshū dalam perang melawan keshogunan.
 
 @103
-Oh! Excellent idea!
+Oh! Gagasan bagus!
 
 @104
-B-but...
+T-tapi...
 
 @105
-Don't worry. When the war is over we'll take them back and train a crew at leisure. Until then I'll lend them for nothing.
+Jangan khawatir. Bila perang usai, akan kami ambil kembali dan melatih kru dengan tenang. Sampai saat itu kupinjamkan gratis.
 
 @106
-Hmm... Very well.
+Hmm... Baiklah.
 
 @107
-Takasugi-san, Katsura-san, thank you!
+Takasugi-san, Katsura-san, terima kasih!
 
 @108
-Oh, and you may get weapons cheaply from the British merchants. They say Britain is glutted with arms now.
+Oh, dan kau bisa mendapat senjata murah dari pedagang Britania. Kata mereka Britania kini kebanjiran senjata.
 
 @109
-These are Itō Shunsuke-kun and Inoue Monta-kun, who will handle the weapons purchase in Nagasaki as my agents.
+Ini Itō Shunsuke-kun dan Inoue Monta-kun, yang akan menangani pembelian senjata di Nagasaki sebagai agenku.
 
 @112
-Settle the arms deal with Glover in Nagasaki
+Selesaikan urusan senjata dengan Glover di Nagasaki
 
 @113
-Gentlemen, is your English good?
+Tuan-tuan, apa bahasa Inggris kalian baik?
 
 @114
-I went abroad, so I can manage a little, but I wouldn't swear to it.
+Aku pernah ke luar negeri, jadi bisa sedikit, tapi aku tak berani menjamin.
 
 @115
-We rushed home halfway when we heard the four-nation fleet would bombard Shimonoseki.
+Kami bergegas pulang di tengah jalan saat mendengar armada empat negeri akan membombardir Shimonoseki.
 
 @116
-Well, we can manage the English ourselves.
+Yah, bahasa Inggrisnya bisa kami tangani sendiri.
 
 @117
-Right. Chōjirō, interpret the important parts.
+Benar. Chōjirō, tafsirkan bagian pentingnya.
 
 @118
-Leave it to me.
+Serahkan padaku.
 
 @119
-A steamship? A new one would take about a year, though.
+Kapal uap? Yang baru butuh sekitar setahun, sih.
 
 @120
-We have no time for that. Second-hand will do.
+Kami tak punya waktu untuk itu. Bekas pun jadi.
 
 @121
-Then I have a good one for you.
+Kalau begitu aku punya yang bagus untuk kalian.
 
 @122
-The Union. 39,000 ryō.
+The Union. 39.000 ryō.
 
 @123
-It's quite a bargain.
+Itu cukup murah.
 
 @124
-Anything else?
+Ada lagi?
 
 @125
-After that, only sailing ships or a brand-new modern ship.
+Setelah itu, hanya kapal layar atau kapal modern yang benar-benar baru.
 
 @126
-How much is the new one?
+Berapa harga yang baru?
 
 @127
-200,000 ryō.
+200.000 ryō.
 
 @128
-...Our whole budget is 130,000 ryō.
+...Seluruh anggaran kami 130.000 ryō.
 
 @129
-Then let's take the Union. What about the guns?
+Kalau begitu ambil Union. Bagaimana dengan senapannya?
 
 @130
-Minie rifles? Yes, I have plenty in stock.
+Senapan Minie? Ya, stokku banyak.
 
 @131
-How much?
+Berapa?
 
 @132
-A little dear, at 18 ryō each.
+Agak mahal, 18 ryō satu.
 
 @133
-And Gewehrs?
+Dan Gewehr?
 
 @134
-Gewehrs are glutted now that the American Civil War is over, so they are cheap at 5 ryō each.
+Gewehr kini melimpah karena Perang Saudara Amerika sudah berakhir, jadi murah 5 ryō satu.
 
 @135
-How much budget is left?
+Berapa sisa anggarannya?
 
 @136
-130,000 minus 39,000... that leaves 91,000.
+130.000 dikurangi 39.000... sisa 91.000.
 
 @137
-Chōjirō, how many can we buy?
+Chōjirō, berapa yang bisa kita beli?
 
 @138
-All Minies would be... a little over 5,000.
+Semua Minie jadi... sedikit di atas 5.000.
 
 @139
-Just what Ōmura-dono said was the minimum.
+Tepat seperti kata Ōmura-dono soal batas minimum.
 
 @140
-Why not buy some of the cheap Gewehrs too?
+Kenapa tidak beli Gewehr murah itu juga?
 
 @141
-Hm. True, soldiers without guns are no use.
+Hm. Benar, prajurit tanpa senapan tak berguna.
 
 @142
-Buying 1,000 Gewehrs leaves us just under 4,800 Minies.
+Membeli 1.000 Gewehr menyisakan sedikit di bawah 4.800 Minie.
 
 @143
-5,800 in all. What about 2,000 Gewehrs?
+5.800 semuanya. Bagaimana dengan 2.000 Gewehr?
 
 @144
-4,500 Minies. 6,500 guns in all.
+4.500 Minie. 6.500 senapan semuanya.
 
 @145
-And 3,000?
+Dan 3.000?
 
 @146
-4,200 Minies, making 7,200 guns in all.
+4.200 Minie, jadi 7.200 senapan semuanya.
 
 @147
-Well, I'm amazed. It's like watching a Western magic trick.
+Wah, aku takjub. Seperti menonton sulap Barat.
 
 @148
-Sakamoto-san, you have a wonderful man there.
+Sakamoto-san, kau punya orang yang luar biasa.
 
 @149
-My pride and joy of a secretary. Chōjirō, what about 4,000 Gewehrs?
+Sekretaris kebanggaanku. Chōjirō, bagaimana dengan 4.000 Gewehr?
 
 @150
-Just under 4,000 Minies, nearly the same number. 8,000 guns in all.
+Sedikit di bawah 4.000 Minie, hampir sama banyaknya. 8.000 senapan semuanya.
 
 @151
-We were told to buy more of the new type than the old, so that won't do, will it?
+Kita disuruh membeli yang baru lebih banyak dari yang lama, jadi itu tak boleh, kan?
 
 @152
-Sakamoto-san, how many of the old Gewehrs shall we buy?
+Sakamoto-san, berapa Gewehr lama yang kita beli?
 
 @153
 0\n1000\n2000\n3000\n4000
 
 @154
-I'll throw in 100 extra Minies. You gentlemen of Chōshū look like good business partners in the future.
+Aku tambahkan 100 Minie ekstra. Kalian orang Chōshū tampaknya mitra dagang yang baik kelak.
 
 @155
-What, you knew we were Chōshū men?
+Apa, kau tahu kami orang Chōshū?
 
 @156
-Politics is no concern of us merchants. On paper, I am selling to Satsuma anyway.
+Politik bukan urusan kami pedagang. Di atas kertas, lagipula aku menjual ke Satsuma.
 
 @157
-A shrewd one. Perhaps the world to come really will belong to merchants.
+Orang yang cerdik. Mungkin dunia mendatang memang milik pedagang.
 
 @158
-I will order them from Shanghai, so please wait about two months.
+Akan kupesan dari Shanghai, jadi tunggulah sekitar dua bulan.
 
 @159
-Sakamoto-dono, have you lived abroad?
+Sakamoto-dono, apa kau pernah tinggal di luar negeri?
 
 @160
-No.
+Tidak.
 
 @161
-Your English is truly fluent.
+Bahasa Inggrismu benar-benar lancar.
 
 @162
-Is it?
+Benarkah?
 
 @163
-May I invest in your company?
+Bolehkah aku menanam modal di perusahaanmu?
 
 @164
-I couldn't ask for more!
+Aku tak bisa meminta lebih!
 
 @165
-Right, I'll report to Katsura-san at once and make him happy. Then we'll push straight on to the Satsuma-Chōshū alliance!
+Baik, akan kulapor pada Katsura-san segera dan membuatnya senang. Lalu kita langsung dorong aliansi Satsuma-Chōshū!
 
 @167
-Wait. Takasugi-san did say it would be cheaper to buy from a British merchant.
+Tunggu. Takasugi-san bilang membeli dari pedagang Britania akan lebih murah.
 
 @168
-There should be a British merchant in Nagasaki called Glover.
+Seharusnya ada pedagang Britania di Nagasaki bernama Glover.
 
 @169
-Right, let's go to him.
+Benar, ayo kita ke dia.
 
 @170
-Katsura-san! The deal is done!
+Katsura-san! Urusannya selesai!
 
 @173
-News of the Satsuma-Chōshū alliance is spreading among Chōshū men. The backlash is fierce. All of them say they won't use weapons sent by the Satsuma thieves.
+Kabar aliansi Satsuma-Chōshū menyebar di kalangan orang Chōshū. Reaksinya keras. Semua bilang mereka tak akan memakai senjata kiriman pencuri Satsuma.
 
 @174
-What are you saying now! Without weapons we can't win the war!
+Apa katamu! Tanpa senjata kita tak bisa memenangi perang!
 
 @175
-They don't want a victory that Satsuma has forced a favour on them for. They'd rather die fighting gloriously, and they won't listen.
+Mereka tak mau kemenangan yang mereka peroleh karena budi Satsuma. Mereka lebih suka mati bertempur dengan mulia, dan mereka tak mau mendengar.
 
 @176
-Fools! Is this the time to say such things!
+Orang bodoh! Inikah waktunya mengatakan hal begitu!
 
 @177
-I'm truly sorry for your trouble. Sorry, but...
+Sungguh maaf atas kerepotanmu. Maaf, tapi...
 
 @178
-"Don't talk nonsense!"\n"There's something I want you to sell"
+"Jangan bicara omong kosong!"\n"Ada yang ingin kujual padamu"
 
 @179
-...What nonsense is this!
+...Omong kosong apa ini!
 
 @181
-What of the alliance! Is that scrapped too?
+Bagaimana dengan aliansinya! Apakah itu juga dibatalkan?
 
 @182
-What is it? What's all the shouting about?
+Ada apa? Keributan apa itu?
 
 @183
 ...Takasugi-kun.
 
 @184
-I hear Chōshū men refuse to take Satsuma's weapons?
+Kudengar orang-orang Chōshū menolak senjata Satsuma?
 
 @185
-Ah... that.
+Ah... itu.
 
 @186
-Clinging to a petty pride... Do you not care what becomes of Japan?
+Berpegang pada harga diri picik... Apa kau tak peduli apa yang terjadi pada Jepang?
 
 @187
-No... we want the weapons. But I can't rest easy being in Satsuma's debt in any form.
+Bukan... kami ingin senjatanya. Tapi aku tak bisa tenang berutang budi pada Satsuma dalam bentuk apa pun.
 
 @188
-But in this crisis, what can Chōshū give Satsuma? The only surplus we have is this year's rice, which was a good harvest.
+Tapi dalam krisis ini, apa yang bisa Chōshū berikan pada Satsuma? Satu-satunya kelebihan yang kita punya adalah beras tahun ini, yang panennya bagus.
 
 @189
-!! That's it!!
+!! Itu dia!!
 
 @191
-Satsuma had a bad harvest this year and is struggling with the cost of its troops in the capital.
+Satsuma panen gagal tahun ini dan kewalahan dengan biaya pasukannya di ibu kota.
 
 @192
-I see!
+Begitu!
 
 @193
-If Chōshū sells them rice and hands the favour back, we're even. Fifty-fifty.
+Bila Chōshū menjual beras pada mereka dan mengembalikan budinya, kita lunas. Lima puluh banding lima puluh.
 
 @194
-Good, Satsuma can have as much as it wants.
+Bagus, Satsuma boleh ambil sebanyak yang mereka mau.
 
 @195
-How much a koku? If it's not cheap, it won't count as a favour.
+Berapa per koku? Bila tidak murah, itu tak akan dihitung sebagai budi.
 
 @196
-Nothing!
+Gratis!
 
 @198
-Not a single coin!
+Tak satu sen pun!
 
 @199
 Heh.
 
 @200
-Ha ha ha! Just like you, Katsura-san, the true chief of Chōshū!
+Ha ha ha! Khas kau, Katsura-san, kepala Chōshū yang sebenarnya!
 
 @201
-...Does Chōshū have any rice to spare?
+...Apakah Chōshū punya beras berlebih?
 
 @202
-Eh? Ah, yes. We have stockpiled a great deal for the coming war with the shogunate. With this year's good harvest we have some to spare...
+Eh? Ah, ya. Kami menimbun banyak untuk perang mendatang melawan keshogunan. Dengan panen bagus tahun ini ada yang bisa disisihkan...
 
 @203
-Why not sell that rice to Satsuma?
+Kenapa tidak jual beras itu ke Satsuma?
 
 @204
-Rice?
+Beras?
 
 @205
-Satsuma had a bad harvest, and its troops in Kyōto are short of provisions. If Chōshū shares rice cheaply now, you can wipe out the favour you owe Satsuma, can't you?
+Satsuma panen gagal, dan pasukannya di Kyōto kekurangan perbekalan. Bila Chōshū berbagi beras dengan murah sekarang, kau bisa menghapus budi yang kau utang pada Satsuma, kan?
 
 @207
-Right?
+Benar?
 
 @208
-...Yes!
+...Ya!
 
 @209
-Very well! Satsuma can have as much as it wants!
+Baiklah! Satsuma boleh ambil sebanyak yang mereka mau!
 
 @210
-Well said! How much a koku?
+Kata yang bagus! Berapa per koku?
 
 @211
-Nothing!
+Gratis!
 
 @213
-Not a single coin!
+Tak satu sen pun!
 
 @214
-Ha ha ha! Just like you, Katsura-san, the true chief of Chōshū!
+Ha ha ha! Khas kau, Katsura-san, kepala Chōshū yang sebenarnya!
 
 @215
-Sakamoto-kun... I can't tell whether you're a samurai or a merchant.
+Sakamoto-kun... aku tak bisa memastikan kau samurai atau pedagang.
 
 @216
-Both.
+Keduanya.
 
 @217
 Heh.
 
 @218
-Oh, Sakamoto-kun! Did you buy the warship?
+Oh, Sakamoto-kun! Kau sudah membeli kapal perangnya?
 
 @219
-Takasugi-san! I did! It should be on its way from Shanghai by now!
+Takasugi-san! Sudah! Seharusnya sekarang sudah dalam perjalanan dari Shanghai!
 
 @220
-Good, now we can fight the shogunate's troops without a care!
+Bagus, sekarang kita bisa melawan pasukan keshogunan tanpa khawatir!
 
 @221
-All that's left is for Katsura-san to go to Kyōto and seal the alliance.
+Sisanya hanya Katsura-san pergi ke Kyōto dan menyegel aliansi.
 
 @222
-Wait, wait!
+Tunggu, tunggu!
 
 @224
-Why must I go to Kyōto?!
+Kenapa aku harus ke Kyōto?!
 
 @225
-It's an alliance of equals, so neither domain's territory suits, does it?
+Ini aliansi setara, jadi wilayah salah satu han tak cocok, bukan?
 
 @226
-Hm... But you know very well we Chōshū men cannot enter Kyōto!
+Hm... Tapi kau tahu betul kami, orang Chōshū, tak bisa masuk Kyōto!
 
 @227
-Ha ha, and who was it who made a clean escape from that same Kyōto?
+Ha ha, dan siapa yang lolos bersih dari Kyōto itu juga?
 
 @228
-Ha ha, quite so!
+Ha ha, benar juga!
 
 @229
-D-don't be absurd! Do you know what I went through...
+J-jangan konyol! Kau tahu apa yang kulewati...
 
 @230
-It's all right. Satsuma takes responsibility for your safety. Other places are actually more dangerous, being beyond Satsuma's reach.
+Tak apa. Satsuma bertanggung jawab atas keselamatanmu. Tempat lain justru lebih berbahaya, karena di luar jangkauan Satsuma.
 
 @231
-Can we really trust them?
+Bisakah kita benar-benar percaya mereka?
 
 @232
-They want the alliance as much as we do. If you keep doubting the other side, you'll never reconcile.
+Mereka menginginkan aliansi sama seperti kita. Bila kau terus meragukan pihak lain, kau tak akan pernah berdamai.
 
 @233
-And all because Saigō broke his promise!
+Dan itu semua karena Saigō melanggar janjinya!
 
 @234
-Katsura-kun. The Satsuma-Chōshū alliance is now an order of the domain. Go to Kyōto and conclude it.
+Katsura-kun. Aliansi Satsuma-Chōshū kini perintah han. Pergilah ke Kyōto dan simpulkan.
 
 @235
-Why me?
+Kenapa aku?
 
 @236
-Because you represent Chōshū. Our lord named you himself.
+Karena kau mewakili Chōshū. Tuan kita sendiri yang menunjukmu.
 
 @237
-...I may be cut down, you know.
+...Aku bisa saja ditebas, tahu.
 
 @238
-That too would be a result. At a time like this, why fear death?
+Itu pun hasil. Di saat seperti ini, kenapa takut mati?
 
 @239
-Think of the future of Chōshū and Japan resting on your shoulders, and a word or two with the Satsuma men is nothing, surely?
+Pikirkan masa depan Chōshū dan Jepang yang ada di pundakmu, dan satu dua kata dengan orang Satsuma pasti bukan apa-apa?
 
 @240
-If you feel so strongly, go yourself!
+Bila kau begitu bersemangat, pergilah sendiri!
 
 @241
-I'm not suited to such negotiations. If I lost my temper even a little I might cut Saigō down. Everyone has his own role.
+Aku tak cocok untuk perundingan begitu. Bila emosiku sedikit terpicu, aku bisa menebas Saigō. Setiap orang punya perannya.
 
 @242
-You're a coward.
+Kau pengecut.
 
 @243
-Stop whining. Katsura-kun, please go.
+Hentikan keluhanmu. Katsura-kun, silakan pergi.
 
 @244
-Grr... If it's the domain's order...
+Grr... Kalau memang perintah han...
 
 @247
-There's no choice! I'll go!
+Tak ada pilihan! Aku pergi!
 
 @248
-I'm counting on you!
+Aku mengandalkanmu!
 
 @249
-Good, it's settled!
+Bagus, selesai sudah!
 
 @250
-Sakamoto-kun. I want you to see how things go in Kyōto. If the talks run into difficulty, I'd like you to take steps.
+Sakamoto-kun. Aku ingin kau melihat bagaimana jalannya di Kyōto. Bila perundingan menemui kesulitan, aku ingin kau mengambil langkah.
 
 @251
-Kyōto is dangerous. Take this. Use it in an emergency.
+Kyōto berbahaya. Bawalah ini. Pakai dalam keadaan darurat.
 
 @252
-And I'll assign Miyoshi-kun to guard you. He's a master of the spear and will be a help.
+Dan akan kutugaskan Miyoshi-kun menjaga mu. Ia ahli tombak dan akan membantu.
 
 @253
-Sakamoto-san, I look forward to working with you.
+Sakamoto-san, aku menantikan kerja sama.
 
 @254
-See the Satsuma-Chōshū alliance sealed in Kyōto
+Saksikan aliansi Satsuma-Chōshū disegel di Kyōto
 
 @257
-Oh, Shinagawa-san and Miyoshi-san.
+Oh, Shinagawa-san dan Miyoshi-san.
 
 @259
-Ah, Katsura-san too. How did it go?
+Ah, Katsura-san juga. Bagaimana hasilnya?
 
 @261
-The place is bad.
+Tempatnya buruk.
 
 @263
-We are returning to Chōshū!
+Kami kembali ke Chōshū!
 
 @266
-It was no good.
+Tidak berhasil.
 
 @267
-No good? What do you mean?
+Tidak berhasil? Apa maksudmu?
 
 @269
-What on earth have you been doing all this time?
+Apa yang sebenarnya kalian lakukan selama ini?
 
 @270
-Day after day, all they did was feed us lavish banquets!
+Setiap hari, yang mereka lakukan hanya menjamu kami dengan jamuan mewah!
 
 @271
-...That's all.
+...Itu saja.
 
 @272
-Was Saigō there?
+Apakah Saigō hadir?
 
 @273
-Saigō, Ōkubo, Komatsu and the other Satsuma representatives were all lined up.
+Saigō, Ōkubo, Komatsu, dan wakil Satsuma lainnya semua berbaris.
 
 @274
-But... not one of them would come to the point!
+Tapi... tak satu pun mau langsung ke pokok!
 
 @276
-If they won't say it, why won't Chōshū?!
+Bila mereka tak mau mengatakannya, kenapa Chōshū tidak?!
 
 @277
-How could I!
+Bagaimana mungkin aku!
 
 @278
-Satsuma openly pays homage to the Emperor, openly meets the shogunate, openly mixes with the lords.
+Satsuma terang-terangan menghormati Kaisar, terang-terangan bertemu keshogunan, terang-terangan bergaul dengan para tuan.
 
 @279
-Chōshū, by contrast, stands alone in the realm, branded an enemy of the Court, hunted by the shogunate and on the very verge of ruin.
+Chōshū, sebaliknya, berdiri sendiri di negeri ini, ditandai musuh Istana, diburu keshogunan dan di ambang kehancuran.
 
 @280
-If Chōshū opened the talks now, it would no longer be an alliance of equals! It would be begging Satsuma for aid!
+Bila Chōshū membuka perundingan sekarang, itu bukan lagi aliansi setara! Itu memohon bantuan Satsuma!
 
 @281
-Still clinging to your domain's face! Chōshū, Satsuma, what of it!
+Masih berpegang pada muka han! Chōshū, Satsuma, apa pedulinya!
 
 @282
-Did we Tosa men throw away our lives and run about for Tosa's sake?!
+Apakah kami, orang Tosa, membuang nyawa dan berlarian demi Tosa?!
 
 @283
-Kogorō! What Yoshida Shōin-sensei entrusted to you was Japan... the future of this Japan, wasn't it!
+Kogorō! Yang diamanatkan Yoshida Shōin-sensei padamu adalah Jepang... masa depan Jepang ini, bukan!
 
 @287
-But... I can't!
+Tapi... aku tak bisa!
 
 @288
-Can't?!
+Tak bisa?!
 
 @289
-I'll go straight home and meet the shogunate's army.
+Aku akan langsung pulang dan menghadapi pasukan keshogunan.
 
 @290
-What...!
+Apa...!
 
 @291
-Chōshū will perish, I expect. So be it!
+Chōshū akan binasa, kurasa. Biarlah!
 
 @292
 ...!!
 
 @293
-If Satsuma serves the Imperial house, then even if Chōshū perishes, it will be a blessing for the realm!
+Bila Satsuma mengabdi pada Istana Kaisar, maka bahkan bila Chōshū binasa, itu berkah bagi negeri!
 
 @297
-Where are you going?
+Kau mau ke mana?
 
 @298
-Need you ask!
+Perlu tanya!
 
 @299
-I'll make Satsuma propose the alliance! Along with an apology for this discourtesy!
+Akan kubuat Satsuma yang mengusulkan aliansi! Beserta permintaan maaf atas ketidaksopanan ini!
 
 @300
-Visit the Satsuma residence in Kyōto
+Kunjungi kediaman Satsuma di Kyōto
 
 @301
 Ah, Sakamoto-san.
 
 @302
-Where is Saigō-don?!
+Di mana Saigō-don?!
 
 @303
-P-please wait.
+T-tunggu.
 
 @304
-Katsura-san told me everything.
+Katsura-san menceritakan semuanya.
 
 @306
-Saigō-don, enough of this childish bullying of Chōshū. Why don't you bring up the alliance?
+Saigō-don, cukup sudah menggertak Chōshū seperti anak-anak. Kenapa tidak kau ajukan aliansinya?
 
 @307
-But... shouldn't Chōshū be the one to come asking?
+Tapi... bukankah Chōshū yang seharusnya datang meminta?
 
 @308
-That won't do. This is no time to cling to a domain's face. This time Satsuma must be the one to step forward.
+Itu tak boleh. Bukan waktunya berpegang pada muka han. Kali ini Satsuma yang harus melangkah maju.
 
 @309
-...Katsura-san listed nothing but grudges against Satsuma.
+...Katsura-san hanya menyebutkan dendam pada Satsuma.
 
 @310
-But Saigō-don said, "Quite right," and bowed his head low.
+Tapi Saigō-don berkata, "Benar sekali," dan menundukkan kepala dalam-dalam.
 
 @311
-...Chōshū is wounded and surrounded on all sides. No wonder it harbours grudges.
+...Chōshū terluka dan dikepung dari segala sisi. Wajar ia menyimpan dendam.
 
 @313
-Appeal with desperate resolve\nAppeal calmly to the benefits of the alliance\nStare at Saigō in silence
+Bujuk dengan tekad putus asa\nBujuk dengan tenang soal keuntungan aliansi\nTatap Saigō dalam diam
 
 @314
-Katsura-san said this--
+Katsura-san mengatakan ini--
 
 @315
-"If Satsuma serves the Imperial house, then even if Chōshū perishes, it will be a blessing for the realm!"
+"Bila Satsuma mengabdi pada Istana Kaisar, maka bahkan bila Chōshū binasa, itu berkah bagi negeri!"
 
 @316
-...Saigō-don, how do you hear these words of Katsura-san?!
+...Saigō-don, bagaimana kau mendengar kata-kata Katsura-san ini?!
 
 @317
-Chōshū may perish, he says. If Satsuma survives to accomplish the great task of the realm, he would gladly fall under the rain of the shogunate's bullets!
+Chōshū boleh binasa, katanya. Bila Satsuma bertahan untuk mencapai tugas besar negeri, ia dengan senang hati akan rebah di bawah hujan peluru keshogunan!
 
 @320
-Saigō-don, I beg you. Ally with Chōshū. Then the shogunate will fall, and we can be spared any more needless sacrifice!
+Saigō-don, kumohon. Bersekutulah dengan Chōshū. Maka keshogunan akan runtuh, dan kita bisa terhindar dari pengorbanan sia-sia lebih banyak!
 
 @321
-If you won't go to Katsura-san, I'll cut you down here, then cut my own belly too...!
+Bila kau tak mau menemui Katsura-san, akan kutabas kau di sini, lalu kubelah perutku sendiri...!
 
 @325
-I was in the wrong.
+Aku yang salah.
 
 @326
-True, it is Chōshū that will revive thanks to this alliance.
+Benar, Chōshū-lah yang akan bangkit berkat aliansi ini.
 
 @327
-But if Chōshū, so battered by Satsuma, bows its head now, its face will be wholly lost, won't it?
+Tapi bila Chōshū, yang begitu dipukuli Satsuma, menundukkan kepala sekarang, mukanya akan hilang sepenuhnya, bukan?
 
 @328
-The stronger side should make the offer. Satsuma gains from this alliance too. In fact, without it Chōshū and Satsuma alike will be crushed by the shogunate.
+Pihak yang lebih kuat harus mengulurkan tawaran. Satsuma pun untung dari aliansi ini. Bahkan tanpa itu, Chōshū dan Satsuma sama-sama akan dihancurkan keshogunan.
 
 @331
-It is as you say, Sakamoto-san.
+Seperti katamu, Sakamoto-san.
 
 @332
-Chōshū is too pitiful. It would be like surrendering.
+Chōshū terlalu malang. Itu sama seperti menyerah.
 
 @333
 Hm...
 
 @334
-Please make the proposal for the Satsuma-Chōshū pact yourselves.
+Kumohon, ajukanlah sendiri usul pakta Satsuma-Chōshū.
 
 @339
-Satsuma will propose the alliance to Chōshū.
+Satsuma akan mengusulkan aliansi pada Chōshū.
 
 @340
-The six articles written on the front were discussed with Messrs. Komatsu and Saigō, and with you, Katsura, and Ryō (Ryōma) present too; there is not the slightest error.
+Enam pasal yang tertulis di bagian depan telah dibicarakan dengan Tuan Komatsu dan Saigō, dan dengan kau, Katsura, serta Ryō (Ryōma) hadir juga; tak ada kesalahan sedikit pun.
 
 @341
-Even in the future, nothing will ever change, as the gods know.
+Bahkan di masa depan, tak akan ada yang berubah, sebagaimana diketahui para dewa.
 
 @342
 Sakamoto Ryōma
 
 @343
-Miyoshi-kun, Miyoshi-kun! It's done!
+Miyoshi-kun, Miyoshi-kun! Berhasil!
 
 @344
-Really?!
+Benarkah?!
 
 @345
-Yes! We did it!
+Ya! Kita berhasil!
 
 @346
-I see... At last!
+Begitu... Akhirnya!
 
 @347
-Let's drink the night away!
+Mari kita minum sepanjang malam!
 
 @349
-Ah, Sakamoto-san, you're Chōshū's benefactor!
+Ah, Sakamoto-san, kau dermawan Chōshū!
 
 @350
-Ha ha, a benefactor, am I?
+Ha ha, dermawan, ya?
 
 @351
-Yes, indeed!
+Ya, memang!
 
 @352
-Hm, where's Oryō?
+Hm, di mana Oryō?
 
 @353
-She said she was going to the bath...
+Katanya ia mau ke pemandian...
 
 @356
-Sakamoto-sama, Miyoshi-sama, it's the constables!
+Sakamoto-sama, Miyoshi-sama, ada polisi!
 
 @357
-What!
+Apa!
 
 @358
-We're surrounded by a great crowd of them!
+Kita dikepung banyak sekali dari mereka!
 
 @359
-Miyoshi-kun, we'll meet them! Give us room to move!
+Miyoshi-kun, kita hadapi mereka! Beri kami ruang bergerak!
 
 @361
-Oryō, go downstairs.
+Oryō, turunlah.
 
 @362
-No. I'm staying here.
+Tidak. Aku tetap di sini.
 
 @363
-With you here we can't get away. We'll be fine.
+Dengan kau di sini kami tak bisa kabur. Kami akan baik-baik saja.
 
 @364
-But...
+Tapi...
 
 @365
-Trust me.
+Percayalah padaku.
 
 @367
-...Here they come!
+...Mereka datang!
 
 @368
-Slam!!
+BRAAK!!
 
 @369
-You're Sakamoto Ryōma, aren't you! Come quietly!
+Kau Sakamoto Ryōma, bukan! Menyerahlah dengan tenang!
 
 @373
-Slam!!
+BRAAK!!
 
 @374
-You're Sakamoto Ryōma, aren't you! Come quietly!
+Kau Sakamoto Ryōma, bukan! Menyerahlah dengan tenang!
 
 @376
-Trouble! The shogunate's constables!
+Repot! Polisi keshogunan!
 
 @377
-They sniffed us out!
+Mereka mengendus kami!
 
 @378
-Get them!
+Tangkap mereka!
 
 @379
-There are still more.
+Masih ada lagi.
 
 @380
-There's no end to them.
+Tak ada habisnya.
 
 @381
-Let's resolve to die here and fight like samurai.
+Mari kita bertekad mati di sini dan bertarung sebagai samurai.
 
 @382
-Miyoshi-kun, don't throw your life away. I'll fire a few shots to scare them, and you slip away in the confusion.
+Miyoshi-kun, jangan buang nyawamu. Akan kulepaskan beberapa tembakan untuk menakuti mereka, dan kau menyelinap pergi dalam kekacauan.
 
 @384
-Whoa! He has a gun!
+Wah! Ia punya pistol!
 
 @385
-Now!
+Sekarang!
 
 @386
-More are coming!
+Makin banyak datang!
 
 @387
-No end to them. We'll flee by the back stairs.
+Tak ada habisnya. Kita kabur lewat tangga belakang.
 
 @390
-Did we shake them off?
+Apa kita sudah lepas dari mereka?
 
 @391
-Somehow... but the magistrate's office has men out all over Fushimi.
+Entah bagaimana... tapi kantor magistrat mengerahkan orang di seluruh Fushimi.
 
 @392
-I see... Ugh!
+Begitu... Ugh!
 
 @393
-What's wrong?
+Ada apa?
 
 @394
-Miyoshi-kun, I seem to have been cut at the base of my fingers without knowing it. The blood won't stop.
+Miyoshi-kun, tampaknya aku tertebas di pangkal jari tanpa kusadari. Darahnya tak berhenti.
 
 @396
-My sight is growing dim. I can't... run all the way to the Satsuma residence.
+Pandanganku makin kabur. Aku tak bisa... berlari sampai ke kediaman Satsuma.
 
 @398
-Go to the Satsuma residence and bring help. ...Please.
+Pergi ke kediaman Satsuma dan bawa bantuan. ...Kumohon.
 
 @399
-Understood! I'll come back without fail, so wait for me!
+Mengerti! Aku akan kembali tanpa gagal, jadi tunggulah!
 
 @400
-...No good. I can't...
+...Tak bisa. Aku tak bisa...
 
 @406
-Ah! ...Thank goodness!
+Ah! ...Syukurlah!
 
 @407
 ...Oryō...
@@ -1013,140 +1013,140 @@ Ah! ...Thank goodness!
 ...Sana-san...
 
 @410
-Ah! ...Thank goodness!
+Ah! ...Syukurlah!
 
 @411
 ...Kaho-san...
 
 @412
-You're awake!
+Kau bangun!
 
 @413
-...Miyoshi-kun... Did I survive?
+...Miyoshi-kun... Apa aku hidup?
 
 @414
-Indeed. This is the Satsuma residence.
+Tentu. Ini kediaman Satsuma.
 
 @415
-I see... Ugh!
+Begitu... Ugh!
 
 @416
-Sakamoto-sama! Don't get up!
+Sakamoto-sama! Jangan bangun!
 
 @417
-Ryōma-dono! You mustn't get up!
+Ryōma-dono! Kau tak boleh bangun!
 
 @418
-Sakamoto-sama! You mustn't get up!
+Sakamoto-sama! Kau tak boleh bangun!
 
 @419
-The wound has festered and you have a fever. You must rest for a while.
+Lukanya bernanah dan kau demam. Kau harus beristirahat untuk sementara.
 
 @420
-We can't treat you properly in Fushimi. We will move you all to the residence in Kyōto.
+Kami tak bisa merawatmu dengan benar di Fushimi. Kami akan memindahkan kalian semua ke kediaman di Kyōto.
 
 @421
-I'm coming too!
+Aku ikut!
 
 @422
-Of course. No one could nurse him better than you.
+Tentu. Tak ada yang bisa merawatnya lebih baik darimu.
 
 @424
-I'm coming too!
+Aku ikut!
 
 @425
-Of course. No one could nurse him better than you.
+Tentu. Tak ada yang bisa merawatnya lebih baik darimu.
 
 @426
-Naturally!
+Tentu saja!
 
 @427
-I'm coming too!
+Aku ikut!
 
 @428
-Of course. No one could nurse him better than you.
+Tentu. Tak ada yang bisa merawatnya lebih baik darimu.
 
 @429
-Hee hee... Yes!
+Hee hee... Ya!
 
 @430
-Two platoons and even cannon... quite a guard for a mere rōnin.
+Dua peleton bahkan meriam... penjagaan yang hebat untuk seorang rōnin.
 
 @431
-Naturally. You are the great figure behind the Satsuma-Chōshū pact.
+Tentu. Kau tokoh besar di balik pakta Satsuma-Chōshū.
 
 @433
 Hijikata-san!
 
 @434
-The shogunate's army has finally begun its invasion of Chōshū!
+Pasukan keshogunan akhirnya mulai menyerbu Chōshū!
 
 @436
-Nakaoka managed to give the alliance some shape, but Chōshū is in great confusion.
+Nakaoka berhasil memberi bentuk pada aliansi, tapi Chōshū sangat kacau.
 
 @437
-Kozone-san. I'm very sorry, but could you look after Oryō for a while?
+Kozone-san. Aku sangat menyesal, tapi maukah kau menjaga Oryō untuk sementara?
 
 @438
-Yes, don't worry.
+Ya, jangan khawatir.
 
 @439
-Miyoshi-kun, I'm counting on you.
+Miyoshi-kun, aku mengandalkanmu.
 
 @440
-I'll guard her on my honour.
+Akan kujaga dia atas kehormatanku.
 
 @441
-Oryō. Sorry, but please stay here in their care for a while.
+Oryō. Maaf, tapi tinggallah di sini dalam penjagaan mereka untuk sementara.
 
 @442
-I'll practise my gekkin. If you don't come back soon, I'll be sad.
+Aku akan berlatih gekkin. Bila kau tak segera kembali, aku akan sedih.
 
 @444
-Kozone-san. I'm very sorry, but could you look after Sana for a while?
+Kozone-san. Aku sangat menyesal, tapi maukah kau menjaga Sana untuk sementara?
 
 @445
-Yes, don't worry.
+Ya, jangan khawatir.
 
 @446
-Miyoshi-kun, I'm counting on you.
+Miyoshi-kun, aku mengandalkanmu.
 
 @447
-With skill like Sana-dono's, I may be the one who gets protected.
+Dengan keahlian seperti Sana-dono, mungkin aku yang akan dilindungi.
 
 @449
-Sana-san. Sorry, but please stay here in their care for a while.
+Sana-san. Maaf, tapi tinggallah di sini dalam penjagaan mereka untuk sementara.
 
 @451
-There's no dōjō in Nagasaki, so I'm bored.
+Tak ada dōjō di Nagasaki, jadi aku bosan.
 
 @452
-Just bear with it a little while.
+Bertahanlah sedikit lagi.
 
 @453
-Kozone-san. I'm very sorry, but could you look after Kaho for a while?
+Kozone-san. Aku sangat menyesal, tapi maukah kau menjaga Kaho untuk sementara?
 
 @454
-Yes, don't worry.
+Ya, jangan khawatir.
 
 @455
-Miyoshi-kun, I'm counting on you.
+Miyoshi-kun, aku mengandalkanmu.
 
 @456
-I'll guard her on my honour.
+Akan kujaga dia atas kehormatanku.
 
 @457
-Kaho-san. Sorry, but please stay here in their care for a while.
+Kaho-san. Maaf, tapi tinggallah di sini dalam penjagaan mereka untuk sementara.
 
 @458
-Take me with you. I won't be any trouble, I'll dress as a man.
+Bawa aku. Aku tak akan merepotkan, aku akan berpakaian sebagai lelaki.
 
 @459
-Don't be selfish. I can't allow that.
+Jangan egois. Aku tak bisa mengizinkan itu.
 
 @460
-But...
+Tapi...
 
 @461
-I'll be back soon. All right?
+Aku akan segera kembali. Baiklah?
 

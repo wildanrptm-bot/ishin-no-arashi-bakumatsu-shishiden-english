@@ -1,512 +1,512 @@
 @0
-Hiding in Edo, evading the domain's pursuers
+Bersembunyi di Edo, menghindari pengejar han
 
 @1
-Visit the Chiba Dōjō
+Kunjungi Dōjō Chiba
 
 @3
 !!!
 
 @4
-Hello, Jū-san.
+Halo, Jū-san.
 
 @5
 R-Ryō-san!!
 
 @6
-Can I impose on you again?
+Bolehkah aku menumpang lagi?
 
 @7
-Of course you can... ha ha ha! Good of you to turn up!
+Tentu boleh... ha ha ha! Bagus kau datang!
 
 @8
-Hey, Sana!! It's Ryō-san, Ryō-san has come back!!
+Hei, Sana!! Ini Ryō-san, Ryō-san sudah kembali!!
 
 @9
 Sakamoto-sama...!
 
 @10
-...It's been a long time.
+...Sudah lama tak bertemu.
 
 @11
-What's this, so formal all of a sudden?
+Ada apa ini, tiba-tiba formal sekali?
 
 @13
-Huh? Hey, hey, there's no need to cry, is there?
+Hah? Hei, hei, tak perlu menangis, kan?
 
 @14
-Oh, Ryōma! Are you well?
+Oh, Ryōma! Kau sehat?
 
 @15
-Yes, and I see all of you are just the same.
+Ya, dan kulihat kalian semua masih sama saja.
 
 @16
-...Who is this lovely lady?
+...Siapa nona cantik ini?
 
 @17
-Oh my.
+Ya ampun.
 
 @18
-She's the young lady of this dōjō, Sana-san.
+Ia nona muda dōjō ini, Sana-san.
 
 @20
-This is my comrade, Sawamura Sōnojō. We'll both be imposing on you.
+Ini kawanku, Sawamura Sōnojō. Kami berdua akan menumpang.
 
 @22
 Sawamura?
 
 @23
-Y-yes... I'm pleased to meet you.
+Y-ya... senang berkenalan.
 
 @24
-Enough of such stiff greetings. Come on in!
+Cukup sapaan kaku begitu. Ayo masuk!
 
 @25
-Gaze at Sana\nTease Sana
+Tatap Sana\nGodai Sana
 
 @27
-Sakamoto-sama... I thought I would never see you again.
+Sakamoto-sama... kukira aku tak akan pernah melihatmu lagi.
 
 @28
-I told you I would come back, didn't I?
+Bukankah sudah kubilang aku akan kembali?
 
 @29
-Haven't you married yet?
+Kau belum menikah juga?
 
 @30
-That is none of your business!
+Itu bukan urusanmu!
 
 @32
-Hey now, you two haven't seen each other in ages, so play nicely, eh?
+Nah, nah, kalian sudah lama tak bertemu, jadi bermainlah dengan baik, ya?
 
 @34
-Lie low in Edo and wait for a chance
+Berbaring diam di Edo dan tunggu kesempatan
 
 @35
-Ryō-san, have you heard about the terrible incident at Namamugi?
+Ryō-san, apa kau dengar peristiwa mengerikan di Namamugi?
 
 @36
-I've heard\nI haven't
+Sudah dengar\nBelum dengar
 
 @37
-Yes.
+Ya.
 
 @38
-Was it that terrible?
+Seberapa mengerikan?
 
 @39
-A horse carrying a foreigner crossed the procession of Lord Shimazu Hisamitsu of Satsuma.
+Seekor kuda yang ditunggangi orang asing menyeberangi iring-iringan Tuan Shimazu Hisamitsu dari Satsuma.
 
 @40
-And then?!
+Lalu?!
 
 @41
-Lord Hisamitsu didn't hesitate. He said:\n"Cut him down!"
+Tuan Hisamitsu tak ragu. Katanya:\n"Tebas dia!"
 
 @42
-They cut him down?!
+Mereka menebasnya?!
 
 @43
-Yes, they did. He crossed a daimyō's procession, after all.
+Ya, benar. Ia menyeberangi iring-iringan daimyō, bukankah begitu.
 
 @45
-The jōi faction is overjoyed. The foreigners' arrogance had been getting out of hand.
+Faksi jōi bersuka cita. Keangkuhan orang asing sudah keterlaluan.
 
 @46
-The shogunate, of course, is in a panic. They say they spend every day racking their brains over how to apologise to Britain.
+Keshogunan tentu panik. Kata mereka, setiap hari mereka memeras otak memikirkan cara meminta maaf pada Britania.
 
 @47
-Do you have a moment? There's something I want to talk over with you.
+Ada waktu? Ada yang ingin kubicarakan denganmu.
 
 @48
-Something to talk over?
+Yang ingin dibicarakan?
 
 @49
-...This way.
+...Lewat sini.
 
 @51
-Ryō-san, so this is where you were.
+Ryō-san, jadi kau di sini.
 
 @52
 Jū-san.
 
 @53
-Do you have a moment? There's something I want to talk over with you.
+Ada waktu? Ada yang ingin kubicarakan denganmu.
 
 @54
-Something to talk over?
+Yang ingin dibicarakan?
 
 @55
-Ryō-san, do you know Katsu Kaishū, the shogunate retainer and Navy Commissioner?
+Ryō-san, kau kenal Katsu Kaishū, pejabat keshogunan dan Komisaris Angkatan Laut?
 
 @57
-What's the matter?
+Ada apa?
 
 @58
-N-nothing.
+T-tidak ada.
 
 @59
-...I intend to cut Katsu down.
+...Aku berniat menebas Katsu.
 
 @60
-What?!
+Apa?!
 
 @61
-So what is it, then?!
+Jadi apa maksudmu?!
 
 @62
-"I feel the same"\n"It's nothing"
+"Aku pun merasa sama"\n"Tidak ada apa-apa"
 
 @63
-Me too...
+Aku juga...
 
 @64
-...It's nothing.
+...Tidak ada apa-apa.
 
 @65
-Ryō-san, aren't you hiding something from me?
+Ryō-san, kau menyembunyikan sesuatu dariku, bukan?
 
 @67
-Aha, so you were thinking the same thing as me, Ryō-san?\nThat's how it looked just now.
+Aha, jadi kau memikirkan hal yang sama denganku, Ryō-san?\nDari sikapmu tadi kelihatan.
 
 @68
-...Can you tell?
+...Kau bisa tahu?
 
 @69
-What?! I knew it! In times like these, coming all the way to Edo instead of Kyōto, I thought it was strange!
+Apa?! Kuduga! Di zaman seperti ini, datang jauh-jauh ke Edo bukan ke Kyōto, kukira aneh!
 
 @70
-Well then, that makes things simple.
+Nah, kalau begitu mudah.
 
 @73
-Hm, how surprising. I intend to cut that Katsu down.
+Hm, mengejutkan. Aku berniat menebas Katsu itu.
 
 @74
-Never heard of him.
+Tak pernah dengar.
 
 @75
-He's a foreigner-worshipping scoundrel who preaches opening the country.
+Ia bajingan penyembah asing yang mengkhotbahkan pembukaan negeri.
 
 @77
-What's more, this man made the shogunate buy Black Ships. He sold his soul to the foreigners.
+Lebih dari itu, orang ini membuat keshogunan membeli Kapal Hitam. Ia menjual jiwanya pada orang asing.
 
 @80
-You think so too, don't you? I mean to cut this man down.
+Kau pun berpikir begitu, kan? Aku berniat menebas orang ini.
 
 @82
-Come now, it is the loyalists who suffer if the shogunate grows strong.
+Sudahlah, kaum loyalislah yang menderita bila keshogunan menguat.
 
 @84
-I intend to cut that scoundrel Katsu down.
+Aku berniat menebas Katsu yang bajingan itu.
 
 @86
-With Japan in peril, I don't want to end my days as a mere dōjō master either. I've always wanted to do some real work for sonnō jōi.
+Dengan Jepang dalam bahaya, aku pun tak ingin mengakhiri hidup hanya sebagai guru dōjō. Aku selalu ingin melakukan kerja nyata untuk sonnō jōi.
 
 @87
-Let us deal Tenchū to that foreigner-loving scoundrel! Ryō-san, you will come with me, won't you?
+Mari kita beri Tenchū pada bajingan penyuka asing itu! Ryō-san, kau ikut, kan?
 
 @90
-No... I'll do it.
+Tidak... aku yang akan melakukannya.
 
 @91
-Then I will simply follow you, Ryō-san.
+Kalau begitu aku akan mengikutimu saja, Ryō-san.
 
 @92
-That's the same thing, isn't it?
+Itu kan sama saja?
 
 @93
-No, whatever you say, I'm coming along.
+Tidak, apa pun katamu, aku tetap ikut.
 
 @94
-...What am I to do with you.
+...Apa yang harus kuperbuat denganmu.
 
 @95
-Let's drop it.
+Batalkan saja.
 
 @96
-...I see. Very well. If you won't, Ryō-san, I'll do it alone!
+...Begitu. Baiklah. Kalau kau tak mau, Ryō-san, aku akan melakukannya sendiri!
 
 @97
-"All right"\n"Stop"
+"Baiklah"\n"Hentikan"
 
 @98
-I can't let you go alone, Jū-san. I'll go along with you.
+Aku tak bisa membiarkanmu pergi sendiri, Jū-san. Aku ikut.
 
 @99
-Doing that won't make jōi happen.
+Melakukan itu tak akan membuat jōi terwujud.
 
 @100
-No, if Katsu is gone, the shogunate's stance will swing toward jōi.\nI will cut Katsu down, no matter what!
+Tidak, bila Katsu lenyap, sikap keshogunan akan berayun ke jōi.\nAku akan menebas Katsu, apa pun yang terjadi!
 
 @101
-...I'll come along.
+...Aku ikut.
 
 @102
-Do you mean to stop me?
+Kau berniat menghentikanku?
 
 @103
-I'll decide after I've seen the man. If Katsu really is a scoundrel who deserves cutting down, I'll back you.
+Aku akan memutuskan setelah melihat orangnya. Bila Katsu benar-benar bajingan yang pantas ditebas, aku mendukungmu.
 
 @104
-With you beside me, I'm worth a hundred men. I'll finish him off, you'll see!
+Dengan kau di sisiku, aku sama kuat seratus orang. Akan kuhabisi dia, lihat saja!
 
 @105
-I don't like ambushes or lying in wait, so let's call on him openly.
+Aku tak suka penyergapan atau pengintaian, jadi mari kita datang terang-terangan.
 
 @106
-Yes. As heir to the Hokushin school, I won't stoop to cowardly tricks either. Let's do that.
+Ya. Sebagai pewaris perguruan Hokushin, aku pun tak akan merendahkan diri dengan tipu daya pengecut. Ayo lakukan begitu.
 
 @107
-Visit Katsu's residence in Akasaka
+Kunjungi kediaman Katsu di Akasaka
 
 @108
-Ryō-san, time to go.
+Ryō-san, waktunya pergi.
 
 @109
-Over here, Ryō-san. If I remember right, Katsu's house is around here.
+Lewat sini, Ryō-san. Kalau tak salah ingat, rumah Katsu di sekitar sini.
 
 @110
-Found it, found it! This is the place!
+Ketemu, ketemu! Ini tempatnya!
 
 @111
-...It's an old house.
+...Rumah tua.
 
 @112
-Excuse me! Is Katsu Kaishū-dono at home? Excuse me!
+Permisi! Apa Katsu Kaishū-dono ada? Permisi!
 
 @113
-It's open. Come on in.
+Terbuka. Ayo masuk.
 
 @114
-Oh, so it is. How careless...
+Oh, memang. Ceroboh sekali...
 
 @115
-Hey now, you look like you're here to challenge the dōjō.
+Nah, nah, kau tampaknya datang untuk menantang dōjō.
 
 @116
-I am Chiba Jūtarō, master of the Hokushin Ittō-ryū.
+Aku Chiba Jūtarō, guru Hokushin Ittō-ryū.
 
 @117
-I am Sakamoto. ...Is Kaishū-dono in?
+Aku Sakamoto. ...Apa Kaishū-dono ada?
 
 @118
-Yeah, he's in. Wait a moment. Oh, and make yourselves at home.
+Ya, ada. Tunggu sebentar. Oh, dan anggap saja rumah sendiri.
 
 @119
-...What was with that gatekeeper? He let us in without even asking our business.
+...Ada apa dengan penjaga gerbang itu? Ia membiarkan kita masuk tanpa menanyakan keperluan kita.
 
 @120
-For the house of a thousand-koku hatamoto, there's hardly anyone about.
+Untuk rumah hatamoto seribu koku, hampir tak ada orang.
 
 @121
-Stay alert. There may be a pack of bodyguards hiding behind the sliding doors.
+Tetap waspada. Mungkin ada sekelompok pengawal bersembunyi di balik pintu geser.
 
 @122
-Well, sorry to keep you waiting.
+Nah, maaf membuat kalian menunggu.
 
 @123
-? Where is Katsu Kaishū-dono?
+? Di mana Katsu Kaishū-dono?
 
 @124
-I'm Katsu.
+Aku Katsu.
 
 @127
-You're Katsu?!
+Kau Katsu?!
 
 @128
-You two came here to cut me down, didn't you?
+Kalian datang ke sini untuk menebasku, bukan?
 
 @130
-The young ones who turn up around me are always like this. It's tiresome. There must be a mountain of things you should be doing besides killing me, you know?
+Anak-anak muda yang datang padaku selalu begitu. Melelahkan. Pasti ada segunung hal yang seharusnya kalian lakukan selain membunuhku, tahu?
 
 @131
-Still, an assassin who comes in through the front door is a rare sight.
+Meski begitu, pembunuh yang masuk lewat pintu depan itu pemandangan langka.
 
 @132
-I would like to hear what you have to say.
+Aku ingin mendengar apa yang ingin kau katakan.
 
 @133
-Well! So you're going to hear me out before you cut me down?
+Wah! Jadi kau akan mendengarku dulu sebelum menebasku?
 
 @134
-Katsu-dono! I hear that you, sir, strongly advocate opening the country within the shogunate!
+Katsu-dono! Kudengar kau, Tuan, sangat mendukung pembukaan negeri di dalam keshogunan!
 
 @135
-Yes, what of it?
+Ya, memang kenapa?
 
 @136
-Our land of the rising sun, ruled by the Emperor, is a divine land, and not one foreigner should be allowed to set foot on it!
+Negeri matahari terbit kami, yang diperintah Kaisar, adalah tanah suci, dan tak seorang asing pun boleh menginjakkan kaki di sini!
 
 @138
-The shogunate, fearing foreign arms, opened the country without even the Emperor's sanction! Japan's wealth is being sucked away abroad, and the common people suffer under rising prices!
+Keshogunan, karena takut senjata asing, membuka negeri bahkan tanpa sanksi Kaisar! Kekayaan Jepang tersedot ke luar negeri, dan rakyat jelata menderita karena harga naik!
 
 @139
-That's exactly why. The only way to fix that is to open up even more.
+Justru karena itu. Satu-satunya cara memperbaikinya adalah membuka lebih lebar lagi.
 
 @140
-Absurd! Foreigners should be driven off at once!
+Keterlaluan! Orang asing harus segera diusir!
 
 @141
-Japan as it is now can't win a war against the great powers.
+Jepang seperti sekarang tak bisa memenangi perang melawan kekuatan besar.
 
 @142
-How dare you! Admitting defeat before the fight, and you call yourself a samurai?!
+Kurang ajar! Mengakui kalah sebelum bertanding, dan kau menyebut dirimu samurai?!
 
 @143
-Maybe so, but Japanese swords are no match for the Black Ships.\nIf spirit alone could win wars, life would be easy.
+Mungkin begitu, tapi pedang Jepang tak bisa menandingi Kapal Hitam.\nBila semangat saja bisa memenangi perang, hidup ini mudah.
 
 @144
-Even if we know we shall lose, isn't the way of the samurai to throw away our lives and face the enemy?
+Bahkan bila kita tahu akan kalah, bukankah jalan samurai adalah membuang nyawa dan menghadapi musuh?
 
 @145
-Then what happens to this country when the samurai are crushed and every last one of them is dead? The old, the women and the children left behind will be foreigners' slaves in no time.
+Lalu apa yang terjadi pada negeri ini bila para samurai dihancurkan dan semuanya mati? Orang tua, perempuan, dan anak-anak yang ditinggalkan akan menjadi budak orang asing dalam sekejap.
 
 @146
-Are you telling me it's fine if Japan perishes?
+Kau bilang tak apa bila Jepang binasa?
 
 @147
 Ngh! ...
 
 @148
-Listen.\nEveryone's shouting "jōi, jōi" these days, but first you should know how big the enemy's strength is, and where it comes from.
+Dengar.\nSemua orang meneriakkan "jōi, jōi" belakangan ini, tapi pertama-tama kau harus tahu seberapa besar kekuatan musuh, dan dari mana asalnya.
 
 @149
-Where it comes from...?
+Dari mana asalnya...?
 
 @150
-Exactly. The reason they have the strength to cross the sea in such a fleet and make the swaggering shogunate tremble. Young master of Chiba, do you know?
+Tepat. Alasan mereka punya kekuatan menyeberangi laut dengan armada begitu dan membuat keshogunan yang sombong gemetar. Kau tahu, tuan muda Chiba?
 
 @151
-...And you, sir? Do you?
+...Dan kau, Tuan? Kau tahu?
 
 @152
-Heh. Above all, it's the richness of imagination that wants to build such a thing in the first place. And the industrial power to actually pull it off.
+Heh. Terutama kekayaan imajinasi yang ingin membuat hal seperti itu, dan kekuatan industri untuk benar-benar mewujudkannya.
 
 @153
-Industry...
+Industri...
 
 @154
-Industry takes money. It's commerce.
+Industri butuh uang. Itu perdagangan.
 
 @155
-Nonsense! Trade thrives in this country as well!
+Omong kosong! Perdagangan pun makmur di negeri ini!
 
 @156
-Trade inside this country is nothing but a booger to foreign eyes.
+Perdagangan di dalam negeri ini tak lebih dari upil di mata orang asing.
 
 @157
-A... booger...
+U... upil...
 
 @158
-I'm talking about large-scale trade with other countries. Britain and France both grew fat on trade.
+Aku bicara soal perdagangan besar dengan negeri lain. Britania dan Prancis sama-sama menggemuk karena perdagangan.
 
 @159
-They make weapons with the money they earn, threaten the nations of the East, make them produce raw materials and buy their goods, and profit all over again.
+Mereka membuat senjata dengan uang yang didapat, mengancam negeri-negeri Timur, memaksa mereka memproduksi bahan mentah dan membeli barang mereka, lalu untung lagi.
 
 @160
-For Japan not to be looked down on by foreigners, there's only one way: own plenty of Black Ships, earn money from overseas trade, then buy more Black Ships and weapons with it.
+Agar Jepang tak dipandang rendah orang asing, hanya ada satu jalan: punya banyak Kapal Hitam, dapat uang dari perdagangan luar negeri, lalu beli lebih banyak Kapal Hitam dan senjata dengan uang itu.
 
 @161
-So, sensei, you're telling the shogunate to trade for all it's worth?
+Jadi, sensei, maksudmu keshogunan harus berdagang sekuat mungkin?
 
 @162
-Domestic Insight rose by 3!
+Wawasan Dalam Negeri naik 3!
 
 @163
-Foreign Insight rose by 3!
+Wawasan Luar Negeri naik 3!
 
 @164
-Yes, but here's the thing. If only the shogunate does it, we'll never catch up with the foreigners. Everyone who wants to trade has to go out to sea.
+Ya, tapi begini. Bila hanya keshogunan yang melakukannya, kita tak akan pernah mengejar orang asing. Setiap orang yang ingin berdagang harus pergi ke laut.
 
 @165
-Trade... the shogunate doesn't permit it!\nIt's forbidden!
+Perdagangan... keshogunan tak mengizinkannya!\nItu dilarang!
 
 @166
-That's it, that's it! Young master of Chiba, you've put your finger right on it!
+Itu dia, itu dia! Tuan muda Chiba, kau menunjuk tepat pada intinya!
 
 @167
 Ugh...
 
 @168
-A country where industry flourishes has a system of government that lets anyone who wants to make money trade abroad as he likes.
+Negeri yang industrinya makmur punya sistem pemerintahan yang membiarkan siapa pun yang ingin mencari uang berdagang ke luar negeri sesukanya.
 
 @169
-Anyone... freely?
+Siapa pun... dengan bebas?
 
 @170
-Yes. The source of a nation's strength is the strength of its common people. And nothing has more power than people's desires.
+Ya. Sumber kekuatan sebuah negara adalah kekuatan rakyat jelatanya. Dan tak ada yang lebih kuat daripada keinginan manusia.
 
 @171
-Those mighty nations are born because the desires of countless thousands of people can work without any restraint.
+Negeri-negeri perkasa itu lahir karena keinginan ratusan ribu orang bisa bekerja tanpa hambatan apa pun.
 
 @172
-Desire is strength, you say... Preposterous!
+Keinginan adalah kekuatan, katamu... Omong kosong!
 
 @173
-You say that, but isn't it just the same in swordsmanship? You improve because you desire to become stronger than anyone else. Isn't that so?
+Kau bilang begitu, tapi bukankah sama saja dalam ilmu pedang? Kau maju karena kau ingin menjadi lebih kuat dari siapa pun. Bukankah begitu?
 
 @175
-...The shogunate is no good, then.
+...Kalau begitu keshogunan tak berguna.
 
 @176
-Ha ha, you don't mince words. Right you are. The shogunate and the daimyō today are only good at holding the common people down and squeezing them dry.
+Ha ha, kau tak sungkan bicara. Benar. Keshogunan dan para daimyō hari ini hanya pandai menindas rakyat jelata dan memerah mereka.
 
 @177
-All they do is crush the people's desire for a better life and to make a profit, so everyone shrinks away and does only what the authorities say.
+Yang mereka lakukan hanya menghancurkan keinginan rakyat akan hidup lebih baik dan mencari untung, sehingga semua orang mengkerut dan hanya melakukan apa kata penguasa.
 
 @178
-That's no way for a country to grow strong.
+Itu bukan cara sebuah negeri tumbuh kuat.
 
 @179
-I see, I see.
+Begitu, begitu.
 
 @180
-America, on the other hand, is something. The people have no social ranks. Everyone is the same.
+Amerika, sebaliknya, luar biasa. Rakyatnya tak punya kelas sosial. Semua orang sama.
 
 @181
-Everyone?!
+Semua orang?!
 
 @182
-Yes. The shōgun and the daimyō are chosen by a vote of all the people. And when his term is over, even that shōgun goes back to being an ordinary citizen.
+Ya. Shōgun dan para daimyō dipilih melalui pemungutan suara seluruh rakyat. Dan bila masa jabatannya habis, bahkan shōgun itu kembali menjadi warga biasa.
 
 @184
-In other words, regardless of bloodline or family, anyone with ability and popularity can become the ruler of America.
+Dengan kata lain, tanpa memandang darah atau keluarga, siapa pun yang punya kemampuan dan popularitas bisa menjadi penguasa Amerika.
 
 @186
-People with ability rise high. Anyone who works hard can live well. And with no tiresome restrictions, rich ideas are born.
+Orang berkemampuan naik tinggi. Siapa pun yang bekerja keras bisa hidup baik. Dan tanpa batasan yang melelahkan, gagasan-gagasan kaya pun lahir.
 
 @187
-See? How could a country like that not grow strong?
+Lihat? Bagaimana mungkin negeri seperti itu tidak tumbuh kuat?
 
 @188
-...Are you saying we should learn from the foreigners, sir?\nHah! As I thought, you are nothing but a worshipper of the West!
+...Kau bilang kita harus belajar dari orang asing, Tuan?\nHah! Seperti kuduga, kau tak lebih dari penyembah Barat!
 
 @189
-"Wonderful!"\n"Scoundrel, I'll cut you down!"
+"Luar biasa!"\n"Bajingan, akan kutabas kau!"
 
 @190
-Wonderful!
+Luar biasa!
 
 @191
-Isn't it?
+Bukankah begitu?
 
 @192
-We'll have to bring down the shogunate!
+Kita harus meruntuhkan keshogunan!
 
 @193
-Hey now, I'm a shogunate retainer.
+Nah, nah, aku pejabat keshogunan, tahu.
 
 @194
-Ryō-san, don't be fooled by this nonsense! A rogue reeking of foreigners!
+Ryō-san, jangan tertipu omong kosong ini! Bajingan berbau asing!
 
 @195
 Katsu-sensei!!
 
 @196
-Prepare yourself!!
+Bersiaplah!!
 
 @197
-Please take me as your disciple!!
+Kumohon terimalah aku sebagai muridmu!!
 
 @198
 !!!
@@ -515,191 +515,191 @@ Please take me as your disciple!!
 !!!
 
 @202
-...What?
+...Apa?
 
 @203
-Please make me your disciple, sensei!
+Jadikan aku muridmu, sensei!
 
 @204
-...Uh... y-yes, all right.
+...Uh... y-ya, baiklah.
 
 @205
-Wh-what did you say?!
+A-apa katamu?!
 
 @206
-...That's not fair, Ryō-san.
+...Itu tak adil, Ryō-san.
 
 @207
-Don't say that.
+Jangan bilang begitu.
 
 @208
-I was about to cut him down, and out of nowhere you say "make me your disciple"? I feel betrayed by you, Ryō-san.
+Aku hampir menebasnya, dan tiba-tiba kau bilang "jadikan aku muridmu"? Aku merasa dikhianati, Ryō-san.
 
 @209
-We must not cut that man down. There's no one else of such greatness.
+Kita tak boleh menebas orang itu. Tak ada orang lain sehebat itu.
 
 @210
-That foreigner-lover?
+Penyuka asing itu?
 
 @211
-Jū-san, that man's ideas are so big and so far ahead that the people around him simply can't understand them.
+Jū-san, gagasan orang itu begitu besar dan jauh di depan sehingga orang-orang di sekitarnya tak bisa memahaminya.
 
 @212
-So what, then? You can understand him, Ryō-san, but a small man with old ideas like me can't? Is that it?
+Jadi bagaimana? Kau bisa memahaminya, Ryō-san, tapi orang kecil berpikiran kuno sepertiku tidak? Begitukah?
 
 @213
-Ha ha ha! Even I still can't see his true nature. He's a man of such depth that I made a point of becoming his disciple!
+Ha ha ha! Bahkan aku pun belum bisa melihat watak sebenarnya. Ia orang sedalam itu sehingga aku sengaja menjadi muridnya!
 
 @215
-Domestic Insight rose by 5!
+Wawasan Dalam Negeri naik 5!
 
 @216
-Foreign Insight rose by 10!
+Wawasan Luar Negeri naik 10!
 
 @217
-Scoundrel, I'll cut you down!!
+Bajingan, akan kutabas kau!!
 
 @218
-A rogue reeking of foreigners!
+Bajingan berbau asing!
 
 @219
-Tch! What dense fellows.
+Cih! Orang-orang bebal.
 
 @220
-Katsu-dono, prepare yourself!!
+Katsu-dono, bersiaplah!!
 
 @221
-You mean to fight me? I'm a full-licence holder of the Shingyōtō-ryū too, you know?
+Kau mau melawanku? Aku juga pemegang lisensi penuh Shingyōtō-ryū, tahu?
 
 @224
-I see... you really mean to.
+Begitu... kau benar-benar berniat.
 
 @225
-Sorry, but I'd rather not take you on. ...I'm running for it!
+Maaf, tapi aku lebih suka tidak melayanimu. ...Aku lari!
 
 @226
-Ah! Coward!
+Ah! Pengecut!
 
 @227
-He ran to the back!
+Ia lari ke belakang!
 
 @228
-Damn! Wait!
+Sial! Tunggu!
 
 @229
-What a fast pair of heels!
+Larinya cepat sekali!
 
 @230
-Ah! He's gone out the back door! Stop!
+Ah! Ia keluar lewat pintu belakang! Hentikan!
 
 @231
-Outside!
+Ke luar!
 
 @233
-Awa-dono, why are you in such a hurry?
+Awa-dono, kenapa kau tergesa-gesa?
 
 @234
-I'm being chased by a couple of fools who want to cut me down.
+Aku dikejar dua orang bodoh yang ingin menebasku.
 
 @235
-I see. Well, leave this to me.
+Begitu. Serahkan padaku.
 
 @236
-Thanks.
+Terima kasih.
 
 @237
-We can't make a scene here! Ryō-san, let's give up and fall back for now!
+Kita tak bisa membuat keributan di sini! Ryō-san, kita menyerah dan mundur dulu!
 
 @238
-What, running away, are you?
+Apa, kau lari, ya?
 
 @239
-Lie low in Edo and wait for a chance
+Berbaring diam di Edo dan tunggu kesempatan
 
 @240
-Oh! Isn't that Sakamoto?!
+Oh! Bukankah itu Sakamoto?!
 
 @242
-Ha ha ha! Found you!
+Ha ha ha! Ketemu kau!
 
 @243
-An upper samurai of the domain!
+Samurai atas dari han!
 
 @244
-You won't get away again! Give up!
+Kau tak akan lolos lagi! Menyerahlah!
 
 @245
-Hold it!
+Berhenti!
 
 @248
-Now, wait a moment.
+Nah, tunggu sebentar.
 
 @249
 Katsu-dono?!
 
 @250
-This man is my attendant. I can't have you taking him off as you please.
+Orang ini pengiringku. Aku tak bisa membiarkan kalian membawanya sesuka hati.
 
 @251
-What! This man is a Tosa deserter! Who are you to butt in?
+Apa! Orang ini pembelot Tosa! Siapa kau berani ikut campur?
 
 @252
-Katsu Kaishū, a shogunate retainer.
+Katsu Kaishū, pejabat keshogunan.
 
 @253
-Katsu? ...Surely not!
+Katsu? ...Jangan-jangan!
 
 @255
-...Navy Commissioner Katsu Awa-no-kami!!
+...Komisaris Angkatan Laut Katsu Awa-no-kami!!
 
 @256
-That's right. Would you step back, for my sake?
+Benar. Maukah kalian mundur, demi aku?
 
 @257
-W-wah... Damn! Sakamoto, you'll remember this!
+W-wah... Sial! Sakamoto, ingat ini!
 
 @258
-Ha ha, he's gone.
+Ha ha, mereka pergi.
 
 @259
-...Why did you help me?
+...Kenapa kau menolongku?
 
 @260
-Heh. I'd hate to let a promising young man be killed.
+Heh. Aku tak tega membiarkan orang muda berbakat terbunuh.
 
 @261
-I tried to cut you down, you know?
+Aku tadi hendak menebasmu, tahu?
 
 @262
-That was for the sake of this country too, wasn't it? You just went about it the wrong way; there's no malice in it. You've more backbone than a man who does nothing because he cares only for his own skin.
+Itu pun demi negeri ini, bukan? Kau hanya salah jalan; tak ada niat jahat di dalamnya. Kau punya lebih banyak nyali daripada orang yang tak berbuat apa-apa karena hanya peduli kulitnya sendiri.
 
 @264
-...How about it? Why not become my disciple?
+...Bagaimana? Kenapa tidak menjadi muridku?
 
 @265
-What?!
+Apa?!
 
 @266
-If you worry about Japan's future and want to do something, follow me. You won't regret it.
+Bila kau mengkhawatirkan masa depan Jepang dan ingin berbuat sesuatu, ikuti aku. Kau tak akan menyesal.
 
 @267
-...What a man!
+...Sungguh orang yang luar biasa!
 
 @268
-Come on, do it. It's for the best.
+Ayo, lakukan. Itu yang terbaik.
 
 @269
-"I'll do it"\n"No"
+"Akan kulakukan"\n"Tidak"
 
 @270
-...You win. I'll entrust my life to you.
+...Kau menang. Kuserahkan hidupku padamu.
 
 @271
-Ha ha, that's the spirit!
+Ha ha, semangat yang bagus!
 
 @272
-I can't do that! I won't go after your life anymore, so would you just leave me be?
+Aku tak bisa! Aku tak akan mengejar nyawamu lagi, jadi maukah kau membiarkanku?
 
 @273
-Is that so? A pity. Well, doing what you want is the best way anyway.
+Begitukah? Sayang. Yah, melakukan apa yang kau inginkan memang cara terbaik.
 

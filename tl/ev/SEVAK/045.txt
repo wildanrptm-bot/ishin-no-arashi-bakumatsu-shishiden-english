@@ -1,93 +1,93 @@
 @0
-A wanderer, as the Naval Training Institute is closing
+Seorang pengembara, karena Institut Pelatihan Angkatan Laut ditutup
 
 @1
-Flee to Chōshū
+Kabur ke Chōshū
 
 @4
-A wanderer, as the Naval Training Institute has closed
+Seorang pengembara, karena Institut Pelatihan Angkatan Laut telah ditutup
 
 @5
-Sakamoto-dono, is it?
+Sakamoto-dono, ya?
 
 @6
-I am Yamagata Aritomo, captain of the Kiheitai.
+Aku Yamagata Aritomo, kapten Kiheitai.
 
 @7
-The conservatives hold the domain government. Takasugi-san and Katsura-san are both missing.
+Kaum konservatif menguasai pemerintahan han. Takasugi-san dan Katsura-san keduanya hilang.
 
 @8
-Missing?!
+Hilang?!
 
 @9
-We of the Kiheitai, and the Yūgekitai with its rōnin, have been ordered to disband. I'm sorry, but there is no way I can shelter you.
+Kami dari Kiheitai, dan Yūgekitai dengan para rōninnya, diperintahkan bubar. Maaf, tapi tak ada cara aku bisa menampungmu.
 
 @11
-Sakamoto-dono, is it?
+Sakamoto-dono, ya?
 
 @12
-I am Yamagata Aritomo, captain of the Kiheitai.
+Aku Yamagata Aritomo, kapten Kiheitai.
 
 @13
-The conservatives hold the domain government. Takasugi-san and Katsura-san are both missing.
+Kaum konservatif menguasai pemerintahan han. Takasugi-san dan Katsura-san keduanya hilang.
 
 @14
-Missing?!
+Hilang?!
 
 @15
-We of the Kiheitai, and the Yūgekitai with its rōnin, have been ordered to disband. I'm sorry, but there is no way I can shelter you.
+Kami dari Kiheitai, dan Yūgekitai dengan para rōninnya, diperintahkan bubar. Maaf, tapi tak ada cara aku bisa menampungmu.
 
 @18
-Lie low in Mitajiri
+Bersembunyi di Mitajiri
 
 @21
-Kurata! You're safe!
+Kurata! Kau selamat!
 
 @22
-Takasugi-san drove the conservatives out of Chōshū!
+Takasugi-san mengusir kaum konservatif dari Chōshū!
 
 @24
-I met Takasugi-san, who was on the run in Kyūshū.
+Aku bertemu Takasugi-san, yang buron di Kyūshū.
 
 @25
-Takasugi-san and I seized the Chōshū fleet at Mitajiri, sailed up off Hagi and fired blanks. Ha ha ha, we gave the conservatives a proper fright!
+Takasugi-san dan aku merebut armada Chōshū di Mitajiri, berlayar sampai di depan Hagi dan menembakkan peluru kosong. Ha ha ha, kami membuat kaum konservatif sangat ketakutan!
 
 @27
-The Kiheitai led by Yamagata-san answered the call. After fierce fighting they scattered the pro-shogunate upper-samurai army!
+Kiheitai yang dipimpin Yamagata-san menjawab seruan. Setelah pertempuran sengit mereka mencerai-beraikan pasukan samurai atas pro-keshogunan!
 
 @28
-Well, splendid! Now we loyalists won't be left without a domain to take shelter in!
+Nah, bagus sekali! Sekarang kami kaum loyalis tak akan dibiarkan tanpa han untuk berlindung!
 
 @29
-No, Chōshū is still surrounded by enemies.
+Tidak, Chōshū masih dikelilingi musuh.
 
 @30
-Still, as long as Chōshū lives, there is hope.
+Tetap saja, selama Chōshū hidup, ada harapan.
 
 @31
-I wonder if Chōshū would shelter my comrades from the naval school?
+Aku ingin tahu apakah Chōshū mau menampung kawan-kawanku dari sekolah angkatan laut?
 
 @32
-Katsura-san has come back, so ask him.
+Katsura-san sudah kembali, jadi tanyakan padanya.
 
 @33
-Oh, Katsura-san is alive!
+Oh, Katsura-san hidup!
 
 @34
-He should be at his house in Hagi.
+Ia seharusnya ada di rumahnya di Hagi.
 
 @36
-Katsura-san! Well, it's good to see you back alive!
+Katsura-san! Nah, senang melihatmu kembali hidup-hidup!
 
 @37
-I've been in danger many times. And what are you doing now?
+Aku sudah berkali-kali dalam bahaya. Dan apa yang kau lakukan sekarang?
 
 @38
-That's what I wanted to talk to you about.
+Itu yang ingin kubicarakan denganmu.
 
 @40
-I want you to take in the students of the naval school.
+Aku ingin kau menampung para murid sekolah angkatan laut.
 
 @41
-Oh, is that all? Use the Shōkenkaku at Mitajiri. Nakaoka-kun and Ike-kun are there, so you'll feel at home.
+Oh, hanya itu? Pakai Shōkenkaku di Mitajiri. Nakaoka-kun dan Ike-kun ada di sana, jadi kau akan merasa di rumah.
 

@@ -1,64 +1,64 @@
 # GATE (checkpoints) and HANA (hanafuda, Koi-Koi) overlay strings
-GATE:8015b858	Checkpoint at %s. It is %s dangerous. Try passing anyway?
-GATE:8015b894	rather
-GATE:8015b89c	a bit
-GATE:8015b8a4	very
-GATE:8015b8b8	Sneak by the Back Road
-GATE:8015b8d0	Go Back the Way You Came
-GATE:8015b8e4	You slipped past the checkpoint.
-GATE:8015b900	Hm? A rustling in the grass...
-GATE:8015b920	...They seem to have noticed.\nOh well, we'll go through the checkpoint.
-GATE:8015b950	Then we shall pass the checkpoint.
-GATE:8015b968	Next! Come through.
-GATE:8015b97c	W-why, %s-dono!\nThank you for your service.
-GATE:8015b9a4	Hm? That face, if I recall...\nWell, no matter. Go on.
-GATE:8015b9d4	Very well. You may pass.
-GATE:8015b9f0	Hold! Sir, wait a moment!\nGive your name...
-GATE:8015ba24	We seem to be suspected.\nI shall give an alias.
-GATE:8015ba4c	I am %s, this man's wife.
-GATE:8015ba9c	...\nI see. I was mistaken.\nPlease, go through.
-GATE:8015bad4	Excuse me...
-GATE:8015bb18	Outrageous thief
-GATE:8015bb2c	Vile foe of the shogunate
-GATE:8015bb44	Checkpoint breaker
-GATE:8015bb58	Murderous villain
-GATE:8015bb6c	Slayer of elders
-GATE:8015bb84	Heinous domain deserter
-GATE:8015bbb4	Roar
-GATE:8015bbc0	Break Through
+GATE:8015b858	Pos jaga di %s. %s berbahaya. Tetap coba lewat?
+GATE:8015b894	Agak
+GATE:8015b89c	Cukup
+GATE:8015b8a4	Sangat
+GATE:8015b8b8	Menyelinap Lewat Jalan Belakang
+GATE:8015b8d0	Kembali ke Arah Semula
+GATE:8015b8e4	Kau berhasil menyelinap melewati pos jaga.
+GATE:8015b900	Hm? Ada suara di rumput...
+GATE:8015b920	...Sepertinya mereka menyadari.\nYah, kita lewati saja pos jaganya.
+GATE:8015b950	Kalau begitu kita lewati pos jaga.
+GATE:8015b968	Berikutnya! Silakan lewat.
+GATE:8015b97c	A-ah, %s-dono!\nTerima kasih atas pengabdianmu.
+GATE:8015b9a4	Hm? Wajah itu, kalau tak salah...\nYah, tak apa. Silakan.
+GATE:8015b9d4	Baiklah. Kau boleh lewat.
+GATE:8015b9f0	Berhenti! Tuan, tunggu sebentar!\nSebutkan namamu...
+GATE:8015ba24	Sepertinya kita dicurigai.\nAkan kuberikan nama palsu.
+GATE:8015ba4c	Saya %s, istri orang ini.
+GATE:8015ba9c	...\nBegitu. Aku keliru.\nSilakan lewat.
+GATE:8015bad4	Permisi...
+GATE:8015bb18	Pencuri kurang ajar
+GATE:8015bb2c	Musuh bejat keshogunan
+GATE:8015bb44	Penerobos pos jaga
+GATE:8015bb58	Penjahat pembunuh
+GATE:8015bb6c	Pembunuh orang tua
+GATE:8015bb84	Desertir domain keji
+GATE:8015bbb4	Mengaum
+GATE:8015bbc0	Terobos
 GATE:8015bbcc	...Hah!
-GATE:8015bbdc	the notorious 
-GATE:8015bbec	You are %s%s!\n%s%sSurrender quietly!
+GATE:8015bbdc	si terkenal 
+GATE:8015bbec	Kau %s%s!\n%s%sMenyerahlah dengan tenang!
 GATE:8015bc14	!\n
-GATE:8015bc1c	Yaaah! Out of my way!%s
-GATE:8015bc40	\nEveryone! Run!
-GATE:8015bc54	Hey! Stop right there!
+GATE:8015bc1c	Yaaah! Minggir!%s
+GATE:8015bc40	\nSemua! Lari!
+GATE:8015bc54	Hei! Berhenti di situ!
 GATE:8015bc6c	.
-GATE:8015bc74	Phew, that was close.\nI'm safe now%s
-GATE:8015bca0	Fool, you're a rat in a trap!\nCome quietly!
-GATE:8015bcd0	No help for it...\nWe must fight%s
-GATE:8015bcf0	Begone!!!\nI'm in a hurry...\nMove, unless you want to die.
-GATE:8015bd2c	Begone!!!\nI'm a strong one.\nStand aside or you'll get hurt.
-GATE:8015bd6c	Begone!!!\nMove, or die...
-GATE:8015bd94	Begone!!!\nI don't wish to kill needlessly...\nForgive me, but stand aside...
+GATE:8015bc74	Fiuh, nyaris.\nAku aman sekarang%s
+GATE:8015bca0	Bodoh, kau tikus dalam perangkap!\nMenyerahlah!
+GATE:8015bcd0	Tak ada jalan lain...\nKita harus bertarung%s
+GATE:8015bcf0	Minggir!!!\nAku sedang buru-buru...\nPindah, kalau tak mau mati.
+GATE:8015bd2c	Minggir!!!\nAku ini kuat.\nMinggir atau kau terluka.
+GATE:8015bd6c	Minggir!!!\nPindah, atau mati...
+GATE:8015bd94	Minggir!!!\nAku tak ingin membunuh tanpa perlu...\nMaaf, tapi minggir...
 GATE:8015bdd0	Ugh...
-GATE:8015bddc	How impudent!\nThe thief grows bold, indeed!\nSurrender quietly!
-GATE:8015be24	Big talk for a petty official.\nLooks like it's a fight, then.
-GATE:8015be64	Whoops, that failed.\nNothing for it, we must fight.
-GATE:8015be98	No help for it, we must fight...
-GATE:8015bebc	If caught, it will go badly. Is that all right?
-GATE:8015bef0	Hm, a commendable attitude.\nBut I show no mercy!\nSeize the culprit%s!
+GATE:8015bddc	Kurang ajar!\nSi pencuri makin berani saja!\nMenyerahlah dengan tenang!
+GATE:8015be24	Besar mulut untuk pejabat kecil.\nSepertinya kita memang harus berkelahi.
+GATE:8015be64	Ups, gagal.\nTak ada jalan lain, kita harus bertarung.
+GATE:8015be98	Tak ada jalan lain, kita harus bertarung...
+GATE:8015bebc	Kalau tertangkap, akibatnya buruk. Boleh?
+GATE:8015bef0	Hm, sikap yang patut dipuji.\nTapi aku tak kenal ampun!\nTangkap pelakunya%s!
 GATE:8015bf38	s
-HANA:8015b88c	 The opponent's luck always seems better than one's own.\n Some tactless guests cry "Cheat!", but we never stoop to such sly tricks, you know.
-HANA:8015b924	 It is hard to remember which cards need no hurry to take. Then you can hold them in separate hands, right and left.\n  {C6}Note: this trick cannot be used in this game.{C7}
-HANA:8015b9d8	 When the opponent discards a card, remember which flower cards remain.\n Cards of that flower are {C6}safe to take without hurry{C7}, you see.
-HANA:8015ba6c	 When you can win with cards {C5}certain to be taken{C7}, do not win at once; keep them.\n When no other cards can be taken, {C6}keep them even if you must discard other cards{C7} and press for a bigger hand. That marks a master.
-HANA:8015bb2c	 When the opponent needs just one more card for a yaku, avoid putting out cards of that flower.\n For instance, if they hold the boar and deer and a Peony card appears, snatch it up quickly.
-HANA:8015bbcc	 When four cards of one flower gather between the field and your hand, all of that flower is {C5}certainly{C7} yours.\n Then there is no need to take them in a hurry.
-HANA:8015bc7c	 If the opponent could not take a card last turn, {C6}pick up the card they discarded{C7}.\n With nothing to take, one is tempted to discard from a flower with two cards.
-HANA:8015bd14	 It is important to remember which flower holds which yaku card.\n If you forget a yaku, press {M3} during the game, and I will tell you.
-HANA:8015be64	Three cards of one flower, so I'll gather them.\n
-HANA:8015be9c	Dealer: 6 mon\n
+HANA:8015b88c	 Keberuntungan lawan selalu tampak lebih baik daripada milik sendiri.\n Sebagian tamu kurang ajar berseru "Curang!", tapi kami tak pernah turun ke tipuan licik begitu, kau tahu.
+HANA:8015b924	 Sulit mengingat kartu mana yang tak perlu buru-buru diambil. Kalau begitu, kau bisa memegangnya di tangan terpisah, kanan dan kiri.\n  {C6}Catatan: trik ini tak bisa dipakai dalam permainan ini.{C7}
+HANA:8015b9d8	 Saat lawan membuang kartu, ingat bunga mana yang kartunya tersisa.\n Kartu bunga itu {C6}aman diambil tanpa buru-buru{C7}, kau tahu.
+HANA:8015ba6c	 Bila kau bisa menang dengan kartu yang {C5}pasti terambil{C7}, jangan menang langsung; simpanlah.\n Bila tak ada kartu lain yang bisa diambil, {C6}simpanlah meski harus membuang kartu lain{C7} dan tekan untuk tangan lebih besar. Itulah tanda ahli.
+HANA:8015bb2c	 Bila lawan hanya butuh satu kartu lagi untuk yaku, hindari mengeluarkan kartu bunga itu.\n Misalnya, jika mereka memegang babi hutan dan rusa lalu muncul kartu Peony, sambar cepat.
+HANA:8015bbcc	 Bila empat kartu satu bunga berkumpul antara meja dan tanganmu, seluruh bunga itu {C5}pasti{C7} milikmu.\n Maka tak perlu buru-buru mengambilnya.
+HANA:8015bc7c	 Jika lawan tak bisa mengambil kartu pada giliran lalu, {C6}ambillah kartu yang mereka buang{C7}.\n Karena tak ada yang bisa diambil, orang tergoda membuang dari bunga yang kartunya dua.
+HANA:8015bd14	 Penting mengingat bunga mana yang menyimpan kartu yaku mana.\n Jika lupa suatu yaku, tekan {M3} saat bermain, dan akan kuceritakan.
+HANA:8015be64	Tiga kartu satu bunga, jadi kuambil semuanya.\n
+HANA:8015be9c	Pembagi: 6 mon\n
 HANA:8015beb8	Gokō: 15 mon\n
 HANA:8015becc	Shikō: 10 mon\n
 HANA:8015bedc	Ame-Shikō: 8 mon\n
@@ -71,111 +71,111 @@ HANA:8015bf48	Tsukimi-zake: 3 mon\n
 HANA:8015bf5c	Tane: %s mon\n
 HANA:8015bf6c	Tan: %s mon\n
 HANA:8015bf7c	Kasu: %s mon\n
-HANA:8015bf8c	Total: %s mon\n
-HANA:8015bf9c	Hehehe... pardon me.\n
-HANA:8015bfb4	Oh, I give up.\n
-HANA:8015bfc8	Master, luck is not with you.\nLet us stop here.\n
-HANA:8015c004	How cruel. I surrender.\n
-HANA:8015c024	Master, you're strong.\n
-HANA:8015c03c	Oh my, a draw.\n
-HANA:8015c058	Hehehe... You let me win? How happy I am.\n
-HANA:8015c0a4	Changing the settings.
-HANA:8015c0b8	Now, the finer points.
-HANA:8015c0d0	Shall we play with\nTsukimi-zake and\nHanami-zake "on"?
-HANA:8015c0fc	Shall we leave out\nsuch cheap yaku as\nmoon and blossom\nviewing?
-HANA:8015c13c	Let us not allow a\nwin by moon viewing\nor blossom viewing alone.
-HANA:8015c174	What of moon and\nblossom viewing?
-HANA:8015c190	I'm not very good at hanafuda.\nGo easy on me, please.
-HANA:8015c1d0	Then let's begin.
-HANA:8015c1e4	Even if my opponent is a guest,\nI won't go easy on you.
-HANA:8015c218	Oh, do look at this!\nI'm so happy!
-HANA:8015c24c	Oh, how cruel!
-HANA:8015c260	Hehe, I have the\nAkatan now!
-HANA:8015c280	Oh, I was beaten!
-HANA:8015c294	Hehe, I made the\nAotan!
+HANA:8015bf8c	Jumlah: %s mon\n
+HANA:8015bf9c	Hehehe... maafkan aku.\n
+HANA:8015bfb4	Ah, aku menyerah.\n
+HANA:8015bfc8	Tuan, keberuntungan tak berpihak padamu.\nMari kita berhenti di sini.\n
+HANA:8015c004	Kejam sekali. Aku menyerah.\n
+HANA:8015c024	Tuan, kau kuat.\n
+HANA:8015c03c	Ya ampun, seri.\n
+HANA:8015c058	Hehehe... Kau membiarkanku menang? Aku senang sekali.\n
+HANA:8015c0a4	Mengubah pengaturan.
+HANA:8015c0b8	Nah, soal rinciannya.
+HANA:8015c0d0	Apakah kita main dengan\nTsukimi-zake dan\nHanami-zake "aktif"?
+HANA:8015c0fc	Apakah kita biarkan\nyaku murah seperti\nmelihat bulan dan\nbunga?
+HANA:8015c13c	Jangan biarkan menang\nhanya karena melihat\nbulan atau bunga.
+HANA:8015c174	Bagaimana dengan\nmelihat bulan dan bunga?
+HANA:8015c190	Aku tak pandai hanafuda.\nTolong jangan terlalu keras.
+HANA:8015c1d0	Kalau begitu mari mulai.
+HANA:8015c1e4	Meski lawanku tamu,\naku takkan melunak.
+HANA:8015c218	Oh, lihat ini!\nAku senang sekali!
+HANA:8015c24c	Oh, kejam sekali!
+HANA:8015c260	Hehe, Akatan\nkini milikku!
+HANA:8015c280	Oh, aku kalah!
+HANA:8015c294	Hehe, Aotan\nberhasil kubuat!
 HANA:8015c2b0	Hehehe
-HANA:8015c2bc	Hehe, I took a\nlovely card.
-HANA:8015c2d8	Oh no, you took\nan important one!
-HANA:8015c2f8	Hehe, pardon me.
-HANA:8015c310	You had it? How\nsly of you!
-HANA:8015c330	Yes! What\nluck!
-HANA:8015c348	Oh, you'll take\nthat one?
-HANA:8015c36c	I can't let you\ntake this one.
-HANA:8015c390	To be safe, I'll\ntake this one.
-HANA:8015c3b4	Oh, really...\nYou are so careful.
-HANA:8015c3d8	Oh, really, this\nis too much...
-HANA:8015c3f8	Oh dear,\nno luck at all.
-HANA:8015c414	Hehe,\nhow unfortunate.
-HANA:8015c42c	Yay, I knew\nit would come!
-HANA:8015c444	My, you pick well.
-HANA:8015c458	Hehe, pardon me.
-HANA:8015c46c	Now I can't take\nanything.
-HANA:8015c48c	Oh no, I drew a\nbad card.
-HANA:8015c4a8	You gave me a\nlovely card.
-HANA:8015c4c8	Master, surely,
-HANA:8015c4d8	\nYou couldn't\ntake that one.
-HANA:8015c4f8	Which one will you play?
-HANA:8015c50c	That is not the card.
-HANA:8015c520	Three cards of one\nflower, so I'll\ngather them.
-HANA:8015c558	Four cards of one\nflower, so I'll\ndeal again.
-HANA:8015c58c	It's your turn, Master.
-HANA:8015c5a0	What are you doing?
-HANA:8015c5b4	Do hurry, please.
-HANA:8015c5c8	I'll take that\ncard, if I may.
-HANA:8015c5e8	About time to\ntake one, I think.
-HANA:8015c608	Hmm... this\none, maybe...?
-HANA:8015c62c	Hmm, I'll throw\nthis away.
-HANA:8015c64c	No good cards...
-HANA:8015c660	That was close,\ndear me.
-HANA:8015c678	Hehe, I win first.
-HANA:8015c688	Of course, I'll\nkoi-koi, if I may.
-HANA:8015c6b0	Oh, mercy,\nplease.
-HANA:8015c6cc	What to do...\nVery well, I'll\nkoi-koi.
-HANA:8015c6f4	All or nothing.\nI'll koi-koi.
-HANA:8015c714	Oh, how manly!\nBut who knows how\nit will go.
-HANA:8015c748	How bold...\nLet me see what\nyou can do.
-HANA:8015c77c	At this rate I\nlose... Nothing\nfor it but to\nkoi-koi.
-HANA:8015c7b8	Koi-koi...\nHmm...\nI'll skip it.
-HANA:8015c7e0	Oh, is it over\nalready?
-HANA:8015c7fc	I'll quit while\nI'm ahead.
+HANA:8015c2bc	Hehe, kuambil\nkartu cantik.
+HANA:8015c2d8	Oh tidak, kau ambil\nyang penting!
+HANA:8015c2f8	Hehe, maaf.
+HANA:8015c310	Kau menyimpannya? Licik\nsekali kau!
+HANA:8015c330	Yes! Beruntung\nsekali!
+HANA:8015c348	Oh, kau mau ambil\nyang itu?
+HANA:8015c36c	Tak bisa kubiarkan\nkau ambil ini.
+HANA:8015c390	Daripada bingung,\nkuambil ini.
+HANA:8015c3b4	Oh, sungguh...\nKau sangat hati-hati.
+HANA:8015c3d8	Oh, ini sudah\nketerlaluan...
+HANA:8015c3f8	Ya ampun,\ntak ada rezeki.
+HANA:8015c414	Hehe,\nsayang sekali.
+HANA:8015c42c	Yay, kutahu\npasti datang!
+HANA:8015c444	Wah, kau pandai memilih.
+HANA:8015c458	Hehe, maaf.
+HANA:8015c46c	Kini aku tak bisa\nambil apa pun.
+HANA:8015c48c	Oh tidak, kudapat\nkartu buruk.
+HANA:8015c4a8	Kau memberiku\nkartu cantik.
+HANA:8015c4c8	Tuan, sungguh,
+HANA:8015c4d8	\nKau tak bisa\nambil yang itu.
+HANA:8015c4f8	Yang mana akan kau mainkan?
+HANA:8015c50c	Bukan itu kartunya.
+HANA:8015c520	Tiga kartu satu\nbunga, jadi kuambil\nsemuanya.
+HANA:8015c558	Empat kartu satu\nbunga, jadi kubagi\nulang.
+HANA:8015c58c	Giliranmu, Tuan.
+HANA:8015c5a0	Sedang apa kau?
+HANA:8015c5b4	Tolong cepatlah.
+HANA:8015c5c8	Kuambil kartu\nitu, ya.
+HANA:8015c5e8	Sudah waktunya\nmengambil satu.
+HANA:8015c608	Hmm... yang\nini, mungkin...?
+HANA:8015c62c	Hmm, kubuang\nyang ini.
+HANA:8015c64c	Tak ada kartu bagus...
+HANA:8015c660	Nyaris,\nastaga.
+HANA:8015c678	Hehe, aku menang dulu.
+HANA:8015c688	Tentu, aku\nkoi-koi, ya.
+HANA:8015c6b0	Oh, tolong\nampuni aku.
+HANA:8015c6cc	Apa ya...\nBaiklah, aku\nkoi-koi.
+HANA:8015c6f4	Habis-habisan.\nAku koi-koi.
+HANA:8015c714	Oh, gagahnya!\nTapi siapa tahu\nhasilnya.
+HANA:8015c748	Berani juga...\nCoba kulihat\nkemampuanmu.
+HANA:8015c77c	Kalau begini aku\nkalah... Tak ada\njalan lain selain\nkoi-koi.
+HANA:8015c7b8	Koi-koi...\nHmm...\nKulewati.
+HANA:8015c7e0	Oh, sudah\nselesai?
+HANA:8015c7fc	Aku berhenti\nselagi unggul.
 HANA:8015c818	Hehe...
-HANA:8015c824	I give up...
-HANA:8015c838	Beating my koi-koi...\nMaster, you're a\ntrue gambler.
-HANA:8015c874	Thank you.\nYou let me win?\nI'm so happy.
-HANA:8015c8ac	Master, luck is\nnot with you.\nLet us stop here.
-HANA:8015c8e0	Master, you\nare strong.
-HANA:8015c8f8	I give up.\nI surrender.
-HANA:8015c918	Whoever draws the\nlater month's card\ndeals. Please pick\none.
-HANA:8015c950	I'll take this...
-HANA:8015c960	I drew
-HANA:8015c968	)\n\n\nYou deal, Master.
-HANA:8015c984	)\n\n\nI deal.
-HANA:8015c99c	I also drew
-HANA:8015c9a4	)\n\n\nSame month, so\nwe draw again.
-HANA:8015c9d0	Studying my play,\nare you?
-HANA:8015c9f8	Let's just play\nnormally.
-HANA:8015ca14	Time to end\nthis, I think.
-HANA:8015ca30	What?!
-HANA:8015ca40	What luck!
-HANA:8015ca50	Oh, that's\ntoo much.
-HANA:8015ca74	I lost. But I\ncan't hand it\nover yet...
-HANA:8015caa8	Hehe...\nYou've a way to go.
-HANA:8015cac4	Hehe...\nI was waiting\nfor that card.
-HANA:8015caec	...?\nYou wish to\ncontinue?
+HANA:8015c824	Aku menyerah...
+HANA:8015c838	Mengalahkan koi-koiku...\nTuan, kau benar-benar\npenjudi sejati.
+HANA:8015c874	Terima kasih.\nKau membiarkanku menang?\nAku senang sekali.
+HANA:8015c8ac	Tuan, keberuntungan\ntak berpihak padamu.\nMari berhenti di sini.
+HANA:8015c8e0	Tuan, kau\nkuat sekali.
+HANA:8015c8f8	Aku menyerah.\nKuberikan ini.
+HANA:8015c918	Siapa yang menarik\nkartu bulan lebih\nakhir, dialah pembagi.\nSilakan pilih satu.
+HANA:8015c950	Kuambil ini...
+HANA:8015c960	Aku menarik
+HANA:8015c968	)\n\n\nKau yang membagi, Tuan.
+HANA:8015c984	)\n\n\nAku yang membagi.
+HANA:8015c99c	Aku juga menarik
+HANA:8015c9a4	)\n\n\nBulan sama, jadi\nkita tarik lagi.
+HANA:8015c9d0	Kau mengamati\npermainanku, ya?
+HANA:8015c9f8	Ayo bermain\nbiasa saja.
+HANA:8015ca14	Sepertinya sudah\nwaktunya berakhir.
+HANA:8015ca30	Apa?!
+HANA:8015ca40	Beruntung sekali!
+HANA:8015ca50	Oh, itu\nketerlaluan.
+HANA:8015ca74	Aku kalah. Tapi\nbelum bisa kuserahkan\nbegitu saja...
+HANA:8015caa8	Hehe...\nKau masih jauh.
+HANA:8015cac4	Hehe...\nAku menunggu\nkartu itu.
+HANA:8015caec	...?\nKau mau\nmelanjutkan?
 HANA:8015cc94	Koi-koi?
-HANA:8015cca4	All or nothing. I'll koi-koi.\n
-HANA:8015ccc4	No koi-koi for me.\n
-HANA:8015cd08	Month %s\n
-HANA:8015cd10	Rounds: %s\n
-HANA:8015cd1c	 Whoever draws the later month's card deals.\n Please pick one.\n
-HANA:8015cd58	%s (month %s)?\n
-HANA:8015cd64	 I drew %s (month %s).\n
-HANA:8015cd7c	 I deal.\n
-HANA:8015cd90	 You deal, Master.\n
-HANA:8015cdc0	{M0}: Back to Menu
-HANA:8015cdd4	Yaku Help
-HANA:8015cde0	Card Help
-HANA:8015cdec	Month %s
+HANA:8015cca4	Habis-habisan. Aku koi-koi.\n
+HANA:8015ccc4	Aku tak koi-koi.\n
+HANA:8015cd08	Bulan %s\n
+HANA:8015cd10	Ronde: %s\n
+HANA:8015cd1c	 Siapa yang menarik kartu bulan lebih akhir, dialah pembagi.\n Silakan pilih satu.\n
+HANA:8015cd58	%s (bulan %s)?\n
+HANA:8015cd64	 Aku menarik %s (bulan %s).\n
+HANA:8015cd7c	 Aku yang membagi.\n
+HANA:8015cd90	 Kau yang membagi, Tuan.\n
+HANA:8015cdc0	{M0}: Kembali ke Menu
+HANA:8015cdd4	Bantuan Yaku
+HANA:8015cde0	Bantuan Kartu
+HANA:8015cdec	Bulan %s
 HANA:8016fdcc	-
 HANA:8016d5b0	Iris
 HANA:8016da48	Iris

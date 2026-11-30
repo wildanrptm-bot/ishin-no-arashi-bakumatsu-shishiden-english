@@ -1,282 +1,282 @@
 # MP overlay, second half 8015e745-8fffffff: persuasion openers, geisha party and drinking games, meals and bills, trust and souvenirs, meeting menus, patrol orders, hanafuda and persuasion arts, info lines, study and dōjō exams
-MP:8015e78c	I shall show you that endless jōi talk changes nothing.
-MP:8015e7dc	I shall have you see that pointless fighting at home must be avoided.
-MP:8015e828	You must understand that without a fight, no true change is born.
-MP:8015e870	For the country, speak your mind freely!
-MP:8015e8a0	Well, I'll hear you out over a drink.
-MP:8015e8ec	Then let me hear what you have to say.
-MP:8015e9dc	Hee hee... you really are an odd one, Sakamoto-sama.\nWhatever are you thinking...
-MP:8015ea2c	Um...\nSakamoto-sama, about me...
-MP:8015ea4c	Oh, I seem to have got tipsy...\nPlease pay no mind to that.\nCome, let's drink more!
-MP:8015eaa8	Hm, I'm quite drunk.\nBy the way, Sakamoto-kun, can you do disguises?
-MP:8015eaec	A disguise helps throw pursuers off the scent when it counts.
-MP:8015eb24	Behold my magnificent disguise!
-MP:8015eb48	Oh, how marvellous!\nPerfect!
-MP:8015eb68	Heh... surprised, Sakamoto-kun?
-MP:8015eb88	It took great toil and study to get this far.\nHa ha ha!
-MP:8015ebc8	Come, Sakamoto-kun!\nToday let us drink and talk till dawn!
-MP:8015ec0c	Ha ha ha! What fun today!\nRight, time for a dodoitsu!\nSakamoto-kun! The shamisen!
-MP:8015ec5c	W-well...
-MP:8015ec6c	Right! I'll show the spirit of a Chōshū shishi!
-MP:8015ec9c	Takasugi Shinsaku's one-man show went on and on...
-MP:8015ecc4	You drink quite well now, Toshi!\nHow delightful! Gahaha!
-MP:8015ed00	Right, watch closely, Toshi.\nOnly Lord Kiyomasa and I can do this!\nAaaah...
-MP:8015ed50	Kondō thrusts his fist in and out of his huge mouth...
-MP:8015ed84	...\n(What a huge mouth the man has...)
-MP:8015edb0	How's that? Magnificent, isn't it?\nGahaha!
-MP:8015eddc	And so they plunged into a roaring banquet...
-MP:8015ee14	%s has passed out drunk.\nA poor head for drink, it seems.
-MP:8015ee50	You are challenged to a drinking contest.\nAccept?
-MP:8015ee80	Very well, a drinking contest.\nIt is decided by button mashing.\nPress {M0} and {M3} alternately and fast.
-MP:8015eee4	%s's Tolerance rose by %s!
-MP:8015eefc	You lost the drinking contest.\nYou seem to have forced down too much.\n(Minors must not drink alcohol!)
-MP:8015ef64	A nostalgic children's song went straight to %s's heart...
-MP:8015efa4	Then the gekkin's lovely tune rang out, and time flowed gently...
-MP:8015efe4	After that, shamisen and song never ceased...
-MP:8015f018	After that, %s's singing never ceased.
-MP:8015f044	Then %s recited a shigin poem in a ringing voice...
-MP:8015f068	You are challenged to a sumo bout.\nAccept?
-MP:8015f094	Very well, a sumo bout.\nIt is decided by mashing: press {M0} and {M3} alternately and fast.
-MP:8015f0f0	Wh-what! Ugh!\n...\n(What a man...)
-MP:8015f150	%s's crude fire-breathing party trick froze the room...
-MP:8015f1ac	You are challenged to a sword match.\nSpar with them?
-MP:8015f1e0	Talk of a shared hobby livened up the gathering.
-MP:8015f284	Got %s.
-MP:8015f294	detached
-MP:8015f2a0	gloomy
-MP:8015f2a8	genial
-MP:8015f2b4	bright
-MP:8015f2bc	Moderate
-MP:8015f2c4	Militant
+MP:8015e78c	Akan kutunjukkan bahwa omongan jōi tanpa akhir tak mengubah apa pun.
+MP:8015e7dc	Akan kubuat kau melihat bahwa perkelahian sia-sia di dalam negeri harus dihindari.
+MP:8015e828	Kau harus paham bahwa tanpa pertarungan, tak ada perubahan sejati.
+MP:8015e870	Demi negeri, katakan isi pikiranmu dengan bebas!
+MP:8015e8a0	Nah, akan kudengar kau sambil minum.
+MP:8015e8ec	Kalau begitu mari kudengar apa yang mau kau katakan.
+MP:8015e9dc	Hihi... kau memang orang aneh, Sakamoto-sama.\nApa gerangan yang kau pikirkan...
+MP:8015ea2c	Um...\nSakamoto-sama, soal diriku...
+MP:8015ea4c	Oh, sepertinya aku mulai mabuk...\nTolong jangan pedulikan itu.\nAyo, minum lagi!
+MP:8015eaa8	Hm, aku cukup mabuk.\nNgomong-ngomong, Sakamoto-kun, kau bisa menyamar?
+MP:8015eaec	Penyamaran membantu mengelabui pengejar saat genting.
+MP:8015eb24	Lihatlah penyamaranku yang hebat!
+MP:8015eb48	Oh, luar biasa!\nSempurna!
+MP:8015eb68	Heh... kaget, Sakamoto-kun?
+MP:8015eb88	Butuh kerja keras dan belajar untuk sampai di sini.\nHa ha ha!
+MP:8015ebc8	Ayo, Sakamoto-kun!\nHari ini mari minum dan bicara sampai pagi!
+MP:8015ec0c	Ha ha ha! Seru sekali hari ini!\nBaik, waktunya dodoitsu!\nSakamoto-kun! Shamisennya!
+MP:8015ec5c	B-baiklah...
+MP:8015ec6c	Baik! Akan kutunjukkan jiwa shishi Chōshū!
+MP:8015ec9c	Pertunjukan tunggal Takasugi Shinsaku berlangsung terus...
+MP:8015ecc4	Kau sekarang jago minum, Toshi!\nMenyenangkan sekali! Gahaha!
+MP:8015ed00	Baik, perhatikan baik-baik, Toshi.\nHanya Tuan Kiyomasa dan aku yang bisa ini!\nAaaah...
+MP:8015ed50	Kondō memasukkan dan mengeluarkan tinjunya dari mulutnya yang besar...
+MP:8015ed84	...\n(Mulut orang ini besar sekali...)
+MP:8015edb0	Bagaimana? Hebat, bukan?\nGahaha!
+MP:8015eddc	Demikianlah mereka terjerumus dalam pesta yang riuh...
+MP:8015ee14	%s tumbang karena mabuk.\nSepertinya tak tahan minum.
+MP:8015ee50	Kau ditantang adu minum.\nTerima?
+MP:8015ee80	Baiklah, adu minum.\nPemenangnya ditentukan dengan menekan tombol.\nTekan {M0} dan {M3} bergantian secepatnya.
+MP:8015eee4	Toleransi %s naik %s!
+MP:8015eefc	Kau kalah adu minum.\nSepertinya kau terlalu banyak menenggak.\n(Anak di bawah umur tak boleh minum alkohol!)
+MP:8015ef64	Lagu anak-anak yang membangkitkan nostalgia menusuk hati %s...
+MP:8015efa4	Lalu alunan indah gekkin bergema, dan waktu mengalir lembut...
+MP:8015efe4	Setelah itu, shamisen dan nyanyian tak berhenti...
+MP:8015f018	Setelah itu, nyanyian %s tak berhenti.
+MP:8015f044	Lalu %s membacakan puisi shigin dengan suara lantang...
+MP:8015f068	Kau ditantang adu sumō.\nTerima?
+MP:8015f094	Baiklah, adu sumō.\nDitentukan dengan menekan tombol: tekan {M0} dan {M3} bergantian secepatnya.
+MP:8015f0f0	A-apa! Ugh!\n...\n(Orang macam apa ini...)
+MP:8015f150	Jurus menyemburkan api yang kasar dari %s membekukan ruangan...
+MP:8015f1ac	Kau ditantang adu pedang.\nBerlatih dengan mereka?
+MP:8015f1e0	Obrolan soal hobi bersama menghidupkan suasana.
+MP:8015f284	Mendapat %s.
+MP:8015f294	menyendiri
+MP:8015f2a0	murung
+MP:8015f2a8	ramah
+MP:8015f2b4	ceria
+MP:8015f2bc	Moderat
+MP:8015f2c4	Militan
 MP:8015f2cc	Jōi
-MP:8015f2d4	Open-country
+MP:8015f2d4	Pro-Buka Negeri
 MP:8015f2dc	Sonnō
 MP:8015f2e4	Sabaku
-MP:8015f2ec	I'm worn out somehow.\nI've no mind for a long talk.
-MP:8015f320	I'm worn out today.\nNot in the mood for a long talk.
-MP:8015f358	I'm tired today.\nI don't feel up to a long talk.
-MP:8015f390	I'm worn out today.\nLet's save the long talk for another time.
-MP:8015f3c0	I am weary today.\nForgive me; another day.
-MP:8015f3f4	I am exhausted from a busy day.\nAnother day, please.
-MP:8015f42c	Shall we order a meal?
-MP:8015f444	Then I shall decline too.
-MP:8015f460	Very well, then.\nExcuse me, but I'll order for myself.
-MP:8015f498	Is that so...\nThen I shall decline too.
-MP:8015f4c8	Is that so...\nThen with your leave, I'll order only mine.
-MP:8015f504	Aw, no fun at all.\nWell, I'll skip it then.
-MP:8015f530	Fine, then I'll order just one.\nIt may look tasty, but I won't share.
-MP:8015f578	Oh, then I'll skip it too.
-MP:8015f59c	Very well, I'll order only my portion.\nYou there! Bring one meal!
-MP:8015f5e8	Split the Bill
-MP:8015f5f8	I'll Pay
-MP:8015f604	Make Them Pay
-MP:8015f618	Well, it's hardly my place to treat you.\nLet's not order.
-MP:8015f650	Is that so?\nThen we'll skip it.
-MP:8015f678	Well, I'd hate to look as if I'm doing you a favour, so I won't order.
-MP:8015f6ac	What, oh well.\nThen let's not order.
-MP:8015f6e4	I see, then let's skip it.
-MP:8015f704	Well, I've no reason to pay.\nNo order, then.
-MP:8015f730	In that case, allow me to pay.
-MP:8015f760	Is that so...\nWell, leave this to me.
-MP:8015f790	Well, if that's how it is, fair enough.\nToday's on me.
-MP:8015f7c8	Well, if that's how it is, so be it.\nYou'll owe me one for today.
-MP:8015f804	Well, no need to be shy.\nHelp yourself.
-MP:8015f834	Hoh, you'd have me pay...\nVery well, I'll cover this.
-MP:8015f860	Have you no sense of restraint...\nNo, no, help yourself...
-MP:8015f894	Pray think nothing of the bill and enjoy yourself.
-MP:8015f8c4	Hm...\nN-no, don't hold back...
-MP:8015f8e0	Ha ha ha! No, help yourself.\nYou've done well out of this, K2.
-MP:8015f914	Honestly, I'm no match for you, K2.\nGo on, don't hold back.
-MP:8015f940	Ugh... oh, all right.\nToday's on me, so go ahead.
-MP:8015f984	Ha ha ha! An amusing fellow.\nHelp yourself, then.
-MP:8015f9b4	The cheek of it...\nOh, very well, I'll pay.
-MP:8015f9f0	What about the bill?
-MP:8015fa08	Well then, I'll take your treat.\nMy, how kind of you.
-MP:8015fa3c	I'd like to order something too, but I'm short today...
-MP:8015fa70	It's my treat here, so let's not hold back.
-MP:8015faa4	I shall pay here.
-MP:8015fac0	By the way, shall we split the bill?
-MP:8015faf0	By the way, I'd like to split the bill...
-MP:8015fb18	Don't be so petty.\nLeave this to me; I'll pay.
-MP:8015fb54	I see; if you wish it, we'll split it.
-MP:8015fb84	What's this?\nIf you're that short of money, I'll pay.
-MP:8015fbc8	What, money's tight, eh?\nWell, if so, let's split it.
-MP:8015fc08	That would be rude to a man of note like you, K2.\nI shall pay here.
-MP:8015fc40	Then we shall split it.
-MP:8015fc60	Hm! I haven't enough!\nSorry, but will you lend me some?
-MP:8015fca8	(Oh no, I haven't enough on me...)\nI'm sorry, but could you pay today?
-MP:8015fcfc	You lack the money to pay!\nAsk them to pay for you.
-MP:8015fd44	Ha ha ha!\nYou'd go hungry like that; leave it to me.
-MP:8015fd80	Shameless, aren't you?\nVery well, I'll pay this once.
-MP:8015fdc0	Well, we help each other in need.\nI'll pay.
-MP:8015fdf8	Not a coin on you? Well, I never.\nNothing for it; I'll cover you.
-MP:8015fe30	Then I'll gladly take it.
-MP:8015fe50	Ah, sake with you, K2, is something special.
-MP:8015fe70	Then I'll take you at your word.
-MP:8015fe9c	W-well then, I'll gladly have some...\n...Urp!
-MP:8015fed0	Then I'll gladly partake.
-MP:8015fef0	Offer them sake?
-MP:8015ff08	Well, let's do this over a drink.
-MP:8015ff34	If you don't mind, let us order sake.
-MP:8015ff5c	%sThe mood was %s; %s.\nAnd then...
-MP:8015ff74	Sipping sake together. 
-MP:8015ff8c	Over a meal. 
-MP:8015ffa0	the talk was quiet
-MP:8015ffbc	talk went on
-MP:8015ffcc	talk flowed
-MP:8015ffdc	%s's trust in you rose by %s.
-MP:80160004	You gained trust from %s.
-MP:80160028	You can now give orders to %s.
-MP:80160054	%s can now accompany you.
-MP:80160074	Got a letter of introduction from %s to %s.
-MP:80160090	You gained no trust from %s.\n%s
-MP:801600b4	Your tastes don't seem to match.
-MP:801600d4	You don't seem to get along.
-MP:801600f4	Your views differ.
-MP:80160204	You have nothing to give as a souvenir.
-MP:80160224	Stop giving a souvenir?
-MP:80160244	Give %s as a souvenir.\nIs that all right?
-MP:80160270	Is this oshiroi? You mean I should put on make-up once in a while, don't you?\nHee hee... but I'm glad.
-MP:801602dc	This is... eau de Cologne?\nOh, what a lovely scent...\nThank you so much for the trouble.
-MP:80160324	Ah, kaminari-okoshi.\nI always buy some when I go to Asakusa.\nThank you.
-MP:80160370	My, what unusual face powder.\nThank you for thinking of me.
-MP:801603ac	What's this?\nOh, what a lovely scent.\nThank you, S2-han.
-MP:801603e8	Wh-why, this is tsukeage!\nMy very favourite.\nMy thanks to you.
-MP:80160444	Oh, this is shio-yōkan, isn't it?\nIt's tasty, this stuff.
-MP:801604b0	End Meeting
-MP:801604c0	View Their Info
-MP:801604d4	Give Souvenir
-MP:801604e4	Talk
-MP:801604f0	Ask for Info
-MP:80160520	There is no one you can meet.
-MP:8016058c	Ask to meet %s.
-MP:801605b8	Open-Country Traitor
-MP:801605cc	Shogun's Hound
-MP:801605d8	Pro-Foreign
-MP:801605e4	Loyalist
-MP:801605f4	Jōi faction's
-MP:80160600	Open faction's
-MP:8016060c	Sonnō faction's
-MP:80160618	Sabaku faction's
-MP:80160624	No Tenchū for me!
-MP:80160638	Ordering %s removes them as a companion. Proceed?
-MP:80160670	Understood. S1 will go on patrol.
-MP:80160694	Certainly. S1 shall go on patrol.
-MP:801606cc	Got it. S1's off on patrol.
-MP:801606e8	Right you are. S1'll go and do the rounds.
-MP:80160738	As you say. S1 will go on patrol.
-MP:80160760	Right! S1's off to walk the rounds.
-MP:8016077c	Understood. S1 is off on patrol.
-MP:801607d8	There is no one who can accompany you.
-MP:801607f8	Awaiting orders. Cannot change.
-MP:80160824	Add Companion
-MP:80160834	Remove Companion
-MP:80160844	A companion's post cannot be changed!
-MP:80160880	Dismiss %s. Is that all right?
-MP:801608a4	%s is %s. Cannot change.
-MP:80160974	Triggers when you try to win by taking the\ncard the opponent just played or flipped\nusing your hand.
-MP:801609dc	Note that this skill gives no edge in\nhanafuda.
-MP:80160a10	How unkind of you. Please let me off with this.
-MP:80160a3c	You obtained "%s", one of the fifteen\npersuasion arts. Use it in debates.
-MP:80160a7c	Style rose by %d!
-MP:80160a94	Style rose by a further %d!
-MP:80160af0	I can't let you win easily any more.\nI'll play in earnest too.
-MP:80160b38	Are you ready for this?
-MP:80160b50	I'll get things ready at once.
-MP:80160b68	My, sir, you do hate to lose.
-MP:80160b88	Let's end hanafuda here.
-MP:80160bd4	Such bad luck. Let's end hanafuda here.
-MP:80160c04	Oh, you have no money left?
-MP:80160c24	Sir, this won't do. Come back when you've got the money!
-MP:80160c4c	Here's something I heard...
-MP:80160c68	Do you know?
-MP:80160c94	Hmm, nothing in particular lately.
+MP:8015f2ec	Entah kenapa aku lelah.\nTak ada minat untuk bicara panjang.
+MP:8015f320	Aku lelah hari ini.\nTak berminat bicara panjang.
+MP:8015f358	Aku capek hari ini.\nTak sanggup bicara panjang.
+MP:8015f390	Aku lelah hari ini.\nMari simpan obrolan panjang untuk lain kali.
+MP:8015f3c0	Aku letih hari ini.\nMaafkan aku; lain hari saja.
+MP:8015f3f4	Aku kehabisan tenaga karena hari yang sibuk.\nLain hari saja, ya.
+MP:8015f42c	Mau kita pesan makanan?
+MP:8015f444	Kalau begitu aku juga menolak.
+MP:8015f460	Baiklah kalau begitu.\nMaaf, aku pesan untuk diriku sendiri.
+MP:8015f498	Begitukah...\nKalau begitu aku juga menolak.
+MP:8015f4c8	Begitukah...\nKalau begitu, permisi, aku pesan punyaku saja.
+MP:8015f504	Ah, tak seru sama sekali.\nYah, aku lewati saja.
+MP:8015f530	Baiklah, aku pesan satu saja.\nMungkin tampak lezat, tapi tak akan kubagi.
+MP:8015f578	Oh, kalau begitu aku lewati juga.
+MP:8015f59c	Baiklah, aku pesan bagianku saja.\nKau di sana! Bawa satu porsi!
+MP:8015f5e8	Bagi Tagihan
+MP:8015f5f8	Aku Bayar
+MP:8015f604	Suruh Mereka Bayar
+MP:8015f618	Yah, bukan tempatku mentraktirmu.\nJangan pesan.
+MP:8015f650	Begitukah?\nKalau begitu kita lewati.
+MP:8015f678	Yah, aku tak mau tampak berjasa padamu, jadi aku tak pesan.
+MP:8015f6ac	Apa, yah sudahlah.\nKalau begitu jangan pesan.
+MP:8015f6e4	Begitu, kalau begitu kita lewati.
+MP:8015f704	Yah, aku tak punya alasan membayar.\nTak jadi pesan.
+MP:8015f730	Kalau begitu, biar aku yang bayar.
+MP:8015f760	Begitukah...\nYah, serahkan padaku.
+MP:8015f790	Yah, kalau begitu, tak apa.\nHari ini aku yang traktir.
+MP:8015f7c8	Yah, kalau begitu, terserahlah.\nHari ini kau berutang padaku.
+MP:8015f804	Yah, tak perlu malu.\nSilakan ambil.
+MP:8015f834	Hoh, kau mau aku yang bayar...\nBaiklah, kali ini kutanggung.
+MP:8015f860	Kau tak punya rasa sungkan...\nTidak, tidak, silakan ambil...
+MP:8015f894	Tolong jangan pikirkan tagihannya dan nikmatilah.
+MP:8015f8c4	Hm...\nT-tidak, jangan sungkan...
+MP:8015f8e0	Ha ha ha! Tidak, silakan ambil.\nKau beruntung kali ini, K2.
+MP:8015f914	Sungguh, aku tak bisa menandingimu, K2.\nAyo, jangan sungkan.
+MP:8015f940	Ugh... oh, baiklah.\nHari ini aku yang traktir, silakan.
+MP:8015f984	Ha ha ha! Orang yang lucu.\nSilakan ambil.
+MP:8015f9b4	Kurang ajar...\nOh, baiklah, aku yang bayar.
+MP:8015f9f0	Bagaimana dengan tagihannya?
+MP:8015fa08	Baiklah, aku terima traktiranmu.\nYa ampun, baiknya kau.
+MP:8015fa3c	Aku ingin pesan juga, tapi hari ini uangku kurang...
+MP:8015fa70	Di sini aku yang traktir, jadi jangan sungkan.
+MP:8015faa4	Aku yang bayar di sini.
+MP:8015fac0	Ngomong-ngomong, mau kita bagi tagihannya?
+MP:8015faf0	Ngomong-ngomong, aku ingin bagi tagihan...
+MP:8015fb18	Jangan pelit begitu.\nSerahkan padaku; aku yang bayar.
+MP:8015fb54	Begitu; kalau kau mau, kita bagi.
+MP:8015fb84	Apa ini?\nKalau uangmu sesempit itu, aku yang bayar.
+MP:8015fbc8	Apa, uangmu menipis, ya?\nYah, kalau begitu, kita bagi.
+MP:8015fc08	Itu tak sopan untuk orang terhormat sepertimu, K2.\nAku yang bayar di sini.
+MP:8015fc40	Kalau begitu kita bagi.
+MP:8015fc60	Hm! Uangku tak cukup!\nMaaf, bisa kau pinjami sedikit?
+MP:8015fca8	(Oh tidak, uangku tak cukup...)\nMaaf, bisa kau yang bayar hari ini?
+MP:8015fcfc	Uangmu tak cukup untuk membayar!\nMinta mereka yang membayar.
+MP:8015fd44	Ha ha ha!\nKau bisa kelaparan begitu; serahkan padaku.
+MP:8015fd80	Tak tahu malu, ya?\nBaiklah, kali ini aku yang bayar.
+MP:8015fdc0	Yah, kita saling membantu saat perlu.\nAku yang bayar.
+MP:8015fdf8	Tak sepeser pun? Ya ampun.\nTak ada jalan lain; kutanggung kau.
+MP:8015fe30	Kalau begitu aku terima dengan senang hati.
+MP:8015fe50	Ah, sake bersamamu, K2, istimewa rasanya.
+MP:8015fe70	Kalau begitu aku turuti katamu.
+MP:8015fe9c	B-baiklah, aku terima dengan senang...\n...Ugh!
+MP:8015fed0	Kalau begitu aku nikmati dengan senang hati.
+MP:8015fef0	Tawarkan sake kepada mereka?
+MP:8015ff08	Yah, mari kita lakukan sambil minum.
+MP:8015ff34	Kalau kau tak keberatan, mari kita pesan sake.
+MP:8015ff5c	%sSuasananya %s; %s.\nLalu...
+MP:8015ff74	Menyeruput sake bersama. 
+MP:8015ff8c	Sambil makan. 
+MP:8015ffa0	obrolan pun tenang
+MP:8015ffbc	obrolan berlanjut
+MP:8015ffcc	obrolan mengalir
+MP:8015ffdc	Kepercayaan %s padamu naik %s.
+MP:80160004	Kau memperoleh kepercayaan dari %s.
+MP:80160028	Kau kini bisa memberi perintah kepada %s.
+MP:80160054	%s kini bisa menemanimu.
+MP:80160074	Kau mendapat surat pengantar dari %s untuk %s.
+MP:80160090	Kau tak memperoleh kepercayaan dari %s.\n%s
+MP:801600b4	Selera kalian sepertinya tak cocok.
+MP:801600d4	Sepertinya kalian tak akur.
+MP:801600f4	Pandangan kalian berbeda.
+MP:80160204	Kau tak punya apa pun untuk dijadikan oleh-oleh.
+MP:80160224	Batal memberi oleh-oleh?
+MP:80160244	Beri %s sebagai oleh-oleh.\nBoleh?
+MP:80160270	Ini oshiroi? Jadi kau ingin aku berhias sekali-sekali, ya?\nHihi... tapi aku senang.
+MP:801602dc	Ini... eau de Cologne?\nOh, harum sekali...\nTerima kasih banyak atas kerepotannya.
+MP:80160324	Ah, kaminari-okoshi.\nAku selalu membelinya kalau ke Asakusa.\nTerima kasih.
+MP:80160370	Ya ampun, bedak yang tak biasa.\nTerima kasih sudah mengingatku.
+MP:801603ac	Apa ini?\nOh, harum sekali.\nTerima kasih, S2-han.
+MP:801603e8	A-ah, ini tsukeage!\nKesukaanku sekali.\nTerima kasih banyak.
+MP:80160444	Oh, ini shio-yōkan, bukan?\nEnak, barang ini.
+MP:801604b0	Akhiri Pertemuan
+MP:801604c0	Lihat Info Mereka
+MP:801604d4	Beri Oleh-oleh
+MP:801604e4	Bicara
+MP:801604f0	Tanya Info
+MP:80160520	Tak ada orang yang bisa kau temui.
+MP:8016058c	Minta bertemu %s.
+MP:801605b8	Pengkhianat Pro-Buka Negeri
+MP:801605cc	Anjing Shōgun
+MP:801605d8	Pro-Asing
+MP:801605e4	Loyalis
+MP:801605f4	punya faksi Jōi
+MP:80160600	punya faksi Terbuka
+MP:8016060c	punya faksi Sonnō
+MP:80160618	punya faksi Sabaku
+MP:80160624	Aku tak mau dibunuh Tenchū!
+MP:80160638	Memerintahkan %s menghapusnya sebagai pendamping. Lanjut?
+MP:80160670	Mengerti. S1 akan berpatroli.
+MP:80160694	Tentu. S1 akan berpatroli.
+MP:801606cc	Siap. S1 berangkat patroli.
+MP:801606e8	Benar sekali. S1 akan berkeliling.
+MP:80160738	Seperti katamu. S1 akan berpatroli.
+MP:80160760	Baik! S1 berangkat berkeliling.
+MP:8016077c	Mengerti. S1 berangkat patroli.
+MP:801607d8	Tak ada yang bisa menemanimu.
+MP:801607f8	Menunggu perintah. Tak bisa diubah.
+MP:80160824	Tambah Pendamping
+MP:80160834	Hapus Pendamping
+MP:80160844	Jabatan pendamping tak bisa diubah!
+MP:80160880	Berhentikan %s. Boleh?
+MP:801608a4	%s sedang %s. Tak bisa diubah.
+MP:80160974	Aktif saat kau mencoba menang dengan merebut\nkartu yang baru dimainkan lawan atau dibuka\ndengan tanganmu.
+MP:801609dc	Catat bahwa kemampuan ini tak memberi\nkeuntungan dalam hanafuda.
+MP:80160a10	Tega sekali kau. Kali ini ampuni aku.
+MP:80160a3c	Kau memperoleh "%s", salah satu dari lima belas\nseni bujukan. Pakailah dalam debat.
+MP:80160a7c	Gaya naik %d!
+MP:80160a94	Gaya naik %d lagi!
+MP:80160af0	Aku tak bisa membiarkanmu menang dengan mudah lagi.\nAku juga akan bermain sungguh-sungguh.
+MP:80160b38	Kau sudah siap?
+MP:80160b50	Akan kusiapkan segera.
+MP:80160b68	Ya ampun, Tuan, kau memang tak mau kalah.
+MP:80160b88	Mari akhiri hanafuda di sini.
+MP:80160bd4	Sial sekali. Mari akhiri hanafuda di sini.
+MP:80160c04	Oh, uangmu sudah habis?
+MP:80160c24	Tuan, ini tak bisa. Kembalilah kalau sudah punya uang!
+MP:80160c4c	Ada yang kudengar...
+MP:80160c68	Kau tahu?
+MP:80160c94	Hmm, belakangan tak ada yang khusus.
 MP:80160cd0	, 
-MP:80160ec4	Ask for Info
-MP:80160ed0	Play Hanafuda
-MP:80160ee8	Not enough Drive for a meal!
-MP:80160f10	Here we ask %d ryō, paid in advance.
-MP:80160f34	Have a meal?
-MP:80160f48	Oh, %s-sama, so glad you came.
-MP:80160f68	I'm %s. What shall we do for fun today?
-MP:80160f98	Sorry, all the girls are out just now...
-MP:80160fd8	Direct Members
-MP:80160fe8	Change Companion
-MP:80160ff8	Shinsengumi Info
-MP:80161080	Don't scorn the foreigners. Learn their strength!
-MP:801610b4	To strengthen the country we must take in more Western learning!
-MP:801610f4	Foreign Insight rose by %d!
-MP:8016110c	To truly expel the foreigners, we must first know them!
-MP:80161148	Study more of the West's advanced learning.
-MP:8016116c	%s rose by %d!
-MP:80161180	Open without knowing Japan? Dangerous!
-MP:801611ac	No foreign invasion of the divine land!
-MP:801611d4	Win without fighting if you can, but know tactics for when you can't!
-MP:80161224	In every age and land, it is the wise who win wars.
-MP:8016124c	Reforming the age is our urgent task.
-MP:80161278	The workings of the body are deep indeed.
-MP:80161294	Good, that's it!
-MP:801612a4	That feels right!
-MP:801612b8	Mm, your study is bearing fruit.
-MP:801612e0	Learning rose by 1!
-MP:801612fc	Confucianism
-MP:80161304	Western Studies
-MP:8016130c	Military Science
-MP:80161338	You're doing quite well!
-MP:80161350	The path of learning is not walked in a day.
-MP:80161370	I have nothing left to teach you.
-MP:8016138c	You look unwell. Go home and rest today.
-MP:801613c0	Not enough Drive to study!
-MP:801613fc	Ryōma, today we'll hold your mokuroku exam.
-MP:80161420	Ryōma, now for your assistant instructor's exam.
-MP:80161444	Time to test you for the full licence of Hokushin Ittō-ryū. Come, Ryōma, fight me!
-MP:80161484	Toshi-san, today is your mokuroku exam.
-MP:801614a0	Toshi-san, let's hold your assistant instructor's exam!
-MP:801614c0	Toshi-san, fight me! Win, and you have the full licence of Tennen Rishin-ryū!
-MP:801614f8	%s-dono, today I shall examine you for the mokuroku.
-MP:80161528	%s-dono, today I shall examine you for assistant instructor.
-MP:8016155c	%s-dono, today I shall examine you for the full licence. You will face me in a match.
-MP:801615a0	Mm, I grant you the mokuroku. Keep at it.
-MP:801615c8	I name you assistant instructor. Train so as not to shame the name of Hokushin Ittō-ryū.
-MP:80161604	That's my Ryōma! You've finally surpassed me.
-MP:8016162c	Well done, Toshi-san! Mokuroku it is.
-MP:80161648	Knew you could, Toshi-san. You're assistant instructor now.
-MP:80161670	I'm no match for you, Toshi-san. The full licence is yours!
-MP:8016169c	Splendid! I grant you the mokuroku.
-MP:801616c4	Splendid! I name you assistant instructor.
-MP:801616f0	Splendid! I grant you the full licence.
-MP:8016171c	Your training still falls short. Work harder.
-MP:80161740	Stumbling over this means you need more training.
-MP:8016176c	So Ryōma still can't beat me, ha ha ha.
-MP:80161798	Not yet, Toshi-san.
-MP:801617b0	Hmm, not good. Not this time.
-MP:801617d4	Hmm, almost. Next time's the one.
-MP:801617f4	Hm, regrettably your training is still lacking.
-MP:80161820	You have trained well. I shall pass on the secrets of Hokushin Ittō-ryū.
-MP:80161850	Learned the secret technique "Teppō-zuki".
-MP:80161870	You have trained well. I shall pass on the secrets of Tennen Rishin-ryū.
-MP:801618a0	Learned the secret technique "Kobi-sen".
-MP:801618bc	%s-dono, let us train together!
-MP:801618dc	%s-dono, pray give me instruction!
-MP:80161900	%s-dono, may I have a bout with you?
-MP:80161920	Well, train with me today!
-MP:80161940	Toshi-san, train with me for once.
-MP:80161960	Well now, let us cross swords today.
-MP:8016198c	Not bad, Ryōma! Your training shows!
-MP:801619b4	Your skill has really come on, Toshi-san.
-MP:801619d8	Mm-hm, your training shows.
+MP:80160ec4	Tanya Info
+MP:80160ed0	Main Hanafuda
+MP:80160ee8	Tenaga tak cukup untuk makan!
+MP:80160f10	Kami minta %d ryō, dibayar di muka.
+MP:80160f34	Mau makan?
+MP:80160f48	Oh, %s-sama, senang kau datang.
+MP:80160f68	Saya %s. Mau bersenang-senang apa hari ini?
+MP:80160f98	Maaf, semua gadis sedang keluar sekarang...
+MP:80160fd8	Perintah Anggota
+MP:80160fe8	Ganti Pendamping
+MP:80160ff8	Info Shinsengumi
+MP:80161080	Jangan meremehkan orang asing. Pelajari kekuatan mereka!
+MP:801610b4	Untuk memperkuat negeri kita harus menyerap lebih banyak ilmu Barat!
+MP:801610f4	Wawasan Luar Negeri naik %d!
+MP:8016110c	Untuk benar-benar mengusir orang asing, kita harus mengenal mereka dulu!
+MP:80161148	Pelajari lebih banyak ilmu maju dari Barat.
+MP:8016116c	%s naik %d!
+MP:80161180	Membuka negeri tanpa mengenal Jepang? Berbahaya!
+MP:801611ac	Jangan biarkan negeri para dewa diserbu asing!
+MP:801611d4	Menang tanpa bertarung bila bisa, tapi kuasai taktik bila tak bisa!
+MP:80161224	Di setiap zaman dan negeri, orang bijaklah yang memenangi perang.
+MP:8016124c	Mereformasi zaman adalah tugas mendesak kita.
+MP:80161278	Cara kerja tubuh sungguh dalam.
+MP:80161294	Bagus, begitu!
+MP:801612a4	Rasanya pas!
+MP:801612b8	Mm, belajarmu membuahkan hasil.
+MP:801612e0	Ilmu naik 1!
+MP:801612fc	Konfusianisme
+MP:80161304	Ilmu Barat
+MP:8016130c	Ilmu Militer
+MP:80161338	Kau maju cukup baik!
+MP:80161350	Jalan ilmu tak ditempuh dalam sehari.
+MP:80161370	Tak ada lagi yang bisa kuajarkan padamu.
+MP:8016138c	Kau tampak tak sehat. Pulang dan istirahat hari ini.
+MP:801613c0	Tenaga tak cukup untuk belajar!
+MP:801613fc	Ryōma, hari ini ujian mokurokumu.
+MP:80161420	Ryōma, sekarang ujian asisten guru.
+MP:80161444	Waktunya uji lisensi penuh Hokushin Ittō-ryū. Ayo, Ryōma, lawan aku!
+MP:80161484	Toshi-san, hari ini ujian mokurokumu.
+MP:801614a0	Toshi-san, mari ujian asisten guru!
+MP:801614c0	Toshi-san, lawan aku! Menang, dan lisensi penuh Tennen Rishin-ryū milikmu!
+MP:801614f8	%s-dono, hari ini aku akan mengujimu untuk mokuroku.
+MP:80161528	%s-dono, hari ini aku akan mengujimu untuk asisten guru.
+MP:8016155c	%s-dono, hari ini aku akan mengujimu untuk lisensi penuh. Kau akan melawanku.
+MP:801615a0	Mm, kuberikan mokuroku. Tekunlah.
+MP:801615c8	Kuberi kau gelar asisten guru. Berlatihlah agar tak memalukan nama Hokushin Ittō-ryū.
+MP:80161604	Itulah Ryōmaku! Akhirnya kau melampauiku.
+MP:8016162c	Kerja bagus, Toshi-san! Mokuroku pantas kau dapat.
+MP:80161648	Kutahu kau bisa, Toshi-san. Kau kini asisten guru.
+MP:80161670	Aku tak bisa menandingimu, Toshi-san. Lisensi penuh milikmu!
+MP:8016169c	Luar biasa! Kuberikan mokuroku.
+MP:801616c4	Luar biasa! Kuberi kau gelar asisten guru.
+MP:801616f0	Luar biasa! Kuberikan lisensi penuh.
+MP:8016171c	Latihanmu masih kurang. Bekerja lebih keras.
+MP:80161740	Tersandung di sini berarti kau perlu lebih banyak latihan.
+MP:8016176c	Jadi Ryōma masih belum bisa mengalahkanku, ha ha ha.
+MP:80161798	Belum, Toshi-san.
+MP:801617b0	Hmm, kurang baik. Bukan kali ini.
+MP:801617d4	Hmm, hampir. Lain kali pasti bisa.
+MP:801617f4	Hm, sayangnya latihanmu masih kurang.
+MP:80161820	Kau telah berlatih baik. Akan kuteruskan rahasia Hokushin Ittō-ryū.
+MP:80161850	Mempelajari jurus rahasia "Teppō-zuki".
+MP:80161870	Kau telah berlatih baik. Akan kuteruskan rahasia Tennen Rishin-ryū.
+MP:801618a0	Mempelajari jurus rahasia "Kobi-sen".
+MP:801618bc	%s-dono, mari berlatih bersama!
+MP:801618dc	%s-dono, tolong beri aku pelajaran!
+MP:80161900	%s-dono, bolehkah aku menantangmu?
+MP:80161920	Nah, berlatihlah denganku hari ini!
+MP:80161940	Toshi-san, berlatihlah denganku sekali ini.
+MP:80161960	Nah, mari kita adu pedang hari ini.
+MP:8016198c	Cukup baik, Ryōma! Latihanmu terlihat!
+MP:801619b4	Keahlianmu benar-benar maju, Toshi-san.
+MP:801619d8	Mm-hm, latihanmu terlihat.
 MP:80161a00	Hijikata
-MP:80161a0c	Looking good, %s.
-MP:80161a20	Your training shows. Keep at it.
-MP:80161a44	Yes, yes. Looking good, Toshi-san.
-MP:80161a64	Good, that's it!
-MP:80161a74	That feels right!
-MP:80161a88	Hijikata-san, let's train!
-MP:80161aa4	Ryōma, forcing it won't build sword skill. Rest a bit.
-MP:80161ad0	Toshi-san, you look unwell. Don't push yourself; rest.
-MP:80161afc	You can't train when you're this tired.
-MP:80161b24	Not enough Drive to train!
-MP:80161b4c	You need no more sword training.
-MP:80161b70	I've nothing left to pass on. Now I'd like to see a grandchild soon, Ryōma.
-MP:80161bac	Toshi-san, I've nothing left to teach you.
-MP:80161bd4	%s-dono, I regret I have nothing more to teach you.
+MP:80161a0c	Kau tampak baik, %s.
+MP:80161a20	Latihanmu terlihat. Teruskan.
+MP:80161a44	Ya, ya. Kau tampak baik, Toshi-san.
+MP:80161a64	Bagus, begitu!
+MP:80161a74	Rasanya pas!
+MP:80161a88	Hijikata-san, ayo berlatih!
+MP:80161aa4	Ryōma, memaksakan diri tak akan membangun ilmu pedang. Istirahatlah.
+MP:80161ad0	Toshi-san, kau tampak tak sehat. Jangan memaksakan diri; istirahat.
+MP:80161afc	Kau tak bisa berlatih saat seletih ini.
+MP:80161b24	Tenaga tak cukup untuk berlatih!
+MP:80161b4c	Kau tak perlu latihan pedang lagi.
+MP:80161b70	Tak ada lagi yang bisa kuteruskan. Sekarang aku ingin segera punya cucu, Ryōma.
+MP:80161bac	Toshi-san, tak ada lagi yang bisa kuajarkan padamu.
+MP:80161bd4	%s-dono, sayangnya tak ada lagi yang bisa kuajarkan padamu.

@@ -1,201 +1,201 @@
 @1
-Kondō-san, what's the matter?
+Kondō-san, ada apa?
 
 @2
-Damn it all. It's the cholera. Lately, even when I go out to teach, none of the students turn up.
+Sialan. Ini kolera. Belakangan, bahkan saat aku keluar mengajar, tak ada murid yang datang.
 
 @4
-At this rate the dōjō's finances will only get worse.\nIs there nothing to be done?
+Bila begini terus keuangan dōjō hanya akan memburuk.\nTak ada yang bisa dilakukan?
 
 @6
 Kondō-san!
 
 @8
-Ah, there he is!
+Ah, itu dia!
 
 @9
-Kondō-sensei, good news!
+Kondō-sensei, kabar baik!
 
 @10
-What is it, Tōdō-kun, Yamanami-kun?\nWhat on earth is going on?
+Ada apa, Tōdō-kun, Yamanami-kun?\nApa yang sebenarnya terjadi?
 
 @11
-They say the shogunate is forming a "Rōshigumi" in Kyōto.
+Kata mereka keshogunan membentuk "Rōshigumi" di Kyōto.
 
 @12
-They're recruiting rōshi and swordsmen from the provinces around Edo.
+Mereka merekrut rōshi dan pendekar dari provinsi-provinsi sekitar Edo.
 
 @14
-What's this?
+Apa ini?
 
 @15
-What's that, then?
+Lalu apa itu?
 
 @16
-Kiyokawa Hachirō-dono, a fellow student of our school, has lobbied the shogunate's council.
+Kiyokawa Hachirō-dono, sesama murid aliran kami, telah melobi dewan keshogunan.
 
 @17
-Hmm.\nAnd what is the purpose of this "Rōshigumi"?
+Hmm.\nDan apa tujuan "Rōshigumi" ini?
 
 @18
-Yes, well, it is...
+Ya, itu, begini...
 
 @19
-Oh? You say gather rōshi and have them guard Kyōto?
+Oh? Kau bilang kumpulkan rōshi dan suruh mereka menjaga Kyōto?
 
 @20
-Yes. It is not merely a way to keep the radical rōshi of Kyōto in check.
+Ya. Itu bukan sekadar cara menahan rōshi radikal di Kyōto.
 
 @21
-Gathering rōshi also means that dangerous elements can be kept under the watchful eye of the shogunate.
+Mengumpulkan rōshi juga berarti unsur berbahaya bisa dijaga di bawah pengawasan keshogunan.
 
 @22
-Hm, I see. A clever plan that kills two birds with one stone.
+Hm, begitu. Rencana cerdik yang membunuh dua burung dengan satu batu.
 
 @23
-And it would also guard His Highness, who is soon to come to Kyōto...
+Dan itu pun akan menjaga Yang Mulia, yang segera akan datang ke Kyōto...
 
 @24
-Very well.\nI shall consider your proposal at once.
+Baiklah.\nAkan kusegera mempertimbangkan usulan itu.
 
 @25
-Yes, my lord.\nI am overwhelmed by your gracious words.
+Ya, Tuanku.\nAku sangat terharu atas kata-kata baik Tuan.
 
 @26
-(...Heh, how easy.)
+(...Heh, mudah sekali.)
 
 @27
-(Little does the shogunate know that it is raising troops to overthrow itself...)
+(Keshogunan tak tahu bahwa ia sedang mengangkat pasukan untuk meruntuhkan dirinya sendiri...)
 
 @28
-Recruiting rōshi to police the radical rōshi... is it?
+Merekrut rōshi untuk menjaga rōshi radikal... begitu?
 
 @29
-Setting a poison to fight poison, then.
+Menuangkan racun untuk melawan racun, kalau begitu.
 
 @30
-In fact, there is more to it than that.
+Sebenarnya, ada lebih dari itu.
 
 @32
-They say the shōgun will soon go up to Kyōto.
+Kata mereka shōgun akan segera naik ke Kyōto.
 
 @33
-What!
+Apa!
 
 @34
-Is that true?
+Benarkah?
 
 @35
-So the purpose of the Rōshigumi is...
+Jadi tujuan Rōshigumi adalah...
 
 @36
-To guard the shōgun!
+Menjaga shōgun!
 
 @37
-What about the shogunate's famous eighty thousand hatamoto?
+Bagaimana dengan delapan puluh ribu hatamoto keshogunan yang termasyhur itu?
 
 @38
-How many of the shogunate's retainers today would risk their lives for the shōgun?
+Berapa banyak pengikut keshogunan hari ini yang berani mempertaruhkan nyawa untuk shōgun?
 
 @39
-Even if it came to expelling the foreigners, they could never do it.
+Bahkan bila sampai soal mengusir orang asing, mereka tak akan pernah bisa melakukannya.
 
 @40
-Oh! Then, depending on our service, might we be raised to hatamoto?
+Oh! Kalau begitu, tergantung jasa kita, mungkinkah kita diangkat menjadi hatamoto?
 
 @41
-No... I can't say about that...
+Tidak... soal itu tak bisa kukatakan...
 
 @42
-If the whole country rises to drive out the foreigners, we'll have our chance to shine as the nation's vanguard.
+Bila seluruh negeri bangkit untuk mengusir orang asing, kita akan punya kesempatan bersinar sebagai barisan depan bangsa.
 
 @43
-Mm... what do the rest of you think?
+Mm... bagaimana pendapat kalian?
 
 @44
-What's there to think? If I can use my sword arm, I'll go anywhere.
+Apa yang perlu dipikirkan? Bila bisa memakai kemampuan pedangku, aku akan ke mana saja.
 
 @45
-I have no objection.
+Aku tak keberatan.
 
 @46
-I'll simply follow Kondō-san.
+Aku hanya akan mengikuti Kondō-san.
 
 @47
-We can hone our swordsmanship in real combat to our hearts' content.
+Kita bisa mengasah ilmu pedang dalam pertempuran sungguhan sepuas hati.
 
 @48
-What about you, Toshi-san? The Shieikan will go under, though...
+Bagaimana denganmu, Toshi-san? Shieikan akan tutup, sih...
 
 @49
-It's about to go under as it is. We have no choice but to go.
+Malah hampir tutup begitu saja. Kita tak punya pilihan selain pergi.
 
 @50
-If the shōgun's own spineless retainers won't go, then we'll show Kyōto what the way of the samurai really is.
+Bila pengikut shōgun sendiri tak punya nyali untuk pergi, kita akan tunjukkan pada Kyōto apa itu jalan samurai yang sebenarnya.
 
 @51
-If Kondō-san and Hijikata-san go, then I'll go too.
+Bila Kondō-san dan Hijikata-san pergi, aku pun ikut.
 
 @52
-It's settled! When do we leave?
+Sudah diputuskan! Kapan kita berangkat?
 
 @53
-Next month.
+Bulan depan.
 
 @54
-Good. Everyone, make your preparations.
+Bagus. Semua, bersiaplah.
 
 @55
-Toshi-san.\nBefore we leave, pay your respects to the Satō family in Hino, too.
+Toshi-san.\nSebelum berangkat, sampaikan hormatmu pada keluarga Satō di Hino juga.
 
 @56
-Visit the Satō house in Hino
+Kunjungi rumah Satō di Hino
 
 @57
 Hijikata-san!
 
 @59
-Hijikata-san, they say it's almost time to leave. Let's go.
+Hijikata-san, kata mereka sudah hampir waktunya berangkat. Ayo.
 
 @60
-Kondō-sensei, I have some affairs to settle back home, so I will come to Kyōto later.
+Kondō-sensei, aku punya urusan yang harus diselesaikan di rumah, jadi akan menyusul ke Kyōto.
 
 @61
-Very well. We'll meet in Kyōto.
+Baiklah. Kita bertemu di Kyōto.
 
 @62
-Then I take my leave.
+Kalau begitu aku permisi.
 
 @64
-I hear you're going to Kyōto.
+Kudengar kau akan ke Kyōto.
 
 @66
-...Take this with you.
+...Bawalah ini.
 
 @67
-This is... Kanesada!
+Ini... Kanesada!
 
 @68
-A guard of His Highness can't go about with a blunt blade. It would set a poor example to the whole realm.
+Pengawal Yang Mulia tak bisa berjalan dengan bilah tumpul. Itu akan menjadi contoh buruk bagi seluruh negeri.
 
 @69
-Yes. I gratefully accept it.
+Ya. Aku menerimanya dengan penuh syukur.
 
 @70
-Everyone's here. Then let's be off!
+Semua sudah hadir. Kalau begitu mari berangkat!
 
 @71
-Whoa... what a crowd.
+Wah... banyak sekali orangnya.
 
 @73
-Gah ha ha ha!! I'll make the name of Serizawa Kamo ring through Kyōto!
+Gah ha ha ha!! Akan kubuat nama Serizawa Kamo bergema di seluruh Kyōto!
 
 @74
-What's that?
+Apa itu?
 
 @75
-Serizawa Kamo, a fierce warrior of the Mito Tengu Party. He was in prison for killing a man over a trifle, and was pardoned for answering this call for rōshi.
+Serizawa Kamo, petarung ganas dari Partai Tengu Mito. Ia dipenjara karena membunuh orang karena hal sepele, dan diampuni karena menjawab seruan rōshi ini.
 
 @77
-Ha ha ha! I'm itching to get started, Toshi-san!
+Ha ha ha! Tanganku gatal ingin memulai, Toshi-san!
 

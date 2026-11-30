@@ -1,330 +1,330 @@
 @3
-There he is, the man who attacked Katsu-dono!
+Itu dia, orang yang menyerang Katsu-dono!
 
 @5
-Ah, it's Sakamoto!
+Ah, itu Sakamoto!
 
 @6
-Damn, the domain's pursuers!
+Sial, para pengejar dari han!
 
 @8
 Oh, Kiyokawa-san!
 
 @9
-Quick! Put on this hat!
+Cepat! Pakai topi ini!
 
 @12
-They seem to have gone. It should be safe now.
+Mereka tampaknya sudah pergi. Seharusnya sudah aman sekarang.
 
 @14
-You still seem to be on the run, as ever.
+Kau masih buron, seperti biasa.
 
 @16
-Quick! Put on this hat!
+Cepat! Pakai topi ini!
 
 @19
-Who might you be?
+Siapa kau?
 
 @22
-They seem to have gone. It should be safe now.
+Mereka tampaknya sudah pergi. Seharusnya sudah aman sekarang.
 
 @23
-Why are you helping me?
+Kenapa kau menolongku?
 
 @24
-I am Kiyokawa Hachirō. I hold to jōi and travel the provinces.
+Aku Kiyokawa Hachirō. Aku berpegang pada jōi dan berkeliling provinsi.
 
 @25
-A sonnō-jōi shishi, then.
+Jadi shishi sonnō-jōi.
 
 @26
-You should go to the Kaigetsu, a restaurant in Shiba-Mita.
+Kau sebaiknya pergi ke Kaigetsu, restoran di Shiba-Mita.
 
 @27
-The Kaigetsu in Shiba-Mita?
+Kaigetsu di Shiba-Mita?
 
 @28
-You will meet an interesting man there.
+Kau akan bertemu orang menarik di sana.
 
 @29
-Visit the Kaigetsu in Shiba-Mita
+Kunjungi Kaigetsu di Shiba-Mita
 
 @33
-Hm? Who are you?
+Hm? Siapa kau?
 
 @34
-Sakamoto Ryōma, a Tosa runaway. Kiyokawa-dono sent me.
+Sakamoto Ryōma, buronan dari Tosa. Kiyokawa-dono yang mengirimku.
 
 @35
-Sakamoto Ryōma, a Tosa runaway.
+Sakamoto Ryōma, buronan dari Tosa.
 
 @36
-Oh, a sonnō-jōi shishi then... Well, have a seat.
+Oh, jadi shishi sonnō-jōi... Nah, duduklah.
 
 @37
-I am Takasugi Shinsaku, a retainer of Chōshū. Do you have the spirit to throw away your life and defend Japan from the foreigners?
+Aku Takasugi Shinsaku, pengikut Chōshū. Apakah kau punya semangat membuang nyawamu dan membela Jepang dari orang asing?
 
 @38
-I've reckoned myself a dead man since the day I left my domain.
+Aku sudah menganggap diriku orang mati sejak hari aku meninggalkan han.
 
 @40
-I make it a rule not to trust men of other domains. Yet somehow I feel a strange charm in you.
+Aku punya aturan untuk tak mempercayai orang dari han lain. Namun entah kenapa aku merasakan daya tarik aneh darimu.
 
 @41
-Can you swear not to speak of what I tell you now?
+Bisakah kau bersumpah tak membicarakan apa yang kukatakan sekarang?
 
 @42
-"Of course"\n"Depends on what it is"
+"Tentu"\n"Tergantung isinya"
 
 @44
-Good.
+Bagus.
 
 @45
-We are about to do something exciting. Will you join us?
+Kami akan melakukan sesuatu yang menggemparkan. Mau ikut?
 
 @46
-Something exciting?
+Sesuatu yang menggemparkan?
 
 @49
-The British forced their way onto Gotenyama, and now they are making us build their legation there with Japanese money. Can you stand by and watch that?
+Britania memaksa masuk ke Gotenyama, dan sekarang mereka menyuruh kita membangun kedutaan mereka di sana dengan uang Jepang. Bisa kau tinggal diam melihat itu?
 
 @50
-It is a declaration of war. Provoke the foreigners and they will surely retaliate. We will drive the shogunate into having no choice but to expel them!
+Itu pernyataan perang. Provokasi orang asing dan mereka pasti akan membalas. Kita akan mendorong keshogunan hingga tak punya pilihan selain mengusir mereka!
 
 @51
-"Sounds fun!"\n"Don't do it"
+"Kedengarannya seru!"\n"Jangan lakukan"
 
 @52
-Sounds fun! Those swaggering foreigners need to be taught that there are Japanese with some backbone too!
+Kedengarannya seru! Orang asing sombong itu perlu diajari bahwa ada juga orang Jepang yang punya nyali!
 
 @54
-Give it up. Will the shogunate change its ways over a childish stunt like that?
+Sudahlah. Apakah keshogunan akan berubah karena ulah kekanak-kanakan begitu?
 
 @55
-We won't know until we try. Will you do it or not?
+Kita tak akan tahu sebelum mencoba. Kau ikut atau tidak?
 
 @56
-"Let's do it"\n"I won't"
+"Ayo lakukan"\n"Aku tidak"
 
 @57
-You're right. Let's give it a try.
+Kau benar. Mari kita coba.
 
 @59
-I won't do it.
+Aku tidak ikut.
 
 @60
-...I see. Never mind, then.
+...Begitu. Sudahlah kalau begitu.
 
 @61
-Depends on what it is.
+Tergantung isinya.
 
 @62
-I see... Then I'll drop it. Forget you ever heard this.
+Begitu... Kalau begitu kuurungkan. Lupakan kau pernah mendengar ini.
 
 @63
-Good. Then I shall introduce you to my comrades. Come with me.
+Bagus. Kalau begitu akan kuperkenalkan kau pada kawan-kawanku. Ikutlah.
 
 @64
-It seems everyone has gathered. Let me introduce you: this is Sakamoto-kun, a Tosa runaway.
+Tampaknya semua sudah berkumpul. Kuperkenalkan: ini Sakamoto-kun, buronan dari Tosa.
 
 @65
-I am Kusaka Genzui.
+Aku Kusaka Genzui.
 
 @66
-Itō Shunsuke of Chōshū, at your service.
+Itō Shunsuke dari Chōshū, siap melayani.
 
 @67
-Inoue Monta, likewise.
+Inoue Monta, begitu juga.
 
 @68
-Shinagawa Yajirō, at your service.
+Shinagawa Yajirō, siap melayani.
 
 @69
-A few more will join us.
+Beberapa orang lagi akan bergabung.
 
 @70
-Is that all?
+Hanya itu?
 
 @71
-With a large party, word would only leak out.
+Bila terlalu banyak, kabarnya akan bocor saja.
 
 @72
-Now then, the arson is tonight. Is everyone ready?
+Nah, pembakarannya malam ini. Semua siap?
 
 @73
-Perfectly.
+Sangat siap.
 
 @74
-Did you bring the saw?
+Kau membawa gergaji?
 
 @75
-I brought it, but what is it for?
+Kubawa, tapi untuk apa?
 
 @76
-The legation is surrounded by a wooden fence. In case the guards spot us, we cut a hole in it beforehand to make an escape route.
+Kedutaan itu dikelilingi pagar kayu. Bila penjaga melihat kami, kita potong lubang di pagar lebih dulu sebagai jalan kabur.
 
 @77
-You've thought of everything.
+Kau sudah memikirkan segalanya.
 
 @78
-All right, let's go.
+Baiklah, ayo.
 
 @79
-The hole is made.
+Lubangnya sudah dibuat.
 
 @80
-Shinagawa-kun, secure our line of retreat.
+Shinagawa-kun, amankan jalur mundur kita.
 
 @82
-Shunsuke, Monta, come! Sakamoto-kun knows the sword, so I'll leave our guard to him.
+Shunsuke, Monta, ayo! Sakamoto-kun pandai pedang, jadi penjagaan kuserahkan padanya.
 
 @84
-Let's start around here.
+Mari kita mulai dari sekitar sini.
 
 @85
-Monta, the fire bombs!
+Monta, bom apinya!
 
 @86
-Here, pile the sawdust on top.
+Ini, timbun serbuk gergajinya di atasnya.
 
 @87
-I'm lighting it!
+Aku menyalakannya!
 
 @88
-Next, over by that pillar!
+Berikutnya, di dekat tiang itu!
 
 @89
-Understood!
+Mengerti!
 
 @90
-Who goes there?!
+Siapa di situ?!
 
 @91
-Damn, we've been spotted!
+Sial, kita terlihat!
 
 @92
-Keep working. Leave this side to me.
+Lanjutkan pekerjaan. Sisi ini serahkan padaku.
 
 @93
-That's enough. Pull back!
+Cukup. Mundur!
 
 @94
-Right.
+Baik.
 
 @95
-Huh? Monta isn't here.
+Eh? Monta tak ada di sini.
 
 @96
-Surely he hasn't been caught?
+Jangan-jangan ia tertangkap?
 
 @97
-Over here!
+Di sini!
 
 @98
-It's hopeless! We'll be surrounded like this!
+Sia-sia! Kita akan terkepung begini!
 
 @99
-I'm sorry!
+Maafkan aku!
 
 @100
-Monta! What were you doing?!
+Monta! Apa yang kau lakukan?!
 
 @101
-I thought sawdust alone wouldn't burn well, so I broke up a door for kindling.
+Kupikir serbuk gergaji saja tak akan menyala baik, jadi kubongkar sebuah pintu untuk kayu bakarnya.
 
 @102
-You're a shrewd one.
+Kau memang cerdik.
 
 @103
-All right, scatter, everyone! We'll meet again at the Kaigetsu!
+Baiklah, berpencar, semua! Kita bertemu lagi di Kaigetsu!
 
 @104
-Return to Edo\nStay
+Kembali ke Edo\nTinggal
 
 @105
-Ah, that was exhilarating!
+Ah, menyenangkan sekali!
 
 @106
-I would have liked to see it burning merrily.
+Aku ingin melihatnya terbakar dengan riang.
 
 @107
-Indeed.
+Memang.
 
 @108
-This should get the shogunate off its backside.
+Ini seharusnya membuat keshogunan bergerak dari tempat duduknya.
 
 @109
-And if it doesn't?
+Dan bila tidak?
 
 @110
-Then we have no need of the shogunate. No, it is nothing but an obstacle to Japan. We will simply smash it.
+Maka kita tak butuh keshogunan. Tidak, itu hanya penghalang bagi Jepang. Kita akan menghancurkannya saja.
 
 @112
-Foreign Insight rose by 2!
+Wawasan Luar Negeri naik 2!
 
 @115
 Oh, Okaken!
 
 @119
-You shouldn't walk about so openly. We junior inspectors have to arrest you, Ryōma-san.
+Kau seharusnya tak berjalan begitu terbuka. Kami para pengawas junior harus menangkapmu, Ryōma-san.
 
 @126
-Do you feel like doing a bit of work for jōi?
+Kau ingin melakukan sedikit pekerjaan untuk jōi?
 
 @130
-Why not leave the domain altogether and come with me? That's the thing to do. Do it.
+Kenapa tidak tinggalkan han sama sekali dan ikut denganku? Itu yang seharusnya. Lakukanlah.
 
 @131
-If you say so, Ryōma-san...
+Bila kau bilang begitu, Ryōma-san...
 
 @132
-Good, it's settled.
+Bagus, sudah diputuskan.
 
 @133
-But do you have any plans from here?
+Tapi kau punya rencana dari sini?
 
 @134
-...None.
+...Tidak ada.
 
 @135
-Ha ha, that's just like you, Ryōma-san.
+Ha ha, itu khas kau, Ryōma-san.
 
 @136
-They say Yoshimura-san has slipped out of Tosa and is up to something in Kyōto again.
+Kata mereka Yoshimura-san sudah menyelinap keluar dari Tosa dan membuat ulah di Kyōto lagi.
 
 @137
 Oh, Yoshimura?
 
 @138
-Let's go to Kyōto. I'll go too.
+Mari kita ke Kyōto. Aku ikut.
 
 @139
-I can't do that...
+Itu tak bisa kulakukan...
 
 @140
-They say Yoshimura-san has slipped out of Tosa too and is up to something in Kyōto again. Do your best, Sakamoto-san.
+Kata mereka Yoshimura-san pun menyelinap keluar dari Tosa dan membuat ulah di Kyōto lagi. Lakukan yang terbaik, Sakamoto-san.
 
 @141
-I see. Maybe I should go to Kyōto too and lend him a hand.
+Begitu. Mungkin aku pun sebaiknya ke Kyōto dan membantunya.
 
 @142
-The problem is how to slip past the officials and get out of Edo.
+Masalahnya bagaimana menyelinap melewati para pejabat dan keluar dari Edo.
 
 @143
-Escape from Edo
+Kabur dari Edo
 
 @144
-Hm? What's that crowd?
+Hm? Kerumunan apa itu?
 
 @166
-Ha ha ha! I can't wait to try my arm, Toshi-san!
+Ha ha ha! Aku tak sabar menguji keahlianku, Toshi-san!
 
 @179
-(Joining would be a bother. Still, I could slip out of Edo now by passing for one of the Rōshigumi, then make my own way to Kyōto.)
+(Bergabung akan merepotkan. Tetap saja, aku bisa menyelinap keluar dari Edo sekarang dengan menyamar sebagai anggota Rōshigumi, lalu mencari jalanku sendiri ke Kyōto.)
 
 @180
-Sakamoto Ryōma of Tosa, runaway! You can't escape now!
+Sakamoto Ryōma dari Tosa, buronan! Kau tak bisa kabur sekarang!
 
 @197
-I can't stay in Edo any longer... I'll go to Yoshimura in Kyōto.
+Aku tak bisa tinggal di Edo lagi... Aku akan menyusul Yoshimura di Kyōto.
 

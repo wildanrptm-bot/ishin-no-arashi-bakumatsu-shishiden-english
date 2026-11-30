@@ -1,321 +1,321 @@
 @0
-In naval training at the Kōbe Naval Training Institute
+Dalam latihan angkatan laut di Institut Latihan Angkatan Laut Kōbe
 
 @1
-Train at the Kōbe Naval Training Institute\n(Goal: Navigation 60)
+Berlatih di Institut Latihan Angkatan Laut Kōbe\n(Tujuan: Navigasi 60)
 
 @3
-Ryō-san, it looks like the warship has arrived.
+Ryō-san, tampaknya kapal perangnya sudah tiba.
 
 @4
-When did that happen?!
+Kapan itu terjadi?!
 
 @5
-Heh heh, don't underestimate my handiwork.
+Heh heh, jangan meremehkan hasil kerjaku.
 
 @6
-So this is our ship at last, the one we've waited so long for!
+Jadi inilah akhirnya kapal kita, yang begitu lama kita tunggu!
 
 @7
-Yes. How we use her is up to us. But remember, she's borrowed.
+Ya. Bagaimana kita memakainya terserah kita. Tapi ingat, kapal ini pinjaman.
 
 @8
-Then let's keep borrowing her forever.
+Kalau begitu mari kita pinjam selamanya.
 
 @9
-Exactly!
+Tepat!
 
 @10
-Is Sakamoto of Tosa here?!
+Apa Sakamoto dari Tosa ada di sini?!
 
 @11
-I'm Sakamoto, but...
+Aku Sakamoto, tapi...
 
 @12
-I'll be brief. The men of Chōshū are furious at the utterly brutal way they were treated at the Ikedaya.
+Aku singkat saja. Orang-orang Chōshū murka atas perlakuan yang begitu brutal pada mereka di Ikedaya.
 
 @13
-To present their petition of innocence to the throne, they are marching on Kyōto this very moment at the head of the domain's troops!
+Untuk menyampaikan petisi pembelaan mereka kepada takhta, mereka bergerak ke Kyōto saat ini juga dengan pasukan han di depan!
 
 @14
-What did you say?!
+Apa katamu?!
 
 @15
-We rōnin who left our domains and owe Chōshū a debt have formed a force of our own and march with them.
+Kami, rōnin yang meninggalkan han dan berutang budi pada Chōshū, membentuk pasukan sendiri dan berbaris bersama mereka.
 
 @16
-Ike Kurata and Nakaoka too?
+Ike Kurata dan Nakaoka juga?
 
 @18
-A petition, you say... but with the domain's troops behind it, it means war!
+Petisi, katamu... tapi dengan pasukan han di belakangnya, itu artinya perang!
 
 @19
-If our petition is not heard, we are of course prepared for that!
+Bila petisi kami tak didengar, tentu kami sudah siap untuk itu!
 
 @20
-Are you serious?!
+Kau serius?!
 
 @21
-If Chōshū dies, the loyalist cause dies with it! Unless we strike down the Satsuma thieves and the Aizu villains and show justice in the capital, the realm will never climb out of the abyss of confusion!
+Bila Chōshū mati, perjuangan loyalis mati bersamanya! Kecuali kita menghantam pencuri Satsuma dan penjahat Aizu dan menunjukkan keadilan di ibu kota, negeri ini tak akan pernah keluar dari jurang kekacauan!
 
 @22
-You mean to strike the Satsuma, Aizu and other domains' garrison troops in Kyōto with nothing but the Chōshū army and a band of rōnin?
+Maksudmu menghantam pasukan garnisun Satsuma, Aizu, dan han lain di Kyōto hanya dengan pasukan Chōshū dan sekelompok rōnin?
 
 @23
-The loyalist cause is in peril this very moment! We want to gather as many loyalist shishi as we can! Please lend your strength too, you and your followers, Sakamoto-sensei!
+Perjuangan loyalis dalam bahaya saat ini juga! Kami ingin mengumpulkan shishi loyalis sebanyak mungkin! Kumohon pinjamkan kekuatanmu juga, kau dan pengikutmu, Sakamoto-sensei!
 
 @25
-When you count on me that much, I can't bring myself to refuse.
+Bila kau mengandalkanku sebesar itu, aku tak bisa menolak.
 
 @27
-But let me think it over a while. Getting ready will take some time, too.
+Tapi biarlah kupikirkan sebentar. Persiapan pun butuh waktu.
 
 @28
-We shall wait for you in Kyōto!
+Kami akan menunggumu di Kyōto!
 
 @30
-Ryō-san, are you serious?
+Ryō-san, kau serius?
 
 @31
-Sensei! You were here? ...Did you hear all that?
+Sensei! Kau di sini? ...Kau mendengar semua itu?
 
 @32
-I understand how young men like you burn with hot blood, but you mustn't go and die in a place like this.
+Aku paham bagaimana orang muda sepertimu membara dengan darah panas, tapi jangan sampai kau mati di tempat seperti ini.
 
 @33
-What about the navy?
+Bagaimana dengan angkatan laut?
 
 @34
-That's right. You have a role that only you can play.
+Benar. Kau punya peran yang hanya bisa kau mainkan.
 
 @35
-If you, the head of the school, side with Chōshū and lose, the naval school will be shut down. Where will everyone else go then?
+Bila kau, kepala sekolah, berpihak pada Chōshū dan kalah, sekolah angkatan laut akan ditutup. Ke mana semua orang akan pergi?
 
 @36
-Join in\nStay out
+Ikut\nJangan ikut
 
 @37
-Now that Kitazoe and Mochizuki are gone, as a man I can't just let them die. If I can, I want to stop this rash uprising.
+Karena Kitazoe dan Mochizuki sudah pergi, sebagai lelaki aku tak bisa membiarkan mereka mati. Bila bisa, aku ingin menghentikan pemberontakan gegabah ini.
 
 @38
-...If you put it that way, I won't stop you.
+...Bila kau bilang begitu, aku tak akan menghentikanmu.
 
 @40
-I'm going too!
+Aku ikut!
 
 @41
-Take him along\nLeave him behind
+Bawa dia\nTinggalkan dia
 
 @42
-You know you could die?
+Kau tahu kau bisa mati?
 
 @43
-So be it!
+Biar saja!
 
 @44
-You stay behind.
+Kau tinggal.
 
 @45
-Why?!
+Kenapa?!
 
 @46
-Look after those who stay.
+Jagalah mereka yang tinggal.
 
 @47
-You stay behind.
+Kau tinggal.
 
 @48
-Why?!
+Kenapa?!
 
 @49
-Look after those who stay.
+Jagalah mereka yang tinggal.
 
 @50
-Take me with you, please.
+Bawa aku, kumohon.
 
 @51
-Take him along\nLeave him behind
+Bawa dia\nTinggalkan dia
 
 @52
-Come on!
+Ayo!
 
 @53
-Yes, sir!
+Ya, Tuan!
 
 @54
-No, you stay!
+Tidak, kau tinggal!
 
 @56
-No, you stay!
+Tidak, kau tinggal!
 
 @58
-Ryōma-dono... are you really going?
+Ryōma-dono... kau benar-benar akan pergi?
 
 @59
-...Wait here for me.
+...Tunggulah di sini.
 
 @60
-...Please be sure to come back.
+...Kumohon pastikan kau kembali.
 
 @61
-Yes...
+Ya...
 
 @62
-I'd forgotten...
+Aku lupa...
 
 @63
-Calm down and wait for the times to change. No, wait until you yourself can change the times.
+Tenanglah dan tunggu zaman berubah. Tidak, tunggu sampai kau sendiri bisa mengubah zaman.
 
 @65
-Don't be absurd! It would be throwing your lives away for nothing! You cannot beat a shogunate army with Satsuma on its side!
+Jangan konyol! Itu membuang nyawa kalian tanpa guna! Kalian tak bisa mengalahkan pasukan keshogunan dengan Satsuma di sisinya!
 
 @66
-We already count our lives as gone! We are ready to die for the Emperor, on the grounds of the Imperial Palace!
+Nyawa kami sudah kami anggap hilang! Kami siap mati demi Kaisar, di halaman Istana Kaisar!
 
 @67
-What good is dying? Wait for the times to change!
+Apa gunanya mati? Tunggu zaman berubah!
 
 @68
-It has come to this: the times will not move by ordinary means! To cling to life is a shame for a man!
+Sudah sampai di titik ini: zaman tak akan bergerak dengan cara biasa! Berpegang pada hidup adalah aib bagi lelaki!
 
 @69
-No, they will move someday! I'll move them myself!
+Tidak, suatu hari ia akan berubah! Aku sendiri yang akan mengubahnya!
 
 @70
-...I understand. Further talk is a waste of time. Then, farewell!
+...Aku paham. Bicara lebih jauh hanya membuang waktu. Kalau begitu, selamat jalan!
 
 @71
-Ryōma-san! It's terrible!!
+Ryōma-san! Celaka!!
 
 @73
-Yasuoka of the Loyalist Party!
+Yasuoka dari Partai Loyalis!
 
 @74
-What happened?!
+Apa yang terjadi?!
 
 @75
-Kameyata-san and Kitazoe-san are dead!!
+Kameyata-san dan Kitazoe-san tewas!!
 
 @78
-They were attacked by the Shinsengumi while meeting with Chōshū men at the Ikedaya in Kyōto!
+Mereka diserang Shinsengumi saat bertemu orang Chōshū di Ikedaya di Kyōto!
 
 @79
-Yoshida Toshimaro of Chōshū, Miyabe Teizō of Kumamoto... many giants of the sonnō-jōi faction have lost their lives.
+Yoshida Toshimaro dari Chōshū, Miyabe Teizō dari Kumamoto... banyak raksasa faksi sonnō-jōi kehilangan nyawa.
 
 @80
-I don't know what to do any more...
+Aku tak tahu harus berbuat apa lagi...
 
 @81
-...Why... why must they go so far as to kill rōnin?!
+...Kenapa... kenapa mereka harus membunuh rōnin sampai begitu?!
 
 @82
-Why...
+Kenapa...
 
 @83
-Hey, Ryō-san.
+Hei, Ryō-san.
 
 @85
-You haven't shown your face at the Institute these two or three days. What's up? While you were away, that Yasuoka fellow bolted from the Institute.
+Kau tak menampakkan diri di Institut dua tiga hari ini. Ada apa? Selagi kau pergi, Yasuoka itu kabur dari Institut.
 
 @86
-What?!
+Apa?!
 
 @87
-Said he'd fight alongside Chōshū. Building a navy must have looked far too leisurely to him.
+Katanya ia akan bertempur bersama Chōshū. Membangun angkatan laut pasti terasa terlalu santai baginya.
 
 @88
-That's rash of him...
+Ia terlalu nekat...
 
 @89
-...Sakamoto-san, I want to fight alongside Chōshū.
+...Sakamoto-san, aku ingin bertempur bersama Chōshū.
 
 @90
-What did you say?
+Apa katamu?
 
 @91
-I can't sit here practising on Black Ships while everyone else is fighting!
+Aku tak bisa duduk di sini berlatih di Kapal Hitam sementara orang lain bertempur!
 
 @92
-Persuade him\nLeave him be
+Bujuk dia\nBiarkan dia
 
 @93
-Stop it. You'll achieve nothing by going, you'll just die a dog's death.
+Hentikan. Kau tak akan mencapai apa-apa dengan pergi, kau hanya akan mati sia-sia.
 
 @95
-We decided to do our part through the navy. What if Chōshū loses? Then it falls to us.
+Kita memutuskan berbuat bagian kita lewat angkatan laut. Bagaimana bila Chōshū kalah? Maka giliran kita.
 
 @96
-...You're right.
+...Kau benar.
 
 @97
-You understand, then.
+Jadi kau paham.
 
 @98
-Yes... Ugh! We will carry on the loyalist cause and the overthrow of the shogunate!
+Ya... Ugh! Kita akan melanjutkan perjuangan loyalis dan peruntuhan keshogunan!
 
 @99
-I'm going.
+Aku pergi.
 
 @103
-My teacher, Sakuma Shōzan-dono... was cut down.
+Guruku, Sakuma Shōzan-dono... ditebas.
 
 @105
-Remnants of the sonnō-jōi faction. A grudge over the coup, I suppose...
+Sisa-sisa faksi sonnō-jōi. Dendam atas kudeta, kurasa...
 
 @106
-They're taking out their grudge on the wrong man!
+Mereka melampiaskan dendam pada orang yang salah!
 
 @107
-Another of Japan's great minds gone... Damned fools who believe cutting men down will change the world!
+Satu lagi pikiran besar Jepang hilang... Orang bodoh sialan yang percaya menebas orang akan mengubah dunia!
 
 @110
-What a fearsome face.
+Muka yang menakutkan.
 
 @114
-Yes.
+Ya.
 
 @115
-No, I only dropped in for a moment.
+Tidak, aku hanya mampir sebentar.
 
 @116
-Wait, please!
+Tunggu, kumohon!
 
 @118
-We meet after so long, and you're leaving just like that?
+Kita bertemu setelah lama, dan kau pergi begitu saja?
 
 @119
-Stay and rest\nLeave
+Tinggal dan beristirahat\nPergi
 
 @120
-...What a troublesome woman.
+...Perempuan yang merepotkan.
 
 @121
-I said no, and no it is.
+Sudah kubilang tidak, dan tetap tidak.
 
 @122
-Oh, how infuriating!
+Oh, menyebalkan sekali!
 
 @125
-It's no use telling you.
+Tak ada gunanya bercerita padamu.
 
 @126
-...I don't like you.
+...Aku tak suka kau.
 
 @127
-Ow!
+Aduh!
 
 @128
-When you sit there scowling without a word, it makes me sad.
+Saat kau duduk mengerutkan kening tanpa kata, aku jadi sedih.
 
 @129
-Sorry... there's so much in this world a man can do nothing about.
+Maaf... begitu banyak hal di dunia ini yang tak bisa dilakukan lelaki.
 
 @130
-For Sakamoto-sama I would give up my life. Tell me anything I can do.
+Demi Sakamoto-sama aku akan menyerahkan nyawaku. Katakan apa pun yang bisa kulakukan.
 
 @131
 Oryō...
 
 @133
-Thank you. Sorry about that, I'm all right.
+Terima kasih. Maaf soal tadi, aku baik-baik saja.
 

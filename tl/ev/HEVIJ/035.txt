@@ -2,140 +2,140 @@
 Toshi-san, Toshi-san!
 
 @1
-Have you heard?! The order to punish Satsuma has finally been issued!
+Kau sudah dengar?! Perintah menghukum Satsuma akhirnya dikeluarkan!
 
 @2
-They've shown some nerve.
+Mereka cukup berani.
 
 @3
-The suspicion that they plotted an alliance with Chōshū has come to light, and Satsuma has apparently refused entry to the shogunate's inspection party.
+Kecurigaan bahwa mereka merancang persekutuan dengan Chōshū terbongkar, dan Satsuma tampaknya menolak masuknya rombongan pemeriksa keshogunan.
 
 @4
-On top of that, they flatly opposed the last Chōshū Expedition, and their smuggling came to light. That must be what angered the authorities.
+Lebih dari itu, mereka menentang keras Ekspedisi Chōshū terakhir, dan penyelundupan mereka terbongkar. Itu pasti yang membuat pihak berwenang marah.
 
 @5
-Well, the reasons hardly matter. It's enough that it's clear they're the enemy.
+Yah, alasannya hampir tak penting. Cukup jelas bahwa mereka musuh.
 
 @6
-Toshi-san, let's do it! Distinguish ourselves in this war, and becoming a daimyō is no dream!
+Toshi-san, ayo lakukan! Menonjol dalam perang ini, dan menjadi daimyō bukan mimpi!
 
 @8
-Satsuma is strong. Get careless and we'll be cut down.
+Satsuma kuat. Bila lengah, kita akan ditebas.
 
 @9
-Yes! We'll make this the last battle!
+Ya! Kita akan menjadikan ini pertempuran terakhir!
 
 @10
-The time has come for this Gatling gun to spit fire.
+Sudah waktunya senapan Gatling ini menyemburkan api.
 
 @11
-The first spear goes to the samurai of Aizu! Don't fall behind, men!
+Tombak pertama untuk samurai Aizu! Jangan tertinggal, pasukan!
 
 @12
-Don't push yourself, sir, at your age.\nDenshūtai! Show them the secret tactics you learned from the French!
+Jangan memaksakan diri, Tuan, mengingat usia.\nDenshūtai! Tunjukkan pada mereka taktik rahasia yang kalian pelajari dari Prancis!
 
 @13
-This punitive army is even more impressive than the one against Chōshū.
+Pasukan penghukum ini bahkan lebih mengesankan daripada yang menghadapi Chōshū.
 
 @14
-With French aid, the shogunate's victory is as good as decided. If a domain doesn't win merit here, it may be ruined at any time. Every domain is desperate.
+Dengan bantuan Prancis, kemenangan keshogunan praktis sudah pasti. Bila sebuah han tak meraih jasa di sini, ia bisa hancur kapan saja. Setiap han berjuang mati-matian.
 
 @15
-The age of fighting wars with swords will end. Perhaps this is a fitting place for the Shinsengumi to end it too.
+Zaman berperang dengan pedang akan berakhir. Mungkin ini juga tempat yang pantas bagi Shinsengumi untuk mengakhirinya.
 
 @16
-Aww, so it's all ending...
+Aduh, jadi semuanya akan berakhir...
 
 @17
-Anyway, if we crush Satsuma, the shōgun's rule is safe for the time being.
+Bagaimanapun, bila kita menghancurkan Satsuma, kekuasaan shōgun aman untuk sementara.
 
 @18
-Though those useless hatamoto need some schooling.
+Meski para hatamoto tak berguna itu perlu diajari sedikit.
 
 @19
-That's a job for us of the Shinsengumi.
+Itu tugas kami dari Shinsengumi.
 
 @20
-Good idea.
+Gagasan bagus.
 
 @22
-Looks like I made it in time.
+Tampaknya aku datang tepat waktu.
 
 @23
 Sōji?!
 
 @24
-How cruel, leaving me behind for such an important battle.
+Kejam sekali, meninggalkanku untuk pertempuran sepenting ini.
 
 @25
-H-how did you get here?
+B-bagaimana kau bisa sampai ke sini?
 
 @26
-By changing palanquins along the way.
+Dengan berganti tandu di sepanjang jalan.
 
 @27
-You fool! You're weak enough as it is, and you go and overdo it like this!
+Dasar bodoh! Kau sudah lemah, dan kau malah memaksakan diri begini!
 
 @28
-...But.
+...Tapi.
 
 @30
-Do as you like.
+Lakukan sesukamu.
 
 @31
 Toshi-san...?
 
 @32
-...We are swordsmen.
+...Kita pendekar pedang.
 
 @33
-How to live and how to die rests only in one's own heart.
+Bagaimana hidup dan bagaimana mati hanya ada di dalam hati sendiri.
 
 @34
-Sōji, come!
+Sōji, ikut!
 
 @36
-Good, one more push. We'll take Kagoshima in one go!
+Bagus, satu dorongan lagi. Kita akan mengambil Kagoshima sekaligus!
 
 @37
-I'll leave the swordsmen's command to you, Kondō-san. From here I lead the newly raised Western-style unit.
+Komando pasukan pedang kuserahkan padamu, Kondō-san. Dari sini aku memimpin satuan gaya Barat yang baru dibentuk.
 
 @38
-Toshi-san! That outfit...?!
+Toshi-san! Pakaian itu...?!
 
 @39
-I thought I'd follow the shōgun's example. It suits commanding riflemen better.
+Kupikir aku akan mengikuti teladan shōgun. Lebih cocok untuk memimpin pasukan senapan.
 
 @40
-Ha ha ha! It suits you very well!
+Ha ha ha! Itu sangat cocok untukmu!
 
 @41
-The resistance of the Satsuma samurai and the remaining loyalist rōnin was fiercer than expected, and a hard fight of over ten days was waged.
+Perlawanan samurai Satsuma dan sisa rōnin loyalis lebih sengit dari dugaan, dan pertempuran berat berlangsung lebih dari sepuluh hari.
 
 @42
-But in the end what counted was the difference in resources. The shogunate side's overwhelming numbers, naval power and transport decided the outcome.
+Tapi akhirnya yang menentukan adalah selisih sumber daya. Jumlah besar, kekuatan laut, dan angkutan pihak keshogunan menentukan hasilnya.
 
 @43
-A dozen or so years after the Black Ships came, the crisis of the Tokugawa shogunate that had thrown the land into turmoil was narrowly averted.
+Sekitar belasan tahun setelah kapal-kapal Hitam datang, krisis keshogunan Tokugawa yang telah mengacaukan negeri nyaris terhindarkan.
 
 @44
-The fifteenth shōgun, Tokugawa Yoshinobu, still has a mountain of problems at home and abroad, and his road ahead is hard.
+Shōgun kelima belas, Tokugawa Yoshinobu, masih punya segunung masalah di dalam dan luar negeri, dan jalannya ke depan berat.
 
 @45
-Yet it is also true that the thoroughly corrupt mindset of the shogunate's retainers is gradually changing because of this upheaval.
+Namun juga benar bahwa pola pikir pengikut keshogunan yang busuk total perlahan berubah karena gejolak ini.
 
 @46
-Perhaps it may be said that Japan has finally begun to wake slowly from its long sleep.
+Mungkin bisa dikatakan Jepang akhirnya mulai terbangun perlahan dari tidur panjangnya.
 
 @47
-The resistance of the Satsuma samurai and the remaining loyalist rōnin was fiercer than expected, and the fighting became deadlocked.
+Perlawanan samurai Satsuma dan sisa rōnin loyalis lebih sengit dari dugaan, dan pertempuran menjadi buntu.
 
 @48
-Repeated punitive campaigns had drained the domains' coffers dry.
+Kampanye penghukuman yang berulang telah mengeringkan kas han-han.
 
 @49
-In contrast, the Satsuma army, which had conserved its strength, received powerful British support and kept driving back the expeditionary force that had come such a long way, using its knowledge of the terrain.
+Sebaliknya, pasukan Satsuma yang telah menghemat kekuatannya menerima dukungan kuat Inggris dan terus memukul mundur pasukan ekspedisi yang datang begitu jauh, memakai pengetahuannya tentang medan.
 
 @50
-Seeing this, the Kyūshū domains finally defected, and the Satsuma Expedition turned into a proxy war between Britain and France.
+Melihat ini, han-han Kyūshū akhirnya membelot, dan Ekspedisi Satsuma berubah menjadi perang proksi antara Inggris dan Prancis.
 

@@ -1,396 +1,396 @@
 @0
-Working to bring about the Restoration of Imperial Rule
+Bekerja untuk mewujudkan Restorasi Pemerintahan Kaisar
 
 @3
-Ryōma, are you there?!
+Ryōma, kau di situ?!
 
 @5
-I mean to make Tosa commit to overthrowing the shogunate by force. To settle this, there's one word: war. Nothing else will do!
+Aku berniat membuat Tosa berkomitmen meruntuhkan keshogunan dengan kekuatan. Untuk menyelesaikan ini, satu kata: perang. Tak ada yang lain!
 
 @6
-Have you a plan?
+Kau punya rencana?
 
 @7
-Right now there are only a thousand Satsuma troops in Kyōto. Saigō says he'll bring two thousand more, but the shogunate's army will easily number over ten thousand.
+Sekarang hanya ada seribu pasukan Satsuma di Kyōto. Saigō bilang akan membawa dua ribu lagi, tapi pasukan keshogunan dengan mudah akan berjumlah lebih dari sepuluh ribu.
 
 @8
-Of course we plan to call in Chōshū troops, but the shogunate mustn't catch wind of it. At most one or two thousand can be sent to Kyōto. We want Tosa's soldiers.
+Tentu kami berencana memanggil pasukan Chōshū, tapi keshogunan tak boleh menciumnya. Paling banyak satu atau dua ribu bisa dikirim ke Kyōto. Kami ingin tentara Tosa.
 
 @9
-But Yōdō will never agree.
+Tapi Yōdō tak akan pernah setuju.
 
 @10
-Itagaki Taisuke, who leads Tosa's Western-style troops, has lately swung firmly towards the loyalist cause. I'll persuade him and bring him into the anti-shogunate camp, and I want your help too.
+Itagaki Taisuke, yang memimpin pasukan gaya Barat Tosa, belakangan condong kuat ke kubu loyalis. Akan kubujuk dia dan kubawa ke kubu anti-keshogunan, dan aku ingin bantuanmu juga.
 
 @12
-I know well how you must feel. Since you left the domain the upper samurai of Tosa have hunted you and killed your friends. But things have changed since then.
+Aku tahu betul bagaimana perasaanmu. Sejak kau meninggalkan han, para samurai atas Tosa memburumu dan membunuh kawan-kawanmu. Tapi keadaan telah berubah sejak itu.
 
 @13
-Even if we shut our eyes to the feud with the Tosa gōshi, Tosa has to side with the Emperor. Itagaki understands that perfectly.
+Bahkan bila kita memejamkan mata pada permusuhan dengan kaum gōshi Tosa, Tosa harus memihak Kaisar. Itagaki sangat memahaminya.
 
 @14
-For the sake of the realm, won't you set aside your private feelings?
+Demi negeri ini, maukah kau menyingkirkan perasaan pribadimu?
 
 @17
-I'm counting on you.
+Kusandarkan harapan padamu.
 
 @18
-Understood, I'll persuade Itagaki. Is he in Kyōto?
+Mengerti, akan kubujuk Itagaki. Ia ada di Kyōto?
 
 @19
-Yes, he should be at the domain residence in Kyōto.
+Ya, ia seharusnya ada di kediaman han di Kyōto.
 
 @20
-Persuade Itagaki Taisuke at the Tosa residence in Kyōto
+Bujuk Itagaki Taisuke di kediaman Tosa di Kyōto
 
 @21
-Ryōma, are you there?!
+Ryōma, kau di situ?!
 
 @23
-I mean to make Tosa commit to overthrowing the shogunate by force. To settle this, there's one word: war. Nothing else will do!
+Aku berniat membuat Tosa berkomitmen meruntuhkan keshogunan dengan kekuatan. Untuk menyelesaikan ini, satu kata: perang. Tak ada yang lain!
 
 @24
-Have you a plan?
+Kau punya rencana?
 
 @25
-Right now there are only a thousand Satsuma troops in Kyōto. Saigō says he'll bring two thousand more, but the shogunate's army will easily number over ten thousand.
+Sekarang hanya ada seribu pasukan Satsuma di Kyōto. Saigō bilang akan membawa dua ribu lagi, tapi pasukan keshogunan dengan mudah akan berjumlah lebih dari sepuluh ribu.
 
 @26
-Of course we plan to call in Chōshū troops, but the shogunate mustn't catch wind of it. At most one or two thousand can be sent to Kyōto. We want Tosa's soldiers.
+Tentu kami berencana memanggil pasukan Chōshū, tapi keshogunan tak boleh menciumnya. Paling banyak satu atau dua ribu bisa dikirim ke Kyōto. Kami ingin tentara Tosa.
 
 @27
-But Yōdō will never agree.
+Tapi Yōdō tak akan pernah setuju.
 
 @28
-Itagaki Taisuke, who leads Tosa's Western-style troops, has lately swung firmly towards the loyalist cause. I'll persuade him and bring him into the anti-shogunate camp, and I want your help too.
+Itagaki Taisuke, yang memimpin pasukan gaya Barat Tosa, belakangan condong kuat ke kubu loyalis. Akan kubujuk dia dan kubawa ke kubu anti-keshogunan, dan aku ingin bantuanmu juga.
 
 @30
-I know well how you must feel. Since you left the domain the upper samurai of Tosa have hunted you and killed your friends. But things have changed since then.
+Aku tahu betul bagaimana perasaanmu. Sejak kau meninggalkan han, para samurai atas Tosa memburumu dan membunuh kawan-kawanmu. Tapi keadaan telah berubah sejak itu.
 
 @31
-Even if we shut our eyes to the feud with the Tosa gōshi, Tosa has to side with the Emperor. Itagaki understands that perfectly.
+Bahkan bila kita memejamkan mata pada permusuhan dengan kaum gōshi Tosa, Tosa harus memihak Kaisar. Itagaki sangat memahaminya.
 
 @32
-For the sake of the realm, won't you set aside your private feelings?
+Demi negeri ini, maukah kau menyingkirkan perasaan pribadimu?
 
 @35
-I'm counting on you.
+Kusandarkan harapan padamu.
 
 @36
-Understood, I'll persuade Itagaki. Is he in Kyōto?
+Mengerti, akan kubujuk Itagaki. Ia ada di Kyōto?
 
 @37
-Yes, he should be at the residence.
+Ya, ia seharusnya ada di kediaman.
 
 @38
-Persuade Itagaki Taisuke at the Tosa residence in Kyōto
+Bujuk Itagaki Taisuke di kediaman Tosa di Kyōto
 
 @39
-Ryōma, have you a moment?
+Ryōma, ada waktu sebentar?
 
 @41
-Yes.
+Ya.
 
 @42
-You have the Kaientai, so you're fine, but I have nothing. And I can't rely any more on Chōshū, which is hard pressed enough already.
+Kau punya Kaientai, jadi kau aman, tapi aku tak punya apa-apa. Dan aku tak bisa lagi bersandar pada Chōshū, yang sudah cukup terdesak.
 
 @43
-You have the Shachū, so you're fine, but I have nothing. And I can't rely any more on Chōshū, which is hard pressed enough already.
+Kau punya Shachū, jadi kau aman, tapi aku tak punya apa-apa. Dan aku tak bisa lagi bersandar pada Chōshū, yang sudah cukup terdesak.
 
 @48
-The Rikuentai?
+Rikuentai?
 
 @49
-An army of rōnin that supports Tosa as its land force.
+Pasukan rōnin yang mendukung Tosa sebagai kekuatan daratnya.
 
 @50
-Even after leaving the domain, you can't quite abandon Tosa at heart.
+Bahkan setelah meninggalkan han, kau tetap tak bisa benar-benar meninggalkan Tosa di hatimu.
 
 @51
-Yes. I plan to borrow Tosa's Shirakawa residence for our camp.
+Ya. Aku berencana meminjam kediaman Shirakawa milik Tosa untuk kemah kami.
 
 @55
-You have ways of earning money, but the Rikuentai has none.
+Kau punya cara mencari uang, tapi Rikuentai tidak.
 
 @56
-Even if Tosa gave us money, we'd have no means of paying it back. That's no independent army.
+Bahkan bila Tosa memberi kami uang, kami tak punya sarana mengembalikannya. Itu bukan pasukan yang mandiri.
 
 @62
-Since you've already helped so much, I have a job to ask of the Kaientai.
+Karena kau sudah banyak menolong, ada pekerjaan yang ingin kuminta pada Kaientai.
 
 @63
-Since you've already helped so much, I have a job to ask of the Kameyama Shachū.
+Karena kau sudah banyak menolong, ada pekerjaan yang ingin kuminta pada Kameyama Shachū.
 
 @65
-I want you to buy guns at Dejima in Nagasaki. Don't worry about the money: Satsuma has agreed to lend it.
+Aku ingin kau membeli senapan di Dejima, Nagasaki. Jangan khawatir soal uang: Satsuma setuju meminjamkannya.
 
 @66
-As your reward, 300 of those new-model guns are yours. Use them with the Kaientai when the time comes to overthrow the shogunate.
+Sebagai imbalanmu, 300 senapan model baru itu menjadi milikmu. Pakailah bersama Kaientai bila tiba waktunya meruntuhkan keshogunan.
 
 @67
-As your reward, 300 of those new-model guns are yours. Use them with the Kameyama Shachū when the time comes to overthrow the shogunate.
+Sebagai imbalanmu, 300 senapan model baru itu menjadi milikmu. Pakailah bersama Kameyama Shachū bila tiba waktunya meruntuhkan keshogunan.
 
 @68
-Very well.
+Baiklah.
 
 @69
-Oh, and don't forget the Satsuma-Tosa alliance.
+Oh, dan jangan lupakan aliansi Satsuma-Tosa.
 
 @70
-Ah, right. Itagaki is at the Tosa residence, isn't he?
+Ah, benar. Itagaki ada di kediaman Tosa, bukan?
 
 @74
-By the way, what became of the Satsuma-Tosa alliance?
+Ngomong-ngomong, bagaimana dengan aliansi Satsuma-Tosa?
 
 @75
-I'm on my way now. Itagaki is at the Tosa residence, isn't he?
+Aku sedang menuju ke sana sekarang. Itagaki ada di kediaman Tosa, bukan?
 
 @76
-Hm, you're Sakamoto!
+Hm, kau Sakamoto!
 
 @77
-Is Itagaki in?
+Itagaki ada?
 
 @78
 Itagaki?
 
 @79
-Itagaki Taisuke, who leads the Western-style troops.
+Itagaki Taisuke, yang memimpin pasukan gaya Barat.
 
 @80
-What?! H-how rude!
+Apa?! K-kurang ajar!
 
 @81
-Is he in or not?
+Ia ada atau tidak?
 
 @82
-You fool, getting above yourself like that!
+Dasar bodoh, berlagak begitu!
 
 @83
-Now, hold on.
+Nah, tunggu dulu.
 
 @84
 Itagaki-dono!
 
 @85
-...Sakamoto-san, I am Itagaki.
+...Sakamoto-san, aku Itagaki.
 
 @86
-I-Itagaki-dono!! Bowing your head to a mere gōshi... Ow!
+I-Itagaki-dono!! Membungkuk pada gōshi rendahan... Aduh!
 
 @87
-The fool is you! I'll get ready, so show him in with proper courtesy!
+Kaulah yang bodoh! Aku akan bersiap, jadi persilakan dia masuk dengan tata krama yang pantas!
 
 @88
-Y-yes, sir!
+Y-ya, Tuan!
 
 @89
-...(How frightening, the way the times change.)
+...(Menakutkan, cara zaman berubah.)
 
 @90
-Understood. Even if Lord Yōdō shrinks back when the time comes to rise, I will send the domain troops to Kyōto on my own authority!
+Mengerti. Bahkan bila Tuan Yōdō mundur saat tiba waktunya bangkit, akan kukirim pasukan han ke Kyōto atas wewenangku sendiri!
 
 @91
-I'm sorry. Sending the domain troops to Kyōto is difficult after all.
+Maafkan aku. Mengirim pasukan han ke Kyōto ternyata sulit.
 
 @94
-Kawaramachi, the Ōmiya\nKawaramachi, the Suya
+Kawaramachi, Ōmiya\nKawaramachi, Suya
 
 @96
-Kawaramachi, the Suya\nFushimi, the Teradaya
+Kawaramachi, Suya\nFushimi, Teradaya
 
 @98
 Hijikata-san.
 
 @99
-Tosa has come over to our side! The Satsuma-Tosa alliance is ready to be signed!
+Tosa telah berpihak pada kita! Aliansi Satsuma-Tosa siap ditandatangani!
 
 @101
-Saigō and the others will attend from Satsuma, and Itagaki and the house elder Fukuoka and others from Tosa. You are to sit in with Nakaoka.
+Saigō dan yang lain akan hadir dari Satsuma, dan Itagaki serta tetua rumah Fukuoka dan yang lain dari Tosa. Kau akan mendampingi Nakaoka.
 
 @104
-Ahem.
+Ehem.
 
 @106
-Tosa troops to Kyōto. Is that certain?
+Pasukan Tosa ke Kyōto. Itu pasti?
 
 @107
-Certain. If it comes to it, I'll bring them even if every man has to leave the domain.
+Pasti. Bila perlu, akan kubawa mereka bahkan bila setiap orang harus meninggalkan han.
 
 @108
-Understood. I will trust you.
+Mengerti. Aku akan percaya padamu.
 
 @110
-Persuade the moderate domains to favour war
+Bujuk han-han moderat agar mendukung perang
 
 @119
-Never mind that, there'll be one soon enough. Now, load those on board right away.
+Sudahlah, sebentar lagi akan ada. Nah, muat semua itu ke kapal sekarang juga.
 
 @121
-Oh, you bought them! I'm in your debt!
+Oh, kau membelinya! Aku berutang budi padamu!
 
 @122
-It seems Fukuoka-dono of Tosa plans to merge your Kaientai and my Rikuentai and name it the "Shōtentai."
+Tampaknya Fukuoka-dono dari Tosa berencana menggabungkan Kaientai-mu dan Rikuentai-ku dan menamainya "Shōtentai".
 
 @123
-It means he wants us to fly free across the open sky, not bound by Tosa, our parent domain.
+Artinya ia ingin kita terbang bebas di langit terbuka, tak terikat pada Tosa, han induk kita.
 
 @124
-Oh? (Fukuoka said that...)
+Oh? (Fukuoka bilang begitu...)
 
 @125
-In that case we'd have the strength of a small daimyō on land and sea.
+Kalau begitu kita akan punya kekuatan sebesar daimyō kecil di darat dan laut.
 
 @126
-Rōnin like us, on a par with a daimyō! Hahaha, well, I never!
+Rōnin seperti kita, setara dengan daimyō! Hahaha, sungguh tak kusangka!
 
 @129
-Nakaoka. What is it?
+Nakaoka. Ada apa?
 
 @130
-There's someone I want you to meet.
+Ada orang yang ingin kau temui.
 
 @131
-Who?
+Siapa?
 
 @133
-I see. So that man's scheming is why Kyōto's politics have suddenly tilted towards overthrowing the shogunate?
+Begitu. Jadi siasat orang itulah yang membuat politik Kyōto tiba-tiba condong ke peruntuhan keshogunan?
 
 @136
-Oh ho, so this is Sakamoto, the architect of the Satsuma-Chōshū Alliance?
+Oh ho, jadi ini Sakamoto, arsitek Aliansi Satsuma-Chōshū?
 
 @138
-This man is my comrade, Sakamoto Ryōma.
+Orang ini kawanku, Sakamoto Ryōma.
 
 @139
-Hm, hm. And what do you want?
+Hm, hm. Dan apa maumu?
 
 @140
-We need a just cause to strike the shogunate. We would dearly like an edict from the Emperor.
+Kami butuh alasan sah untuk menyerang keshogunan. Kami sangat ingin titah dari Kaisar.
 
 @141
-I am already discussing that with Ōkubo of Satsuma.
+Aku sudah membicarakannya dengan Ōkubo dari Satsuma.
 
 @142
-We must hurry, or the shogunate may build up its forces. Worse, if it notices our moves and sends its main army to Kyōto, the plan will fail.
+Kita harus bergegas, atau keshogunan bisa menumpuk kekuatannya. Lebih buruk, bila ia mencium gerak-gerik kita dan mengirim pasukan utamanya ke Kyōto, rencananya gagal.
 
 @143
-I know that. Our first aim in rising at Kyōto is to take the Emperor into our keeping, become the imperial army, and draw the lords over to our side.
+Aku tahu itu. Tujuan pertama kami bangkit di Kyōto adalah menguasai Kaisar, menjadi pasukan kaisar, dan menarik para tuan ke pihak kami.
 
 @166
 Hijikata-san.
 
 @187
-Never mind that, there'll be one soon enough. Now, load those on board right away.
+Sudahlah, sebentar lagi akan ada. Nah, muat semua itu ke kapal sekarang juga.
 
 @189
-Oh, you bought them! I'm in your debt!
+Oh, kau membelinya! Aku berutang budi padamu!
 
 @190
-It seems Fukuoka-dono of Tosa plans to merge your Kaientai and my Rikuentai and name it the "Shōtentai."
+Tampaknya Fukuoka-dono dari Tosa berencana menggabungkan Kaientai-mu dan Rikuentai-ku dan menamainya "Shōtentai".
 
 @191
-It means he wants us to fly free across the open sky, not bound by Tosa, our parent domain.
+Artinya ia ingin kita terbang bebas di langit terbuka, tak terikat pada Tosa, han induk kita.
 
 @192
-Oh? (Fukuoka said that...)
+Oh? (Fukuoka bilang begitu...)
 
 @193
-In that case we'd have the strength of a small daimyō on land and sea.
+Kalau begitu kita akan punya kekuatan sebesar daimyō kecil di darat dan laut.
 
 @194
-Rōnin like us, on a par with a daimyō! Hahaha, well, I never!
+Rōnin seperti kita, setara dengan daimyō! Hahaha, sungguh tak kusangka!
 
 @196
 Ryōma! Ryōma!
 
 @197
-Nakaoka, what is it?!
+Nakaoka, ada apa?!
 
 @198
-The secret edict to overthrow the shogunate has finally come!
+Titah rahasia untuk meruntuhkan keshogunan akhirnya datang!
 
 @201
-Yet Japan split into the pro-shogunate and loyalist camps and plunged into a civil war that dragged on in the mire for years.
+Namun Jepang terbelah menjadi kubu pro-keshogunan dan loyalis dan terjerumus ke perang saudara yang berlarut-larut dalam lumpur selama bertahun-tahun.
 
 @205
-Hanjirō-don. Is Saigō-don here?
+Hanjirō-don. Saigō-don ada?
 
 @206
-It is finally war. We are counting on your fleet, Sakamoto-san.
+Akhirnya perang. Kami mengharapkan armadamu, Sakamoto-san.
 
 @207
-Saigō-don, first of all, the new government. We strike the Tokugawa on the Emperor's edict, so the anti-shogunate army must fight as the imperial army.
+Saigō-don, pertama-tama, pemerintahan baru. Kita menyerang Tokugawa atas titah Kaisar, jadi pasukan anti-keshogunan harus bertempur sebagai pasukan kaisar.
 
 @211
-Well now!
+Nah!
 
 @221
-Satsuma has four names there and Chōshū three, but the only man from Tosa in a key post is Itagaki-san.
+Satsuma punya empat nama di situ dan Chōshū tiga, tapi satu-satunya orang Tosa di jabatan penting adalah Itagaki-san.
 
 @222
-It was Satsuma and Chōshū's work that turned the tide. Naturally.
+Satsuma dan Chōshū-lah yang membelokkan arus. Wajar.
 
 @225
-...Your name is not there.
+...Namamu tak ada di situ.
 
 @238
-It is said that at that moment Ryōma seemed a far bigger man than Saigō.
+Konon saat itu Ryōma tampak jauh lebih besar daripada Saigō.
 
 @259
-He'd never imagine I'm here in Kyōto. I wonder what face he'll make when I show up after all this time. Heh heh.
+Ia tak akan pernah membayangkan aku ada di Kyōto. Wajah seperti apa yang akan ia buat bila kumunculkan diri setelah sekian lama? Heh heh.
 
 @283
-Ryōma. Are you really going abroad?
+Ryōma. Kau benar-benar akan ke luar negeri?
 
 @284
-Yes. First I must see the foreign lands that Katsu-sensei and the Satsuma and Chōshū leaders have seen, or nothing begins.
+Ya. Pertama aku harus melihat negeri-negeri asing yang pernah dilihat Katsu-sensei serta para pemimpin Satsuma dan Chōshū, atau tak ada yang bisa dimulai.
 
 @285
-I see. So Sakamoto Ryōma's rival is no longer in Japan.
+Begitu. Jadi saingan Sakamoto Ryōma sudah bukan lagi di Jepang.
 
 @287
 Hm?!
 
 @288
-Wahaha! At last I've found you, you arch-villain who defies the authorities! Give yourself up!
+Wahaha! Akhirnya kutemukan kau, penjahat besar yang menentang penguasa! Serahkan dirimu!
 
 @289
-The Shinsengumi!!
+Shinsengumi!!
 
 @291
 Hm?!
 
 @292
-You two, I take it, are Sakamoto Ryōma and Nakaoka Shintarō. You die here!
+Kalian berdua, kurasa, Sakamoto Ryōma dan Nakaoka Shintarō. Kalian mati di sini!
 
 @293
-The Mimawarigumi!
+Mimawarigumi!
 
 @295
 Hm?!
 
 @296
-Traitors who sold their hearts to the foreigners! Tenchū!
+Pengkhianat yang menjual hati pada orang asing! Tenchū!
 
 @297
-Jōi patriots!
+Para patriot jōi!
 
 @298
-And so the grand proclamation of the Restoration of Imperial Rule was finally issued.
+Demikianlah maklumat agung Restorasi Pemerintahan Kaisar akhirnya dikeluarkan.
 
 @299
-At the Battle of Toba-Fushimi the Satsuma-Chōshū-Tosa allied army showed overwhelming superiority in firepower and routed the shogunate army marching west on Kyōto.
+Dalam Pertempuran Toba-Fushimi, pasukan gabungan Satsuma-Chōshū-Tosa memperlihatkan keunggulan daya tembak yang luar biasa dan menghancurkan pasukan keshogunan yang bergerak ke barat menuju Kyōto.
 
 @300
-Now the imperial army, the allies swept the domains aside in a flash and finally surrounded Edo Castle. But a miraculous meeting between Saigō and Katsu averted the attack on the castle.
+Sebagai pasukan kaisar, pihak sekutu menyapu han-han dalam sekejap dan akhirnya mengepung Kastil Edo. Namun pertemuan ajaib antara Saigō dan Katsu mencegah serangan ke kastil.
 
 @301
-In the Boshin War that followed, the shogunate's remnants were crushed. Thus the birth of a new government under the Emperor Meiji as absolute head of state was proclaimed.
+Dalam Perang Boshin yang menyusul, sisa-sisa keshogunan dihancurkan. Demikianlah kelahiran pemerintahan baru di bawah Kaisar Meiji sebagai kepala negara mutlak diumumkan.
 
 @318
-And so the grand proclamation of the Restoration of Imperial Rule was finally issued.
+Demikianlah maklumat agung Restorasi Pemerintahan Kaisar akhirnya dikeluarkan.
 
 @319
-Thus the birth of a new government under the Emperor Meiji as absolute head of state was proclaimed.
+Demikianlah kelahiran pemerintahan baru di bawah Kaisar Meiji sebagai kepala negara mutlak diumumkan.
 

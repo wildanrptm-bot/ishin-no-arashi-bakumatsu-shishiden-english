@@ -1,219 +1,219 @@
 @1
-Lie low in Mitajiri
+Bersembunyi di Mitajiri
 
 @3
-Ryōma-san. The shogunate has finally ordered the lords of the Chūgoku and Kyūshū regions to mount the Chōshū Expedition.
+Ryōma-san. Keshogunan akhirnya memerintahkan para tuan di wilayah Chūgoku dan Kyūshū menggelar Ekspedisi Chōshū.
 
 @4
-On top of that, the four-nation fleet of America, Britain, France and the Netherlands has apparently bombarded Shimonoseki in revenge for the earlier jōi attacks.
+Di atas itu, armada empat negara Amerika, Britania, Prancis, dan Belanda tampaknya telah menembaki Shimonoseki sebagai balasan atas serangan jōi sebelumnya.
 
 @5
-So Chōshū is in mortal danger.
+Jadi Chōshū dalam bahaya maut.
 
 @6
-With Maki-dono gone, there's no one left to lead our Yūgekitai.
+Dengan Maki-dono tiada, tak ada yang tersisa untuk memimpin Yūgekitai kita.
 
 @7
-Why don't you do it?
+Kenapa tidak kau yang melakukannya?
 
 @8
-No... I want you to do it. You were close to Takechi-sensei, and you've been the foremost of the Tosa gōshi since the Loyalist Party was founded.
+Tidak... aku ingin kau yang melakukannya. Kau dekat dengan Takechi-sensei, dan kau telah menjadi yang terdepan di antara gōshi Tosa sejak Partai Loyalis didirikan.
 
 @9
-"All right"\n"No"
+"Baiklah"\n"Tidak"
 
 @10
-All right. Very well.
+Baiklah. Baik sekali.
 
 @11
-No, not me. Only you can do it.
+Tidak, bukan aku. Hanya kau yang bisa melakukannya.
 
 @13
-Kaho-san, what's the matter?
+Kaho-san, ada apa?
 
 @14
-I can no longer stay in Chōshū.
+Aku tak bisa lagi tinggal di Chōshū.
 
 @18
-Now that Chōshū has been branded an enemy of the Court, he can no longer guarantee the Five Nobles' safety. He said it's dangerous and that I should go home.
+Karena Chōshū telah dicap musuh Istana, ia tak bisa lagi menjamin keselamatan Lima Bangsawan. Katanya berbahaya dan aku sebaiknya pulang.
 
 @19
-"I see..."\n"Please don't go home"
+"Begitu..."\n"Kumohon jangan pulang"
 
 @22
-Kaho-san... won't you stay?
+Kaho-san... maukah kau tinggal?
 
 @24
-I'd like to be with you, Kaho-san.
+Aku ingin bersamamu, Kaho-san.
 
 @26
-Won't you?
+Maukah kau?
 
 @27
-Yes!
+Ya!
 
 @29
-Then... take care of yourself...
+Kalau begitu... jaga dirimu baik-baik...
 
 @32
 Oh, Nakaoka.
 
 @33
-It looks as if the conservative, pro-shogunate faction will take over the government of Chōshū.
+Tampaknya faksi konservatif pro-keshogunan akan mengambil alih pemerintahan Chōshū.
 
 @34
-So Chōshū finally buckled under the shogunate's pressure.
+Jadi Chōshū akhirnya menyerah di bawah tekanan keshogunan.
 
 @35
-Chōshū alone no longer has the strength to break through. I will go round the Chūgoku region and sound out the domains. Would you go to Kyūshū?
+Chōshū sendiri tak lagi punya kekuatan untuk menerobos. Aku akan berkeliling wilayah Chūgoku dan menjajaki han-han. Maukah kau ke Kyūshū?
 
 @37
-Tour Kyūshū
+Berkeliling Kyūshū
 
 @61
-Sakamoto, a rōshi.
+Sakamoto, seorang rōshi.
 
 @62
-Oh? Come in.
+Oh? Masuklah.
 
 @64
-I see, I see. Very well.
+Begitu, begitu. Baik sekali.
 
 @65
-To get through this national crisis, we must first scrap the unequal treaties forced on us by the threats of Perry, Harris and the rest, with the resolve not to shrink from war.
+Untuk melewati krisis nasional ini, pertama kita harus membatalkan perjanjian tak setara yang dipaksakan pada kita dengan ancaman Perry, Harris, dan yang lain, dengan tekad tak akan menyusut karena perang.
 
 @68
-Then the shogunate must be overthrown.
+Lalu keshogunan harus diruntuhkan.
 
 @69
-I believe we need a place where all the lords of the land, the Tokugawa house included, can debate as equals and settle every national question by discussion.
+Aku percaya kita butuh tempat di mana semua tuan di negeri ini, termasuk wangsa Tokugawa, bisa berdebat setara dan menyelesaikan setiap persoalan nasional melalui musyawarah.
 
 @71
-Agree\nDisagree
+Setuju\nTidak setuju
 
 @75
-Hmm... your argument, Sensei, seems a little different from my own thinking.
+Hmm... argumenmu, Sensei, tampaknya sedikit berbeda dari pikiranku sendiri.
 
 @76
-Asking you to understand all at once is too much. Well, no matter.
+Meminta kau memahaminya sekaligus itu terlalu banyak. Yah, tak masalah.
 
 @77
-Do not become a traitor.
+Jangan menjadi pengkhianat.
 
 @79
-Always think how our country can stand shoulder to shoulder with the Western powers, and work for the sake of the realm.
+Selalu pikirkan bagaimana negeri kita bisa berdiri sejajar dengan kekuatan Barat, dan bekerjalah demi negeri ini.
 
 @80
-Come to think of it, Yokoi Shōnan-sensei is from Kumamoto.\nI wonder how he is.
+Kalau dipikir-pikir, Yokoi Shōnan-sensei berasal dari Kumamoto.\nAku ingin tahu bagaimana keadaannya.
 
 @81
 Oh, Sakamoto-dono.
 
 @82
-Pardon me. Are you not the renowned Sakamoto-dono?
+Maaf. Bukankah kau Sakamoto-dono yang terkenal itu?
 
 @83
-I am Sakamoto, true enough... And you?
+Aku memang Sakamoto... Dan kau?
 
 @84
-I am Tsukigata Senzō.
+Aku Tsukigata Senzō.
 
 @85
-If you don't mind, might I ask for a little of your time?
+Bila kau tak keberatan, bolehkah aku meminta sedikit waktumu?
 
 @86
-Go with him\nRefuse
+Pergi dengannya\nTolak
 
 @87
-Kind of you, but I'm in a hurry.
+Baik tawaranmu, tapi aku sedang buru-buru.
 
 @88
-I see... Then another time.
+Begitu... Kalau begitu lain kali.
 
 @89
-Fine.
+Baiklah.
 
 @90
-It seems the Chōshū government means to declare submission before the shogunate's army. If it goes badly, Chōshū may be abolished or have its lands sharply reduced.
+Tampaknya pemerintahan Chōshū berniat menyatakan takluk di hadapan pasukan keshogunan. Bila buruk, Chōshū bisa dihapuskan atau wilayahnya dipangkas tajam.
 
 @91
-If Chōshū dies, we sonnō shishi are wiped out.
+Bila Chōshū mati, kami shishi sonnō akan dihabisi.
 
 @92
-Fortunately, Saigō-dono of Satsuma, who is also a staff officer of the Chōshū Expedition army, has come to Kokura. They say he is lobbying the shogunate's council to treat Chōshū as leniently as possible.
+Untungnya, Saigō-dono dari Satsuma, yang juga perwira staf pasukan Ekspedisi Chōshū, telah datang ke Kokura. Kata mereka ia melobi dewan keshogunan agar memperlakukan Chōshū selembut mungkin.
 
 @93
-I hear that Satsuma too has given up on the Union of Court and Shogunate, and the sonnō faction is beginning to rise.
+Kudengar Satsuma pun telah meninggalkan Persatuan Istana-Keshogunan, dan faksi sonnō mulai bangkit.
 
 @95
-To change the position of the sonnō faction completely, I believe Satsuma and Chōshū must in time ally. What do you say?
+Untuk mengubah kedudukan faksi sonnō sepenuhnya, aku percaya Satsuma dan Chōshū pada waktunya harus bersekutu. Bagaimana menurutmu?
 
 @96
-If only that could be done... but Chōshū's grudge is no small thing.
+Bila saja itu bisa dilakukan... tapi dendam Chōshū bukan hal kecil.
 
 @97
-To bring about a great anti-shogunate alliance of the western domains, reconciling Satsuma and Chōshū, the representatives of the powerful domains, is the first requirement.
+Untuk mewujudkan aliansi besar anti-keshogunan dari han-han barat, mendamaikan Satsuma dan Chōshū, perwakilan han-han kuat, adalah syarat pertama.
 
 @98
-A great anti-shogunate alliance?!
+Aliansi besar anti-keshogunan?!
 
 @99
-Right now the sonnō-jōi men of every province are being suppressed one after another, and the flame of the imperial cause is nearly out.
+Saat ini orang-orang sonnō-jōi dari setiap provinsi ditekan satu demi satu, dan api perkara kaisar hampir padam.
 
 @100
-Overthrow the shogunate. As things stand, there is no other way for us to survive.
+Runtuhkan keshogunan. Bila begini, tak ada jalan lain bagi kita untuk bertahan.
 
 @101
-Overthrow the shogunate...
+Runtuhkan keshogunan...
 
 @103
-Takasugi-san! What are you doing in a place like this?
+Takasugi-san! Apa yang kau lakukan di tempat seperti ini?
 
 @104
-The conservatives, who support the shogunate, took control of the domain. I fled.
+Kaum konservatif yang mendukung keshogunan menguasai han. Aku melarikan diri.
 
 @105
-I wonder if Katsura-san and the others are all right.
+Aku ingin tahu apakah Katsura-san dan yang lain baik-baik saja.
 
 @106
-Katsura-kun hasn't come back yet.
+Katsura-kun belum kembali.
 
 @107
-Surely he isn't still in Kyōto? If he can't go back to Chōshū either, he has nowhere to go.
+Jangan-jangan ia masih di Kyōto? Bila ia pun tak bisa kembali ke Chōshū, tak ada tempat baginya.
 
 @108
-Oh, he's alive.
+Oh, ia hidup.
 
 @109
-I haven't given up yet, not by a long way. If Chōshū dies, Japan is finished. I will bring it back to life without fail.
+Aku belum menyerah, jauh sekali. Bila Chōshū mati, Jepang tamat. Akan kuhidupkan kembali tanpa gagal.
 
 @110
-Let's go, Ouno.
+Ayo, Ouno.
 
 @112
-I'd kill every crow in the three thousand worlds, just to sleep late in the morning with you...
+Akan kubunuh setiap gagak di tiga ribu dunia, hanya agar bisa tidur pagi bersamamu...
 
 @114
-Kurata! You're safe!
+Kurata! Kau selamat!
 
 @115
-Takasugi-san drove the conservatives out of Chōshū!
+Takasugi-san mengusir kaum konservatif dari Chōshū!
 
 @117
-I met Takasugi-san, who was on the run in Kyūshū.
+Aku bertemu Takasugi-san, yang buron di Kyūshū.
 
 @118
-Takasugi-san and I seized the Chōshū fleet at Mitajiri, sailed up off Hagi and fired blanks. Ha ha ha, we gave the conservatives a proper fright!
+Takasugi-san dan aku merebut armada Chōshū di Mitajiri, berlayar sampai di depan Hagi dan menembakkan peluru kosong. Ha ha ha, kami membuat kaum konservatif sangat ketakutan!
 
 @120
-The Kiheitai led by Yamagata-san answered the call. After fierce fighting they scattered the pro-shogunate upper-samurai army!
+Kiheitai yang dipimpin Yamagata-san menjawab seruan. Setelah pertempuran sengit mereka mencerai-beraikan pasukan samurai atas pro-keshogunan!
 
 @121
-Well, splendid! Now we loyalists won't be left without a domain to take shelter in!
+Nah, bagus sekali! Sekarang kami kaum loyalis tak akan dibiarkan tanpa han untuk berlindung!
 
 @122
-No, Chōshū is still surrounded by enemies.
+Tidak, Chōshū masih dikelilingi musuh.
 
 @123
-Still, as long as Chōshū lives, there is hope.
+Tetap saja, selama Chōshū hidup, ada harapan.
 

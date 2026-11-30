@@ -1,504 +1,504 @@
 @0
-Ryōma-san, your confinement is finally over.
+Ryōma-san, masa tahananmu akhirnya berakhir.
 
 @1
-Now no officials will be chasing us. At last I'll make my mark in Kyōto!
+Sekarang tak ada petugas yang mengejar kita. Akhirnya aku akan membuat namaku di Kyōto!
 
 @2
-Ryō-san, what do we do now?
+Ryō-san, apa yang kita lakukan sekarang?
 
 @3
-First we have to find Katsu-sensei. He should be in Kyōto.
+Pertama kita harus mencari Katsu-sensei. Ia seharusnya ada di Kyōto.
 
 @4
-Active in the Kinai region
+Beraktivitas di wilayah Kinai
 
 @5
-Head for the Tosa residence in Kyōto
+Menuju kediaman Tosa di Kyōto
 
 @7
-Staying at the residence feels rather confining.
+Menginap di kediaman terasa agak mengekang.
 
 @8
-Maybe I'll ask the Teradaya in Fushimi to put me up...
+Mungkin akan kuminta Teradaya di Fushimi menampungku...
 
 @9
-Oh, Ryōma. Takechi-sensei said he wants to see you at the Tantora in Kawaramachi.
+Oh, Ryōma. Takechi-sensei bilang ia ingin menemuimu di Tantora di Kawaramachi.
 
 @11
-That's the message, mind. See you.
+Itu pesannya, tahu. Sampai jumpa.
 
 @12
-Ah, hey!
+Ah, hei!
 
 @13
-He's gone...
+Sudah pergi...
 
 @14
-Visit Takechi Hanpeita at the Tantora in Kawaramachi
+Temui Takechi Hanpeita di Tantora, Kawaramachi
 
 @15
-Oh, Sakamoto-han! Welcome!
+Oh, Sakamoto-han! Selamat datang!
 
 @16
-Welcome. My, what a fine man!
+Selamat datang. Ya ampun, tampan sekali orang ini!
 
 @17
-You've a fine way with customers.
+Kau pandai melayani pelanggan.
 
 @18
-Hee hee, I'm Otose. You're from Tosa, aren't you, sir?
+Hee hee, aku Otose. Kau dari Tosa, bukan, Tuan?
 
 @19
-Does it show in my accent?
+Kelihatan dari logatku?
 
 @22
-The shishi gentlemen always give us their custom.
+Para tuan shishi selalu berlangganan di sini.
 
 @25
-(Should I make this my base?)
+(Haruskah kujadikan tempat ini pangkalanku?)
 
 @26
-Yes\nNo
+Ya\nTidak
 
 @27
-Mind if I stay here a while?
+Boleh aku menginap di sini untuk sementara?
 
 @28
-My, what a nice thing to say. There's no charge, so stay as many days as you like.
+Ya ampun, ucapan yang manis. Tak ada biaya, jadi menginaplah sebanyak hari yang kau mau.
 
 @29
-Sorry to trouble you.
+Maaf merepotkan.
 
 @30
-Now I can relax without worrying about the upper samurai.
+Sekarang aku bisa tenang tanpa mengkhawatirkan samurai atas.
 
 @31
-Ah, that's a relief. Once you've left the domain, you feel small at the residence.
+Ah, itu melegakan. Setelah meninggalkan han, kau merasa kecil di kediaman.
 
 @32
-(Better not.)
+(Sebaiknya jangan.)
 
 @33
-You're Sakamoto-sama, aren't you? Takechi-han is waiting for you.
+Kau Sakamoto-sama, bukan? Takechi-han menunggumu.
 
 @34
-Ryōma, you came.
+Ryōma, kau datang.
 
 @35
-You've lost weight.
+Kau kurus.
 
 @36
-Now that we've brought the shōgun to Kyōto, this is our chance to make the shogunate promise to carry out jōi. It's the crucial moment, so I don't even have time to sit down.
+Sekarang setelah kita membawa shōgun ke Kyōto, inilah kesempatan kita membuat keshogunan berjanji melaksanakan jōi. Ini saat krusial, jadi aku bahkan tak punya waktu untuk duduk.
 
 @38
-Tosa is now completely in the hands of us Loyalist Party men. Even the upper samurai can't say a word against me now that I'm the Kyōto liaison officer.
+Tosa kini sepenuhnya di tangan kami, orang-orang Partai Loyalis. Bahkan samurai atas tak bisa membantahku sekarang karena aku penghubung Kyōto.
 
 @40
-Well? Wasn't my way the right one?
+Nah? Bukankah caraku benar?
 
 @41
-What about Yōdō?
+Bagaimana dengan Yōdō?
 
 @43
-In Edo, did you manage to turn Yōdō to the imperial cause?
+Di Edo, berhasilkah kau mengubah Yōdō ke pihak kaisar?
 
 @45
-Just as I thought.
+Seperti kuduga.
 
 @46
-Sooner or later, His Lordship will understand.
+Cepat atau lambat, Tuanku akan mengerti.
 
 @47
-Do you want to believe in that man so badly...?
+Kau begitu ingin percaya pada orang itu...?
 
 @48
-Never mind me... Are you still keeping company with Katsu?
+Sudahlah soal aku... Kau masih bergaul dengan Katsu?
 
 @49
-Yes.
+Ya.
 
 @50
-And there's no use telling you either. You're as stubborn as I am.
+Dan tak ada gunanya menasihatimu juga. Kau sama keras kepalaku.
 
 @51
-...Well, that won't last long. You'll wake up soon.
+...Yah, itu tak akan lama. Kau akan segera sadar.
 
 @52
-You!
+Kau!
 
 @54
-Surely you don't mean to cut down Katsu-sensei?
+Kau tentu tak berniat menebas Katsu-sensei?
 
 @55
-You can't do it! Katsu-sensei is a treasure of Japan! If you cut him down, Hanpeita, even you I won't forgive!
+Kau tak boleh! Katsu-sensei adalah harta Jepang! Bila kau menebasnya, Hanpeita, bahkan kau tak akan kuampuni!
 
 @61
-N-no, it's nothing...
+T-tidak, tidak ada apa-apa...
 
 @62
-...You're hiding something, aren't you?
+...Kau menyembunyikan sesuatu, bukan?
 
 @64
-"Never mind"\n"Do you mean to kill Katsu-sensei?"
+"Sudahlah"\n"Kau berniat membunuh Katsu-sensei?"
 
 @65
-Never mind.
+Sudahlah.
 
 @66
-T-then...
+K-kalau begitu...
 
 @67
-You mean to kill Katsu-sensei, don't you?
+Kau berniat membunuh Katsu-sensei, bukan?
 
 @68
-Ah! Uh, w-well...
+Ah! Uh, y-yah...
 
 @69
-You can't! Katsu-sensei is my irreplaceable master!
+Kau tak boleh! Katsu-sensei guruku yang tak tergantikan!
 
 @70
-H-he's a villain who's gone foreign. You've been fooled, Ryōma, so somebody has to wake you up.
+I-ia penjahat yang membarat. Kau telah diperdaya, Ryōma, jadi seseorang harus membangunkanmu.
 
 @71
-You're mistaken! Katsu-sensei is the very man who will save Japan!
+Kau keliru! Katsu-sensei justru orang yang akan menyelamatkan Jepang!
 
 @72
-But... Takechi-sensei...
+Tapi... Takechi-sensei...
 
 @73
-So it was Hanpeita's order after all!
+Jadi itu memang perintah Hanpeita!
 
 @74
-Besides me, plenty of others are after Katsu. Sooner or later he'll be cut down.
+Selain aku, banyak orang lain yang mengejar Katsu. Cepat atau lambat ia akan ditebas.
 
 @75
-"Don't you lay a hand on him"\n"Guard Sensei for me"
+"Jangan sentuh dia"\n"Jagalah Sensei untukku"
 
 @76
-Then you keep your hands off him. I beg you!
+Kalau begitu jangan sentuh dia. Kusumpaumu!
 
 @78
-Please? I mean it!
+Kumohon? Aku sungguh-sungguh!
 
 @79
-...I can't refuse when you ask me.
+...Aku tak bisa menolak bila kau meminta.
 
 @80
-Thank you! Besides, Sensei holds a full licence in Jikishinkage-ryū too. If you step back, I can rest easy.
+Terima kasih! Lagipula, Sensei juga pemegang lisensi penuh Jikishinkage-ryū. Bila kau mundur, aku bisa tenang.
 
 @81
-N-not a word to Takechi-sensei.
+J-jangan sepatah kata pun pada Takechi-sensei.
 
 @83
-That's it! You guard Sensei!
+Itu dia! Kau jaga Sensei!
 
 @84
-Wh-what?!
+A-apa?!
 
 @85
-With a master swordsman like you guarding him, I can rest easy!
+Dengan pendekar pedang sepertimu menjaganya, aku bisa tenang!
 
 @86
-But I was told to kill Katsu!
+Tapi aku disuruh membunuh Katsu!
 
 @87
-Don't cut him down! Protect him!
+Jangan tebas dia! Lindungi dia!
 
 @88
-I'm a jōi patriot! Protecting Katsu, an open-country man... I c-can't do that!
+Aku patriot jōi! Melindungi Katsu, orang pro-buka negeri... a-aku tak bisa!
 
 @89
-Please?
+Kumohon?
 
 @91
-I mean it! Think of it as protecting me, and stay at Katsu-sensei's side!
+Sungguh! Anggap saja melindungiku, dan tetaplah di sisi Katsu-sensei!
 
 @92
-...That's unfair.
+...Itu tak adil.
 
 @93
-What is?
+Apa yang tak adil?
 
 @94
-I can't refuse when you ask me.
+Aku tak bisa menolak bila kau meminta.
 
 @95
-Thank you!! Izō, I'm counting on you!
+Terima kasih!! Izō, aku mengandalkanmu!
 
 @96
-N-not a word to Takechi-sensei.
+J-jangan sepatah kata pun pada Takechi-sensei.
 
 @99
 Kaho-san.
 
 @100
-You look well! I heard you were pardoned for leaving your domain.
+Kau tampak sehat! Kudengar kau diampuni karena meninggalkan han.
 
 @101
-Thanks to Katsu-sensei's efforts.
+Berkat usaha Katsu-sensei.
 
 @102
-Katsu? The open-country man?
+Katsu? Orang pro-buka negeri itu?
 
 @103
-I became his disciple.
+Aku menjadi muridnya.
 
 @104
-Oh! I've heard Katsu is a wicked man.
+Oh! Kudengar Katsu orang jahat.
 
 @105
-You sound just like the jōi men of Kyōto.
+Kau terdengar persis seperti kaum jōi Kyōto.
 
 @106
-The Sanjō house is the leading jōi family among the court nobles. Many shishi come to call.
+Keluarga Sanjō adalah keluarga jōi terkemuka di antara bangsawan istana. Banyak shishi datang berkunjung.
 
 @107
-Knowing you, Kaho-san, you've been giving money to the starving rōnin.
+Mengenalku, Kaho-san, kau pasti memberi uang pada rōnin kelaparan.
 
 @108
-Especially when Tosa gōshi come to me for help, I simply can't turn them away. I want to do all I can for the imperial cause too.
+Terutama bila gōshi Tosa datang meminta bantuan, aku tak bisa menolak. Aku pun ingin berbuat sebisa mungkin untuk perkara kaisar.
 
 @109
-And so, surrounded by radical shishi like that, you ended up a complete jōi believer, did you?
+Dan begitu, dikelilingi shishi radikal seperti itu, kau jadi penganut jōi sepenuhnya, ya?
 
 @110
 Hee hee.
 
 @111
-But Katsu-sensei is no wicked man at all. There's no one as great as him.
+Tapi Katsu-sensei sama sekali bukan orang jahat. Tak ada orang sehebat dia.
 
 @112
-Yes. If you say so, Sakamoto-sama, then I'm sure it's true.
+Ya. Bila kau bilang begitu, Sakamoto-sama, aku yakin itu benar.
 
 @113
-Well, I'll be off now.
+Nah, aku pergi dulu sekarang.
 
 @114
 ...Sakamoto-sama.
 
 @116
-I'll be waiting for you at the Akebono-tei in Kiyomizu.
+Aku akan menunggumu di Akebono-tei di Kiyomizu.
 
 @118
-Well then.
+Kalau begitu.
 
 @119
-You came.
+Kau datang.
 
 @120
-What's it about?
+Soal apa?
 
 @121
-Do you still have it?
+Kau masih menyimpannya?
 
 @123
-The hairpin.
+Jepit rambutnya.
 
 @124
-Of course I do.
+Tentu saja kusimpan.
 
 @125
-Hee hee. So from now on I can be with you in Kyōto, Sakamoto-sama.
+Hee hee. Jadi mulai sekarang aku bisa bersamamu di Kyōto, Sakamoto-sama.
 
 @126
-"I'm glad to be together"\n"If I work as a shishi, Kyōto is the place"\n"I'm busy, so we can't meet much"
+"Aku senang bisa bersama"\n"Kalau bekerja sebagai shishi, Kyōto tempatnya"\n"Aku sibuk, jadi kita tak bisa sering bertemu"
 
 @127
-With you here, Kaho-san, I think I'll come to love Kyōto.
+Dengan kau di sini, Kaho-san, kurasa aku akan mulai mencintai Kyōto.
 
 @129
-Let's work together to save this country.
+Mari kita bekerja bersama menyelamatkan negeri ini.
 
 @130
-If I'm to work as a shishi, it has to be Kyōto, I suppose.
+Bila aku akan bekerja sebagai shishi, Kyōto memang tempatnya, kurasa.
 
 @131
-I'll be busy building a navy, so we probably won't see much of each other.
+Aku akan sibuk membangun angkatan laut, jadi kita mungkin tak akan sering bertemu.
 
 @132
-...Um.
+...Ehm.
 
 @134
-Let's not talk about that today.
+Mari kita tak membicarakan itu hari ini.
 
 @135
-About that?
+Soal itu?
 
 @136
-About work.
+Soal pekerjaan.
 
 @137
-Why not?
+Kenapa tidak?
 
 @138
-...Today I came to see you, Ryōma-dono, not as a shishi, but as a woman.
+...Hari ini aku datang menemuimu, Ryōma-dono, bukan sebagai shishi, tapi sebagai perempuan.
 
 @140
-In other words...
+Dengan kata lain...
 
 @141
-Embrace Kaho\nIf work talk is the problem, play hanafuda\nIn that case, go home
+Peluk Kaho\nKalau soal kerja mengganggu, main hanafuda\nKalau begitu, pulanglah
 
 @142
-Um...
+Ehm...
 
 @143
-...Fool.
+...Bodoh.
 
 @146
-Then let's play hanafuda.
+Kalau begitu ayo main hanafuda.
 
 @148
-Shall I be the dealer?
+Bolehkah aku jadi pembagi kartunya?
 
 @151
-Fool!!
+Bodoh!!
 
 @152
-...What are you angry about?
+...Kenapa kau marah?
 
 @153
-This won't do. I'm busy, so I'll be going.
+Ini tak bisa. Aku sibuk, jadi aku pergi.
 
 @155
-Oh, Ryōma. There you are.
+Oh, Ryōma. Kau di situ.
 
 @156
 Sensei!
 
 @157
-This stern-looking fellow, did you send him?
+Orang bermuka seram ini, kau yang mengirimnya?
 
 @159
-Please keep him by your side as a bodyguard.
+Kumohon jagalah dia di sisimu sebagai pengawal.
 
 @160
-...Now that's reassuring.
+...Nah, itu melegakan.
 
 @161
-Ryōma, I have good news.
+Ryōma, aku punya kabar baik.
 
 @163
-The shogunate has given permission to build a naval school in Kōbe!
+Keshogunan telah memberi izin membangun sekolah angkatan laut di Kōbe!
 
 @164
-What did you say?!
+Apa katamu?!
 
 @165
-It's called a shogunate school, but in practice it's more or less my own school. So here's the thing. I appoint you head of the school!
+Namanya sekolah keshogunan, tapi praktisnya lebih kurang sekolahku sendiri. Nah, begini. Aku mengangkatmu sebagai kepala sekolah!
 
 @168
-Straight off, then, Head of the school: would you do something for me?
+Langsung saja, maka, Kepala Sekolah: maukah kau melakukan sesuatu untukku?
 
 @170
-Go to Lord Shungaku of Echizen and get 5,000 ryō out of him.
+Pergi ke Tuan Shungaku dari Echizen dan dapatkan 5.000 ryō darinya.
 
 @171
-...5,000 ryō?!
+...5.000 ryō?!
 
 @172
-We have the permit, but the shogunate is short of the one thing that matters: money to build it. Lord Shungaku promised to help, but the money never arrives.
+Kita punya izinnya, tapi keshogunan kekurangan satu hal yang paling penting: uang untuk membangunnya. Tuan Shungaku berjanji membantu, tapi uangnya tak pernah datang.
 
 @173
-"Understood"\n"That's impossible"
+"Mengerti"\n"Itu mustahil"
 
 @174
-I'll set off at once.
+Aku berangkat sekarang juga.
 
 @175
-When you get to Fukui, first look for Mitsuoka Hachirō-kun and see him.
+Bila kau sampai di Fukui, cari dulu Mitsuoka Hachirō-kun dan temuilah dia.
 
 @176
-Listen. Tell Lord Shungaku that this is by no means a bad investment for the Fukui Domain.
+Dengar. Katakan pada Tuan Shungaku bahwa ini sama sekali bukan investasi buruk bagi Han Fukui.
 
 @177
-An investment?
+Investasi?
 
 @178
-Do you know what a Western company is?
+Kau tahu apa itu perusahaan Barat?
 
 @180
-It's a system where, when starting a business, those who put up the funds receive dividends according to the amount.
+Itu sistem di mana, saat memulai usaha, mereka yang menaruh dana menerima dividen sesuai jumlahnya.
 
 @181
-What?
+Apa?
 
 @182
-In short, those with money put up the capital, those who can do the work run the business, and the profit is split between the two.
+Singkatnya, yang punya uang menaruh modal, yang bisa bekerja menjalankan usaha, dan keuntungannya dibagi dua pihak.
 
 @183
-I see! Lord Shungaku puts up the money, we use ships to trade, and the Fukui Domain takes its share. Is that it, sir?
+Begitu! Tuan Shungaku menaruh uang, kita memakai kapal untuk berdagang, dan Han Fukui mendapat bagiannya. Begitukah, Sensei?
 
 @184
-That's it.
+Itu dia.
 
 @185
-That's excellent!
+Bagus sekali!
 
 @186
-I can't leave Nijō Castle. Come back as soon as you can. Off you go, I'm counting on you.
+Aku tak bisa meninggalkan Kastil Nijō. Kembalilah secepat mungkin. Pergilah, aku mengandalkanmu.
 
 @187
-Jū-san. While I'm away, could you guard Katsu-sensei?
+Jū-san. Selagi aku pergi, maukah kau menjaga Katsu-sensei?
 
 @189
-Some radical jōi man may be after Katsu-sensei.
+Mungkin ada kaum jōi radikal yang mengejar Katsu-sensei.
 
 @190
-I was a jōi man myself who once tried to cut Katsu down, you know.
+Aku sendiri dulu orang jōi yang pernah mencoba menebas Katsu, tahu.
 
 @191
-Come on, don't be like that.
+Sudahlah, jangan begitu.
 
 @192
-Don't tell me you brought me to Kyōto for that?
+Jangan bilang kau membawaku ke Kyōto untuk itu?
 
 @193
-That's part of it.
+Itu salah satunya.
 
 @194
-You're too much, Ryō-san.
+Kau keterlaluan, Ryō-san.
 
 @195
-Please!
+Kumohon!
 
 @196
-All right.
+Baiklah.
 
 @197
-Thank you! With a Hokushin full-licence holder like you guarding him, Jū-san, I can go out with an easy mind.
+Terima kasih! Dengan pemegang lisensi penuh Hokushin sepertimu menjaganya, Jū-san, aku bisa keluar dengan tenang.
 
 @198
-Yes... I'd like to say so, but I think it's impossible.
+Ya... aku ingin bilang begitu, tapi kurasa mustahil.
 
 @199
-Impossible?
+Mustahil?
 
 @200
-I can't believe Lord Shungaku would hold back what he once promised to give. There must be some weighty reason.
+Aku tak percaya Tuan Shungaku akan menahan apa yang pernah dijanjikannya. Pasti ada alasan berat.
 
 @201
-I see... Probably so. Damn! I'll have to find some other backer.
+Begitu... Mungkin begitu. Sial! Aku harus mencari penyandang dana lain.
 
 @202
-Ryō-san, I came up to Kyōto, but I still worry about the dōjō. I'm going back to Edo.
+Ryō-san, aku naik ke Kyōto, tapi aku masih khawatir soal dōjō. Aku kembali ke Edo.
 
 @203
-...Yes. Sana-san must be lonely too.
+...Ya. Sana-san pasti kesepian juga.
 
 @204
-Sorry. Well then, do your best.
+Maaf. Kalau begitu, lakukan yang terbaik.
 
 @205
-I'm the one who's sorry, for dragging you here. Take care going home.
+Aku yang minta maaf, karena menyeretmu ke sini. Hati-hati pulang.
 
 @206
-Hey, Ryō-san, did they forgive your leaving the domain?
+Hei, Ryō-san, apakah mereka mengampuni kepergianmu dari han?
 
 @207
-Yes, somehow.
+Ya, entah bagaimana.
 
 @208
-I have to leave Kyōto for a while. Ryō-san, sorry, but sightsee around Kyōto for a bit, will you?
+Aku harus meninggalkan Kyōto untuk sementara. Ryō-san, maaf, tapi jalan-jalanlah di Kyōto sebentar, mau?
 

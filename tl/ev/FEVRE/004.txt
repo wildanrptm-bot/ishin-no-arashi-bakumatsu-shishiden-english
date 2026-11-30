@@ -1,585 +1,585 @@
 @0
-This is the Shinsengumi headquarters. If you have no business here, leave before you get hurt.
+Ini markas Shinsengumi. Bila kau tak punya urusan di sini, pergilah sebelum terluka.
 
 @1
-Ask to join\nHurl abuse and run\nWalk away
+Minta bergabung\nCaci maki lalu lari\nPergi saja
 
 @2
-Hmph, how high and mighty!
+Hmph, sombong sekali!
 
 @3
-What?! Hey! Stop right there!
+Apa?! Hei! Berhenti di situ!
 
 @4
-What? You say you wish to join? Then wait a moment.
+Apa? Kau bilang ingin bergabung? Kalau begitu tunggu sebentar.
 
 @5
-Good day. Are you the one who wishes to join?
+Selamat siang. Apakah kau yang ingin bergabung?
 
 @7
-Make fun of me and you'll be sorry... Please leave.
+Mempermainkanku dan kau akan menyesal... Pergilah.
 
 @8
-I see. The Commander is away at present, so... Hm?
+Begitu. Komandan sedang tidak ada sekarang, jadi... Hm?
 
 @9
-Looking closely, you have a rather pretty face. Are you perhaps a woman?
+Kalau diperhatikan, wajahmu cukup cantik. Apakah kau mungkin perempuan?
 
 @11
-Ahaha! Then you can't join the Shinsengumi. You'd better go home before Hijikata-san and the others get here.
+Ahaha! Kalau begitu kau tak bisa bergabung dengan Shinsengumi. Sebaiknya pulang sebelum Hijikata-san dan yang lain datang.
 
 @12
-I see. But I don't think you can join the Shinsengumi. After all, you're really a woman, aren't you?
+Begitu. Tapi kurasa kau tak bisa bergabung dengan Shinsengumi. Lagipula, kau benar-benar perempuan, bukan?
 
 @13
-It's a pity, for my part, but you'd better go home before Hijikata-san and the others get here.
+Sayang sekali bagiku, tapi sebaiknya kau pulang sebelum Hijikata-san dan yang lain datang.
 
 @14
-Well then, excuse me... Ah, wait...
+Kalau begitu, permisi... Ah, tunggu...
 
 @15
-...No, I was going to ask your name, but I think I won't after all.
+...Tidak, tadinya aku ingin menanyakan namamu, tapi kurasa tidak jadi.
 
 @16
-It's not my place to say, but Kyōto is dangerous, so take care. I hope you never become our enemy.
+Bukan tempatku bicara, tapi Kyōto berbahaya, jadi hati-hati. Kuharap kau tak pernah menjadi musuh kami.
 
 @17
-None of the officers is free at the moment. Come back another time.
+Tak ada perwira yang kosong sekarang. Kembalilah lain kali.
 
 @18
-What is that army?
+Pasukan apa itu?
 
 @19
-At last the time has come for us to rise! We shall clear the way for the Emperor's progress to Yamato!
+Akhirnya tiba saatnya kita bangkit! Kita akan membuka jalan bagi perjalanan Kaisar ke Yamato!
 
 @20
-The Tenchūgumi?
+Tenchūgumi?
 
 @21
-Join them\nWalk away
+Ikut mereka\nPergi saja
 
 @24
-May I join you as well?
+Bolehkah aku ikut juga?
 
 @25
-Oh, a sonnō-jōi shishi like us! You are most welcome!
+Oh, shishi sonnō-jōi seperti kami! Kau sangat diterima!
 
 @27
-May I join you as well?
+Bolehkah aku ikut juga?
 
 @28
-Oh, a sonnō-jōi shishi like us! You are most welcome!
+Oh, shishi sonnō-jōi seperti kami! Kau sangat diterima!
 
 @31
-Right, let's go!
+Baik, ayo!
 
 @32
-Two days later --
+Dua hari kemudian --
 
 @38
-What?!
+Apa?!
 
 @51
-Then we must see Lord Nakayama safe to Chōshū, whatever it takes. We shall be the sacrificial stones.
+Kalau begitu kita harus mengantar Tuan Nakayama dengan selamat ke Chōshū, apa pun caranya. Kita akan menjadi batu tumbal.
 
 @64
-Ike-kun, S2-kun! Protect Lord Nakayama and make for Chōshū!
+Ike-kun, S2-kun! Lindungi Tuan Nakayama dan menuju Chōshū!
 
 @73
-Oh, S2-dono! So you came too!
+Oh, S2-dono! Jadi kau datang juga!
 
 @74
-Hm? Who might you be?
+Hm? Kau siapa?
 
 @75
-I am S1 M1.
+Aku S1 M1.
 
 @76
-A shishi of the Emperor's cause, then. I am Nakaoka Shintarō.
+Seorang shishi cita-cita Kaisar, kalau begitu. Aku Nakaoka Shintarō.
 
 @77
-Many of the rōshi who were in Kyōto have gathered here in Mitajiri.
+Banyak rōshi yang tadinya di Kyōto telah berkumpul di sini di Mitajiri.
 
 @80
-We rōnin have decided to form a sonnō-jōi army to help Chōshū, the Yūgekitai. Join us.
+Kami para rōnin telah memutuskan membentuk pasukan sonnō-jōi untuk membantu Chōshū, Yūgekitai. Bergabunglah.
 
 @84
 Oh, S2-han.
 
 @85
-It seems a Chōshū rōnin is hiding somewhere near here.
+Tampaknya seorang rōnin Chōshū bersembunyi di sekitar sini.
 
 @86
-A Chōshū rōnin?
+Rōnin Chōshū?
 
 @87
-That's right.
+Benar.
 
 @88
-It's our duty, so let's find him.
+Itu tugas kita, jadi mari kita cari dia.
 
 @89
-Oh. Pardon me.
+Oh. Maafkan aku.
 
 @91
-Hey, shopkeeper. Who was that samurai just now?
+Hei, pemilik toko. Siapa samurai tadi?
 
 @92
-I could not say, sir.
+Aku tak bisa mengatakan, Tuan.
 
 @94
-(Shall I hide and watch...)
+(Haruskah aku bersembunyi dan mengawasi...)
 
 @95
-Ah, I'm back.
+Ah, aku kembali.
 
 @96
-Someone has been asking about you, sir. Please be careful.
+Ada orang yang menanyakan Tuan. Tolong berhati-hati.
 
 @97
-Hm. Our identities have not been discovered, I trust?
+Hm. Identitas kita belum terbongkar, kurasa?
 
 @98
-Yes. You have nothing to worry about.
+Ya. Tak ada yang perlu Tuan khawatirkan.
 
 @99
-The crackdown on Chōshū is getting stricter, so let us take care.
+Penindakan terhadap Chōshū semakin ketat, jadi mari kita berhati-hati.
 
 @100
-Chōshū?! I must tell Hijikata-san!
+Chōshū?! Aku harus memberitahu Hijikata-san!
 
 @101
-A Chōshū rōnin is hiding in the Shinoya inn in Nakagyō!
+Seorang rōnin Chōshū bersembunyi di penginapan Shinoya di Nakagyō!
 
 @102
-What! Sōji, Takeda-kun, we move out.
+Apa! Sōji, Takeda-kun, kita bergerak.
 
 @103
-Right away!
+Segera!
 
 @107
-Renown rose by 25!
+Nama besar naik 25!
 
 @109
-S2-han, we've been called to assemble!
+S2-han, kita dipanggil berkumpul!
 
 @130
-Everyone, devote yourselves to your duties.
+Semua, abdikan diri kalian pada tugas.
 
 @134
-S2-san. Hijikata-san was looking for you.
+S2-san. Hijikata-san mencarimu.
 
 @135
-I see. I'll go at once, then...
+Begitu. Kalau begitu aku segera pergi...
 
 @136
-It is probably about Serizawa-sensei.
+Itu mungkin soal Serizawa-sensei.
 
 @138
-It seems to be an order from the lord of Aizu.
+Tampaknya itu perintah dari tuan Aizu.
 
 @140
-S2-san, could you come here for a moment?
+S2-san, bolehkah kau ke sini sebentar?
 
 @141
-I will be off, then.
+Kalau begitu aku permisi.
 
 @142
-Ah, S2-kun. Have you heard about the business with Serizawa at the Yamatoya?
+Ah, S2-kun. Kau sudah dengar soal perkara Serizawa di Yamatoya?
 
 @143
-No.
+Belum.
 
 @146
-Because of it, Toshima-dono, Aizu's liaison officer, summoned me, and I went with Toshi-san.
+Karena itu, Toshima-dono, perwira penghubung Aizu, memanggilku, dan aku pergi bersama Toshi-san.
 
 @147
-It seems Lord Matsudaira is deeply distressed by Serizawa's conduct.
+Tampaknya Tuan Matsudaira sangat terganggu oleh tingkah Serizawa.
 
 @148
-So Toshima-dono tacitly left Serizawa's fate to us. We may take it as an order to dispose of him.
+Jadi Toshima-dono secara diam-diam menyerahkan nasib Serizawa pada kita. Kita bisa menganggapnya perintah untuk menyingkirkannya.
 
 @150
-We will cut Serizawa down with our own hands!
+Kita akan menebas Serizawa dengan tangan kita sendiri!
 
 @151
-So I want you to keep watch on Serizawa's movements, S2-san.
+Jadi aku ingin kau mengawasi gerak-gerik Serizawa, S2-san.
 
 @152
-You are an inspector, so I expect you to do it without a slip.
+Kau seorang pemeriksa, jadi aku harap kau melakukannya tanpa keliru.
 
 @153
-Will you do it for me?
+Maukah kau melakukannya untukku?
 
 @154
-"Yes"\n"..."
+"Ya"\n"..."
 
 @155
-Serizawa uses the Yagi residence. Look in on him every so often.
+Serizawa memakai kediaman Yagi. Tengoklah dia sesekali.
 
 @156
-...I will ask Yamazaki-kun instead.
+...Aku akan meminta Yamazaki-kun saja.
 
 @159
-What, Gion? Then let us go too.
+Apa, Gion? Kalau begitu mari kita pergi juga.
 
 @160
-(It seems Niimi is alone.)
+(Tampaknya Niimi sendirian.)
 
 @161
-(It seems Niimi is alone.)
+(Tampaknya Niimi sendirian.)
 
 @162
-Do nothing\nReport to Kondō and the others
+Tidak berbuat apa-apa\nLapor pada Kondō dan yang lain
 
 @163
-(It has nothing to do with me...)
+(Itu bukan urusanku...)
 
 @164
-(It has nothing to do with me...)
+(Itu bukan urusanku...)
 
 @166
-Have you found out anything?
+Apakah kau menemukan sesuatu?
 
 @167
-Yes. I will tell you in the back room...
+Ya. Akan kukatakan di kamar belakang...
 
 @168
-It seems Niimi is alone at the Ichiriki in Gion.
+Tampaknya Niimi sendirian di Ichiriki di Gion.
 
 @169
-That's a stroke of luck!
+Itu keberuntungan besar!
 
 @170
-Let us start with Niimi, then!
+Mari kita mulai dengan Niimi, kalau begitu!
 
 @171
-I'll keep Serizawa busy. Toshi-san and S2-kun, finish off Niimi.
+Aku akan menahan Serizawa. Toshi-san dan S2-kun, habisi Niimi.
 
 @172
-Understood!
+Mengerti!
 
 @177
-First fill in the outer moat... is that it?
+Pertama isi parit luar... begitu?
 
 @179
-To put it plainly, we just cut them down one by one, right?
+Sederhananya, kita tebas mereka satu per satu, kan?
 
 @201
-It's too late for that. By Lord Matsudaira's grace, you have already been granted a samurai's end.
+Terlambat untuk itu. Berkat kemurahan Tuan Matsudaira, kau telah diberi akhir sebagai samurai.
 
 @205
-Help him, so that nothing of that sort happens to Niimi-sensei.
+Bantu dia, agar hal semacam itu tidak terjadi pada Niimi-sensei.
 
 @208
-Sensei, this is how it's done... Forgive me!
+Sensei, begini caranya... Ampuni aku!
 
 @224
-That is not necessary. The corps code is absolute. Even the Commander cannot bend this iron rule!
+Itu tak perlu. Kode korps bersifat mutlak. Bahkan Komandan tak bisa membengkokkan aturan besi ini!
 
 @228
-It was from this time that the unprecedented corps code devised by Hijikata, with seppuku for every violator, began to be enforced.
+Sejak saat inilah kode korps tak berbanding yang dirancang Hijikata, dengan seppuku bagi setiap pelanggar, mulai diberlakukan.
 
 @230
-The code was born from pursuing to the very limit the spirit of the warrior, forgotten during the long peace.
+Kode itu lahir dari pengejaran sampai batas terakhir semangat pejuang, yang terlupakan selama perdamaian panjang.
 
 @231
-S2-san. Do you have a moment?
+S2-san. Kau ada waktu sebentar?
 
 @232
-"Yes"\n"Not just now..."
+"Ya"\n"Bukan sekarang..."
 
 @233
-Oh, I see.
+Oh, begitu.
 
 @234
-Then let me give you just one piece of advice.
+Kalau begitu izinkan aku memberi satu nasihat saja.
 
 @236
-You'd better not stay too close to Serizawa-sensei.
+Sebaiknya kau jangan terlalu dekat dengan Serizawa-sensei.
 
 @237
-Depending on how things go...
+Tergantung bagaimana keadaannya...
 
 @238
-Oops. I mustn't keep you too long.
+Ups. Aku tak boleh menahanmu terlalu lama.
 
 @239
-Well, I'll be off.
+Yah, aku permisi.
 
 @241
-I expect you know that a ruling has come down on Serizawa-sensei.
+Kurasa kau tahu bahwa keputusan atas Serizawa-sensei telah turun.
 
 @242
-Depending on how things go, S2-san, you might be dragged down with him.
+Tergantung keadaannya, S2-san, kau bisa terseret bersamanya.
 
 @244
-It seems Hijikata-san and the others want to get rid of every man in Serizawa-sensei's circle.
+Tampaknya Hijikata-san dan yang lain ingin menyingkirkan setiap orang di lingkaran Serizawa-sensei.
 
 @245
-The plan is said to start very soon, so take great care.
+Rencananya katanya akan dimulai sangat segera, jadi berhati-hatilah.
 
 @246
-Thank you for the warning.
+Terima kasih atas peringatannya.
 
 @247
-Good luck with your work as an inspector.
+Semoga berhasil dengan pekerjaanmu sebagai pemeriksa.
 
 @248
-S2-han. I hear Niimi-sensei has committed seppuku.
+S2-han. Kudengar Niimi-sensei telah melakukan seppuku.
 
 @250
-The story is that he was ordered to commit seppuku for neglecting his duties, because of all the reckless things he did under Serizawa-sensei.
+Ceritanya ia diperintahkan seppuku karena mengabaikan tugasnya, akibat semua tindakan nekatnya di bawah Serizawa-sensei.
 
 @251
-We had better do our best too, so that we are not made to commit seppuku.
+Kita pun sebaiknya berusaha sebaik mungkin, agar tak dibuat melakukan seppuku.
 
 @252
-S2-kun. I've been looking for you!
+S2-kun. Aku mencarimu!
 
 @253
-You came all the way out here...?
+Kau datang jauh-jauh ke sini...?
 
 @254
-Niimi-sensei has committed seppuku...
+Niimi-sensei telah melakukan seppuku...
 
 @256
-This must surely be a plot by Kondō and Hijikata.
+Ini pasti rencana Kondō dan Hijikata.
 
 @257
-Be very careful of those men!
+Hati-hati sekali terhadap orang-orang itu!
 
 @258
-S2-san. Do you have a moment?
+S2-san. Kau ada waktu sebentar?
 
 @259
-"Yes"\n"Not just now..."
+"Ya"\n"Bukan sekarang..."
 
 @260
-Oh, I see.
+Oh, begitu.
 
 @261
-Then let me give you just one piece of advice.
+Kalau begitu izinkan aku memberi satu nasihat saja.
 
 @263
-You'd better not stay too close to Serizawa-sensei.
+Sebaiknya kau jangan terlalu dekat dengan Serizawa-sensei.
 
 @264
-Depending on how things go...
+Tergantung bagaimana keadaannya...
 
 @265
-Oops. I mustn't keep you too long.
+Ups. Aku tak boleh menahanmu terlalu lama.
 
 @266
-Well, I'll be off.
+Yah, aku permisi.
 
 @268
-I expect you know that a ruling has come down on Serizawa-sensei.
+Kurasa kau tahu bahwa keputusan atas Serizawa-sensei telah turun.
 
 @269
-Depending on how things go, S2-san, you might be dragged down with him.
+Tergantung keadaannya, S2-san, kau bisa terseret bersamanya.
 
 @271
-It seems Hijikata-san and the others want to get rid of every man in Serizawa-sensei's circle.
+Tampaknya Hijikata-san dan yang lain ingin menyingkirkan setiap orang di lingkaran Serizawa-sensei.
 
 @272
-The plan is said to start very soon.
+Rencananya katanya akan dimulai sangat segera.
 
 @273
-Thank you for the warning.
+Terima kasih atas peringatannya.
 
 @274
-Good luck with your work as an inspector.
+Semoga berhasil dengan pekerjaanmu sebagai pemeriksa.
 
 @275
-Hey, S2-san.
+Hei, S2-san.
 
 @276
-I've been looking for you!
+Aku mencarimu!
 
 @277
-What is it?
+Ada apa?
 
 @278
-Kondō has invited us to a banquet.
+Kondō mengundang kita ke perjamuan.
 
 @280
-We're to gather at the Sumiya in Shimabara.
+Kita berkumpul di Sumiya di Shimabara.
 
 @282
-Go to the Sumiya\nDon't go
+Pergi ke Sumiya\nJangan pergi
 
 @283
-(I'll skip it today.)
+(Kali ini kulewatkan.)
 
 @284
-(I don't feel like it...)
+(Aku tak berminat...)
 
 @285
-Hijikata-san is waiting for you in the back.
+Hijikata-san menunggumu di belakang.
 
 @287
-What is it?
+Ada apa?
 
 @288
-Last night at the Yagi residence, Serizawa-sensei and the others were attacked by assassins in their sleep and met untimely deaths...
+Semalam di kediaman Yagi, Serizawa-sensei dan yang lain diserang pembunuh saat tidur dan menemui ajal sebelum waktunya...
 
 @289
-Take great care yourself, S2-san.
+Hati-hati sekali dirimu, S2-san.
 
 @291
-Okita-kun. S2's not here.
+Okita-kun. S2 tidak ada di sini.
 
 @292
-Nowhere to be seen...
+Tak terlihat di mana pun...
 
 @293
-If only S2 weren't one of Serizawa's men. Such a waste of a good inspector...
+Andai S2 bukan orang Serizawa. Sayang sekali pemeriksa yang bagus...
 
 @294
-Let's give up for today. We'll just cut them down on sight.
+Mari kita menyerah hari ini. Kita akan menebas mereka begitu terlihat.
 
 @295
-This far out, I should be safe...
+Sejauh ini, aku seharusnya aman...
 
 @296
-I can no longer go near Kyōto...
+Aku tak bisa lagi mendekati Kyōto...
 
 @297
-I can no longer go near Kyōto...
+Aku tak bisa lagi mendekati Kyōto...
 
 @298
-Active as a shishi on the shogunate's side
+Aktif sebagai shishi di pihak keshogunan
 
 @299
-Train in swordsmanship and study to improve your abilities
+Berlatih ilmu pedang dan belajar untuk meningkatkan kemampuan
 
 @300
-Meet many important figures to raise your renown
+Bertemu banyak tokoh penting untuk menaikkan nama besar
 
 @301
-S2-san, come here a moment.
+S2-san, ke sini sebentar.
 
 @302
-I heard there is a banquet at the Sumiya...
+Kudengar ada perjamuan di Sumiya...
 
 @303
-There is some suspicious activity at the Chōshū residence. I want you to find out what is going on.
+Ada kegiatan mencurigakan di kediaman Chōshū. Aku ingin kau mencari tahu apa yang terjadi.
 
 @304
-Go to the Chōshū residence\nGo to the banquet
+Pergi ke kediaman Chōshū\nPergi ke perjamuan
 
 @305
-The Chōshū residence, understood. I will go at once.
+Kediaman Chōshū, mengerti. Aku akan segera pergi.
 
 @306
-I am counting on you!
+Aku mengandalkanmu!
 
 @307
-(Nothing out of the ordinary, it seems...)
+(Tampaknya tak ada yang luar biasa...)
 
 @308
-(Nothing out of the ordinary, it seems...)
+(Tampaknya tak ada yang luar biasa...)
 
 @309
-Hijikata-san is waiting for you in the back.
+Hijikata-san menunggumu di belakang.
 
 @311
-There was nothing in particular at the Chōshū residence.
+Tak ada yang istimewa di kediaman Chōshū.
 
 @313
-That report was a false alarm.
+Laporan itu ternyata salah kira.
 
 @314
-By the way, last night at the Yagi residence, Serizawa-sensei and the others were attacked by assassins in their sleep and met untimely deaths...
+Ngomong-ngomong, semalam di kediaman Yagi, Serizawa-sensei dan yang lain diserang pembunuh saat tidur dan menemui ajal sebelum waktunya...
 
 @315
-Take great care yourself, S2-san.
+Hati-hati sekali dirimu, S2-san.
 
 @331
-Niimi, drink too!
+Niimi, minum juga!
 
 @332
-I can't drink any more either...
+Aku pun tak bisa minum lagi...
 
 @349
 Gyaah!
 
 @352
-What's going on?!
+Apa yang terjadi?!
 
 @353
-Kondō's men have cut Sensei down!
+Anak buah Kondō telah menebas Sensei!
 
 @354
-What!
+Apa!
 
 @355
-A purge.
+Pembersihan.
 
 @356
-You must disappear too, S2-san! We've been told to cut down everyone under Serizawa's sway!
+Kau pun harus menghilang, S2-san! Kita diperintahkan menebas semua orang di bawah pengaruh Serizawa!
 
 @357
-Damn! Got away!
+Sial! Ia lolos!
 
 @358
-They're nothing without Serizawa anyway.
+Tanpa Serizawa mereka bukan apa-apa.
 
 @359
-True. When I find them, I'll cut them to pieces!
+Benar. Bila kutemukan mereka, akan kucincang!
 
 @360
-This far out, I should be safe...
+Sejauh ini, aku seharusnya aman...
 
 @361
-Active as a shishi on the shogunate's side
+Aktif sebagai shishi di pihak keshogunan
 
 @362
-Train in swordsmanship and study to improve your abilities
+Berlatih ilmu pedang dan belajar untuk meningkatkan kemampuan
 
 @363
-Meet many important figures to raise your renown
+Bertemu banyak tokoh penting untuk menaikkan nama besar
 
 @364
-Found you! Time for the purge!
+Ketemu kau! Waktunya pembersihan!
 
 @365
-Tch... This time you won't get away.
+Cih... Kali ini kau tak akan lolos.
 
 @366
-Found you! Time for the purge!
+Ketemu kau! Waktunya pembersihan!
 
 @367
-Tch... This time you won't escape.
+Cih... Kali ini kau tak akan lolos.
 
 @368
-Found you! Time for the purge!
+Ketemu kau! Waktunya pembersihan!
 
 @369
-Tch... This time you won't escape.
+Cih... Kali ini kau tak akan lolos.
 
 @370
-Found you! Time for the purge!
+Ketemu kau! Waktunya pembersihan!
 
 @371
-Tch... This time you won't escape.
+Cih... Kali ini kau tak akan lolos.
 
 @372
-Found you! Time for the purge!
+Ketemu kau! Waktunya pembersihan!
 
 @373
-Tch... This time you won't escape.
+Cih... Kali ini kau tak akan lolos.
 
 @374
-S2-han, it looks like new members have joined.
+S2-han, tampaknya anggota baru telah bergabung.
 
 @377
-S2-han, the Shinsengumi's real work starts now, eh?
+S2-han, pekerjaan sebenarnya Shinsengumi baru dimulai sekarang, ya?
 
 @378
-Yes, it does.
+Ya, memang.
 
 @382
-Ōishi-kun goes straight to the front line. Abe-kun, I want you to study gunnery.
+Ōishi-kun langsung ke garis depan. Abe-kun, aku ingin kau mempelajari ilmu meriam.
 

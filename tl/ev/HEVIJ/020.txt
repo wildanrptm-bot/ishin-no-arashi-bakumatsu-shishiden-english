@@ -1,51 +1,51 @@
 @1
-The shogunate's overwhelming numbers lost battle after battle.
+Jumlah besar keshogunan kalah dalam pertempuran demi pertempuran.
 
 @2
-The shogunate's overwhelming numbers were simply pushed back.
+Jumlah besar keshogunan hanya dipukul mundur.
 
 @3
-They did nothing but expose their obsolete equipment, unchanged since Sekigahara, their low morale from long peace, and their clumsy tactics.
+Mereka hanya memperlihatkan perlengkapan usang yang tak berubah sejak Sekigahara, semangat rendah karena perdamaian panjang, dan taktik yang canggung.
 
 @4
-And then news arrived of the death of the fourteenth shōgun, Iemochi.
+Lalu datang kabar wafatnya shōgun keempat belas, Iemochi.
 
 @5
-However high Chōshū's morale, the tide of war, once turned, could not be reversed.
+Betapa pun tinggi semangat Chōshū, arus perang yang sudah berbalik tak bisa dibalikkan lagi.
 
 @6
-Before the fierce assault, Hagi Castle finally fell. The leaders committed seppuku or fled.
+Di hadapan serbuan sengit, Kastil Hagi akhirnya jatuh. Para pemimpin melakukan seppuku atau melarikan diri.
 
 @7
-Next the government hall at Yamaguchi was occupied and destroyed. The shogunate's victory was now certain.
+Berikutnya balai pemerintahan di Yamaguchi diduduki dan dihancurkan. Kemenangan keshogunan kini pasti.
 
 @8
-Chōshū was reduced by 100,000 koku and a further 50,000 koku were given to a branch domain, so that it all but ceased to exist.
+Chōshū dikurangi 100.000 koku dan 50.000 koku lagi diberikan pada han cabang, sehingga praktis tak lagi ada.
 
 @9
-The loyalist shishi lost their refuge and were captured one after another.
+Para shishi loyalis kehilangan tempat berlindung dan ditangkap satu demi satu.
 
 @10
-Toshi-san, it seems this Chōshū expedition ended in a great success!
+Toshi-san, tampaknya ekspedisi Chōshū ini berakhir dengan sukses besar!
 
 @12
-Now we'll be busy indeed.
+Sekarang kita akan benar-benar sibuk.
 
 @13
-But the armies of the other pro-shogunate domains did nothing but expose their obsolete equipment, unchanged since Sekigahara, their low morale from long peace, and their clumsy tactics.
+Tapi pasukan han-han pro-keshogunan lainnya hanya memperlihatkan perlengkapan usang yang tak berubah sejak Sekigahara, semangat rendah karena perdamaian panjang, dan taktik yang canggung.
 
 @14
-Despite their overwhelming strength, they could not win a single decisive victory against the Chōshū army, led by Ōmura Masujirō, a genius of Western-style warfare.
+Walau kekuatannya besar, mereka tak bisa meraih satu kemenangan menentukan pun atas pasukan Chōshū yang dipimpin Ōmura Masujirō, jenius perang gaya Barat.
 
 @15
-Despite their overwhelming strength, they were forced into unexpected hardship by the Chōshū army's extraordinary morale and the genius of Ōmura Masujirō's generalship.
+Walau kekuatannya besar, mereka dipaksa mengalami kesulitan tak terduga oleh semangat luar biasa pasukan Chōshū dan kejeniusan komando Ōmura Masujirō.
 
 @16
-And then news arrived of the death of the fourteenth shōgun, Iemochi.
+Lalu datang kabar wafatnya shōgun keempat belas, Iemochi.
 
 @17
-Toshi-san, it seems this Chōshū expedition didn't bring much result.
+Toshi-san, tampaknya ekspedisi Chōshū ini tak membawa banyak hasil.
 
 @20
-Toshi-san, it seems this Chōshū expedition brought no result at all.
+Toshi-san, tampaknya ekspedisi Chōshū ini sama sekali tak membawa hasil.
 

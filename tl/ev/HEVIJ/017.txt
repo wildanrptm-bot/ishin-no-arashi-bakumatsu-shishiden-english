@@ -1,303 +1,303 @@
 @1
-Patrol and gather information.\n(Priority areas: Nakagyō, Shimabara, Gion, Fushimi)
+Patroli dan kumpulkan informasi.\n(Area prioritas: Nakagyō, Shimabara, Gion, Fushimi)
 
 @2
-Toshi-san, I have to go to Hiroshima again. This time I'm to accompany Ogasawara Iki-no-kami, commander of the Kyūshū front of the Chōshū expedition.
+Toshi-san, aku harus ke Hiroshima lagi. Kali ini aku mendampingi Ogasawara Iki-no-kami, komandan front Kyūshū ekspedisi Chōshū.
 
 @3
-I mean to bring Itō-kun and the others along again, but will you come too, Toshi-san?
+Aku berniat membawa Itō-kun dan yang lain lagi, tapi mau ikut juga, Toshi-san?
 
 @6
-I'll pass.
+Aku lewat.
 
 @7
-I see.\nThen I leave the rest to you.
+Begitu.\nKalau begitu sisanya kuserahkan padamu.
 
 @8
-Yes, who is it, please?
+Ya, siapa ya?
 
 @11
-Thump, thump, thump...
+Deg, deg, deg...
 
 @12
-What's all the racket?
+Apa keributan itu?
 
 @15
-Whoa!
+Wah!
 
 @16
 O-Oryō!
 
 @17
-Sakamoto-sama, Miyoshi-sama, it's the Shinsengumi!
+Sakamoto-sama, Miyoshi-sama, itu Shinsengumi!
 
 @18
-What?! Miyoshi-kun, we'll meet them head on! Clear us some room to move!
+Apa?! Miyoshi-kun, kita hadapi mereka langsung! Beri kami ruang bergerak!
 
 @20
-...Oryō, put something on.
+...Oryō, pakai sesuatu.
 
 @21
 ? ...Oh!!
 
 @22
-Here they come!
+Mereka datang!
 
 @23
-Sakamoto! Time for you to die!
+Sakamoto! Saatnya kau mati!
 
 @24
-Whoa! He's got a gun!
+Wah! Ia membawa senapan!
 
 @25
-Don't fall back! Anyone who falls back, I cut down!
+Jangan mundur! Siapa pun yang mundur, kutebas!
 
 @26
-Huh? Damn, the gun's broken!
+Hah? Sial, senapannya rusak!
 
 @27
-Sakamoto-san, draw your sword!
+Sakamoto-san, hunus pedangmu!
 
 @28
-Sakamoto Ryōma has died!
+Sakamoto Ryōma telah tewas!
 
 @30
 Toshi-san.
 
 @32
-A wanted notice has come from the Kyōto Shoshidai. A rōnin named Sakamoto Ryōma seems to be plotting something wicked.
+Surat buronan datang dari Shoshidai Kyōto. Rōnin bernama Sakamoto Ryōma tampaknya merancang sesuatu yang jahat.
 
 @33
 Sakamoto!!
 
 @34
-You know him?
+Kau kenal dia?
 
 @36
-It seems he will enter Kyōto within the next few days. We'll catch him no matter what.
+Tampaknya ia akan masuk Kyōto dalam beberapa hari. Kita tangkap dia apa pun caranya.
 
 @37
-Hello, Hijikata-san.\nNice and warm today, isn't it?
+Halo, Hijikata-san.\nHangat sekali hari ini, ya?
 
 @38
-Oh, Sōji. How is your health?\nI'll be needing you to work this year as well, so take proper care of yourself.
+Oh, Sōji. Bagaimana kesehatanmu?\nAku akan membutuhkan tenagamu tahun ini juga, jadi jaga dirimu baik-baik.
 
 @39
-Yes, I'll manage somehow.\nBy the way, this year's... you know.
+Ya, akan kuusahakan.\nNgomong-ngomong, tahun ini... kau tahu lah.
 
 @40
-What thing?
+Hal apa?
 
 @41
-Hey, you two!
+Hei, kalian berdua!
 
 @42
-Hm, that again...
+Hm, itu lagi...
 
 @43
-You two, hurry to the back room.
+Kalian berdua, cepat ke kamar belakang.
 
 @44
-...(So it's come after all...)
+...(Jadi akhirnya datang juga...)
 
 @45
-What is it, Toshi-san?\nAre you feeling unwell?
+Ada apa, Toshi-san?\nKau kurang enak badan?
 
 @46
-N-no, I'll go at once...
+T-tidak, aku segera pergi...
 
 @48
-Looking at it like this, the faces have changed...\nHow much longer will I be able to sit here like this...
+Melihat begini, wajah-wajahnya sudah berubah...\nSampai berapa lama lagi aku bisa duduk begini...
 
 @49
-Hm, Nagakura-kun. Did you say something?
+Hm, Nagakura-kun. Kau bilang sesuatu?
 
 @50
-N-no, nothing.
+T-tidak, tidak ada.
 
 @51
-I see. Then let's begin.
+Begitu. Kalau begitu mari kita mulai.
 
 @52
-This year I'll ask Itō-kun to be the reader.
+Tahun ini aku meminta Itō-kun menjadi pembaca.
 
 @53
-Very well, I'll do my best.
+Baiklah, akan kulakukan sebaik mungkin.
 
 @54
-Oh yes, this year it's not the Hundred Poems, it's the iroha karuta.\nAnd a special one of my own making, too.
+Oh ya, tahun ini bukan Seratus Puisi, tapi karuta iroha.\nDan satu istimewa buatanku sendiri.
 
 @55
-I-iroha karuta?
+K-karuta iroha?
 
 @56
-Special?
+Istimewa?
 
 @57
-Now then, shall we begin?\nItō-kun, if you please.
+Nah, mari kita mulai?\nItō-kun, silakan.
 
 @58
-Yes...\nThen...
+Ya...\nKalau begitu...
 
 @61
-N-no...\nThen...
+T-tidak...\nKalau begitu...
 
 @62
-"Every dog that roams runs into a patrol."
+"Anjing yang berjalan-jalan pun kena tongkat."
 
 @63
-Got it!! (Smack!)
+Dapat!! (Plak!)
 
 @64
-...(Wh-what on earth is that?)
+...(A-apa itu tadi?)
 
 @65
-Next...\n"Seppuku speaks louder than words."
+Berikutnya...\n"Seppuku lebih kuat daripada kata-kata."
 
 @66
-Yaaah!! (Smack!)
+Yaaah!! (Plak!)
 
 @68
-N-next...\n"Little slips add up to 'unfit to be a samurai'..."
+B-berikutnya...\n"Kesalahan kecil menumpuk jadi 'tak layak samurai'..."
 
 @69
-Hyaaah!! (Smack!)
+Hyaaah!! (Plak!)
 
 @70
-...(H-how silly...)
+...(B-bodoh sekali...)
 
 @71
-Ha ha ha!\nWhat's the matter, everyone? You're feeble!
+Ha ha ha!\nAda apa, semua? Lemah sekali!
 
 @72
-...(I can't take this.)
+...(Aku tak tahan ini.)
 
 @73
-And so the Commander's special, utterly silly karuta sapped everyone's spirit, and the third karuta tournament closed with an overwhelming victory for Commander Kondō...
+Demikianlah karuta istimewa Komandan yang sungguh bodoh menguras semangat semua orang, dan turnamen karuta ketiga ditutup dengan kemenangan mutlak Komandan Kondō...
 
 @74
-Hijikata-dono. Isn't Kondō-dono with you today?
+Hijikata-dono. Apakah Kondō-dono tidak bersamamu hari ini?
 
 @75
-No. May I have an audience with Lord Matsudaira?
+Tidak. Bolehkah aku menghadap Tuan Matsudaira?
 
 @77
-Today I have come with a request concerning the Chōshū expedition.
+Hari ini aku datang dengan permohonan soal ekspedisi Chōshū.
 
 @78
-...Is it an important matter?
+...Apakah ini perkara penting?
 
 @79
-That goes without saying.
+Tak perlu ditanyakan lagi.
 
 @80
-...Very well, I shall inquire.
+...Baiklah, akan kutanyakan.
 
 @81
-I'd be obliged.
+Aku akan berterima kasih.
 
 @82
-Ah, Kondō-dono.\nWhat brings you?
+Ah, Kondō-dono.\nApa yang membawa Tuan?
 
 @83
-Today I have come with a request concerning the Chōshū expedition.
+Hari ini aku datang dengan permohonan soal ekspedisi Chōshū.
 
 @84
-...Very well, I shall inquire.
+...Baiklah, akan kutanyakan.
 
 @85
-I'd be obliged.
+Aku akan berterima kasih.
 
 @86
-Ah, so you have come. What is it?
+Ah, jadi kau datang. Ada apa?
 
 @87
-It is most presumptuous of me, and I beg your pardon, but...
+Ini sangat lancang dariku, dan aku mohon maaf, tapi...
 
 @88
-Will the Aizu Domain also take part in the campaign?
+Apakah Han Aizu juga akan ikut dalam kampanye?
 
 @89
-Ah, so you have come. What is it?
+Ah, jadi kau datang. Ada apa?
 
 @90
-So you are Hijikata. What do you want?
+Jadi kau Hijikata. Apa maumu?
 
 @91
-It is most presumptuous of me, and I beg your pardon, but...
+Ini sangat lancang dariku, dan aku mohon maaf, tapi...
 
 @92
-Will the Aizu Domain also take part in the campaign?
+Apakah Han Aizu juga akan ikut dalam kampanye?
 
 @93
-Our domain bears the grave duty of guarding Kyōto. We cannot leave our post lightly.
+Han kami memikul kewajiban berat menjaga Kyōto. Kami tak bisa meninggalkan pos dengan mudah.
 
 @94
-"The Shinsengumi want to join the expedition"\n"Leave Kyōto to the Shinsengumi"
+"Shinsengumi ingin ikut ekspedisi"\n"Serahkan Kyōto pada Shinsengumi"
 
 @95
-Then, though it is little we can do, we of the Shinsengumi wish to go west as part of the expedition army.
+Kalau begitu, walau tak banyak yang bisa kami lakukan, kami dari Shinsengumi ingin pergi ke barat sebagai bagian pasukan ekspedisi.
 
 @96
-But I hear the expedition army is a great host of over a hundred thousand. There is hardly need for you to go all that way.
+Tapi kudengar pasukan ekspedisi adalah tuan rumah lebih dari seratus ribu. Tak perlu kalian pergi sejauh itu.
 
 @97
-Leave the guarding of Kyōto to the Shinsengumi. We ask that the men of Aizu devote themselves to crushing Chōshū without a care for the city.
+Serahkan penjagaan Kyōto pada Shinsengumi. Kami meminta orang-orang Aizu mengabdikan diri menghancurkan Chōshū tanpa mengkhawatirkan kota.
 
 @98
-But our domain's finances are stretched to the limit by the cost of the Kyōto garrison.\nWe have no funds to send an expeditionary force.
+Tapi keuangan han kami terkuras habis oleh biaya garnisun Kyōto.\nKami tak punya dana mengirim pasukan ekspedisi.
 
 @99
-Whether the violent anti-shogunate movement is brought to an end depends on the result of this one battle. There can be no such thing as too much preparation.
+Apakah gerakan anti-keshogunan yang keras akan diakhiri bergantung pada hasil satu pertempuran ini. Tak ada yang namanya persiapan berlebihan.
 
 @100
-With respect, the shogunate troops cannot be called strong and the domains are not cooperative. Whether we can truly win against a Chōshū that has become a cornered rat is very doubtful.
+Dengan hormat, pasukan keshogunan tak bisa disebut kuat dan han-han tak kooperatif. Apakah kita benar-benar bisa menang melawan Chōshū yang telah menjadi tikus terdesak sangat diragukan.
 
 @101
-Moreover, to lighten the burden the expedition places on the domains, the only way is to settle it quickly with overwhelming force.
+Lebih dari itu, untuk meringankan beban ekspedisi pada han-han, satu-satunya jalan adalah menyelesaikannya cepat dengan kekuatan besar.
 
 @102
-If we do not finish off Chōshū this time, we will surely leave a root of trouble for later.
+Bila kita tak menghabisi Chōshū kali ini, kita pasti meninggalkan akar masalah di kemudian hari.
 
 @103
-If we do not finish off Chōshū this time, we will surely leave a root of trouble for later.
+Bila kita tak menghabisi Chōshū kali ini, kita pasti meninggalkan akar masalah di kemudian hari.
 
 @105
-Very well. I permit the Shinsengumi to take part. Serve with all your strength.
+Baiklah. Kuidzinkan Shinsengumi ikut. Abdikan seluruh tenagamu.
 
 @106
-Sir! I am deeply grateful!
+Ya, Tuan! Aku sangat berterima kasih!
 
 @107
-Sir! I am deeply grateful!
+Ya, Tuan! Aku sangat berterima kasih!
 
 @108
-Understood. Our domain too shall send troops to Chōshū.
+Mengerti. Han kami pun akan mengirim pasukan ke Chōshū.
 
 @109
-M-my lord!
+T-tuanku!
 
 @110
-Our domain is not the only one in hardship. Everything they say is entirely reasonable.
+Han kami bukan satu-satunya yang kesulitan. Semua yang ia katakan sepenuhnya masuk akal.
 
 @111
-I leave the peace of Kyōto to you. I rely on you.
+Ketertiban Kyōto kuserahkan padamu. Aku mengandalkanmu.
 
 @113
-Our domain is not the only one in hardship. Everything he says is entirely reasonable.
+Han kami bukan satu-satunya yang kesulitan. Semua yang ia katakan sepenuhnya masuk akal.
 
 @114
-I leave the peace of Kyōto to you. I rely on you.
+Ketertiban Kyōto kuserahkan padamu. Aku mengandalkanmu.
 
 @117
-Toshi-san.\nI'm on my way to ask Lord Matsudaira about the expedition too. Will you come along?
+Toshi-san.\nAku dalam perjalanan menanyakan ekspedisi pada Tuan Matsudaira juga. Mau ikut?
 
 @119
-No, I'll pass.
+Tidak, aku lewat.
 
 @120
-Is that so?\nThen I'll go by myself.
+Begitukah?\nKalau begitu aku pergi sendiri.
 
 @121
-Right.\nLet's go.
+Baik.\nAyo.
 

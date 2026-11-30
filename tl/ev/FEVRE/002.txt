@@ -1,129 +1,129 @@
 @0
-Come to think of it, isn't today the day the Rōshigumi assembles?!
+Kalau dipikir-pikir, bukankah hari ini Rōshigumi berkumpul?!
 
 @2
-I can't throw in my lot with that crowd.
+Aku tak bisa bergabung dengan gerombolan itu.
 
 @4
-I gave my word. Well then, let's go at once!
+Aku sudah memberi janji. Baiklah, mari kita pergi sekarang!
 
 @8
-Ah, S2-kun. You've come!
+Ah, S2-kun. Kau datang!
 
 @9
-So you are S2 M2?
+Jadi kau S2 M2?
 
 @10
-A pleasure to meet you.
+Senang berkenalan.
 
 @13
-What is this crowd?
+Gerombolan apa ini?
 
 @17
-Oh! To meet you in a place like this!
+Oh! Bertemu denganmu di tempat seperti ini!
 
 @18
 Kiyokawa-dono!
 
 @20
-Are you in the Rōshigumi too, Kiyokawa-dono?
+Apakah kau juga di Rōshigumi, Kiyokawa-dono?
 
 @25
-(How high-handed...)
+(Sombong sekali...)
 
 @26
-(A band of country swordsmen? I will talk them round with a few smooth words.)
+(Kumpulan pendekar pedang desa? Akan kubujuk mereka dengan beberapa kata manis.)
 
 @27
-Ha ha ha! I'm itching for a fight, Toshi-san!
+Ha ha ha! Tanganku gatal ingin berkelahi, Toshi-san!
 
 @29
-Now we set out for Kyōto, to guard the shōgun!
+Sekarang kita berangkat ke Kyōto, untuk menjaga shōgun!
 
 @30
-Oh, they have gone...
+Oh, mereka sudah pergi...
 
 @34
-We have finally reached the Honjō post town.
+Akhirnya kita sampai di pos Honjō.
 
 @35
-Now, which inn shall we stay at...
+Nah, penginapan mana yang akan kita tempati...
 
 @49
-Tch...
+Cih...
 
 @50
 Ha ha ha ha!
 
 @65
-So this is our new roost.
+Jadi ini kandang baru kita.
 
 @66
-What is this? What a shabby house!
+Apa ini? Rumah yang lusuh sekali!
 
 @67
-Bear with it for a while, Sensei.
+Sabarlah sebentar, Sensei.
 
 @84
-Niimi! We're cutting Kiyokawa down!
+Niimi! Kita akan menebas Kiyokawa!
 
 @88
-Forgive me for intruding at a busy moment.
+Maafkan aku mencampuri saat sibuk.
 
 @94
-...A charlatan. A worthless wretch.
+...Penipu. Bajingan tak berguna.
 
 @99
-The authorities must be bitter about Kiyokawa's turnabout this time as well. If we only had the backing of, say, Lord Matsudaira, lord of Aizu and Protector of Kyōto...
+Pihak berwenang pasti juga kesal atas pembelokan sikap Kiyokawa kali ini. Andai saja kita punya dukungan, misalnya, Tuan Matsudaira, tuan Aizu dan Pelindung Kyōto...
 
 @101
-Wait in Kyōto for now
+Tunggu di Kyōto untuk sementara
 
 @102
 Serizawa-sensei.
 
 @104
-I hear the Rōshigumi is to be called back to Edo.
+Kudengar Rōshigumi akan dipanggil kembali ke Edo.
 
 @106
-They say it's in case the British attack, angry that a foreigner who crossed the Satsuma procession at Namamugi was cut down.
+Kata mereka itu untuk berjaga-jaga bila Inggris menyerang, marah karena orang asing yang menyeberangi iring-iringan Satsuma di Namamugi ditebas.
 
 @107
-No, surely that is only the official reason.
+Tidak, itu pasti hanya alasan resmi.
 
 @109
-I think the real reason is that the shogunate, having learned of Kiyokawa's reckless acts in Kyōto, plans to call the Rōshigumi back.
+Kurasa alasan sebenarnya adalah keshogunan, setelah mengetahui tindakan nekat Kiyokawa di Kyōto, berencana memanggil Rōshigumi kembali.
 
 @111
-If we stay in Kyōto, we will not have to look at Kiyokawa's face...
+Bila kita tinggal di Kyōto, kita tak perlu melihat wajah Kiyokawa...
 
 @112
-Let's wait and see for a while.
+Mari kita tunggu dan lihat dulu untuk sementara.
 
 @118
-We leave the supreme command to you, Serizawa-dono.
+Kuserahkan komando tertinggi padamu, Serizawa-dono.
 
 @123
-Such matters could be settled later, surely.
+Hal-hal semacam itu bisa diselesaikan nanti, tentunya.
 
 @144
-(Hmm... Should I just join them?)
+(Hmm... Haruskah aku ikut saja dengan mereka?)
 
 @145
-(Hmm. Or should I slip away quietly?!)
+(Hmm. Atau haruskah aku menyelinap pergi diam-diam?!)
 
 @146
-Join the Shinsengumi\nSlip out the back door...
+Ikut Shinsengumi\nMenyelinap lewat pintu belakang...
 
 @147
-(So that no one notices...)
+(Agar tak ada yang menyadari...)
 
 @149
-Thus the two parties of Serizawa and Kondō, fourteen men in all, broke away from the Rōshigumi and stayed on in Kyōto.
+Demikianlah dua kelompok Serizawa dan Kondō, empat belas orang semuanya, memisahkan diri dari Rōshigumi dan tinggal di Kyōto.
 
 @150
-Here was born the Shinsengumi, the astonishing band of rōnin that would later shake the old capital.
+Di sinilah lahir Shinsengumi, kumpulan rōnin menakjubkan yang kelak mengguncang ibu kota lama.
 
 @151
-Serve with the Shinsengumi
+Mengabdi bersama Shinsengumi
 

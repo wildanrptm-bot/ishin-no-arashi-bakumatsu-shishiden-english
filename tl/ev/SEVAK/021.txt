@@ -1,633 +1,633 @@
 @0
-Naval training at the Kōbe Naval Training Institute
+Latihan angkatan laut di Institut Latihan Angkatan Laut Kōbe
 
 @1
-Heading to the Kōbe Naval Training Institute
+Menuju Institut Latihan Angkatan Laut Kōbe
 
 @3
-It's been a long time!
+Sudah lama!
 
 @4
 Oh, Umanosuke!
 
 @5
-Let me join the naval school too!
+Izinkan aku masuk sekolah angkatan laut juga!
 
 @6
-You're more than welcome!
+Kau sangat diterima!
 
 @9
-Halt!
+Berhenti!
 
 @11
-...Whoa, that was close.
+...Wah, hampir saja.
 
 @12
-Out of the way!
+Minggir!
 
 @13
-Step aside\nDon't step aside
+Menyingkir\nJangan menyingkir
 
 @15
-You dare interfere?!
+Kau berani menghalangi?!
 
 @17
-Heh heh heh, you can't run any more.
+Heh heh heh, kau tak bisa lari lagi.
 
 @18
 Ugh...
 
 @19
-Help him\nDon't help him
+Tolong dia\nJangan tolong dia
 
 @20
-That's enough!
+Cukup!
 
 @21
-Don't get in our way! Do you want to be cut down too?!
+Jangan menghalangi kami! Kau mau ditebas juga?!
 
 @23
-Hm? You're Chiya, aren't you?!
+Hm? Kau Chiya, bukan?!
 
 @24
-Hm? How do you know my name?
+Hm? Bagaimana kau tahu namaku?
 
 @25
-I'm Chiya Toranosuke of Tosa.
+Aku Chiya Toranosuke dari Tosa.
 
 @26
-Are you of the Loyalist Party?
+Kau dari Partai Loyalis?
 
 @27
-Y-yes!
+Y-ya!
 
 @28
-Oh, he has a friend. I'll cut you both down together!
+Oh, ia punya kawan. Akan kutabas kalian berdua sekaligus!
 
 @29
-Cut me down? I'm a student at the shogunate's naval school!
+Tebas aku? Aku murid sekolah angkatan laut keshogunan!
 
 @31
-This man is joining us from today. And you would cut him down?
+Orang ini bergabung dengan kami mulai hari ini. Dan kau mau menebasnya?
 
 @33
 Hmph.
 
 @35
-T-thank goodness...
+S-syukurlah...
 
 @36
-Did you leave your domain too?
+Kau juga meninggalkan han?
 
 @37
-Yes... well...
+Ya... yah...
 
 @39
-Will you truly let me into the naval school?
+Kau benar-benar akan mengizinkanku masuk sekolah angkatan laut?
 
 @40
-Of course, come on in.
+Tentu, masuklah.
 
 @41
-Th-thank you! Thank you so much!
+T-terima kasih! Terima kasih banyak!
 
 @44
-Oryō, what's wrong?
+Oryō, ada apa?
 
 @45
-Will you be going to bed?
+Kau mau tidur?
 
 @47
-Yes.
+Ya.
 
 @48
-Oryō, play the gekkin for me.
+Oryō, mainkan gekkin untukku.
 
 @49
-Yes.
+Ya.
 
 @51
-No, I'm in a hurry.
+Tidak, aku sedang tergesa.
 
 @52
-...That's no fun.
+...Itu tak menyenangkan.
 
 @53
-Ryō-san, we're going to Edo.
+Ryō-san, kita akan ke Edo.
 
 @55
-It looks bad if the Naval Training Institute has no warships, doesn't it? I'm going to get some from those shogunate fellows.
+Kelihatan buruk bila Institut Latihan Angkatan Laut tak punya kapal perang, bukan? Aku akan mengambilnya dari orang-orang keshogunan itu.
 
 @57
-Of course I'll go!
+Tentu aku ikut!
 
 @58
-When you're so openly delighted, it makes me glad too. No wonder the women like you, Ryō-san.
+Bila kau begitu terang-terangan senang, aku pun ikut senang. Pantas para perempuan menyukaimu, Ryō-san.
 
 @60
-Don't play dumb, I've heard all sorts of things.
+Jangan pura-pura bodoh, aku sudah dengar macam-macam.
 
 @61
-All sorts of things...
+Macam-macam...
 
 @62
-No...
+Tidak...
 
 @63
-What, aren't you happy? Isn't there someone waiting for you in Edo?
+Apa, kau tak senang? Bukankah ada seseorang yang menunggumu di Edo?
 
 @65
-...I'll go.
+...Aku ikut.
 
 @66
-Heh, you're an honest one.
+Heh, kau jujur orangnya.
 
 @67
-I'll pass.
+Aku lewat.
 
 @68
-Hmm, is that so? Well, if that's what you say, Ryō-san, it's fine with me.
+Hmm, begitukah? Yah, kalau itu katamu, Ryō-san, tak apa bagiku.
 
 @69
-Then mind the place while I'm away.
+Kalau begitu jaga tempat ini selagi aku pergi.
 
 @70
-I have a bit of business at Edo Castle. Ryō-san, why not show your face at the Chiba Dōjō? I'll send for you when it's time to return.
+Aku ada sedikit urusan di Kastil Edo. Ryō-san, kenapa kau tak menampakkan diri di Dōjō Chiba? Akan kukirim utusan saat waktunya pulang.
 
 @71
-Ryō-san, it looks like the warship business will work out somehow.
+Ryō-san, tampaknya urusan kapal perang akan beres entah bagaimana.
 
 @72
-That's good news!
+Kabar baik!
 
 @73
-And next, I'm off to Nagasaki.
+Dan berikutnya, aku ke Nagasaki.
 
 @74
-You are busy, sir.
+Tuan sibuk sekali.
 
 @75
-It seems the combined fleet of four nations, Britain, France, America and the Netherlands, which Chōshū bombarded, is gathering at Nagasaki and planning to bombard Shimonoseki.
+Tampaknya armada gabungan empat negeri, Britania, Prancis, Amerika, dan Belanda, yang ditembaki Chōshū, berkumpul di Nagasaki dan berencana membombardir Shimonoseki.
 
 @76
-That's terrible!
+Itu mengerikan!
 
 @77
-And what do you think the shogunate men said when they heard this?
+Dan apa kata orang-orang keshogunan saat mendengar ini?
 
 @78
-"How convenient. Let them thrash Chōshū so thoroughly that it loses all will to defy the shogunate. We'll even supply fuel and ammunition from the shogunate's ports." That's what they said.
+"Betapa menguntungkan. Biarkan mereka memukul Chōshū sekeras-kerasnya sampai kehilangan seluruh keinginan menentang keshogunan. Kami bahkan akan memasok bahan bakar dan amunisi dari pelabuhan keshogunan." Begitulah kata mereka.
 
 @80
-Fellow Japanese about to be attacked by foreign powers, and they want to help the attackers. Truly a narrow-minded pack of fools.
+Sesama orang Jepang hendak diserang kekuatan asing, dan mereka mau membantu penyerangnya. Sungguh kawanan bodoh berpikiran sempit.
 
 @81
-So there's nothing for it: I'll ask the combined fleet myself and talk them out of it somehow.
+Jadi tak ada jalan lain: aku akan meminta sendiri pada armada gabungan dan membujuk mereka membatalkannya entah bagaimana.
 
 @83
-I'll go with you.
+Aku ikut.
 
 @84
-Not that I'm taking you along to negotiate, Ryō-san.
+Bukan berarti kubawa kau untuk berunding, Ryō-san.
 
 @86
-Well, we'll talk about that once we get there.
+Yah, kita bicarakan itu setelah sampai di sana.
 
 @87
-No, I don't mean to have you sit at the negotiating table, Ryō-san. I have another matter in mind.
+Bukan, aku tak bermaksud kau duduk di meja perundingan, Ryō-san. Ada urusan lain dalam pikiranku.
 
 @89
-Understood. Let's go.
+Mengerti. Ayo.
 
 @90
-I'll stay behind.
+Aku tinggal di sini.
 
 @91
-I see... all right. I leave the rest to you.
+Begitu... baiklah. Sisanya kuserahkan padamu.
 
 @93
-You!
+Kau!
 
 @94
-It's your nephew, Takamatsu Tarō!
+Ini keponakanmu, Takamatsu Tarō!
 
 @96
-I left my domain too.
+Aku pun meninggalkan han.
 
 @97
-You're reckless. You're still a child, aren't you?
+Kau nekat. Kau masih anak-anak, bukan?
 
 @98
-I'm a man now. I've made up my mind to follow you, Ryōma-san!
+Aku sudah lelaki sekarang. Aku sudah bertekad mengikutimu, Ryōma-san!
 
 @99
-Ha ha ha, I'm joking. You've come at the right time. Katsu-sensei's naval school has been set up, so join it as well.
+Ha ha ha, aku bercanda. Kau datang di saat tepat. Sekolah angkatan laut Katsu-sensei sudah berdiri, jadi masuklah juga.
 
 @100
-Can I really join too?!
+Boleh aku benar-benar ikut?!
 
 @101
-Even if I told you to go home, you wouldn't listen, would you?
+Bahkan bila kusuruh pulang, kau tak akan mendengarkan, kan?
 
 @102
-Then I'll go ahead to Kōbe!
+Kalau begitu aku berangkat duluan ke Kōbe!
 
 @104
-Hey, you there.
+Hei, kau di sana.
 
 @106
-Which domain are you from? State your name.
+Kau dari han mana? Sebutkan namamu.
 
 @107
-(The man-slaying band of the Shinsengumi I keep hearing about... this is bad.)
+(Pasukan pembantai yang kudengar itu, Shinsengumi... ini buruk.)
 
 @108
-Dodge the question\nGive your name honestly
+Hindari pertanyaan\nSebutkan namamu dengan jujur
 
 @109
 Oh!
 
 @111
-Why not give up cutting men down and join the naval school?
+Kenapa tak berhenti menebas orang dan ikut sekolah angkatan laut?
 
 @112
-I'm asking who you are.
+Aku bertanya siapa kau.
 
 @113
-Never mind me. This sort of work can't be much fun, can it?
+Sudahlah soal aku. Pekerjaan begini tentu tak menyenangkan, bukan?
 
 @114
-You won't give your name? Then you're a rōnin who fled his domain.
+Kau tak mau menyebut namamu? Kalau begitu kau rōnin yang lari dari han.
 
 @115
-Sakamoto of Tosa.
+Sakamoto dari Tosa.
 
 @116
-Tosa has many who flee the domain. We'll question you, so come with me to our headquarters.
+Banyak orang Tosa yang lari dari han. Akan kami periksa, jadi ikut ke markas kami.
 
 @118
-You are a suspicious lot.
+Kalian orang yang mencurigakan.
 
 @119
-You've no grounds to question me.
+Kalian tak punya alasan memeriksaku.
 
 @121
-Please wait!
+Tunggu!
 
 @122
 Heisuke.
 
 @123
-So it was Sakamoto-san. Please forgive our rudeness.
+Jadi kau Sakamoto-san. Mohon maafkan kekasaran kami.
 
 @124
-You know me?
+Kau kenal aku?
 
 @125
-I am Tōdō Heisuke. I come from the Chiba school, and I have heard of you, Sakamoto-san.
+Aku Tōdō Heisuke. Aku dari perguruan Chiba, dan aku pernah mendengar tentangmu, Sakamoto-san.
 
 @126
-So there are Chiba men in the Shinsengumi too.
+Jadi ada orang Chiba juga di Shinsengumi.
 
 @127
-Hijikata-san, this man belongs to the shogunate's newly founded Naval Training Institute. He is no suspicious character.
+Hijikata-san, orang ini termasuk Institut Latihan Angkatan Laut keshogunan yang baru berdiri. Ia bukan orang mencurigakan.
 
 @130
-(Sakamoto-san, a word...)
+(Sakamoto-san, sepatah kata...)
 
 @132
-(I would rather you did not walk so boldly through the streets of Kyōto. Rōnin who have fled their domains are prime targets for us in the Shinsengumi.)
+(Sebaiknya kau tak berjalan begitu berani di jalanan Kyōto. Rōnin yang lari dari han adalah sasaran utama kami di Shinsengumi.)
 
 @133
 ...Hmm.
 
 @134
-You'd do better to give up the manslaying trade.
+Sebaiknya kau hentikan pekerjaan membantai orang.
 
 @135
-Many from the Chiba school are sonnō-jōi patriots. Don't harm any more of your fellow students.
+Banyak orang dari perguruan Chiba yang patriot sonnō-jōi. Jangan lukai lagi sesama muridmu.
 
 @137
-Is Sakamoto-san here?
+Apa Sakamoto-san ada di sini?
 
 @139
-It's me! Mutsu Munemitsu!
+Ini aku! Mutsu Munemitsu!
 
 @140
-Oh, what brings you here?!
+Oh, ada apa kau ke sini?!
 
 @141
-Well, I heard you were up to something interesting: a navy, of all things.
+Yah, kudengar kau melakukan sesuatu yang menarik: angkatan laut, tidak kurang.
 
 @142
-Are you Sakamoto Ryōma?
+Kau Sakamoto Ryōma?
 
 @144
-I'm a man who fled Kishū. I heard there was a rōnin up to something interesting: a navy, of all things.
+Aku orang yang lari dari Kishū. Kudengar ada rōnin yang melakukan sesuatu yang menarik: angkatan laut, tidak kurang.
 
 @145
-Do you want to join the naval school?
+Kau mau ikut sekolah angkatan laut?
 
 @146
-Well, sort of. I thought I might do you the favour of joining.
+Yah, begitulah. Kupikir aku bisa berbuat baik dengan ikut.
 
 @147
-Make him a comrade\nDon't make him a comrade
+Jadikan dia kawan\nJangan jadikan dia kawan
 
 @148
-What's with that arrogant attitude?!
+Sikap sombong apa itu?!
 
 @149
-Do as you like.
+Lakukan sesukamu.
 
 @150
-Do as you like. What's your name?
+Lakukan sesukamu. Siapa namamu?
 
 @151
-...You can go home.
+...Kau boleh pulang.
 
 @152
-What? Hey, I went out of my way to visit you because of what I'd heard. There's no need to be so curt about it.
+Apa? Hei, aku datang jauh-jauh menemuimu karena yang kudengar. Tak perlu begitu ketus.
 
 @153
-Make him a comrade\nDon't make him a comrade
+Jadikan dia kawan\nJangan jadikan dia kawan
 
 @154
-What's with that arrogant attitude?!
+Sikap sombong apa itu?!
 
 @155
-All right, I'll let you in.
+Baiklah, kuizinkan kau masuk.
 
 @156
-All right, I'll let you in. What's your name?
+Baiklah, kuizinkan kau masuk. Siapa namamu?
 
 @157
-I don't want you if you're going to act as if you're doing me a favour.
+Aku tak mau kau bila bersikap seolah berbuat baik padaku.
 
 @158
-Wait! Oh, for heaven's sake. I come with an introduction from Hirai Shūjirō. Please let me in.
+Tunggu! Oh, sudahlah. Aku datang dengan pengantar dari Hirai Shūjirō. Kumohon izinkan aku masuk.
 
 @159
-From Shūjirō?!
+Dari Shūjirō?!
 
 @160
-He looked after me in Edo. He's my benefactor, you might say.
+Ia menjagaku di Edo. Bisa dibilang ia dermawanku.
 
 @161
-I see... from Shūjirō...
+Begitu... dari Shūjirō...
 
 @162
-...It was truly a pity. I told him so many times not to go back to Tosa, but he said a samurai cannot defy his lord's command...
+...Sungguh sayang. Berkali-kali kukatakan padanya jangan kembali ke Tosa, tapi katanya samurai tak bisa membantah perintah tuannya...
 
 @164
-I won't be so presumptuous as to say I'll carry on Shūjirō-san's cause. But won't you give me a chance?
+Aku tak akan lancang mengatakan akan melanjutkan perjuangan Shūjirō-san. Tapi maukah kau memberiku kesempatan?
 
 @165
-If Shūjirō introduced you, why didn't you say so first?
+Kalau Shūjirō yang mengantarmu, kenapa kau tak bilang dari tadi?
 
 @166
-My pride as a man wouldn't allow me to borrow help from the dead.
+Harga diriku sebagai lelaki tak mengizinkan aku meminjam bantuan orang mati.
 
 @167
-You're a roundabout fellow. You're borrowing it after all, aren't you?
+Kau orang yang berbelit. Lagipula kau meminjamnya juga, kan?
 
 @168
-Well, that's true, but...
+Yah, itu benar, tapi...
 
 @169
-Your name?
+Namamu?
 
 @170
 Mutsu Munemitsu.
 
 @171
-Well then, I look forward to working under you, head of the school.
+Kalau begitu, aku menantikan bimbinganmu, kepala sekolah.
 
 @172
-Ryōma, you and I have both been ordered back to the domain.
+Ryōma, kau dan aku sama-sama diperintahkan kembali ke han.
 
 @173
-So it's come.
+Jadi sudah datang.
 
 @174
-I'm not going back. It would be as good as going to my death.
+Aku tak akan kembali. Sama saja dengan pergi menuju kematian.
 
 @175
-Return\nDon't return
+Kembali\nJangan kembali
 
 @176
-I'll go back.
+Aku akan kembali.
 
 @177
-Are you out of your mind?!
+Kau sudah gila?!
 
 @178
-Otherwise I'll be a runaway from the domain all over again.
+Kalau tidak, aku akan menjadi pelarian han lagi.
 
 @179
-Don't, Ryōma! You'll only be tortured and killed!
+Jangan, Ryōma! Kau hanya akan disiksa dan dibunuh!
 
 @180
-...You're right. There's no need to hand them my life for nothing.
+...Kau benar. Tak perlu menyerahkan nyawaku tanpa guna.
 
 @181
-Yes. There's no need to hand them my life for nothing.
+Ya. Tak perlu menyerahkan nyawaku tanpa guna.
 
 @182
-Kyōto is now in the hands of the shogunate faction too. A band of pro-shogunate rōshi called the Shinsengumi is said to be cutting down loyalist rōnin right and left.
+Kyōto kini pun di tangan faksi keshogunan. Kawanan rōshi pro-keshogunan bernama Shinsengumi katanya menebas rōnin loyalis di sana-sini.
 
 @183
-I'm going to Chōshū. I mean to serve the Seven Nobles who fled the capital.
+Aku akan ke Chōshū. Aku berniat mengabdi pada Tujuh Bangsawan yang lari dari ibu kota.
 
 @184
-...Don't die.
+...Jangan mati.
 
 @185
-Same to you.
+Kau juga.
 
 @186
-Ryōma, so this is where you were!
+Ryōma, jadi kau di sini!
 
 @187
-The naval school is finally built.
+Sekolah angkatan laut akhirnya berdiri.
 
 @188
-This is no time for that! Takechi-sensei has been thrown in prison!
+Bukan waktunya untuk itu! Takechi-sensei telah dilempar ke penjara!
 
 @189
 Hanpeita?!
 
 @190
-Lord Yōdō saw that the Kyōto coup turned the tide to the shogunate side, and now he has started cracking down on the Loyalist Party in earnest!
+Tuan Yōdō melihat kudeta Kyōto membalik keadaan ke pihak keshogunan, dan kini ia mulai menindas Partai Loyalis dengan sungguh-sungguh!
 
 @191
-...Damn it all!!
+...Sialan!!
 
 @192
-Sensei's life hangs by a thread. The retired lord seems to bear a terrible grudge over the murder of Tōyō, his favourite.
+Nyawa sensei bergantung seutas benang. Tuan yang pensiun tampaknya menyimpan dendam hebat atas pembunuhan Tōyō, kesayangannya.
 
 @193
-The gōshi of the Loyalist Party are said to be savagely tortured day after day. If anyone talks and says Sensei is behind it all, it's the end.
+Kaum gōshi Partai Loyalis katanya disiksa dengan kejam setiap hari. Bila ada yang bicara dan menyebut Sensei sebagai dalangnya, habislah.
 
 @194
-We can never return to Tosa again. If we go back, we'll be thrown in prison without question. But we must save Sensei somehow!
+Kita tak akan pernah bisa kembali ke Tosa lagi. Bila kembali, kita pasti dilempar ke penjara. Tapi kita harus menyelamatkan Sensei entah bagaimana!
 
 @195
-Go to Chōshū\nBuild a navy
+Ke Chōshū\nBangun angkatan laut
 
 @196
-Let's go to Chōshū!
+Ayo ke Chōshū!
 
 @197
-I was just thinking the same thing!
+Aku pun baru memikirkan hal yang sama!
 
 @198
-(No, wait. What about the naval school we finally built?)
+(Tidak, tunggu. Bagaimana dengan sekolah angkatan laut yang akhirnya kita bangun?)
 
 @199
-Abandon it\nThe navy is needed
+Tinggalkan\nAngkatan laut dibutuhkan
 
 @200
-(The loyalist cause is in danger. I can't say such things now.)
+(Perjuangan loyalis dalam bahaya. Aku tak bisa bicara begitu sekarang.)
 
 @201
-Huh? Sakamoto-san, are you going out?
+Hah? Sakamoto-san, kau mau keluar?
 
 @202
-I feel bad for Katsu-sensei, but I'll be away from the naval school for a while.
+Aku menyesal pada Katsu-sensei, tapi aku akan meninggalkan sekolah angkatan laut untuk sementara.
 
 @203
-What?! Wait, Sakamoto-san!
+Apa?! Tunggu, Sakamoto-san!
 
 @204
-What am I supposed to do?
+Apa yang harus kulakukan?
 
 @205
-Come with me\nStay here
+Ikut denganku\nTinggal di sini
 
 @206
-Come with me!
+Ikut denganku!
 
 @207
-Stay here and learn seamanship!
+Tinggal di sini dan pelajari ilmu pelayaran!
 
 @208
-Sakamoto-san, I'm coming with you!
+Sakamoto-san, aku ikut!
 
 @209
-Come with me\nStay here
+Ikut denganku\nTinggal di sini
 
 @210
-Come!
+Ikut!
 
 @211
-Stay here!
+Tinggal di sini!
 
 @212
-I won't!
+Aku tidak mau!
 
 @214
-Do as you please!
+Lakukan sesukamu!
 
 @215
-Let's go, Ryōma!
+Ayo, Ryōma!
 
 @216
-Hm? That's...!
+Hm? Itu...!
 
 @217
-...I can't go. I'm sorry, but I leave Chōshū to you.
+...Aku tak bisa pergi. Maafkan aku, tapi Chōshū kuserahkan padamu.
 
 @218
-W-what?!
+A-apa?!
 
 @219
-To stand against the shogunate forces that have regained their strength, we need a navy. I'll hurry to build one here.
+Untuk menghadapi pasukan keshogunan yang telah pulih kekuatannya, kita butuh angkatan laut. Aku akan bergegas membangunnya di sini.
 
 @220
-How can you take things so easy?!
+Bagaimana kau bisa begitu santai?!
 
 @221
-It may look like a detour, but it's the quickest way.
+Mungkin tampak seperti jalan memutar, tapi inilah jalan tercepat.
 
 @222
-Enough! I'll do it alone!
+Cukup! Akan kulakukan sendiri!
 
 @223
-...I must hurry and build a navy!
+...Aku harus bergegas membangun angkatan laut!
 
 @224
-How can you talk of taking your time?! If we don't turn the times back to the loyalist side, Sensei will be cut down!
+Bagaimana kau bisa bicara soal bersabar?! Kalau kita tak mengembalikan zaman ke pihak loyalis, Sensei akan ditebas!
 
 @225
-I'm no good at political manoeuvring.
+Aku tak pandai bermanuver politik.
 
 @226
-You can't? It's not "can't", it's "must"!
+Tak pandai? Bukan "tak pandai", tapi "harus"!
 
 @227
-To push back a current that has already gone the other way, clever tricks won't do. Unless we show a great power that everyone can see, the times will not move.
+Untuk mendorong balik arus yang sudah berbalik arah, tipu muslihat cerdik tak akan cukup. Kecuali kita menunjukkan kekuatan besar yang bisa dilihat semua orang, zaman tak akan bergerak.
 
 @228
-We have no time for that! Enough, I'll do it alone!
+Kita tak punya waktu untuk itu! Cukup, akan kulakukan sendiri!
 
 @229
-What will you do?
+Apa yang akan kau lakukan?
 
 @230
-To Chōshū, for now! With Tosa broken and Satsuma turned traitor, Chōshū is the loyalists' last fortress!
+Ke Chōshū, untuk sementara! Dengan Tosa hancur dan Satsuma berkhianat, Chōshū adalah benteng terakhir kaum loyalis!
 
 @231
-Oh, you've come!
+Oh, kau datang!
 
 @232
-It's done!
+Selesai sudah!
 
 @233
-Thanks to you, Ryō-san, for squeezing the money out of Lord Shungaku.
+Berkat kau, Ryō-san, yang memeras uang dari Tuan Shungaku.
 
 @234
-Raising that money was quite a trial, I tell you.
+Mengumpulkan uang itu sungguh cobaan, tahu.
 
 @235
-We can't do much for a while with no ships, but somehow it has taken shape.
+Kita tak bisa berbuat banyak untuk sementara tanpa kapal, tapi entah bagaimana bentuknya sudah jadi.
 
 @236
-So from now on, this is our lair.
+Jadi mulai sekarang, ini tempat persembunyian kita.
 
 @238
-You're... Kameyata!
+Kau... Kameyata!
 
 @239
-You remembered me! It's Mochizuki!
+Kau ingat aku! Ini Mochizuki!
 
 @240
-Will you join the naval school?
+Kau mau ikut sekolah angkatan laut?
 
 @241
-Yes. When Takechi-sensei heard of Chōshū's defeat at Shimonoseki, he said, "Just as Ryōma said, we will need black ships of our own to strike the foreigners"...
+Ya. Saat Takechi-sensei mendengar kekalahan Chōshū di Shimonoseki, ia berkata, "Seperti kata Ryōma, kita akan butuh kapal hitam sendiri untuk memukul orang asing"...
 
 @242
-...So he understood...
+...Jadi ia mengerti...
 
 @243
-They say Satsuma fought the British fleet too, and was beaten despite a good fight.
+Kata mereka Satsuma pun bertempur melawan armada Britania, dan kalah walau bertarung dengan baik.
 
 @244
-Satsuma too?!
+Satsuma juga?!
 
 @245
-I realised that expelling the foreigners can't be done with swords any more.
+Aku sadar mengusir orang asing tak bisa lagi dengan pedang.
 
 @246
-Now that the political situation in Kyōto has changed completely, rōnin of unknown background are apparently being hunted by the Shinsengumi and the Mimawarigumi.
+Karena situasi politik di Kyōto berubah sepenuhnya, rōnin berlatar tak jelas tampaknya diburu Shinsengumi dan Mimawarigumi.
 
 @247
-We can't let them die like dogs. You are to find them and bring them into this Training Institute.
+Kita tak boleh membiarkan mereka mati seperti anjing. Kau bertugas menemukan mereka dan membawa mereka ke Institut Latihan ini.
 
 @249
-Training at the Kōbe Naval Training Institute\n(Goal: navigation 40)
+Latihan di Institut Latihan Angkatan Laut Kōbe\n(Tujuan: navigasi 40)
 
 @250
-Find rōnin in Kyōto
+Cari rōnin di Kyōto
 

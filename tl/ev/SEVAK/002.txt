@@ -1,308 +1,308 @@
 @0
-Ryō-san. Do you know the man who just became assistant instructor at the Saitō dōjō?
+Ryō-san. Kau kenal orang yang baru menjadi asisten guru di dōjō Saitō?
 
 @1
-The Saitō dōjō?
+Dōjō Saitō?
 
 @2
-The Renpeikan, one of the Three Great Dōjō. It's in Banchō-Iida...
+Renpeikan, salah satu dari Tiga Dōjō Besar. Letaknya di Banchō-Iida...
 
 @3
-What about its assistant instructor?
+Ada apa dengan asisten gurunya?
 
 @4
-He's a man called Katsura of Chōshū, and they say he's tremendously strong.
+Ia orang bernama Katsura dari Chōshū, dan kata orang ia sangat kuat.
 
 @5
-Stronger than you, Jū-san?
+Lebih kuat darimu, Jū-san?
 
 @6
-It galls me, but I might be no match. They say even Takechi-kun of the Shigakukan narrowly lost to him.
+Memalukan, tapi mungkin aku bukan tandingannya. Kata orang bahkan Takechi-kun dari Shigakukan kalah tipis darinya.
 
 @7
-Hanpeita did?!
+Hanpeita kalah?!
 
 @8
-The Renpeikan's fame only keeps rising. There's always someone better in this world.
+Nama Renpeikan makin harum. Selalu ada yang lebih tinggi di dunia ini.
 
 @9
-And who might you be?
+Dan kau ini siapa?
 
 @10
-"I'm Sakamoto"\n"Who are you?"
+"Aku Sakamoto"\n"Kau siapa?"
 
 @11
-I am Sakamoto of Tosa... and you are?
+Aku Sakamoto dari Tosa... dan kau?
 
 @12
-Forgive my rudeness. I am Katsura Kogorō, a retainer of Chōshū.
+Maafkan kekasaranku. Aku Katsura Kogorō, pengikut Chōshū.
 
 @13
-When you ask a man's name...
+Saat kau menanyakan nama orang...
 
 @14
-Forgive my rudeness. I am Katsura Kogorō, a retainer of Chōshū.
+Maafkan kekasaranku. Aku Katsura Kogorō, pengikut Chōshū.
 
 @15
-...Pardon my rudeness. I'm Sakamoto of Tosa.
+...Maafkan kekasaranku. Aku Sakamoto dari Tosa.
 
 @16
 (Katsura Kogorō?)
 
 @17
-"I've heard the name"\n"Never heard of him"
+"Pernah dengar namanya"\n"Tak pernah dengar"
 
 @18
-I've heard that name...
+Nama itu pernah kudengar...
 
 @19
-Katsura, Katsura... Ah, the assistant instructor of this dōjō!
+Katsura, Katsura... Ah, asisten guru dōjō ini!
 
 @20
-Oho, you know of me?
+Oho, kau tahu tentangku?
 
 @21
-I serve as assistant instructor here at the Renpeikan.
+Aku menjabat asisten guru di Renpeikan ini.
 
 @22
-I see.
+Begitu.
 
 @23
-So... may I help you with something?
+Jadi... ada yang bisa kubantu?
 
 @24
-"I want to enrol"\n"Nothing"
+"Aku ingin mendaftar"\n"Tidak ada"
 
 @25
-I'd like to enrol.
+Aku ingin mendaftar.
 
 @26
-Enrol? Hm...
+Mendaftar? Hm...
 
 @27
-(What's he staring at?)
+(Apa yang ia tatap?)
 
 @28
-Forgive me, but haven't you already been training in swordsmanship somewhere?
+Maaf, tapi bukankah kau sudah berlatih ilmu pedang di tempat lain?
 
 @29
-You noticed.
+Kau memperhatikannya.
 
 @30
-It shows in your build and bearing.
+Terlihat dari bentuk tubuh dan sikapmu.
 
 @31
-Just joking. I was only passing by. Sorry to have disturbed you.
+Cuma bercanda. Aku hanya lewat. Maaf sudah mengganggu.
 
 @32
-It's nothing.
+Tidak apa-apa.
 
 @33
-Wait a moment.
+Tunggu sebentar.
 
 @34
-Forgive me, but you seem to possess something ordinary men lack. Why not come in for a while? It won't take long.
+Maaf, tapi sepertinya kau memiliki sesuatu yang tak dimiliki orang biasa. Kenapa tak mampir sebentar? Tak akan lama.
 
 @35
-Stop in\nLeave
+Mampir\nPergi
 
 @36
-I have a bit of urgent business.
+Aku ada urusan mendesak.
 
 @37
-I see, that's a pity. I would like to talk with you at leisure next time.
+Begitu, sayang sekali. Aku ingin berbincang santai denganmu lain kali.
 
 @38
-Me...? Well then, I'll take you up on your kind offer.
+Aku...? Baiklah, aku terima tawaran baikmu.
 
 @39
-Forgive the sudden question...
+Maaf pertanyaanku mendadak...
 
 @40
-What do you think of the shogunate's opening of the country?
+Bagaimana pendapatmu tentang pembukaan negeri oleh keshogunan?
 
 @42
-The shogunate has just yielded to the pressure of the foreign powers and concluded what they call a treaty of friendship. Are you aware of it?
+Keshogunan baru saja menyerah pada tekanan kekuatan asing dan menutup apa yang mereka sebut perjanjian persahabatan. Kau tahu?
 
 @43
-Only by hearsay\nI don't know
+Hanya kabar angin\nAku tak tahu
 
 @44
-Well, only by hearsay.
+Yah, hanya kabar angin.
 
 @45
-I see. At this rate they will end up concluding commercial treaties piecemeal, and the closed-country system that lasted over two hundred years will come to an end.
+Begitu. Begini terus mereka akan menutup perjanjian dagang sepotong-sepotong, dan sistem penutupan negeri yang bertahan lebih dari dua ratus tahun akan berakhir.
 
 @46
-I haven't the faintest idea what that's about.
+Aku sama sekali tak paham soal itu.
 
 @47
-In short, they will give up the seclusion that lasted over two hundred years and open the ports to the foreign powers.
+Singkatnya, mereka akan melepaskan penutupan negeri yang bertahan lebih dari dua ratus tahun dan membuka pelabuhan bagi kekuatan asing.
 
 @48
-Outrageous\nI don't follow
+Keterlaluan\nAku tak paham
 
 @49
-That won't do.
+Itu tak boleh terjadi.
 
 @50
-Quite so. It won't do.
+Tepat. Itu tak boleh terjadi.
 
 @51
-Hm... so ending seclusion is bad?
+Hm... jadi berakhirnya penutupan negeri itu buruk?
 
 @52
-Look beyond the sea.
+Lihatlah ke seberang laut.
 
 @53
-I can't quite see it from here.
+Dari sini tak begitu kulihat.
 
 @54
-That's not what I mean.
+Bukan itu maksudku.
 
 @55
-Japan has grown so used to three hundred years of peace that it doesn't know how fearsome foreigners are.
+Jepang begitu terbiasa dengan tiga ratus tahun damai sampai tak tahu betapa menakutkannya orang asing.
 
 @56
-The civilised nations of the West, Britain and France, rule the countries of the East and treat their people like slaves. If we carry on like this, we will meet the same fate.
+Bangsa beradab Barat, Britania dan Prancis, menguasai negeri-negeri Timur dan memperlakukan rakyatnya seperti budak. Kalau kita terus begini, nasib kita akan sama.
 
 @57
 Hm.
 
 @58
-The shogunate, the head of the warrior houses, hardly has any cannon or muskets, and the hatamoto it relies on can't even afford to buy armour and weapons.
+Keshogunan, pemimpin kaum samurai, hampir tak punya meriam atau senapan, dan para hatamoto yang diandalkannya bahkan tak mampu membeli zirah dan senjata.
 
 @59
-When the foreign powers show their true colours, we will have no choice but to do as they say. I must say Japan is in extreme danger.
+Bila kekuatan asing memperlihatkan wujud sebenarnya, kita tak punya pilihan selain menuruti mereka. Harus kukatakan Jepang dalam bahaya besar.
 
 @60
-Indeed\nNo, no
+Memang\nTidak, tidak
 
 @61
-So it is. Yes, you are quite right.
+Begitulah. Ya, kau benar sekali.
 
 @62
-You seem a very sharp man. I would like to talk with you about many things in the future.
+Kau tampak orang yang tajam. Aku ingin berbincang banyak hal denganmu kelak.
 
 @63
-The pleasure is mine.
+Dengan senang hati.
 
 @64
-No... I really don't follow.
+Tidak... aku benar-benar tak paham.
 
 @65
-You don't seem to grasp the situation our country is in. Well, never mind. It will become clear in time.
+Kau tampaknya belum menangkap keadaan negeri kita. Yah, sudahlah. Lama-lama akan jelas.
 
 @66
-I'm sorry, I've kept you too long.
+Maaf, aku terlalu lama menahanmu.
 
 @67
-Don't worry about it. I'll be going now.
+Tak perlu khawatir. Aku pergi sekarang.
 
 @68
 Ryō-san, Ryō-san.
 
 @69
-What is it?
+Ada apa?
 
 @70
-If you're free, why not come along with me for a bit?
+Kalau kau senggang, kenapa tak ikut aku sebentar?
 
 @71
-Come along? Where to?
+Ikut? Ke mana?
 
 @72
-Just follow me.
+Ikut saja.
 
 @73
-This is quite a fine place.
+Tempat ini cukup bagus.
 
 @74
-Heh heh, it's on me.
+Heh heh, tanggung jawabku.
 
 @75
-I'm in training, so I shouldn't carouse too wildly.
+Aku dalam masa latihan, jadi tak boleh bersenang-senang berlebihan.
 
 @76
-You need a breather now and then, don't you?
+Sesekali perlu menghirup udara segar, bukan?
 
 @77
-"You're right"\n"Hold on"
+"Kau benar"\n"Tunggu"
 
 @78
-True, a breather it is.
+Benar, mari kita hirup udara segar.
 
 @79
-Hold on.
+Tunggu.
 
 @80
-Hm, what's the matter? You like sake, don't you?
+Hm, ada apa? Kau suka sake, bukan?
 
 @81
-I do, but I can drink sake elsewhere.
+Suka, tapi aku bisa minum sake di tempat lain.
 
 @82
-You're more serious than I thought.
+Kau lebih serius dari dugaanku.
 
 @83
-I'd hate for it to become a habit.
+Aku tak mau itu jadi kebiasaan.
 
 @84
-Ha ha ha. The point is not to drown in it.
+Ha ha ha. Intinya jangan tenggelam di dalamnya.
 
 @85
-"You're right"\n"I'll pass"
+"Kau benar"\n"Aku lewat"
 
 @86
-That's true enough.
+Itu memang benar.
 
 @87
-No! Let's not.
+Tidak! Jangan.
 
 @88
-Hmm, how admirable. Sorry for dragging you all the way here.
+Hmm, mulia sekali. Maaf sudah menyeretmu jauh-jauh.
 
 @89
-Don't worry about it.
+Tak perlu khawatir.
 
 @90
-Welcome, please come this way.
+Selamat datang, silakan lewat sini.
 
 @91
-Welcome, I am Saki. Pleased to meet you.
+Selamat datang, namaku Saki. Senang berkenalan.
 
 @92
-Here, have a drink.
+Ini, minumlah.
 
 @93
-Thank you.
+Terima kasih.
 
 @94
-My, what a handsome man... you must be an old hand at this?
+Ya ampun, tampan sekali... kau pasti sudah biasa, ya?
 
 @96
-Hee hee, you can't hide it from me.
+Hee hee, tak bisa menyembunyikannya dariku.
 
 @97
 Ah.
 
 @98
-What's the matter? You've gone bright red without even drinking.
+Ada apa? Kau memerah padam padahal belum minum.
 
 @100
-Ryō-san. Let's drink hard tonight.
+Ryō-san. Malam ini kita minum banyak.
 
 @101
-Come now, one more cup.
+Ayo, satu cangkir lagi.
 
 @102
 Ha ha ha ha.
 
 @103
-Please come again.
+Silakan datang lagi.
 
 @104
-Damn, I've stayed far too long!
+Sial, aku terlalu lama di sini!
 
 @105
 Oh, Sakamoto-sama.
@@ -311,647 +311,647 @@ Oh, Sakamoto-sama.
 Ah. Saki.
 
 @107
-Thank you for the other day. Tosa men really do love their sake, don't they.
+Terima kasih atas kemarin. Orang Tosa memang sangat suka sake, ya.
 
 @108
-No, I was enjoying myself and drank too much.
+Tidak, aku asyik sendiri dan kebanyakan minum.
 
 @109
-Please come to the shop again. I enjoy myself so much when I'm with you, Sakamoto-sama.
+Silakan datang ke kedai lagi. Aku sangat senang bila bersamamu, Sakamoto-sama.
 
 @110
-"Sure"\n"No"
+"Tentu"\n"Tidak"
 
 @111
-Sure, I'll come and make a racket again.
+Tentu, akan kudatangi dan berbuat gaduh lagi.
 
 @112
-No, I can't be carrying on all the time...
+Tidak, aku tak boleh terus bersenang-senang...
 
 @113
-Hee hee... I'll be waiting for you.
+Hee hee... Aku akan menunggumu.
 
 @114
-Well then, until next time.
+Kalau begitu, sampai lain waktu.
 
 @116
 !! Ah, Sana-san...
 
 @117
-Who was that? The person just now.
+Siapa itu? Orang tadi.
 
 @118
-Well, who, you ask...
+Yah, siapa, ya...
 
 @119
-She's from some shop, isn't she? So that's where you go wandering about, Sakamoto-sama?
+Ia dari suatu kedai, bukan? Jadi di situlah kau berkeliaran, Sakamoto-sama?
 
 @120
-It's not like that.
+Bukan begitu.
 
 @123
-Come with me for a moment.
+Ikut aku sebentar.
 
 @124
-Where are we going?
+Kita mau ke mana?
 
 @125
-Just come along.
+Ikut saja.
 
 @126
-Wait here a moment.
+Tunggu di sini sebentar.
 
 @127
-Eh? Hold on... Ah, she's gone.
+Eh? Tunggu... Ah, ia pergi.
 
 @128
-Ryō-san, what's wrong? Sana seems awfully angry.
+Ryō-san, ada apa? Sana tampak sangat marah.
 
 @129
-I ran into Saki-san back there, and Sana-san saw it.
+Aku bertemu Saki-san di sana, dan Sana-san melihatnya.
 
 @130
-Ha ha. That's bad luck.
+Ha ha. Sial sekali.
 
 @131
-Why do you look so pleased? It was you who invited me.
+Kenapa kau tampak senang? Kaulah yang mengajakku.
 
 @132
-"Help me"\n"Oh well"
+"Tolong aku"\n"Yah sudahlah"
 
 @133
-Won't you smooth things over for me?
+Maukah kau menenangkan keadaannya untukku?
 
 @134
-I'm an accomplice, so it would only backfire. Let sleeping dogs lie.
+Aku sekongkol, jadi malah bisa berbalik buruk. Biarkan saja sampai reda.
 
 @135
-I'll wait for her temper to cool, then.
+Kalau begitu kunanti amarahnya mereda.
 
 @136
-From the look of her, that's all you can do.
+Dari raut mukanya, hanya itu yang bisa kau lakukan.
 
 @137
-I have an errand to run, so I'm off. See you.
+Aku ada urusan, jadi aku pergi. Sampai jumpa.
 
 @138
-Hey, don't leave me alone.
+Hei, jangan tinggalkan aku sendirian.
 
 @139
-What a fix...
+Repot sekali...
 
 @141
-Whoa!!
+Wah!!
 
 @143
-W-what is it?
+A-ada apa?
 
 @144
-...Would you do me the honour of a bout?
+...Maukah kau menghormatiku dengan satu pertarungan?
 
 @145
-What?! Train... with Sana-san?
+Apa?! Berlatih... dengan Sana-san?
 
 @146
-I'll beat that rotten attitude out of you.
+Akan kupukul keluar sikap burukmu itu.
 
 @147
-(Yikes! Heaven help me!)
+(Aduh! Tolong aku!)
 
 @148
-"All right"\n"Spare me"
+"Baiklah"\n"Ampuni aku"
 
 @149
-Don't blame me if you get hurt.
+Jangan salahkan aku kalau kau terluka.
 
 @151
-Are you holding back because I'm a woman?
+Kau menahan diri karena aku perempuan?
 
 @152
-There's no need to worry. There is no way I could lose to a dissolute pretty boy. Now, on guard!
+Tak perlu khawatir. Mustahil aku kalah dari pemuda tampan yang suka bersenang-senang. Nah, bersiap!
 
 @153
-Ow, ow...
+Aduh, aduh...
 
 @154
-Honestly, how pathetic. Over a man like this... I'm such a fool.
+Sungguh, menyedihkan. Gara-gara lelaki seperti ini... aku bodoh sekali.
 
 @155
-That's enough. I'll let you off.
+Sudah cukup. Kubiarkan kau pergi.
 
 @156
-Are you all right?
+Kau tak apa-apa?
 
 @157
-...How frustrating.
+...Sungguh menyebalkan.
 
 @158
 Sana-san...?
 
 @159
-Don't touch me!
+Jangan sentuh aku!
 
 @160
-Apologise\nLeave her be
+Minta maaf\nBiarkan saja
 
 @161
-...I'm sorry.
+...Maafkan aku.
 
 @162
-Why do you apologise? Do you have a guilty conscience?
+Kenapa kau minta maaf? Kau merasa bersalah?
 
 @163
-That's...
+Itu...
 
 @164
-Never mind. It's all right.
+Sudahlah. Tak apa.
 
 @167
-Are you satisfied? That's enough, isn't it?
+Sudah puas? Cukup, bukan?
 
 @169
-...She's gone.
+...Ia pergi.
 
 @170
-Happy New Year, Sakamoto-sama. I look forward to another year with you.
+Selamat Tahun Baru, Sakamoto-sama. Kuharap tahun ini pun menyenangkan bersamamu.
 
 @171
-Ah, Sana-san. Happy New Year. And likewise to you.
+Ah, Sana-san. Selamat Tahun Baru. Sama-sama.
 
 @172
-Ah, Ryōma. Happy New Year. Do your best this year, too.
+Ah, Ryōma. Selamat Tahun Baru. Berusahalah juga tahun ini.
 
 @173
-Happy New Year. I'll be counting on you again this year.
+Selamat Tahun Baru. Aku akan menumpang padamu lagi tahun ini.
 
 @174
-Come to think of it, this is the year you go home.
+Ngomong-ngomong, ini tahun kau pulang.
 
 @175
-Yes, by order of the domain.
+Ya, atas perintah han.
 
 @176
-We'll miss you, but that's how things are in your domain, so there's nothing for it.
+Kau akan kami rindukan, tapi begitulah aturan han-mu, tak ada jalan lain.
 
 @177
 ...
 
 @178
-Oh, right. This year take Sana on her first shrine visit. Having a noisy one about the house over New Year is more than I can bear.
+Oh, benar. Tahun ini ajak Sana ke kunjungan pertama ke kuil. Ada orang berisik di rumah selama Tahun Baru itu tak tertahankan bagiku.
 
 @179
-Oh! How cruel.
+Oh! Kejam sekali.
 
 @180
-...Well then, Sakamoto-sama, would you take this noisy girl somewhere?
+...Kalau begitu, Sakamoto-sama, maukah kau mengajak gadis berisik ini ke suatu tempat?
 
 @182
-No, I have a bit of business.
+Tidak, ada sedikit urusan.
 
 @183
-I see... Very well. Then I'll be good and stay quiet...
+Begitu... Baiklah. Kalau begitu aku akan diam baik-baik...
 
 @184
-All right. Let's go and make our New Year's visit, then.
+Baiklah. Mari kita pergi berkunjung Tahun Baru.
 
 @185
-Really?! Then shall we try Kamakura?
+Sungguh?! Kalau begitu maukah kita ke Kamakura?
 
 @186
-Oh, Kamakura. Splendid. Let's set out at once.
+Oh, Kamakura. Bagus. Ayo berangkat sekarang.
 
 @187
-Right, off you go. You needn't come back today.
+Baik, pergilah. Tak perlu pulang hari ini.
 
 @188
-What?
+Apa?
 
 @189
-Father!
+Ayah!
 
 @190
-Ha ha ha! Well then, take care.
+Ha ha ha! Kalau begitu, jagalah dirimu.
 
 @191
-Ah, Kamakura has history and charm, as you'd expect.
+Ah, Kamakura memang penuh sejarah dan pesona.
 
 @192
-Yes, it's a calm and lovely place. Come, let's pray.
+Ya, tempatnya tenang dan indah. Ayo, mari berdoa.
 
 @193
-... (Hm, what shall I wish for...)
+... (Hm, mau kuucapkan apa...)
 
 @195
-Well, shall we go? By the way, Sana-san, what did you wish for?
+Nah, mau pergi? Ngomong-ngomong, Sana-san, apa yang tadi kau doakan?
 
 @196
-Eh? That is... W-what did you wish for, Sakamoto-sama?
+Eh? Itu... A-apa yang kau doakan, Sakamoto-sama?
 
 @197
-"I don't know"\n"Better swordsmanship"\n"With Sana-san..."
+"Entahlah"\n"Ilmu pedang yang lebih baik"\n"Bersama Sana-san..."
 
 @198
-Embarrassing as it is, I didn't know what to wish for. I know there is something I must do, though...
+Memalukan, tapi aku tak tahu apa yang harus kudoakan. Meski kutahu ada sesuatu yang harus kuperbuat...
 
 @199
-Well, I suppose I'll think of a wish little by little from now on.
+Yah, kurasa akan kupikirkan doaku sedikit-sedikit mulai sekarang.
 
 @200
-Hee hee, what a strange man, not knowing what to wish for. Still, I feel I'm beginning to understand that side of you, Sakamoto-sama.
+Hee hee, aneh sekali, tak tahu apa yang mau didoakan. Tapi aku mulai merasa paham sisi dirimu itu, Sakamoto-sama.
 
 @201
-Ha ha, is that so? Well, I'm an odd one.
+Ha ha, begitukah? Yah, aku memang orang aneh.
 
 @202
-Let me see, for now I suppose getting better with the sword.
+Coba kulihat, untuk sekarang mungkin ilmu pedang yang lebih baik.
 
 @203
-I see. I'm sure you'll grow strong, Sakamoto-sama. Do your best.
+Begitu. Aku yakin kau akan menjadi kuat, Sakamoto-sama. Berusahalah.
 
 @204
-Thank you. With Sana-san's seal of approval, it's bound to come true.
+Terima kasih. Dengan restu Sana-san, pasti terkabul.
 
 @205
-Oh. Only if you don't slack off in your training, that is.
+Oh. Asal kau tak malas berlatih, ya.
 
 @206
-Oh, so that's how it is. The oracle of the great god Sana is no soft touch after all.
+Oh, jadi begitu. Ramalan dewa besar Sana ternyata tak mudah dilunakkan.
 
 @207
 Hee hee.
 
 @208
-Hmm... marrying Sana-san, I suppose.
+Hmm... menikahi Sana-san, mungkin.
 
 @209
 Eh...
 
 @210
-No, I'm joking. A man of my station could never do such a thing. Please forget I said it.
+Tidak, aku bercanda. Orang berkedudukan sepertiku tak mungkin begitu. Lupakan kata-kataku.
 
 @211
-...\nI...
+...\nAku...
 
 @213
-N-no, it's nothing.
+T-tidak, tidak apa-apa.
 
 @214
-Is that so? Then shall we go now?
+Begitukah? Kalau begitu mari kita pergi sekarang?
 
 @215
-Say, Sakamoto-sama, since we've come all this way, why not go and see the Great Buddha?
+Nah, Sakamoto-sama, karena sudah jauh-jauh datang, bagaimana kalau kita lihat Buddha Agung?
 
 @216
-The Great Buddha?
+Buddha Agung?
 
 @217
-Yes, it's very close by. Come, let's go.
+Ya, dekat sekali. Ayo, mari pergi.
 
 @218
-So this is the Great Buddha of Kamakura. My, it's big. The view from the top must be fine.
+Jadi inilah Buddha Agung Kamakura. Ya ampun, besar sekali. Pemandangan dari atasnya pasti bagus.
 
 @219
-You'd be punished for climbing up there. But you can go inside from the back.
+Kau akan dihukum kalau memanjatnya. Tapi kau bisa masuk dari belakang.
 
 @220
-What, you can go inside?!
+Apa, bisa masuk ke dalam?!
 
 @221
-That sounds fun. Let's go in right away.
+Kedengarannya seru. Ayo masuk sekarang.
 
 @222
-Yes, go ahead. But you need an offering to go inside.
+Ya, silakan. Tapi kau perlu persembahan untuk masuk.
 
 @223
-Hmph, how stingy... But if it brings blessings, I suppose it's worth it.
+Hmph, pelit sekali... Tapi kalau membawa berkah, tak apa.
 
 @224
-Hee hee, come, let's go in.
+Hee hee, ayo, mari masuk.
 
 @225
-Having enjoyed a New Year stroll around Kamakura, the two set off back to the Chiba Dōjō, talking about swordsmanship, the future, and more.
+Setelah menikmati jalan-jalan Tahun Baru di Kamakura, keduanya kembali ke Dōjō Chiba sambil membicarakan ilmu pedang, masa depan, dan banyak hal.
 
 @226
 Ah, Ryōma.
 
 @227
-Hello. ...Hm?
+Halo. ...Hm?
 
 @228
-Ah, let me introduce you. Hey.
+Ah, biar kuperkenalkan. Hei.
 
 @229
-Yes.
+Ya.
 
 @230
-This is Okada Izō-kun. A fellow Tosa man, like us. He trains here with me.
+Ini Okada Izō-kun. Sesama orang Tosa, seperti kita. Ia berlatih di sini bersamaku.
 
 @231
-P-pleased to meet you. Takechi-sensei looks out for me.
+S-senang berkenalan. Takechi-sensei yang menjagaku.
 
 @232
-A powerful swordsman. A reliable comrade of ours.
+Pendekar pedang yang kuat. Rekan kami yang bisa diandalkan.
 
 @233
-(He has a sharp gaze.)
+(Tatapannya tajam.)
 
 @235
-Ryōma. You've trained this long and you're still only at kirigami.
+Ryōma. Kau sudah berlatih selama ini tapi masih di tingkat kirigami.
 
 @236
-...I'm ashamed.
+...Aku malu.
 
 @237
-I'll hold the exam on the 5th of next month. If you pass, you get your mokuroku. Train properly.
+Akan kuadakan ujian pada tanggal 5 bulan depan. Kalau lulus, kau dapat mokuroku. Berlatihlah dengan benar.
 
 @239
-What is it?
+Ada apa?
 
 @240
-Next month on the 10th is the exam. If you pass, I'll name you an assistant instructor of this dōjō. All right?
+Tanggal 10 bulan depan ujiannya. Kalau kau lulus, akan kunobatkan kau asisten guru dōjō ini. Baik?
 
 @241
-What, me, an assistant instructor?!
+Apa, aku, asisten guru?!
 
 @242
-Yes, your skill has been rising by leaps and bounds lately. I'm counting on you.
+Ya, keahlianmu melesat belakangan ini. Kuharap kau berhasil.
 
 @249
-I have high hopes for you. Someday you'll have to be the pride of this dōjō.
+Harapanku besar padamu. Suatu hari kau harus menjadi kebanggaan dōjō ini.
 
 @251
-Hmm, your discipline is still lacking. The mokuroku will have to wait.
+Hmm, disiplinmu masih kurang. Mokuroku harus ditunda.
 
 @253
-Beat three mokuroku students in a row and you pass. Are you ready?
+Kalahkan tiga murid mokuroku berturut-turut, kau lulus. Siap?
 
 @254
-Three...
+Tiga...
 
 @255
-Then we begin. First man, step forward.
+Kalau begitu kita mulai. Orang pertama, maju.
 
 @256
-Not yet!
+Belum!
 
 @257
-One more! Don't let your guard down!
+Satu lagi! Jangan lengah!
 
 @258
-Well done, well done! I name you an assistant instructor!
+Bagus, bagus! Kunobatkan kau asisten guru!
 
 @260
-Hmm, so close. But a fail is a fail.
+Hmm, hampir. Tapi gagal tetap gagal.
 
 @261
-Raise your sword skill for the assistant instructor re-examination\n(Goal: sword skill 135)
+Tingkatkan ilmu pedang untuk ujian ulang asisten guru\n(Target: ilmu pedang 135)
 
 @262
-Hey, hey, did you really train? This is a fail.
+Hei, hei, kau benar-benar berlatih? Ini gagal.
 
 @263
-No good, no good. Your basics are poor.
+Tidak bagus, tidak bagus. Dasarmu lemah.
 
 @269
-Raise your sword skill for the assistant instructor exam
+Tingkatkan ilmu pedang untuk ujian asisten guru
 
 @271
-Raise your sword skill for the assistant instructor exam
+Tingkatkan ilmu pedang untuk ujian asisten guru
 
 @273
-Ah, Ryōma. Come here a moment.
+Ah, Ryōma. Kemari sebentar.
 
 @274
-Yes?
+Ya?
 
 @275
-On the 30th of this month there's a grand tournament at the Tosa residence.
+Tanggal 30 bulan ini ada turnamen besar di kediaman Tosa.
 
 @276
-What is it?
+Turnamen apa?
 
 @277
-It was Lord Yōdō's idea, since he loves the martial arts. He's holding a friendly tournament between the dōjō of Edo.
+Itu gagasan Tuan Yōdō, karena ia mencintai ilmu bela diri. Ia mengadakan turnamen persahabatan antardōjō di Edo.
 
 @278
-Oh, our own lord? He has odd tastes.
+Oh, tuan kita sendiri? Seleranya aneh.
 
 @279
-Don't "oh" me. You, as an assistant instructor, will represent our dōjō.
+Jangan cuma "oh". Kau, sebagai asisten guru, akan mewakili dōjō kita.
 
 @280
-Isn't Jū-san going?
+Bukankah Jū-san yang pergi?
 
 @281
-If Jūtarō, who holds our school's full licence, were to lose, it would threaten the survival of the dōjō.
+Kalau Jūtarō, pemegang lisensi penuh aliran kita, sampai kalah, kelangsungan dōjō bisa terancam.
 
 @282
-Ah, I see.
+Ah, begitu.
 
 @283
-You'll face a representative of some other school. You won't know who until the day. Best of three points, and just one match.
+Kau akan menghadapi wakil aliran lain. Kau tak akan tahu siapa sampai harinya. Tiga poin, satu pertandingan saja.
 
 @284
-Listen. Don't bring shame on the name of Hokushin Ittō-ryū.
+Dengar. Jangan memalukan nama Hokushin Ittō-ryū.
 
 @285
-Well. I'll do what I can.
+Yah. Akan kucoba semampuku.
 
 @286
-Train for the inter-school tournament on the 30th of the 3rd month, 1858
+Berlatih untuk turnamen antardōjō pada tanggal 30 bulan 3, 1858
 
 @294
-Ryō-san, we came to pick you up.
+Ryō-san, kami datang menjemputmu.
 
 @295
-Come, let's go.
+Ayo, mari pergi.
 
 @296
-What, all of you came to fetch me? Quite a fuss.
+Apa, kalian semua datang menjemputku? Repot sekali.
 
 @297
-Well, today you're representing the dōjō.
+Yah, hari ini kau mewakili dōjō.
 
 @298
-There are strong-looking men all over the place!
+Orang-orang yang tampak kuat ada di mana-mana!
 
 @299
-The pairings have been decided. Your opponent is Shimada Komanosuke of the Saitō dōjō.
+Undian sudah keluar. Lawanmu Shimada Komanosuke dari dōjō Saitō.
 
 @300
-The Saitō dōjō? Isn't Katsura entering?
+Dōjō Saitō? Bukankah Katsura ikut?
 
 @301
-Katsura Kogorō is in it too. Sending in two men, the Renpeikan must be well blessed with talent.
+Katsura Kogorō juga ikut. Mengirim dua orang, Renpeikan memang kaya bakat.
 
 @302
-It looks like Katsura-dono's match is about to begin.
+Sepertinya pertandingan Katsura-dono akan segera dimulai.
 
 @303
-Winner, Katsura Kogorō!
+Pemenang, Katsura Kogorō!
 
 @304
-D-damn it!
+S-sial!
 
 @305
-Ah, he really is in a class of his own.
+Ah, ia memang kelas tersendiri.
 
 @306
-They say Lord Mōri himself has his eye on Katsura-dono.
+Kata orang Tuan Mōri sendiri memperhatikan Katsura-dono.
 
 @307
-Oh, that's something.
+Oh, luar biasa.
 
 @308
-Now, Sakamoto-sama. It's almost time.
+Nah, Sakamoto-sama. Sudah hampir waktunya.
 
 @309
-It's up to you. Shimada is a formidable man, ranked alongside Katsura. Don't let your guard down.
+Terserah kau. Shimada orang tangguh, sejajar dengan Katsura. Jangan lengah.
 
 @310
-Is he that strong?
+Sehebat itu?
 
 @311
-Oh, you're not going to lose heart now, are you?
+Oh, kau tak akan kehilangan semangat sekarang, kan?
 
 @312
-Well, there's no turning back now. Beat that man and show them your skill, Ryō-san.
+Yah, tak ada jalan mundur sekarang. Kalahkan orang itu danunjukkan keahlianmu, Ryō-san.
 
 @313
-Easy talk, when it's not your problem. I'm the one fighting in your place, Jū-san.
+Bicara mudah, karena bukan masalahmu. Akulah yang bertarung menggantikanmu, Jū-san.
 
 @314
-I know, I know. Look, it's your turn.
+Aku tahu, aku tahu. Lihat, giliranmu.
 
 @315
-Best of three, begin!
+Tiga poin, mulai!
 
 @316
-Winner! Hokushin Ittō-ryū, Sakamoto Ryōma!
+Pemenang! Hokushin Ittō-ryū, Sakamoto Ryōma!
 
 @317
-Well done! That's our Ryō-san!
+Bagus sekali! Itulah Ryō-san kami!
 
 @318
-For Sakamoto-sama, this is only natural.
+Bagi Sakamoto-sama, itu wajar saja.
 
 @319
-Ha, that's true! Right, I'll go and tell Father right away.
+Ha, benar! Baik, aku akan segera memberi tahu Ayah.
 
 @320
-...What a carefree pair of siblings.
+...Saudara yang riang sekali.
 
 @321
-Sakamoto-kun, so you were in the tournament too.
+Sakamoto-kun, jadi kau juga ikut turnamen.
 
 @323
-Ah, so you are Sakamoto-dono, the Chiba school's representative.
+Ah, jadi kau Sakamoto-dono, wakil aliran Chiba.
 
 @324
-That was a splendid victory. Someday I'd like to cross swords with you.
+Kemenangan yang gemilang. Suatu hari aku ingin bersilang pedang denganmu.
 
 @325
-Take up the challenge\nWave it off
+Terima tantangan\nElakkan
 
 @326
-You'll regret it.
+Kau akan menyesal.
 
 @327
-Bold words. Until then.
+Bicara berani. Sampai saat itu.
 
 @328
-Hardly. I'm no match for you.
+Tak mungkin. Aku bukan tandinganmu.
 
 @329
-I'll take that as modesty. Now, excuse me.
+Akan kuanggap itu kerendahan hati. Sekarang, permisi.
 
 @330
-Sakamoto-dono. Lord Yamauchi Yōdō, who sponsored this tournament, summons you.
+Sakamoto-dono. Tuan Yamauchi Yōdō, penyokong turnamen ini, memanggilmu.
 
 @331
-Eh? Me?
+Eh? Aku?
 
 @332
-This way.
+Lewat sini.
 
 @333
-Yes, yes.
+Ya, ya.
 
 @334
-You are Sakamoto?
+Kau Sakamoto?
 
 @335
-Yes.
+Ya.
 
 @336
-Your match just now was most admirable. I am told you are a Tosa man. I am surprised to find such a stalwart among men I have never heard of.
+Pertandinganmu tadi sangat mengagumkan. Kudengar kau orang Tosa. Aku heran menemukan orang sekuat itu di antara nama yang belum pernah kudengar.
 
 @337
-I'm a gōshi.
+Aku seorang gōshi.
 
 @338
-...What, a gōshi?
+...Apa, gōshi?
 
 @339
-Hmph, a pity. How dull. You may withdraw.
+Hmph, sayang sekali. Membosankan. Kau boleh pergi.
 
 @340
-(In Tosa a gōshi is a gōshi after all. Lord Yamauchi is just like the upper samurai.)
+(Di Tosa, gōshi tetap gōshi. Tuan Yamauchi sama saja dengan samurai atas.)
 
 @341
-Winner! Shintō Munen-ryū, Shimada Komanosuke!
+Pemenang! Shintō Munen-ryū, Shimada Komanosuke!
 
 @342
-Argh! What a shame!
+Argh! Sayang sekali!
 
 @343
-There are plenty of strong people in the world, aren't there.
+Orang kuat di dunia ini banyak juga, ya.
 
 @344
-Sakamoto-kun, so you were in the tournament too.
+Sakamoto-kun, jadi kau juga ikut turnamen.
 
 @346
-Sakamoto-kun, bad luck.
+Sakamoto-kun, sial sekali.
 
 @347
-Ah, so you are Sakamoto-dono, the Chiba school's representative.
+Ah, jadi kau Sakamoto-dono, wakil aliran Chiba.
 
 @348
-...You saw me make a poor showing.
+...Kau melihat penampilanku yang buruk.
 
 @349
-Not at all, there's no shame in losing to Shimada. Even in our dōjō, there aren't three men who can beat him.
+Sama sekali tidak, tak ada aib kalah dari Shimada. Bahkan di dōjō kami, tak ada tiga orang yang bisa mengalahkannya.
 
 @350
-You are strong after all.
+Kau tetap kuat.
 
 @351
-No, my skill is mere child's play beside the son of the Chiba house. Some time I would very much like to cross swords with you.
+Tidak, keahlianku seperti permainan anak dibanding putra keluarga Chiba. Suatu saat aku sangat ingin bersilang pedang denganmu.
 
 @352
-I'd like to say I'll take you on, but I haven't any confidence at all.
+Ingin kukatakan akan melayanimu, tapi aku sama sekali tak percaya diri.
 
 @353
-I'll take that as modesty. Now, if you'll excuse me. Sakamoto-kun, until we meet again.
+Akan kuanggap itu kerendahan hati. Sekarang, permisi. Sakamoto-kun, sampai jumpa lagi.
 
 @354
-...He is so composed it is almost annoying.
+...Ia begitu tenang sampai hampir menjengkelkan.
 
 @355
-The genius type, I'd say.
+Tipe jenius, kurasa.
 
 @356
-I have a feeling I was subtly made a fool of.
+Aku merasa diam-diam dipermainkan.
 
 @357
-Yes, really. I'm starting to feel sorry for you, Sakamoto-sama.
+Ya, benar. Aku mulai kasihan padamu, Sakamoto-sama.
 
 @358
-Hey, hey, I think that's making a fool of him too.
+Hei, hei, itu pun mempermainkannya.
 
 @359
-...Enough.
+...Cukup.
 
 @360
-Ah! Hey, Ryō-san, sorry!
+Ah! Hei, Ryō-san, maaf!
 

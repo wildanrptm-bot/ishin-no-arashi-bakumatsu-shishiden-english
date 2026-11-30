@@ -1,216 +1,216 @@
 @0
-S2-san, everyone's being called together.
+S2-san, semua dipanggil berkumpul.
 
 @1
-S2-han, everyone's being called together.
+S2-han, semua dipanggil berkumpul.
 
 @32
-So the shogunate is gone at last.
+Jadi keshogunan akhirnya tiada.
 
 @33
-I worry about what will become of the Shinsengumi.
+Aku khawatir apa yang akan terjadi pada Shinsengumi.
 
 @35
-(S2-san, a moment...)
+(S2-san, sebentar...)
 
 @36
-(Yes.)
+(Ya.)
 
 @37
-It's going to take more time with Itō.
+Butuh lebih banyak waktu dengan Itō.
 
 @38
-Please give me a little longer.
+Tolong beri aku sedikit lebih lama.
 
 @39
-...\nWhen?
+...\nKapan?
 
 @41
-I am sorry to cause you trouble...
+Aku menyesal merepotkanmu...
 
 @42
-How often can you report to me?
+Seberapa sering kau bisa melapor padaku?
 
 @43
-Let me see...
+Coba kulihat...
 
 @44
-Once a month, show your face at Kiyomizu, where Itō's headquarters is.
+Sebulan sekali, tunjukkan wajahmu di Kiyomizu, tempat markas Itō.
 
 @45
-If I have anything to report, I'll speak to you there.
+Bila ada yang perlu kulaporkan, akan kubicarakan di sana.
 
 @47
-Well then, let's leave it at that...
+Baiklah, kita cukupkan di situ...
 
 @48
-Wait for Saitō's report at Kiyomizu once a month
+Tunggu laporan Saitō di Kiyomizu sebulan sekali
 
 @49
-A letter has come from someone called Saitō Hajime.
+Surat datang dari seseorang bernama Saitō Hajime.
 
 @50
-Ah, thank you.
+Ah, terima kasih.
 
 @51
-I still need time to learn the movements of Itō's faction. Please wait a little longer.
+Aku masih butuh waktu mempelajari gerak-gerik faksi Itō. Tolong tunggu sedikit lagi.
 
 @52
-Also, once a month, please go to Kiyomizu, where Itō's faction has its headquarters, and await contact.
+Juga, sebulan sekali, pergilah ke Kiyomizu, tempat markas faksi Itō, dan tunggu kontak.
 
 @53
-With my thanks in advance.\n\nSaitō Hajime
+Dengan terima kasih sebelumnya.\n\nSaitō Hajime
 
 @54
-(I'll go to Kiyomizu in a while.)
+(Aku akan ke Kiyomizu beberapa waktu lagi.)
 
 @55
-(Perhaps I should go to Kiyomizu after a while.)
+(Mungkin sebaiknya aku ke Kiyomizu nanti.)
 
 @56
-Wait for Saitō's report at Kiyomizu once a month
+Tunggu laporan Saitō di Kiyomizu sebulan sekali
 
 @57
 (S2-san.)
 
 @58
-(Nothing major seems to be happening this month.)
+(Tampaknya tak ada hal besar bulan ini.)
 
 @59
-(Understood.)
+(Mengerti.)
 
 @60
 (S2-san.)
 
 @61
-(Nothing major seems to be happening this month either.)
+(Tampaknya tak ada hal besar bulan ini juga.)
 
 @62
-(Understood.)
+(Mengerti.)
 
 @63
 (S2-san.)
 
 @64
-(Nothing major seems to be happening this month either.)
+(Tampaknya tak ada hal besar bulan ini juga.)
 
 @65
-(Understood.)
+(Mengerti.)
 
 @66
 (S2-san.)
 
 @67
-(Nothing major seems to be happening this month either.)
+(Tampaknya tak ada hal besar bulan ini juga.)
 
 @68
-(Understood.)
+(Mengerti.)
 
 @69
 (S2-san.)
 
 @70
-(Nothing major seems to be happening this month either.)
+(Tampaknya tak ada hal besar bulan ini juga.)
 
 @71
-(Understood.)
+(Mengerti.)
 
 @72
 (S2-san.)
 
 @73
-(Nothing major seems to be happening this month either.)
+(Tampaknya tak ada hal besar bulan ini juga.)
 
 @74
-(Understood.)
+(Mengerti.)
 
 @75
 (S2-san.)
 
 @76
-(Nothing major seems to be happening this month either.)
+(Tampaknya tak ada hal besar bulan ini juga.)
 
 @77
-(Understood.)
+(Mengerti.)
 
 @78
 (S2-san.)
 
 @79
-(Nothing major seems to be happening this month either.)
+(Tampaknya tak ada hal besar bulan ini juga.)
 
 @80
-(Understood.)
+(Mengerti.)
 
 @81
 (S2-san.)
 
 @82
-(Nothing major seems to be happening this month either.)
+(Tampaknya tak ada hal besar bulan ini juga.)
 
 @83
-(Understood.)
+(Mengerti.)
 
 @84
-S2-han. They say headquarters is moving.
+S2-han. Kata mereka markas akan pindah.
 
 @86
-The new headquarters is the Fudōdō in Shimogyō, so don't forget.
+Markas baru adalah Fudōdō di Shimogyō, jadi jangan lupa.
 
 @87
-S2-han. I've been looking for you.
+S2-han. Aku mencarimu.
 
 @88
-Yamazaki-san. What is it?
+Yamazaki-san. Ada apa?
 
 @89
-Headquarters has moved to Shimogyō.
+Markas telah pindah ke Shimogyō.
 
 @91
-Keep that in mind when you're back in Kyōto.
+Ingat itu bila kau kembali ke Kyōto.
 
 @92
-S2-san. I've uncovered a plot by Itō's faction to assassinate the Commander!
+S2-san. Aku telah menemukan rencana faksi Itō membunuh Komandan!
 
 @94
-Tell the Commander and the Vice-Commander as quickly as you can!
+Sampaikan pada Komandan dan Wakil Komandan secepatnya!
 
 @95
 Kondō-san, Hijikata-san.
 
 @96
-According to Saitō-san's report, Itō's faction seems to be plotting to assassinate Kondō-san.
+Menurut laporan Saitō-san, faksi Itō tampaknya merancang membunuh Kondō-san.
 
 @103
-Well... that is, if only that snake of a man weren't around...
+Yah... itu, kalau saja lelaki ular itu tak ada...
 
 @104
 Ugh!!
 
 @105
-Heh heh. Die!
+Heh heh. Mati!
 
 @109
-Is it done?
+Sudah selesai?
 
 @111
-Leave the body where it is. We'll lie in wait for his comrades when they come to collect it.
+Biarkan jenazahnya di situ. Kita akan menunggu kawan-kawannya datang mengambilnya.
 
 @112
-S2-san. So you were here!
+S2-san. Jadi kau di sini!
 
 @113
-I've found out what Itō's faction is planning!
+Aku telah mengetahui apa yang direncanakan faksi Itō!
 
 @115
-Let's get back to headquarters! I've found out what Itō's faction is planning!
+Mari kembali ke markas! Aku telah mengetahui apa yang direncanakan faksi Itō!
 
 @162
-Everyone's being called together.
+Semua dipanggil berkumpul.
 
 @163
-S2-han! Everyone's being called together.
+S2-han! Semua dipanggil berkumpul.
 
 @164
-Let's hurry back to headquarters.
+Mari cepat kembali ke markas.
 

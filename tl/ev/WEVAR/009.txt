@@ -1,18 +1,18 @@
 @0
-Hijikata-san, are you all right!
+Hijikata-san, kau tak apa-apa!
 
 @1
 Okita?!
 
 @2
-You think you can get away!
+Kau kira bisa lolos!
 
 @3
-You at least I will kill!
+Setidaknya kau yang akan kubunuh!
 
 @4
-...Keep your stinking face away from me.
+...Jauhkan wajah busukmu dariku.
 
 @5
-Why, you!!
+Dasar kau!!
 

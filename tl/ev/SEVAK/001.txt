@@ -1,11 +1,11 @@
 @0
-Training in swordsmanship in Edo by domain order\n(Deadline: the 30th of the 10th month, 1858)
+Berlatih ilmu pedang di Edo atas perintah han\n(Tenggat: tanggal 30 bulan 10, 1858)
 
 @1
-Train for the mokuroku exam on the 10th of the 8th month, 1857\n(Goal: sword skill 110)
+Berlatih untuk ujian mokuroku pada tanggal 10 bulan 8, 1857\n(Target: ilmu pedang 110)
 
 @2
-Edo sure is lively, isn't it.
+Edo memang ramai, ya.
 
 @3
 Sakamoto-sama!!
@@ -14,757 +14,757 @@ Sakamoto-sama!!
 Oh...?
 
 @5
-Oh, thank goodness you arrived safely!
+Oh, syukurlah kau sampai dengan selamat!
 
 @6
-Sana-san, is that you?!
+Sana-san, itu kau?!
 
 @7
-Pay her a compliment\nSay something nasty
+Puji dia\nKatakan hal kasar
 
 @8
-You've grown even lovelier since I last saw you.
+Kau makin cantik sejak terakhir kulihat.
 
 @9
-Sorry, but flattery won't work on me.
+Maaf, tapi rayuan tak mempan padaku.
 
 @10
-You're of age now, Sana-san. Why not dress a little more like a lady?
+Kau sudah dewasa, Sana-san. Kenapa tak berpakaian sedikit lebih seperti perempuan?
 
 @11
-What's that? Are you saying you mistook me for a man? How rude!
+Apa itu? Kau pikir aku ini laki-laki? Kasar sekali!
 
 @12
-How is everyone doing?
+Bagaimana semua orang?
 
 @13
-Nothing has changed. More importantly, Sakamoto-sama...
+Tak ada yang berubah. Yang penting, Sakamoto-sama...
 
 @14
 Hm?
 
 @15
-You should have told us you were coming today. Nothing is ready!
+Kau mestinya memberi tahu kami kau datang hari ini. Tak ada yang siap!
 
 @16
-No, no, there's no need to fuss over me.
+Tidak, tidak, tak perlu repot-repot.
 
 @17
-That won't do. I'll go on ahead. I must get things ready at once.
+Itu tak boleh. Aku pergi dulu. Aku harus menyiapkan semuanya sekarang.
 
 @18
-Oh, Ryōma. You're back.
+Oh, Ryōma. Kau pulang.
 
 @19
-It's been a while. I'll be imposing on you again.
+Sudah lama tak bertemu. Aku akan menumpang lagi padamu.
 
 @20
-Ha ha, you look well. From tomorrow until the deadline, a year and a half, I'll drive you hard.
+Ha ha, kau tampak sehat. Sejak besok sampai tenggat, satu setengah tahun, akan kugembleng kau.
 
 @21
-Ha ha ha, I'm glad to see you well too, Master.
+Ha ha ha, aku pun senang melihat Guru sehat.
 
 @22
-Right. Well, I'll let you off today. Have a good rest.
+Baik. Yah, hari ini kubebaskan. Beristirahatlah.
 
 @23
-Sakamoto-sama. The bath is ready, please go ahead.
+Sakamoto-sama. Air mandinya sudah siap, silakan.
 
 @24
-"Thank you"\n"No, I'm fine"
+"Terima kasih"\n"Tidak, aku baik-baik saja"
 
 @25
-Thanks. My clothes stink something awful.
+Terima kasih. Pakaianku bau sekali.
 
 @26
-Oh, how dreadful. I'll wash them for you, so take them off.
+Ya ampun, keterlaluan. Akan kucuci, jadi lepaskan.
 
 @27
-Ah, no, tomorrow will do.
+Ah, tidak, besok saja.
 
 @28
-Absolutely not! I won't have you wandering the dōjō looking so filthy!
+Sama sekali tidak! Aku tak mau kau berkeliaran di dōjō sekotor itu!
 
 @29
-Ah, Ryō-san!! It's been ages! So, how was the countryside? Anything new?
+Ah, Ryō-san!! Lama tak jumpa! Jadi, bagaimana kampung halaman? Ada kabar baru?
 
 @30
-Ah, Jū-san. Everyone was well.
+Ah, Jū-san. Semua orang sehat.
 
 @31
-Good, good. All right, let's drink tonight! Sana, get the sake ready at once.
+Bagus, bagus. Baiklah, malam ini kita minum! Sana, siapkan sake sekarang.
 
 @32
-No, the bath comes first!
+Tidak, mandi dulu!
 
 @33
-Still as strict as ever.
+Tetap sekeras dulu, ya.
 
 @34
-Don't say that. Sana has been looking forward to your coming every single day.
+Jangan bilang begitu. Sana menantikan kedatanganmu setiap hari.
 
 @35
-Brother!! D-don't say strange things!
+Kakak!! J-jangan bilang hal aneh!
 
 @36
-Ha ha ha! Don't be shy, don't be shy!
+Ha ha ha! Jangan malu, jangan malu!
 
 @37
-Oh, right. Yesterday an official of the Tosa domain came by. He said you aren't allowed outside Edo until you get your mokuroku.
+Oh, benar. Kemarin ada pejabat han Tosa datang. Katanya kau tak boleh keluar Edo sampai mendapat mokuroku.
 
 @38
-What?
+Apa?
 
 @39
-Just throw yourself into training. Drinking deep tonight won't earn you any mercy tomorrow.
+Curahkan saja dirimu pada latihan. Minum banyak malam ini tak akan memberimu belas kasihan besok.
 
 @40
-Ryō-san, how about going to the Sanja Festival?
+Ryō-san, bagaimana kalau kita ke Festival Sanja?
 
 @41
-The Sanja Festival?
+Festival Sanja?
 
 @42
-Oh, you haven't been yet? Sana, how about you?
+Oh, kau belum pernah ke sana? Sana, bagaimana denganmu?
 
 @43
-May I come along?
+Boleh aku ikut?
 
 @44
-Good, it's settled! Let's go, let's go!
+Bagus, sudah diputuskan! Ayo, ayo!
 
 @45
-"Let's go"\n"I won't go"
+"Ayo pergi"\n"Aku tak mau"
 
 @46
-Yes, let's go.
+Ya, ayo pergi.
 
 @47
-I'll pass. I'm tired.
+Aku lewat. Aku lelah.
 
 @48
-Aw, that's no fun.
+Ah, tak seru.
 
 @49
-You two go and enjoy yourselves.
+Kalian berdua pergilah, bersenang-senanglah.
 
 @50
-Oh well. We'll do that, then.
+Yah sudahlah. Kami akan begitu.
 
 @51
-No, I'll pass as well...
+Tidak, aku pun lewat...
 
 @53
-It's fine, it's fine, I'll go alone.
+Tak apa, tak apa, aku pergi sendiri.
 
 @54
-What a crowd...
+Ramai sekali...
 
 @55
-Eh?! What did you say?!
+Eh?! Apa katamu?!
 
 @56
-What a crowd!!
+Ramai sekali!!
 
 @57
-Ha ha ha! Isn't it!
+Ha ha ha! Bukan main, kan!
 
 @58
-The stalls are doing a roaring trade too.
+Dagangan di lapak pun laris manis.
 
 @59
-Oh, a pinwheel. How pretty...
+Oh, kincir angin. Cantiknya...
 
 @60
-Buy it for her\nIgnore it
+Belikan untuknya\nAbaikan
 
 @61
-I'll buy it for you.
+Akan kubelikan untukmu.
 
 @62
-What?! Really?
+Apa?! Sungguh?
 
 @63
-Mister, give me one, will you?
+Bang, beri aku satu, ya?
 
 @64
-Yes sir, thank you!
+Baik, Tuan, terima kasih!
 
 @65
-...Th-thank you very much.
+...Ter-terima kasih banyak.
 
 @67
 Hm?
 
 @68
-N-no. It's nothing.
+T-tidak. Tidak apa-apa.
 
 @69
-(Damn, I don't have any money on me...)
+(Sial, aku tak membawa uang...)
 
 @70
 ...?
 
 @71
-What, a pinwheel? You're not a child. Do you want one?
+Apa, kincir angin? Kau bukan anak kecil. Kau mau?
 
 @72
-No... it's all right.
+Tidak... tak apa.
 
 @73
-Ryō-san. Since coming to Edo you've only stayed at our place. Shouldn't you show your face at the Tosa residence in the castle quarter too?
+Ryō-san. Sejak datang ke Edo kau hanya menginap di tempat kami. Bukankah sebaiknya kau menampakkan diri di kediaman Tosa di kawasan kastil juga?
 
 @74
-Sakamoto-sama, how is your training going?
+Sakamoto-sama, bagaimana latihanmu?
 
 @75
-Ah, Sana-san. It doesn't go as well as I'd like.
+Ah, Sana-san. Tak semulus yang kuharapkan.
 
 @76
-Oh my, if you don't put your heart into it, you won't get your Hokushin licence.
+Ya ampun, kalau tak bersungguh-sungguh, kau tak akan mendapat lisensi Hokushin.
 
 @77
-Well, never mind that. Have you been anywhere since coming to Edo?
+Yah, sudahlah itu. Sudahkah kau pergi ke mana-mana sejak datang ke Edo?
 
 @78
-"I haven't been anywhere"\n"I've been around a bit"
+"Aku belum ke mana-mana"\n"Sedikit-sedikit sudah"
 
 @79
-How diligent of you. But why not go out now and then to refresh yourself?
+Rajin juga kau. Tapi kenapa tak keluar sesekali untuk menyegarkan diri?
 
 @80
-Edo is big, so there must be all kinds of academies and shops.
+Edo itu besar, pasti ada bermacam akademi dan toko.
 
 @81
-Besides, when you go back to Kōchi, wouldn't it be awkward to have no stories to tell about Edo?
+Lagipula, saat pulang ke Kōchi nanti, bukankah canggung bila tak punya cerita tentang Edo?
 
 @82
-That's true. From now on I'll wander around a bit.
+Itu benar. Mulai sekarang akan kujelajahi sedikit.
 
 @83
-Good. Since you are here in Edo, you should find an academy to study at, or meet people.
+Bagus. Karena kau di Edo, sebaiknya kau cari akademi untuk belajar, atau bertemu orang.
 
 @84
-But you mustn't go out carousing either. Visiting places with pretty women, for instance.
+Tapi jangan pula kau pergi ke tempat maksiat. Misalnya ke tempat yang ada perempuan cantiknya.
 
 @85
-Hm? And why is that?
+Hm? Memang kenapa?
 
 @86
-Why? Because... that is... Oh, you're so mean!
+Kenapa? Karena... itu... Oh, kau jahat sekali!
 
 @87
-Ah, she's gone... I'll never understand women.
+Ah, ia pergi... Perempuan memang tak kumengerti.
 
 @88
-Hey, Ryō-san. How's it going?
+Hei, Ryō-san. Bagaimana kabarmu?
 
 @89
-Well, so-so, I'd say.
+Yah, lumayan, kurasa.
 
 @90
-What's this, what's this? At that rate you'll never get strong. Pull yourself together, Ryō-san.
+Apa ini, apa ini? Begitu caranya kau tak akan jadi kuat. Semangat, Ryō-san.
 
 @91
-By the way, have you been to any taverns or eating houses since you came here?
+Ngomong-ngomong, sudahkah kau mendatangi kedai minum atau warung sejak datang ke sini?
 
 @92
-"No, I haven't"\n"I have"
+"Belum, belum sama sekali"\n"Sudah"
 
 @93
-I see. I thought Tosa folk would die if they didn't drink every day, but I guess not.
+Begitu. Kupikir orang Tosa akan mati bila tak minum setiap hari, ternyata tidak.
 
 @94
-I like my sake, but even Tosa men aren't like that. That's just what Edo folk get wrong about us.
+Aku suka sake, tapi orang Tosa pun tak begitu. Itu cuma salah paham orang Edo tentang kami.
 
 @95
-Ha ha ha! Sorry, sorry.
+Ha ha ha! Maaf, maaf.
 
 @96
-Is that so? Drink your way around town if you like, but I won't go easy on you in training.
+Begitukah? Minumlah keliling kota sesukamu, tapi dalam latihan aku tak akan melunak.
 
 @97
-Anyway, wherever you go, it pays to gather information.
+Pokoknya, ke mana pun kau pergi, mengumpulkan informasi itu berguna.
 
 @98
-There are plenty of people out there who say that a man who can't discuss affairs of state is no man at all.
+Banyak orang di luar sana yang bilang, lelaki yang tak bisa membahas urusan negara bukan lelaki sejati.
 
 @99
-If you keep collecting information, you'll never run short of topics when a debate comes up.
+Kalau kau rajin mengumpulkan informasi, kau tak akan kehabisan topik saat debat tiba.
 
 @100
-I see, that's true. Thanks, Jū-san. I'll keep it in mind from now on.
+Begitu, benar juga. Terima kasih, Jū-san. Akan kuingat mulai sekarang.
 
 @101
-Still, Ryō-san, you don't strike me as the debating type. You're more of a storyteller.
+Namun, Ryō-san, kau tak tampak seperti tipe pendebat. Kau lebih seperti tukang cerita.
 
 @102
-Edo folk sure have sharp tongues...
+Orang Edo memang tajam lidahnya...
 
 @103
-Hm? The man over there is...
+Hm? Orang di sana itu...
 
 @104
-Oh! I wondered who it was, and it's Ryōma!
+Oh! Kupikir siapa, ternyata Ryōma!
 
 @105
-I knew it, it's "Jaw"!
+Sudah kuduga, "Rahang"!
 
 @106
-I told you to stop calling me that.
+Sudah kubilang jangan panggil begitu.
 
 @107
-Jaw is Jaw! Ha ha, so you came to Edo too!
+Rahang tetap Rahang! Ha ha, jadi kau juga datang ke Edo!
 
 @108
-Yes, Lord Yōdō gave special permission. I attend the Shigakukan in Tsukiji.
+Ya, Tuan Yōdō memberi izin khusus. Aku belajar di Shigakukan di Tsukiji.
 
 @109
-The Shigakukan, that's Momoi-sensei's dōjō. So, how's your swordsmanship? Any better?
+Shigakukan, itu dōjō Momoi-sensei. Jadi, bagaimana ilmu pedangmu? Sudah lebih baik?
 
 @110
-I've a long way to go yet. But I won't lose to you.
+Jalanku masih panjang. Tapi aku tak akan kalah darimu.
 
 @111
-Big talk, big talk.
+Bicara besar, bicara besar.
 
 @112
-But Ryōma, in this age the sword alone is not enough. Only a man who has mastered learning can be called a first-rate shishi.
+Tapi Ryōma, di zaman ini pedang saja tak cukup. Hanya orang yang menguasai ilmu yang bisa disebut shishi kelas satu.
 
 @113
-"Is that so?"\n"No"\n"What's a 'shishi'?"
+"Begitukah?"\n"Tidak"\n"Apa itu 'shishi'?"
 
 @114
-Learning, hm... Is learning really necessary?
+Ilmu, hm... Benarkah ilmu itu perlu?
 
 @115
-The sword builds the body, learning builds the spirit. Enrol at an academy, or buy books and study alone, either is good.
+Pedang membangun tubuh, ilmu membangun jiwa. Masuk akademi, atau beli buku dan belajar sendiri, keduanya baik.
 
 @116
-For me it's the sword after all. I'm not cut out for study.
+Bagiku tetap pedang. Aku tak cocok untuk belajar.
 
 @117
-That's a feeble thing to say. Well, it's your decision. Mastering the way of the sword is fine too.
+Itu ucapan yang lemah. Yah, itu keputusanmu. Menguasai jalan pedang pun baik.
 
 @118
-What's a "shishi" anyway?
+Apa itu "shishi"?
 
 @119
-A man who holds to the cause of jōi and gives himself up entirely to working for it.
+Orang yang berpegang pada cita-cita jōi dan menyerahkan dirinya sepenuhnya untuk itu.
 
 @120
-Does the resolve have to be jōi?
+Apakah tekadnya harus jōi?
 
 @121
-What a strange thing to say. What other path is there for this country but jōi?
+Aneh sekali kau bicara. Jalan apa lagi bagi negeri ini selain jōi?
 
 @122
-...You're as deadly serious as ever, Hanpeita.
+...Kau tetap serius sekali, Hanpeita.
 
 @123
-Serious? Why?
+Serius? Kenapa?
 
 @124
-Never mind. Anyway, I'll do things my own way.
+Sudahlah. Pokoknya, aku akan menjalani caraku sendiri.
 
 @125
-I see... Yes, I suppose so.
+Begitu... Ya, mungkin begitu.
 
 @126
-I'm either here or at the Tsukiji dōjō, so come by when the mood takes you.
+Aku ada di sini atau di dōjō Tsukiji, jadi datanglah kalau kau ingin.
 
 @127
-Sakamoto-sama, a letter has come for you. From your elder sister at home.
+Sakamoto-sama, ada surat untukmu. Dari kakak perempuanmu di kampung.
 
 @128
-Oh, it's the Deva King! I wonder if she's well.
+Oh, si Raja Dewa! Kudoakan ia sehat.
 
 @129
-Dear Ryōma,
+Kepada Ryōma,
 
 @130
-How is life in Edo? Are you eating proper meals every day? Are you working hard at your training every day?
+Bagaimana hidup di Edo? Sudahkah kau makan dengan layak setiap hari? Sudahkah kau bersungguh-sungguh berlatih setiap hari?
 
 @131
-As for me, since I came here as a bride, my sword arm has gone terribly rusty.
+Adapun aku, sejak menjadi istri di sini, kemampuan pedangku merosot sekali.
 
 @132
-If I had been born a man, I would have left Tosa to train with the sword like you. When I wonder why I had to be born a woman, I am so vexed I cannot sleep at night.
+Seandainya aku lahir laki-laki, akan kutinggalkan Tosa untuk berlatih pedang sepertimu. Saat kupikirkan kenapa aku harus lahir sebagai perempuan, aku begitu kesal sampai tak bisa tidur malam.
 
 @133
-Do not give in to the temptations of drink, women and gambling. Press on, and temper your spirit so that you never shame yourself as a samurai. Above all, take care of your health.
+Jangan menyerah pada godaan minuman, perempuan, dan judi. Tekunlah, dan tempa jiwamu agar kau tak pernah memalukan diri sebagai samurai. Yang terpenting, jaga kesehatanmu.
 
 @134
 Otome
 
 @135
-She hasn't changed a bit.
+Ia sama sekali tak berubah.
 
 @136
-So she is called Otome. What kind of person is she?
+Jadi namanya Otome. Orang seperti apa dia?
 
 @137
-A giant of a woman, as tall as I am. In all of Kōchi in Tosa, there are maybe ten men who can beat my sister Otome at sumo. A true heroine.
+Perempuan bertubuh raksasa, setinggi aku. Di seluruh Kōchi, Tosa, mungkin ada sepuluh lelaki yang bisa mengalahkan kakakku Otome dalam sumō. Perempuan gagah sejati.
 
 @138
-Goodness!!
+Astaga!!
 
 @139
-She was my first teacher of swordsmanship, too. Had she been born a man, she'd surely have become a great man of renown. Poor woman.
+Ia juga guru ilmu pedangku yang pertama. Seandainya lahir laki-laki, ia pasti menjadi orang besar yang termasyhur. Kasihan.
 
 @140
-It's absurd to pity her for not being a man! I am a woman, and I train with the sword.
+Bodoh sekali mengasihani dia karena bukan laki-laki! Aku perempuan, dan aku berlatih pedang.
 
 @141
-That's a bit different. You're allowed because you're a fencing master's daughter.
+Itu sedikit berbeda. Kau boleh karena kau putri guru pedang.
 
 @142
-And in the Tosa countryside, people are firmly convinced of how a woman of marriageable age ought to behave. It isn't easy.
+Dan di pedesaan Tosa, orang sangat yakin bagaimana seharusnya perempuan yang sudah cukup umur bersikap. Tak mudah.
 
 @143
-Is that how it is? I... would hate that.
+Begitukah? Aku... tak akan suka itu.
 
 @144
-My sister must hate it too, I'm sure. That's what makes it so sad.
+Kakakku pun pasti tak suka. Itu yang membuatnya menyedihkan.
 
 @146
-Ah, Ryōma, just in time. I have a favour to ask of you.
+Ah, Ryōma, kebetulan sekali. Ada permintaanku padamu.
 
 @147
-What is it?
+Apa itu?
 
 @148
-I want you to deliver a letter to the Genbukan dōjō in Nihonbashi.
+Aku ingin kau mengantar surat ke dōjō Genbukan di Nihonbashi.
 
 @149
-Accept\nRefuse
+Terima\nTolak
 
 @150
-Understood.
+Mengerti.
 
 @151
-Good, I'm counting on you. Get it there by the 8th of the 8th month.
+Bagus, kuharap kau berhasil. Antarkan sebelum tanggal 8 bulan 8.
 
 @152
-Deliver a letter to the Genbukan in Nihonbashi by the 8th of the 8th month, 1857
+Antar surat ke Genbukan di Nihonbashi sebelum tanggal 8 bulan 8, 1857
 
 @153
-Sorry, today isn't convenient.
+Maaf, hari ini tak sempat.
 
 @154
-I see. Can't be helped.
+Begitu. Tak bisa dipaksa.
 
 @155
-Is Shūsaku-sensei in?
+Apakah Shūsaku-sensei ada?
 
 @156
-Ah, Sakamoto-dono. What brings you here?
+Ah, Sakamoto-dono. Ada perlu apa?
 
 @157
-Sadakichi-sensei asked me to bring you a letter.
+Sadakichi-sensei memintaku mengantarkan surat untukmu.
 
 @159
-Oh, thank you. Let me see...
+Oh, terima kasih. Biar kulihat...
 
 @160
-Well then, I'll be on my way.
+Baiklah, aku permisi dulu.
 
 @161
-...Wait a moment.
+...Tunggu sebentar.
 
 @162
-What is it?
+Ada apa?
 
 @163
-Train here for a while before you go.
+Berlatihlah di sini sebentar sebelum pergi.
 
 @164
-Train? Is that all right?
+Berlatih? Boleh?
 
 @165
-Your dōjō and this Genbukan belong to the same school, Hokushin Ittō-ryū. There is no need to hold back.
+Dōjō-mu dan Genbukan ini satu aliran, Hokushin Ittō-ryū. Tak perlu sungkan.
 
 @166
-Sadakichi's letter also asks me to give you some training.
+Surat Sadakichi pun memintaku melatihmu sedikit.
 
 @167
-It says that? Oh dear.
+Ditulis begitu? Ya ampun.
 
 @168
-I hear your mokuroku exam is coming soon. Train hard.
+Kudengar ujian mokuroku-mu sudah dekat. Berlatihlah keras.
 
 @169
-It does you good to take lessons elsewhere now and then.
+Sesekali menerima pelajaran di tempat lain itu baik untukmu.
 
 @170
-Understood. I'd be grateful.
+Mengerti. Aku berterima kasih.
 
 @171
-First to take two points wins. Agreed?
+Yang lebih dulu dapat dua poin menang. Sepakat?
 
 @172
-Hm, splendid.
+Hm, bagus.
 
 @173
-Swordsmanship rose by 2!
+Ilmu pedang naik 2!
 
 @174
-Hmm, you still lack training.
+Hmm, kau masih kurang latihan.
 
 @175
-By the way, Sakamoto-dono. Sadakichi's letter had one more message for you.
+Ngomong-ngomong, Sakamoto-dono. Ada satu pesan lagi dari surat Sadakichi untukmu.
 
 @176
-What is it?
+Apa itu?
 
 @177
-It seems your mokuroku exam will be held on the 10th of the 8th month.
+Sepertinya ujian mokuroku-mu akan diadakan pada tanggal 10 bulan 8.
 
 @178
-An exam, you say...
+Ujian, katamu...
 
 @179
-There isn't much time, but train hard.
+Waktunya tak banyak, tapi berlatihlah keras.
 
 @180
-Yes, thank you.
+Ya, terima kasih.
 
 @181
-Ryōma, so this is where you were.
+Ryōma, ternyata kau di sini.
 
 @182
 Ah, Sensei.
 
 @183
-What about the letter? I hear it still hasn't reached the Genbukan.
+Bagaimana suratnya? Kudengar belum sampai ke Genbukan.
 
 @184
-Ah... I'm sorry.
+Ah... maafkan aku.
 
 @185
-What am I to do with you. Don't forget your mokuroku exam tomorrow.
+Apa yang harus kulakukan denganmu. Jangan lupa ujian mokuroku-mu besok.
 
 @186
-What am I to do with you.
+Apa yang harus kulakukan denganmu.
 
 @187
-...By the way, Ryōma, this is sudden, but tomorrow you take your mokuroku exam.
+...Ngomong-ngomong, Ryōma, ini mendadak, tapi besok kau ikut ujian mokuroku.
 
 @188
-Tomorrow?
+Besok?
 
 @189
-That's right. Don't forget to come to the dōjō.
+Betul. Jangan lupa datang ke dōjō.
 
 @190
-What am I to do with you. Pull yourself together.
+Apa yang harus kulakukan denganmu. Sadarlah.
 
 @192
 Ryōma.
 
 @193
-Yes?
+Ya?
 
 @194
-I'll hold your exam on the 10th of next month. If you pass, you get your mokuroku. Train properly.
+Ujianmu akan kuadakan pada tanggal 10 bulan depan. Kalau lulus, kau dapat mokuroku. Berlatihlah dengan benar.
 
 @195
-Hey, Ryōma. Fine weather again today. Not a cloud in the sky.
+Hei, Ryōma. Cuaca bagus lagi hari ini. Tak seawan pun di langit.
 
 @196
-On a day like this I'd like to nap outdoors.
+Di hari seperti ini aku ingin tidur siang di luar.
 
 @197
-Fool! On a day like this you train, obviously. Stop dreaming.
+Bodoh! Di hari seperti ini tentu berlatih. Berhenti melamun.
 
 @198
-You're strict, Sensei.
+Sensei keras sekali.
 
 @199
-Ha ha ha, just joking, Ryōma.
+Ha ha ha, cuma bercanda, Ryōma.
 
 @200
-By the way, have you made more acquaintances since coming to Edo?
+Ngomong-ngomong, sudahkah kau menambah kenalan sejak datang ke Edo?
 
 @201
-"No, not really"\n"A few more"
+"Belum juga"\n"Sedikit bertambah"
 
 @202
-Is that so? That's no good. People gather in Edo from all over, so you'd better meet a variety of people while you can.
+Begitukah? Itu tak bagus. Orang berkumpul di Edo dari segala penjuru, sebaiknya kau temui berbagai orang selagi bisa.
 
 @203
-I'm sure you'll become a remarkable man. Not a mere swordsman like me, but a great figure who does something far grander.
+Aku yakin kau akan menjadi orang luar biasa. Bukan sekadar pendekar sepertiku, tapi tokoh besar yang berbuat sesuatu jauh lebih agung.
 
 @204
-Whoa, whoa, whoa! Sensei, you're giving me far too much credit.
+Wah, wah, wah! Sensei, terlalu memujiku.
 
 @205
-Is that so? At least my eye for people hasn't gone old yet.
+Begitukah? Setidaknya mataku menilai orang belum tumpul.
 
 @206
-Anyway, meeting people will come in handy later in all sorts of ways, so keep looking diligently.
+Pokoknya, bertemu orang akan berguna kelak dalam berbagai hal, jadi teruslah mencari dengan tekun.
 
 @207
-At eating houses and the like you can hear rumours about the folk living nearby. Then go and visit the place where that person is.
+Di warung dan sejenisnya kau bisa mendengar kabar tentang orang-orang di sekitarnya. Lalu kunjungi tempat orang itu berada.
 
 @208
-If they won't let you into their house or castle, wait outside and they will come out sooner or later, so ask for an audience.
+Kalau mereka tak mengizinkanmu masuk rumah atau kastil, tunggu di luar dan cepat atau lambat mereka akan keluar, lalu mintalah audiensi.
 
 @209
-Is that so? Admirable. All sorts of people come to Edo, so make as many acquaintances as you can while you're at it.
+Begitukah? Terpuji. Segala macam orang datang ke Edo, jadi perbanyak kenalan selagi di sini.
 
 @210
-By the way, you do know how to look for people, don't you?
+Ngomong-ngomong, kau tahu cara mencari orang, bukan?
 
 @211
-"Yes, more or less"\n"Sort of yes, sort of no"
+"Ya, kurang lebih"\n"Setengah-setengah"
 
 @212
-Good, that's all right then. But if you only make female acquaintances, I won't stand for it.
+Bagus, kalau begitu tak apa. Tapi kalau kau hanya mencari kenalan perempuan, aku tak akan membiarkannya.
 
 @213
-No, you needn't worry about that. I'm no good at that sort of thing.
+Tidak, itu tak perlu khawatir. Aku tak pandai soal begitu.
 
 @214
-Is that so? Then keep to Sana as your only female acquaintance. Oops, if I say that she'll get angry with me again.
+Begitukah? Kalau begitu cukup Sana saja kenalan perempuanmu. Ups, kalau kubilang begitu ia akan marah lagi padaku.
 
 @215
-What kind of answer is that? All right, I'll explain.
+Jawaban macam apa itu? Baiklah, akan kujelaskan.
 
 @216
-You can pick up rumours about people by gathering information at eating houses and such. You generally hear about the people living near the shop, so you visit them afterwards.
+Kau bisa menangkap kabar tentang orang dengan mengumpulkan informasi di warung dan sejenisnya. Umumnya kau mendengar tentang orang-orang di sekitar kedai itu, jadi kunjungi mereka setelahnya.
 
 @217
-Of course, a daimyō or a house elder won't give you the time of day, but listening to all kinds of people is worthwhile.
+Tentu, daimyō atau sesepuh han tak akan meladenimu, tapi mendengarkan segala macam orang itu berharga.
 
 @218
-Wait in front of their house and they will come out sooner or later, so ask for an audience.
+Tunggu di depan rumah mereka dan cepat atau lambat mereka akan keluar, lalu mintalah audiensi.
 
 @219
-I see. I'll try all sorts of things. Thank you very much.
+Begitu. Akan kucoba berbagai hal. Terima kasih banyak.
 
 @220
-Right, do your best, Ryōma.
+Baik, berusahalah, Ryōma.
 
 @221
-But train even harder than that! The mokuroku exam is on the 10th.
+Tapi berlatihlah lebih keras lagi! Ujian mokuroku tanggal 10.
 
 @222
-Right, do your best, Ryōma. But train even harder than that!
+Baik, berusahalah, Ryōma. Tapi berlatihlah lebih keras lagi!
 
 @223
-Dear me, this is going to be hard.
+Ya ampun, ini akan berat.
 
 @224
-Tennen Rishin-ryū... the Shieikan... I don't hear those names much.
+Tennen Rishin-ryū... Shieikan... Nama-nama itu jarang kudengar.
 
 @225
 Yaaah!
 
 @226
-A training session. Mind if I watch for a bit?
+Sedang latihan. Boleh aku menonton sebentar?
 
 @227
 Yaaah!!
 
 @228
-What a thrust! He thrust three times, but it was so fast it looked like one.
+Tusukan yang hebat! Ia menusuk tiga kali, tapi begitu cepat sehingga tampak sekali.
 
 @229
-...Do you want something?
+...Ada perlu apa?
 
 @231
-(He has a sharp look about him. This man is no ordinary fellow either.)
+(Tatapannya tajam. Orang ini pun bukan sembarangan.)
 
 @232
-"Nothing"\n"You've a strong-looking lot here"
+"Tidak ada"\n"Orang-orangmu tampak kuat"
 
 @233
-No, nothing. The sound of training caught my attention, that's all.
+Tidak, tak ada. Suara latihan tadi menarik perhatianku, itu saja.
 
 @234
-This is not a spectacle. If you have no business here, please leave.
+Ini bukan tontonan. Kalau tak ada perlu, silakan pergi.
 
 @235
-I see, sorry about that.
+Begitu, maaf.
 
 @236
-I hardly ever hear of Tennen Rishin-ryū, but it has some formidable people.
+Aku hampir tak pernah mendengar Tennen Rishin-ryū, tapi aliran itu punya orang-orang tangguh.
 
 @237
-We favour real combat. Our style does not suit bamboo-sword bouts, so our name is little known.
+Kami mengutamakan pertarungan nyata. Aliran kami tak cocok untuk adu pedang bambu, jadi namanya kurang dikenal.
 
 @238
-Is that so. Well, I learned something.
+Begitukah. Yah, aku dapat pelajaran.
 
 @239
-We're training now. If you have no other business, please leave.
+Kami sedang berlatih. Kalau tak ada perlu lain, silakan pergi.
 
 @240
-Right, sorry to have bothered you.
+Baik, maaf sudah mengganggu.
 
 @241
-(Even an unknown school has men like this. The world is bigger than I thought.)
+(Bahkan aliran tak dikenal punya orang seperti ini. Dunia lebih luas dari dugaanku.)
 
 @242
-Today is your exam.
+Hari ini ujianmu.
 
 @243
-If you beat a mokuroku student, you pass. Are you ready?
+Kalau kau mengalahkan murid mokuroku, kau lulus. Siap?
 
 @244
-So suddenly?
+Mendadak sekali?
 
 @245
-Yes. Both of you, step forward.
+Ya. Kalian berdua, maju.
 
 @246
-Hm, very good! I confer the mokuroku on you!
+Hm, bagus sekali! Kuberikan mokuroku padamu!
 
 @247
-You may leave Edo, but don't go too far. Don't neglect your training, understood?
+Kau boleh meninggalkan Edo, tapi jangan terlalu jauh. Jangan lalaikan latihanmu, mengerti?
 
 @248
-If your training shows results, I'll give you a higher rank early next year.
+Kalau latihanmu menunjukkan hasil, awal tahun depan akan kuberi pangkat lebih tinggi.
 
 @249
-Train for the assistant instructor's exam on the 10th of the 2nd month, 1858\n(Goal: sword skill 135)
+Berlatih untuk ujian asisten guru pada tanggal 10 bulan 2, 1858\n(Target: ilmu pedang 135)
 
 @250
-Hmm, you still lack discipline. I'll hold one more exam on the 10th of next month. Until then, the mokuroku will have to wait.
+Hmm, kau masih kurang disiplin. Akan kuadakan satu ujian lagi tanggal 10 bulan depan. Sampai itu, mokuroku harus ditunda.
 
 @251
-Train for the mokuroku re-examination
+Berlatih untuk ujian ulang mokuroku
 
 @252
-Hey, Ryōma! Where have you been wandering all this time?! I told you I'd hold your promotion exam on the 10th!
+Hei, Ryōma! Ke mana saja kau selama ini?! Sudah kubilang ujian kenaikan pangkatmu tanggal 10!
 
 @253
-!! I'm very sorry!
+!! Aku minta maaf sebesar-besarnya!
 
 @254
-I'll let it pass this time. I'll give you one more exam on the 10th of next month, so be sure to come.
+Kali ini kumaafkan. Akan kuberi satu ujian lagi tanggal 10 bulan depan, jadi pastikan kau datang.
 
 @255
-Train for the mokuroku re-examination
+Berlatih untuk ujian ulang mokuroku
 
 @256
-You cannot enter the town of Kōchi during your training period.
+Kau tak boleh masuk kota Kōchi selama masa latihanmu.
 
 @257
-We cannot let a man of another domain into our land.
+Kami tak bisa membiarkan orang dari han lain masuk wilayah kami.
 
 @258
-What secretive folk.
+Orang-orangnya penuh rahasia.
 
 @259
-Entry of men from other domains is forbidden.
+Masuknya orang dari han lain dilarang.
 
 @260
-Stingy, aren't they.
+Pelit sekali, ya.
 
 @261
-Train for the mokuroku re-examination
+Berlatih untuk ujian ulang mokuroku
 
 @262
 Sakamoto-sama.
@@ -773,233 +773,233 @@ Sakamoto-sama.
 Ah, Sana-san.
 
 @264
-Is Takechi-san of the Shigakukan a friend of yours?
+Apakah Takechi-san dari Shigakukan temanmu?
 
 @265
-He is. Has he done something?
+Benar. Apa ia berbuat sesuatu?
 
 @266
-Yes. When a friend of mine was pestered by a ruffian, Takechi-san helped her. The two of us have just been to thank him.
+Ya. Saat temanku diganggu preman, Takechi-san menolongnya. Kami berdua baru saja pergi berterima kasih padanya.
 
 @267
-Well, well, Jaw doing such a good deed.
+Wah, wah, si Rahang berbuat baik juga.
 
 @268
-Jaw?
+Rahang?
 
 @269
-"Agi" is Tosa dialect for the chin. He has a big jaw, so "Agi"...
+"Agi" adalah dialek Tosa untuk dagu. Dagunya besar, jadi "Agi"...
 
 @270
-How awful. Unlike you, Sakamoto-sama, he was a dashing man.
+Jahat sekali. Berbeda denganmu, Sakamoto-sama, ia lelaki tampan.
 
 @271
-That's harsh.
+Kasar sekali.
 
 @272
-At his age he is already assistant instructor at the Shigakukan, one of the Three Great Dōjō of Edo, and I hear he has a lovely wife back home. He is so admirable I can hardly believe he is your friend.
+Pada usianya ia sudah asisten guru di Shigakukan, salah satu dari Tiga Dōjō Besar Edo, dan kudengar ia punya istri cantik di kampung. Ia begitu terpuji sampai sulit kupercaya ia temanmu.
 
 @273
-Spare me. It's cruel to compare me with Hanpeita.
+Ampunilah aku. Kejam sekali membandingkanku dengan Hanpeita.
 
 @276
-Sakamoto-sama, don't you intend to marry?
+Sakamoto-sama, tak adakah niatmu menikah?
 
 @277
-"I want to marry"\n"Not yet"
+"Aku ingin menikah"\n"Belum"
 
 @278
-I'd be happy if there were an odd soul who would take me as I am.
+Aku akan senang bila ada orang aneh yang mau menerimaku apa adanya.
 
 @279
-Hee hee, that's a tall order.
+Hee hee, itu permintaan yang berat.
 
 @280
-Think so?
+Begitukah?
 
 @281
-But there may be such a person closer than you think.
+Tapi mungkin orang itu lebih dekat dari yang kau duga.
 
 @282
-I'm still in training.
+Aku masih dalam masa latihan.
 
 @283
-Then what about after the training is over?
+Kalau begitu setelah latihan selesai?
 
 @284
-"I want to marry"\n"Not for a while"
+"Aku ingin menikah"\n"Belum untuk sekarang"
 
 @288
-But there may be such a person closer than you think.
+Tapi mungkin orang itu lebih dekat dari yang kau duga.
 
 @289
-I don't know. I have... something I must do.
+Entahlah. Ada... sesuatu yang harus kulakukan.
 
 @290
-? What is that?
+? Apa itu?
 
 @291
-That's just it... I don't know.
+Itulah masalahnya... aku pun tak tahu.
 
 @292
-I haven't the faintest idea what you are saying, Sakamoto-sama.
+Aku sama sekali tak paham apa yang kau katakan, Sakamoto-sama.
 
 @293
-I don't know yet, but it should become clear before long. I can't explain it well, but until then I can't think of taking a wife.
+Aku belum tahu, tapi mestinya jelas tak lama lagi. Sulit kujelaskan, tapi sampai saat itu aku tak bisa membayangkan beristri.
 
 @294
-Oh my. You look as if you never think about anything, but you do think after all.
+Ya ampun. Kau tampak seperti tak pernah memikirkan apa pun, ternyata kau juga berpikir.
 
 @295
-You're awfully hard on me today.
+Kau terlalu keras padaku hari ini.
 
 @296
-Am I? Sorry to have disturbed you. Good day.
+Begitukah? Maaf sudah mengganggu. Selamat siang.
 
 @297
 Ah, Ryōma.
 
 @298
-I hear you've done a good deed.
+Kudengar kau berbuat baik.
 
 @299
-What? Oh, it's hardly a good deed.
+Apa? Oh, itu bukan perbuatan baik.
 
 @300
-Thanks to that, I got thoroughly needled.
+Gara-gara itu, aku diceramahi habis-habisan.
 
 @301
-Ha. Is that young lady from your dōjō?
+Ha. Itukah gadis muda dari dōjō-mu?
 
 @302
-She's the tomboy of the house. She's quite good with a sword, too.
+Ia tomboi penghuni rumah ini. Pedangnya pun cukup bagus.
 
 @303
 Oho.
 
 @304
-If you show yourself in too good a light, she compares me with you and scolds me.
+Kalau kau tampil terlalu baik, ia membandingkanku denganmu dan menegurku.
 
 @305
-Hm? What, are you fond of her?
+Hm? Apa, kau menyukainya?
 
 @306
-"No"\n"Eh?"
+"Tidak"\n"Eh?"
 
 @307
-It's not that, but...
+Bukan begitu, tapi...
 
 @308
-She's been rough on me lately.
+Ia kasar padaku belakangan ini.
 
 @309
-Eh? I never thought about it, but...
+Eh? Tak pernah kupikirkan, tapi...
 
 @310
-Maybe so.
+Mungkin begitu.
 
 @311
-Ha ha ha, sorry about that. I'll be careful from now on.
+Ha ha ha, maaf. Akan kuhati-hati mulai sekarang.
 
 @312
-Edo has grown rather unsettled lately.
+Edo makin tak tenang belakangan ini.
 
 @313
-Every domain has been ordered to defend the coast against foreign ships. Retainers of the domains keep arriving in Edo one after another.
+Setiap han diperintahkan menjaga pesisir dari kapal asing. Pengikut han terus berdatangan ke Edo.
 
 @314
-Could swords and spears stand up to iron-clad Black Ships?
+Bisakah pedang dan tombak melawan Kapal Hitam berlapis besi?
 
 @315
-Not against ships. But if the enemy wants to take all of Japan, they have to come ashore.
+Bukan melawan kapal. Tapi kalau musuh ingin menguasai seluruh Jepang, mereka harus mendarat.
 
 @316
-I see.
+Begitu.
 
 @317
-With the Yamato spirit and the cutting edge of the Japanese sword, driving them off is nothing at all.
+Dengan semangat Yamato dan ketajaman pedang Jepang, mengusir mereka bukan apa-apa.
 
 @318
-"That's right"\n"No"
+"Benar"\n"Tidak"
 
 @319
-So America is nothing to fear.
+Jadi Amerika tak perlu ditakuti.
 
 @320
-Exactly. I can't bear the shogunate's weakness. The only thing left is jōi.
+Tepat. Aku tak tahan melihat kelemahan keshogunan. Yang tersisa hanyalah jōi.
 
 @321
-The enemy will use guns, won't they?
+Musuh akan memakai senapan, bukan?
 
 @322
-Even so, the shogunate's weakness is unbearable. Jōi is the only way.
+Meski begitu, kelemahan keshogunan tak tertahankan. Jōi satu-satunya jalan.
 
 @323
-"What is jōi?"\n"Exactly"
+"Apa itu jōi?"\n"Tepat"
 
 @324
-What is this "jōi" you speak of?
+Apa itu "jōi" yang kau sebut?
 
 @325
-Ryō-san, the age of peace is ending. If you're out of touch with the times, you'll be left behind.
+Ryō-san, zaman damai akan berakhir. Kalau kau tak mengikuti zaman, kau akan tertinggal.
 
 @326
-I'm not good with difficult words.
+Aku tak pandai kata-kata sulit.
 
 @327
-Jōi means "sweeping away the barbarians", in plain words "driving out the foreigners".
+Jōi berarti "menyapu bersih orang barbar", dalam kata sederhana "mengusir orang asing".
 
 @328
-Driving off the Black Ships... is it.
+Mengusir Kapal Hitam... begitu.
 
 @329
-Quite so. Being that timid is why the foreigners look down on us.
+Tepat. Sikap pengecut itulah yang membuat orang asing memandang rendah kita.
 
 @330
-Yes. In fact I hear many lords of the powerful domains support jōi. The lord of Tosa, Lord Yamauchi Yōdō, is one of them.
+Ya. Malah kudengar banyak tuan han kuat mendukung jōi. Tuan Tosa, Yamauchi Yōdō, salah satunya.
 
 @331
-A master of iaijutsu, superb horseman, deeply learned, gifted at poetry. A hard drinker and handsome to boot. A true hero of our age.
+Ahli iaijutsu, penunggang kuda ulung, berilmu tinggi, berbakat puisi. Keras minum dan tampan pula. Pahlawan sejati zaman ini.
 
 @333
-What a lukewarm answer. He's the lord of your own domain.
+Jawaban yang hambar. Ia tuan han-mu sendiri.
 
 @334
-A lord is a lord. It has nothing to do with us gōshi.
+Tuan tetap tuan. Tak ada hubungannya dengan kami gōshi.
 
 @335
-Tosa is a strange domain. Upper samurai and gōshi are like samurai of two different countries.
+Tosa han yang aneh. Samurai atas dan gōshi seperti samurai dari dua negeri berbeda.
 
 @336
-The upper samurai aren't Tosa natives to begin with.
+Samurai atas memang bukan penduduk asli Tosa sejak awal.
 
 @337
-I don't know your domain's circumstances. For now all we can do is devote ourselves to the way of the sword.
+Aku tak tahu keadaan han-mu. Untuk sekarang yang bisa kita lakukan hanyalah mengabdikan diri pada jalan pedang.
 
 @338
-And when the whole country decides on jōi, we'll rush to the front at once.
+Dan bila negeri ini memutuskan jōi, kita akan segera bergegas ke garis depan.
 
 @339
-"Right"\n"Is that so?"
+"Benar"\n"Begitukah?"
 
 @341
-You're a remarkable man. I don't know what I should do.
+Kau orang luar biasa. Aku tak tahu apa yang harus kuperbuat.
 
 @342
-Ryō-san, that won't do. Get a grip.
+Ryō-san, itu tak boleh. Sadarlah.
 
 @343
-Today is your promotion exam.
+Hari ini ujian kenaikan pangkatmu.
 
 @345
-Please, go ahead.
+Silakan, maju.
 
 @346
-Right, both of you, step forward.
+Baik, kalian berdua, maju.
 
 @348
-You may leave Edo, but don't go too far. Don't neglect your training, understood?
+Kau boleh meninggalkan Edo, tapi jangan terlalu jauh. Jangan lalaikan latihanmu, mengerti?
 
 @351
-Hmm, your discipline is lacking. The mokuroku will have to wait.
+Hmm, disiplinmu kurang. Mokuroku harus ditunda.
 

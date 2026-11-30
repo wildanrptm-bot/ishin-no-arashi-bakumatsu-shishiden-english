@@ -1,398 +1,398 @@
 @0
-Shinsengumi. We're inspecting the premises.
+Shinsengumi. Kami memeriksa tempat ini.
 
 @1
-What?! How did you find this place?
+Apa?! Bagaimana kalian menemukan tempat ini?
 
 @3
-Hijikata Toshizō's renown rose by 50!
+Nama besar Hijikata Toshizō naik 50!
 
 @4
-Hirano Kuniomi has died!
+Hirano Kuniomi telah tewas!
 
 @5
-Excuse me.
+Permisi.
 
 @6
-Who the hell are you lot?
+Kalian siapa sebenarnya?
 
 @7
-We are the Shinsengumi, in the service of the Protector of Kyōto!
+Kami Shinsengumi, dalam pengabdian Pelindung Kyōto!
 
 @8
-Seize them all! Cut down anyone who resists!
+Tangkap semua! Tebas siapa pun yang melawan!
 
 @9
-Hijikata Toshizō's renown rose by 25!
+Nama besar Hijikata Toshizō naik 25!
 
 @10
-The Shinsengumi's influence rose by 1!
+Pengaruh Shinsengumi naik 1!
 
 @11
 Niimi-kun! Niimi-kun!
 
 @12
-Niimi-sensei went off alone to the Ichiriki in Gion.
+Niimi-sensei pergi sendiri ke Ichiriki di Gion.
 
 @13
-What, Gion? Then let's go too.
+Apa, Gion? Kalau begitu kita pun pergi.
 
 @14
-Call on Niimi Nishiki at the Ichiriki in Gion.
+Kunjungi Niimi Nishiki di Ichiriki, Gion.
 
 @16
-(Toshi-san... did you hear? Niimi is alone now.)
+(Toshi-san... kau dengar? Niimi sekarang sendirian.)
 
 @17
-(Yes.)
+(Ya.)
 
 @18
-Serizawa-sensei, please wait!
+Serizawa-sensei, mohon tunggu!
 
 @20
-I have something to say to all of you.
+Ada yang ingin kukatakan pada kalian semua.
 
 @23
-(Toshi-san, I leave the Ichiriki to you.)
+(Toshi-san, Ichiriki kuserahkan padamu.)
 
 @26
-Okita... this is our chance.
+Okita... ini kesempatan kita.
 
 @27
-We're going after Niimi, then?
+Kita mengejar Niimi, ya?
 
 @28
-The Serizawa faction are all skilled men, not just Serizawa himself. Niimi above all has full licence in Shintō Munen-ryū. A dangerous man.
+Faksi Serizawa semuanya orang ahli, bukan hanya Serizawa sendiri. Terutama Niimi yang memegang lisensi penuh Shintō Munen-ryū. Orang berbahaya.
 
 @29
-So first we fill in the outer moat... is that it?
+Jadi pertama kita isi parit luarnya... begitu?
 
 @31
-Put simply, we cut them down one by one, right?!
+Sederhananya, kita tebas mereka satu per satu, kan?!
 
 @32
-Ready? We go in.
+Siap? Kita masuk.
 
 @33
-Who is it?
+Siapa?
 
 @34
-It's me.
+Aku.
 
 @35
-Coming all the way here to see me. What is the meaning of this?
+Datang jauh-jauh ke sini menemuiku. Apa arti ini?
 
 @36
-Niimi-sensei, we ask you to make your decision.
+Niimi-sensei, kami meminta kau mengambil keputusan.
 
 @37
-What decision?
+Keputusan apa?
 
 @38
-We ask that you commit seppuku here and now.
+Kami meminta kau melakukan seppuku di sini, sekarang juga.
 
 @40
-Wh-what are you saying?!
+A-apa maksudmu?!
 
 @41
-Please, make your decision.
+Kumohon, ambillah keputusan.
 
 @42
-W-wait! What is the reason? Why must I commit seppuku? Well?!
+T-tunggu! Apa alasannya? Kenapa aku harus seppuku? Nah?!
 
 @43
-Need I spell it out? Forced loans, raising money without leave, excess in revelry, neglect of duty, unfitness to be a samurai... the list is endless.
+Perlu kuuraikan? Pinjaman paksa, mencari uang tanpa izin, berlebihan dalam berpesta, melalaikan tugas, tak layak menjadi samurai... daftarnya tak berujung.
 
 @44
-Gnnh, slander!
+Gnnh, fitnah!
 
 @45
-Where are you going?
+Kau mau ke mana?
 
 @46
-To see Commander Serizawa and seek his judgement!
+Menemui Komandan Serizawa dan meminta keputusannya!
 
 @47
-Hold it!
+Tahan!
 
 @51
-Damn you, you tricked me!
+Sialan kau, kau menipuku!
 
 @52
-Sensei, this is unseemly.
+Sensei, ini tak pantas.
 
 @53
-It's useless now. Lord Matsudaira has already graciously permitted you a samurai's end.
+Sudah sia-sia. Tuan Matsudaira telah dengan murah hati mengizinkanmu akhir hidup sebagai samurai.
 
 @54
 N-nngh!
 
 @55
-Niimi-sensei, please, die like a samurai.
+Niimi-sensei, kumohon, matilah sebagai samurai.
 
 @56
-Harada-kun, you once botched your own seppuku, did you not?
+Harada-kun, kau pernah gagal dalam seppuku, bukan?
 
 @57
-Help Niimi-sensei, so that the same doesn't happen to him.
+Bantulah Niimi-sensei, agar hal yang sama tak terjadi padanya.
 
 @59
-W-what are you doing!
+A-apa yang kau lakukan!
 
 @60
-Sensei, this is how it's done... Pardon me!
+Sensei, begini caranya... Permisi!
 
 @62
-I shall act as your second.
+Aku akan bertindak sebagai pendampingmu.
 
 @63
-Toshi-san, you're back.
+Toshi-san, kau sudah kembali.
 
 @64
-Commander, I have a report.
+Komandan, aku punya laporan.
 
 @66
-Chief Niimi Nishiki committed seppuku at the Ichiriki just now.
+Kepala Staf Niimi Nishiki melakukan seppuku di Ichiriki tadi.
 
 @68
-Wh-what?!
+A-apa?!
 
 @69
-What does this mean?!
+Apa arti ini?!
 
 @70
-It was a magnificent end.
+Akhir hidup yang gemilang.
 
 @71
-We're asking why he was ordered to commit seppuku!
+Kami menanyakan kenapa ia diperintahkan seppuku!
 
 @72
-Unfit to be a samurai.
+Tak layak menjadi samurai.
 
 @75
-Grr... I never gave my permission!
+Grr... aku tak pernah memberi izin!
 
 @76
-There is no need. The corps code is absolute. Even a commander cannot bend this iron rule!
+Tak perlu. Kode korps itu mutlak. Bahkan seorang komandan tak bisa membengkokkan aturan besi ini!
 
 @80
-From this time on, the unprecedented corps code devised by Hijikata, with seppuku for every offender, began to take effect.
+Sejak saat itu, kode korps tak berpreseden yang dirancang Hijikata, dengan seppuku bagi setiap pelanggar, mulai berlaku.
 
 @81
-Its detailed rules even included a harsh clause: seppuku for a man who returns without finishing off an enemy wounded in the back.
+Aturannya yang rinci bahkan mencakup pasal keras: seppuku bagi orang yang kembali tanpa menghabisi musuh yang terluka di punggung.
 
 @82
-It was a code of the corps born from boiling down, to the very limit, the resolve of a samurai that long peace had let men forget.
+Itu kode korps yang lahir dari pendidihan, sampai batas terakhir, tekad samurai yang telah dilupakan orang karena perdamaian panjang.
 
 @84
-Lovely weather today.
+Cuaca bagus hari ini.
 
 @85
-It is indeed.
+Memang.
 
 @86
-...Say, Father. About Shinkichi...
+...Katakan, Ayah. Soal Shinkichi...
 
 @87
-Hm?\nWhat, that again?
+Hm?\nApa, itu lagi?
 
 @90
-?\nWhat's the matter, Father... eek!
+?\nAda apa, Ayah... iik!
 
 @92
-(L-look!\nCome on, hurry up.)
+(L-lihat!\nAyo, cepat.)
 
 @93
-(Yes...)
+(Ya...)
 
 @95
-We don't seem to be very popular, do we?
+Tampaknya kita tak begitu disukai, ya?
 
 @97
-Well, it's no wonder.\nThere are men who run amok wearing this haori.
+Yah, tak heran.\nAda orang yang mengamuk dengan memakai haori ini.
 
 @99
-Some even say, "The Mibu wolves are worse than the levy-takers."
+Bahkan ada yang bilang, "Serigala Mibu lebih buruk dari para penagih iuran."
 
 @100
-"Mibu wolves" means us?
+"Serigala Mibu" itu kita?
 
 @101
-Oh, Hijikata-san, really.\nWho else could they mean but us?
+Ah, Hijikata-san, sungguh.\nSiapa lagi kalau bukan kita?
 
 @104
-Toshi-san, about that matter...
+Toshi-san, soal perkara itu...
 
 @105
-(Serizawa, then.)
+(Serizawa, kalau begitu.)
 
 @106
-What shall we do?\nStrike tonight?
+Apa yang harus kita lakukan?\nSerang malam ini?
 
 @107
-Go ahead\nPlan it first
+Langsung saja\nRencanakan dulu
 
 @108
-Go ahead\nPlan it first
+Langsung saja\nRencanakan dulu
 
 @109
-Good. Let's do it.
+Bagus. Mari lakukan.
 
 @110
-I've picked the men myself. We cannot afford to fail.
+Aku sudah memilih orangnya sendiri. Kita tak boleh gagal.
 
 @112
-Listen, this must be done in secret.\nCut down every witness.
+Dengar, ini harus dilakukan diam-diam.\nTebas setiap saksi.
 
 @114
-Got it!
+Mengerti!
 
 @116
-Let's go!
+Ayo!
 
 @118
-Intruder!
+Penyusup!
 
 @119
 Hm? Kondō-dono?!
 
 @120
-What brings you all here at this hour?
+Apa yang membawa kalian semua ke sini selarut ini?
 
 @121
-Commander, I'm afraid you must die.
+Komandan, kurasa kau harus mati.
 
 @123
-You bastards!
+Kalian bajingan!
 
 @124
-...Fools.
+...Bodoh.
 
 @125
-Very well! If you want it, I'll cut you all down together!!
+Baiklah! Bila kau mau, akan kutebas kalian semua sekaligus!!
 
 @126
-I don't want to lose men on our side. There is a surer way to finish him.
+Aku tak mau kehilangan orang di pihak kita. Ada cara yang lebih pasti untuk menghabisinya.
 
 @127
-Let's prepare today and carry it out tomorrow.
+Mari kita bersiap hari ini dan melaksanakannya besok.
 
 @128
-Understood. Let's do that.
+Mengerti. Mari lakukan.
 
 @129
-We failed!
+Kita gagal!
 
 @130
-So this is the end for us too...
+Jadi inilah akhir kita juga...
 
 @131
-In the feud within the Shinsengumi, the Kondō faction failed to purge the Serizawa faction. And here Hijikata Toshizō's life comes to its end...
+Dalam permusuhan di dalam Shinsengumi, faksi Kondō gagal membersihkan faksi Serizawa. Dan di sinilah hidup Hijikata Toshizō berakhir...
 
 @132
-Toshi-san, tonight is the night... I've picked the men myself.
+Toshi-san, malam ini saatnya... Aku sudah memilih orangnya sendiri.
 
 @133
-Then the rest goes as planned...
+Kalau begitu sisanya sesuai rencana...
 
 @134
-Serizawa-sensei, tonight I have prepared a banquet at the Sumiya. It would please us if you and the others would join.
+Serizawa-sensei, malam ini aku menyiapkan jamuan di Sumiya. Kami akan senang bila Tuan dan yang lain berkenan bergabung.
 
 @135
-Well, this is rare indeed.
+Nah, ini jarang sekali.
 
 @136
-We are usually the ones invited, after all. Once in a while will do no harm.
+Biasanya kamilah yang diundang, sih. Sesekali tak ada salahnya.
 
 @138
-(Do you suppose they've put poison in it?)
+(Kau kira mereka menaruh racun?)
 
 @139
-(Yes... these are Kondō and Hijikata, the men who killed Niimi-sensei.)
+(Ya... ini Kondō dan Hijikata, orang-orang yang membunuh Niimi-sensei.)
 
 @140
-Ha ha ha! If word got out of a poisoning in Shimabara, Kondō-kun and his men could not stay in Kyōto. They haven't the nerve. Isn't that so, Hijikata-kun?!
+Ha ha ha! Bila tersiar kabar peracunan di Shimabara, Kondō-kun dan orang-orangnya tak bisa tinggal di Kyōto. Mereka tak punya nyali. Bukan begitu, Hijikata-kun?!
 
 @141
-...What are you talking about?
+...Apa yang kau bicarakan?
 
 @144
-Hey, sake, sake!
+Hei, sake, sake!
 
 @145
-Ha ha ha, truly delightful.
+Ha ha ha, sungguh menyenangkan.
 
 @148
-Hey, Hirayama, drink! It's fine, there's no poison in it!
+Hei, Hirayama, minum! Tak apa, tak ada racunnya!
 
 @149
-If only you had a bit more guts. Your swordsmanship is sound, so you must take Niimi's place.
+Andai kau punya sedikit lebih banyak nyali. Ilmu pedangmu bagus, jadi kau harus menggantikan Niimi.
 
 @150
-Now, now, Commander. Hirayama-kun is a fine man. It would be no surprise if he became Chief one day.
+Nah, nah, Komandan. Hirayama-kun orang baik. Tak heran bila suatu hari ia menjadi Kepala Staf.
 
 @151
-Oh, I wouldn't say...
+Oh, tak juga...
 
 @152
-Ha ha ha, well done! Kondō-kun acknowledges your ability!
+Ha ha ha, bagus! Kondō-kun mengakui kemampuanmu!
 
 @153
-Come, let's drink! Hey, Hirama! You're not drinking!
+Ayo, mari minum! Hei, Hirama! Kau tidak minum!
 
 @154
-No, I've had enough already. Please spare me.
+Tidak, aku sudah cukup. Ampuni aku.
 
 @155
-What a feeble fellow! Hirayama, Noguchi!
+Orang yang lemah! Hirayama, Noguchi!
 
 @156
-Mm, I can't go on. Hic... zzz
+Mm, aku tak bisa lanjut. Hik... zzz
 
 @157
 Zzz, zzz...
 
 @158
-What, passed out over this little?
+Apa, pingsan hanya karena ini?
 
 @159
-Here, Commander.
+Ini, Komandan.
 
 @162
-But I must have drunk a lot without noticing... I'm getting sleepy too... yaaawn
+Tapi entah kenapa aku minum banyak sekali... aku jadi mengantuk juga... huaaam
 
 @163
-Sensei, you'll catch cold sleeping here. Come, let's go back to headquarters.
+Sensei, kau akan masuk angin tidur di sini. Ayo, mari kembali ke markas.
 
 @164
 Nnah? Hmm...
 
 @165
-Hijikata-kun, everyone, help me. We'll take the gentlemen along.
+Hijikata-kun, semua, bantu aku. Kita bawa Tuan-tuan ini.
 
 @166
-Listen, this must be done in secret.\nCut down every witness.
+Dengar, ini harus dilakukan diam-diam.\nTebas setiap saksi.
 
 @168
-Got it!
+Mengerti!
 
 @170
-Let's go!
+Ayo!
 
 @171
-(Serizawa-sensei, prepare yourself!)
+(Serizawa-sensei, siapkan dirimu!)
 
 @172
 Ugh!
 
 @173
-Y-you bastards!
+K-kalian bajingan!
 
 @174
 Hah!
 
 @175
-Guh... d-damn it all!!
+Guh... s-sialan!!
 
 @176
 Yaaaah!!
@@ -401,23 +401,23 @@ Yaaaah!!
 Gwaah!
 
 @178
-How is it over there?!
+Bagaimana di sana?!
 
 @179
-Done!
+Selesai!
 
 @180
-Damn! Hirama is missing, he got away!
+Sial! Hirama tak ada, ia lolos!
 
 @181
-It seems Noguchi did not come back to this house.
+Tampaknya Noguchi tak kembali ke rumah ini.
 
 @182
-Leave them be. Those two can't do anything on their own.
+Biarkan mereka. Dua orang itu tak bisa berbuat apa-apa sendiri.
 
 @184
-The Shinsengumi's morale rose by 10!
+Semangat Shinsengumi naik 10!
 
 @185
-The Shinsengumi's morale rose by 10!
+Semangat Shinsengumi naik 10!
 

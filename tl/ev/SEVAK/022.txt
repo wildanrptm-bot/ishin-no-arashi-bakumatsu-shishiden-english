@@ -1,344 +1,344 @@
 @0
-In Edo on business, following Katsu Kaishū
+Di Edo ada urusan, mengikuti Katsu Kaishū
 
 @1
-Waiting in Edo
+Menunggu di Edo
 
 @3
-Well! Ryō-san, is that you?! When did you get to Edo? Oh, that's right! There's a visitor from Tosa here right now.
+Wah! Ryō-san, itu kau?! Kapan kau sampai di Edo? Oh, benar! Sekarang ada tamu dari Tosa di sini.
 
 @4
-From Tosa?
+Dari Tosa?
 
 @5
-Wait here. Sana, Ryō-san is here! Show our guest in!
+Tunggu di sini. Sana, Ryō-san datang! Antar tamu kita masuk!
 
 @6
-What! Sakamoto-sama?!
+Apa! Sakamoto-sama?!
 
 @7
 Sana-san.
 
 @9
-...Sana? The guest, please.
+...Sana? Tamunya, tolong.
 
 @10
-...Oh? Y-yes!
+...Oh? Y-ya!
 
 @11
-Ryōma-san! It's me, Kitazoe Kitsuma of the Loyalist Party!
+Ryōma-san! Ini aku, Kitazoe Kitsuma dari Partai Loyalis!
 
 @12
-Know him\nDon't know him
+Kenal\nTidak kenal
 
 @13
-Shibaten Kitsuma! Why are you in Edo?
+Shibaten Kitsuma! Kenapa kau di Edo?
 
 @14
-Ah... (I feel I've seen him somewhere... but I can't quite remember.)
+Ah... (Rasanya pernah kulihat di suatu tempat... tapi tak begitu ingat.)
 
 @15
-...Why are you in Edo?
+...Kenapa kau di Edo?
 
 @16
-I've been to Ezo (Hokkaidō).
+Aku baru dari Ezo (Hokkaidō).
 
 @17
 Ezo?!
 
 @18
-I mean to move rōnin who fled their domains to Ezo: men who live in fear of the Shinsengumi in Kyōto and have nowhere to go back to.
+Aku berniat memindahkan rōnin yang lari dari han ke Ezo: orang-orang yang hidup dalam ketakutan akan Shinsengumi di Kyōto dan tak punya tempat kembali.
 
 @19
-In Ezo there's land as far as the eye can see. If we open it up, we could found a whole new domain!
+Di Ezo tanahnya sejauh mata memandang. Bila kita membukanya, kita bisa mendirikan han yang sepenuhnya baru!
 
 @20
-That's wonderful!\nThat's impossible
+Itu luar biasa!\nItu mustahil
 
 @21
-That's wonderful! You think up some tremendous things, don't you?
+Itu luar biasa! Kau memikirkan hal-hal hebat, ya?
 
 @22
-Yes. Well, that's what I thought, but...
+Ya. Yah, itu pikirku, tapi...
 
 @23
-Impossible. Even when invited to join the navy, those hot-blooded fellows bristle and call it a slow-going plan. I can't imagine them going off to plough fields at the end of the earth.
+Mustahil. Bahkan saat diajak ikut angkatan laut, orang-orang berdarah panas itu berdiri bulu kuduk dan menyebutnya rencana lambat. Aku tak bisa membayangkan mereka pergi membajak sawah di ujung dunia.
 
 @24
-Yes, true enough. And besides...
+Ya, benar juga. Lagipula...
 
 @25
-But now that I've been there, the climate is far too harsh. Nearly half the year it's buried under snow.
+Tapi setelah ke sana, iklimnya terlalu keras. Hampir setengah tahun terkubur salju.
 
 @26
-But if it worked, we could save the lives of the shishi in Kyōto. And when it comes time to overthrow the shogunate, it would be a precious army marching south on Edo from the north.
+Tapi bila berhasil, kita bisa menyelamatkan nyawa para shishi di Kyōto. Dan saat tiba waktunya meruntuhkan keshogunan, itu akan menjadi pasukan berharga yang bergerak ke selatan menuju Edo dari utara.
 
 @27
-For that we need funds.
+Untuk itu kita butuh dana.
 
 @28
-...If our fleet could trade, we could raise funds...
+...Bila armada kita bisa berdagang, kita bisa mengumpulkan dana...
 
 @29
-Ha ha ha, and when would that be? If it takes three or four years, the shishi in Kyōto will be wiped out.
+Ha ha ha, dan kapan itu? Bila butuh tiga atau empat tahun, para shishi di Kyōto akan habis.
 
 @30
-Ryō-san, time to get moving at once. This is where my famous tongue earns its keep. Back me up, will you?
+Ryō-san, waktunya bergerak sekarang juga. Di sinilah lidahku yang terkenal berguna. Dukung aku, mau?
 
 @31
-Ōkubo-dono! Is Ōkubo-dono at home?!
+Ōkubo-dono! Apa Ōkubo-dono ada di rumah?!
 
 @32
-Who is it? What a racket.
+Siapa itu? Berisik sekali.
 
 @33
-It's me, Katsu!
+Ini aku, Katsu!
 
 @34
-Oh, Awa-dono. You've brought a fierce-looking fellow along.
+Oh, Awa-dono. Kau membawa orang bermuka garang.
 
 @35
-Heh heh, this is my best pupil. Please look kindly on him.
+Heh heh, ini murid terbaikku. Mohon perlakukan dia dengan baik.
 
 @36
-A pupil? Ah, a student of that naval school of yours.
+Murid? Ah, murid sekolah angkatan lautmu itu.
 
 @37
-This is my benefactor, Ōkubo Ichiō, the Magistrate of Finance.
+Ini dermawanku, Ōkubo Ichiō, Magistrat Keuangan.
 
 @38
-I'm Sakamoto.
+Aku Sakamoto.
 
 @39
-Well, no use talking on the doorstep. Come in.
+Nah, tak ada gunanya bicara di ambang pintu. Masuklah.
 
 @40
-Pardon the intrusion.
+Maaf mengganggu.
 
 @41
-Today I have a favour to ask.
+Hari ini ada permintaan yang ingin kusampaikan.
 
 @42
-It's about warships, I suppose?
+Soal kapal perang, kurasa?
 
 @43
-Oh, how did you know?
+Oh, bagaimana kau tahu?
 
 @44
-Those who came back from Kyōto have been grumbling lately that Katsu talks of nothing else.
+Mereka yang pulang dari Kyōto belakangan ini menggerutu bahwa Katsu tak bicara soal lain.
 
 @45
-Can't something be done? Even one worn-out ship would do.
+Tidak bisakah diusahakan? Satu kapal rongsokan pun jadi.
 
 @46
 Hmm...
 
 @47
-Please!\n...
+Kumohon!\n...
 
 @48
-I beg you too!
+Aku pun memohon!
 
 @49
-Hmm... very well. I'll see what I can do.
+Hmm... baiklah. Akan kulihat apa yang bisa kulakukan.
 
 @50
-Truly?
+Sungguh?
 
 @51
-Oh! Much obliged!
+Oh! Terima kasih banyak!
 
 @53
-Still, persuading the shogunate council, which regards giving warships to rōnin as dangerous, will be quite a struggle.
+Tetap saja, membujuk dewan keshogunan yang menganggap memberikan kapal perang pada rōnin itu berbahaya akan jadi perjuangan berat.
 
 @54
-Leave that to Ōkubo-dono's wit and virtue, and it'll be done in a trice.
+Serahkan itu pada kecerdikan dan kebajikan Ōkubo-dono, dan selesai dalam sekejap.
 
 @55
-Don't say it so lightly.
+Jangan bilang begitu enteng.
 
 @56
-Hmm, I see what you mean, but... I have no confidence I can persuade a council that regards giving warships to rōnin as dangerous.
+Hmm, aku paham maksudmu, tapi... aku tak yakin bisa membujuk dewan yang menganggap memberikan kapal perang pada rōnin itu berbahaya.
 
 @57
-Rōnin or not, this is a time when Japan needs every bit of strength to defend itself.
+Rōnin atau bukan, sekaranglah saatnya Jepang butuh setiap kekuatan untuk mempertahankan diri.
 
 @58
-Quite so, but...
+Benar sekali, tapi...
 
 @59
-Besides, a navy shows its strength only when the fleets of the whole country fight in close contact with each other.
+Lagipula, angkatan laut menunjukkan kekuatannya hanya bila armada seluruh negeri bertempur dalam kontak rapat satu sama lain.
 
 @60
-If we keep suspecting one another at home, what will we do when the foreigners truly attack?
+Bila kita terus saling curiga di dalam negeri, apa yang akan kita lakukan saat orang asing benar-benar menyerang?
 
 @64
-The shogunate has no strength to get through this crisis by itself. The best course is for the Tokugawa to return rule to the Imperial Court.
+Keshogunan tak punya kekuatan untuk melewati krisis ini sendirian. Jalan terbaik adalah Tokugawa mengembalikan pemerintahan kepada Istana Kaisar.
 
 @65
-Wh-what did you say?!
+A-apa katamu?!
 
 @66
-To protect the Tokugawa house, there is nothing else left. Building a strong modern state is impossible under the shogunate-and-domain system.
+Untuk melindungi keluarga Tokugawa, tak ada jalan lain. Membangun negara modern yang kuat mustahil di bawah sistem keshogunan-han.
 
 @67
-The shogunate... returning rule...!
+Keshogunan... mengembalikan pemerintahan...!
 
 @68
-Ōkubo-dono has been thinking about that plan for quite some time.
+Ōkubo-dono sudah lama memikirkan rencana itu.
 
 @69
-But... it's impossible. I have proposed it to the shōgun several times, but now that Chōshū has been beaten in Kyōto, no one on the council supports such a moderate policy. Especially that Oguri Tadamasa...
+Tapi... itu mustahil. Aku sudah beberapa kali mengusulkannya pada shōgun, tapi sekarang Chōshū telah dikalahkan di Kyōto, tak ada satu pun di dewan yang mendukung kebijakan moderat begitu. Apalagi Oguri Tadamasa itu...
 
 @70
-"It's not impossible"\n"That's impossible"
+"Bukan mustahil"\n"Itu mustahil"
 
 @71
-It's not impossible! If we negotiate with several times as many Black Ships as the shogunate has...
+Bukan mustahil! Bila kita berunding dengan Kapal Hitam beberapa kali lebih banyak dari milik keshogunan...
 
 @72
-There you go again, talking big!
+Itu dia lagi, bicara besar!
 
 @73
-Then we could overthrow the shogunate without shedding blood!
+Maka kita bisa meruntuhkan keshogunan tanpa menumpahkan darah!
 
 @74
-Ha ha ha, Awa-dono, you have a splendid pupil. It is young men full of passion like him who will save Japan.
+Ha ha ha, Awa-dono, muridmu luar biasa. Orang muda penuh semangat seperti dia yang akan menyelamatkan Jepang.
 
 @75
-(W-well, I never! Amazing, it's amazing! If that could be done, this country would be reborn!!)
+(B-benarkah, aku tak percaya! Luar biasa, luar biasa! Bila itu bisa dilakukan, negeri ini akan lahir kembali!!)
 
 @76
-Indeed... that would be impossible, I suppose.
+Memang... itu mustahil, kurasa.
 
 @77
-The best we shogunate retainers may be able to do is struggle to keep the shogunate from walking the wrong path.
+Yang terbaik yang bisa kami, para pejabat keshogunan, lakukan mungkin hanya berjuang mencegah keshogunan berjalan di jalan yang salah.
 
 @78
-Ōkubo-dono, while I'm asking favours, I have one more.
+Ōkubo-dono, selagi aku meminta bantuan, ada satu lagi.
 
 @79
-Come now, spare me.
+Sudahlah, kasihani aku.
 
 @80
-There are too many rōnin in Kyōto for the naval school to take. I'd like to move them to Ezo.
+Terlalu banyak rōnin di Kyōto untuk ditampung sekolah angkatan laut. Aku ingin memindahkan mereka ke Ezo.
 
 @81
-What? They're anti-shogunate, aren't they? The council would never allow such people to emigrate.
+Apa? Mereka anti-keshogunan, bukan? Dewan tak akan pernah mengizinkan orang seperti itu beremigrasi.
 
 @82
-It would clear the anti-shogunate faction out of Kyōto, and give you troops to defend Ezo, which Russia has its eye on.
+Itu akan membersihkan faksi anti-keshogunan dari Kyōto, dan memberi kalian pasukan untuk mempertahankan Ezo, yang diincar Rusia.
 
 @83
 Hm!
 
 @84
-Can the northeastern domains and the shogunate's retainers alone defend Ezo?
+Bisakah han-han timur laut dan para pejabat keshogunan sendirian mempertahankan Ezo?
 
 @85
-...No, they cannot.
+...Tidak, mereka tak bisa.
 
 @86
-You see?
+Nah, kan?
 
 @87
-Hmm. Well, I will give the matter some thought.
+Hmm. Baiklah, akan kupikirkan masalah itu.
 
 @88
-I'm counting on you.
+Aku mengandalkanmu.
 
 @89
-...Your pupil is quite something.
+...Muridmu luar biasa.
 
 @90
-Yes, he's my pride and joy.
+Ya, ia kebanggaanku.
 
 @91
-The warships look like they'll work out, but I'm still worried. I'll try a little harder on my side.
+Kapal perang tampaknya akan beres, tapi aku masih khawatir. Akan kucoba lebih keras dari sisiku.
 
 @92
-Sadly, procuring warships looks difficult. I'll try a little harder on my side.
+Sayangnya, mendapatkan kapal perang tampaknya sulit. Akan kucoba lebih keras dari sisiku.
 
 @93
-Take it seriously\nPlay the fool
+Tanggapi serius\nBerpura-pura bodoh
 
 @94
 Sana-san...
 
 @95
-I, Sana, am in love with you, Ryōma-dono! Pl-please take me as your wife!!
+Aku, Sana, mencintaimu, Ryōma-dono! K-kumohon jadikan aku istrimu!!
 
 @97
-...A fool like me... No, I am happy to hear it.
+...Orang bodoh sepertiku... Tidak, aku senang mendengarnya.
 
 @98
-Huh? ...Sana-san wants to ride the Black Ships too?
+Hah? ...Sana-san ingin ikut naik Kapal Hitam juga?
 
 @99
-...No.
+...Bukan.
 
 @100
-Ha ha ha, the naval school trains Black Ship sailors, you know? Not that I could make a woman sailor of you, Sana-san. I couldn't face Sadakichi-sensei.
+Ha ha ha, sekolah angkatan laut itu melatih pelaut Kapal Hitam, tahu? Bukan berarti aku bisa menjadikanmu pelaut, Sana-san. Aku tak akan berani menghadap Sadakichi-sensei.
 
 @101
-N-no, that's not it! That's not what I... um...
+B-bukan itu! Bukan itu maksudku... ehm...
 
 @102
-Not what?
+Bukan apa?
 
 @103
-...Oh, honestly!!
+...Oh, sudahlah!!
 
 @104
-Pretend not to understand\nReally don't understand
+Berpura-pura tak paham\nBenar-benar tak paham
 
 @106
-You won't understand, Sakamoto-sama, unless I put it plainly, so I'll say it outright!
+Kau tak akan paham, Sakamoto-sama, kalau aku tak mengatakannya terang-terangan, jadi akan kukatakan langsung!
 
 @107
-(Here it comes.)
+(Ini dia.)
 
 @108
-(What could it be?)
+(Apa ya?)
 
 @109
-I, Sana...
+Aku, Sana...
 
 @111
 Sana-san?
 
 @112
-I, Sana, am in love with you, Ryōma-dono! Pl-please take me as your wife!!
+Aku, Sana, mencintaimu, Ryōma-dono! K-kumohon jadikan aku istrimu!!
 
 @113
-Wh-whaaat?!!
+A-aaapaaa?!!
 
 @114
-Oh, don't pretend!
+Oh, jangan pura-pura!
 
 @115
-Huh? ...Whaaat?!!
+Hah? ...Apaaa?!!
 
 @117
-Truly?
+Sungguh?
 
 @118
-...Did you really never notice until now?
+...Kau benar-benar tak menyadarinya sampai sekarang?
 
 @119
-I never imagined it went that far. A fool like me... No, I am happy to hear it.
+Aku tak pernah membayangkan sampai sejauh itu. Orang bodoh sepertiku... Tidak, aku senang mendengarnya.
 
 @120
-Oh? Then... you will?!
+Oh? Kalau begitu... kau mau?!
 
 @121
-Of course\nNo
+Tentu\nTidak
 
 @123
 !! ...
 
 @124
-I like you too, Sana-san.
+Aku juga menyukaimu, Sana-san.
 
 @125
 ...Ah, ah!
@@ -347,212 +347,212 @@ I like you too, Sana-san.
 Sana-san?
 
 @127
-I'm so glad... I'm so happy!!
+Syukurlah... aku bahagia sekali!!
 
 @128
-But Sana-san, I'm working for the sake of Japan. Work for the realm is not something a man can do while sparing his own life.
+Tapi Sana-san, aku bekerja demi Jepang. Pekerjaan untuk negeri bukan sesuatu yang bisa dilakukan lelaki sambil menyayangi nyawanya sendiri.
 
 @130
-No, that's...
+Tidak, itu...
 
 @132
-That... I can't!
+Itu... aku tak bisa!
 
 @135
-...Why...?
+...Kenapa...?
 
 @137
-I told you what is truly in my heart. Please tell me honestly what is in yours, Ryōma-dono.
+Aku sudah bilang apa yang sebenarnya di hatiku. Tolong katakan dengan jujur apa yang ada di hatimu, Ryōma-dono.
 
 @139
-Sana-san, I'm working for the sake of Japan. Work for the realm is not something a man can do while sparing his own life.
+Sana-san, aku bekerja demi Jepang. Pekerjaan untuk negeri bukan sesuatu yang bisa dilakukan lelaki sambil menyayangi nyawanya sendiri.
 
 @141
-Becoming my wife means you may become a widow at any moment.
+Menjadi istriku berarti kau bisa menjadi janda kapan saja.
 
 @142
-I! ...I do not want to lose you, Sakamoto-sama. But if I am to be a samurai's wife, I am prepared!
+Aku! ...Aku tak ingin kehilanganmu, Sakamoto-sama. Tapi bila aku akan menjadi istri samurai, aku sudah siap!
 
 @143
-I don't want to make you a widow either. I fear that, out of that wish to spare my own life, my resolve at the crucial moment would weaken.
+Aku pun tak ingin menjadikanmu janda. Aku khawatir, karena keinginan menyayangi nyawaku itu, tekadku di saat krusial akan melemah.
 
 @144
-I will not get in your way! I, Sana, will be all right. If I would only hinder you, Ryōma-dono, I would rather die!
+Aku tak akan menghalangimu! Aku, Sana, akan baik-baik saja. Bila aku hanya akan menghalangimu, Ryōma-dono, lebih baik aku mati!
 
 @145
 Sana-san...
 
 @146
-Take her along\nLeave her behind
+Bawa dia serta\nTinggalkan dia
 
 @147
-I can't take you after all.
+Aku tetap tak bisa membawamu.
 
 @149
-Come with me. Don't blame me if you regret it.
+Ikutlah denganku. Jangan salahkan aku bila kau menyesal.
 
 @151
-Um...
+Ehm...
 
 @153
-...Do you think it improper, a woman visiting a gentleman's room at such a late hour?
+...Apakah menurutmu tak pantas, perempuan mengunjungi kamar seorang lelaki pada jam selarut ini?
 
 @154
-Huh? Ah... no, not at all!
+Hah? Ah... tidak, sama sekali tidak!
 
 @155
-Truly?
+Sungguh?
 
 @157
-That's a relief. I've been agonising all this time over whether you'd think me a shameless girl.
+Syukurlah. Selama ini aku gelisah memikirkan apakah kau akan menganggapku gadis tak tahu malu.
 
 @158
 Ha ha...
 
 @159
-...Well then, g-good night.
+...Kalau begitu, s-selamat malam.
 
 @160
-"Good night"\n"Wait"
+"Selamat malam"\n"Tunggu"
 
 @161
-Good night.
+Selamat malam.
 
 @162
-Sana-san, wait a moment.
+Sana-san, tunggu sebentar.
 
 @164
-It's all right if the man does the visiting, isn't it?
+Tak apa bila lelakinya yang berkunjung, kan?
 
 @166
-I'm fond of you, Sana-san.
+Aku menyayangimu, Sana-san.
 
 @168
-Please stay with me always.
+Kumohon tetaplah bersamaku selalu.
 
 @169
-I'm so happy...
+Aku bahagia sekali...
 
 @171
-Training at the Kōbe Naval Training Institute
+Latihan di Institut Latihan Angkatan Laut Kōbe
 
 @173
-Sorry, Ryō-san, it's all so rushed.
+Maaf, Ryō-san, semuanya begitu terburu-buru.
 
 @174
-Not at all.
+Sama sekali tidak.
 
 @175
-I never thought we'd get a warship this smoothly.
+Aku tak menyangka kita mendapat kapal perang semulus ini.
 
 @180
-The ship to Ōsaka is leaving earlier than planned.
+Kapal ke Ōsaka berangkat lebih awal dari rencana.
 
 @181
-I wish this were our own ship.
+Kuharap ini kapal kita sendiri.
 
 @182
-Don't worry. It will take a while, but the warships will work out somehow.
+Jangan khawatir. Butuh waktu, tapi kapal perang akan beres entah bagaimana.
 
 @183
-Truly?
+Sungguh?
 
 @184
-Yes. Polish your skills until then.
+Ya. Asahlah kemampuanmu sampai saat itu.
 
 @185
-Hm? Is that her, the one you mentioned?
+Hm? Itu dia, yang kau sebutkan?
 
 @186
-Yes, the daughter of my teacher's house...
+Ya, putri rumah guruku...
 
 @187
-I'm Chiba Sana.
+Aku Chiba Sana.
 
 @188
-Did you pay your respects properly before leaving?
+Apa kau berpamitan dengan benar sebelum pergi?
 
 @189
-Y-yes, in fact...
+Y-ya, sebenarnya...
 
 @190
-Last night, her family...
+Tadi malam, keluarganya...
 
 @191
-Ryōma. I hear you're about to do some big work in Kōbe.
+Ryōma. Kudengar kau akan melakukan pekerjaan besar di Kōbe.
 
 @193
-How about it? At your age, it's about time you took a wife.
+Bagaimana? Di usiamu, sudah waktunya kau beristri.
 
 @194
-A wife... sir?
+Istri... Tuan?
 
 @196
-If you're willing...
+Bila kau bersedia...
 
 @197
-Father!
+Ayah!
 
 @198
-...What?
+...Apa?
 
 @199
-Nothing, n-nothing. ...Excuse me!
+Tidak, t-tidak ada. ...Permisi!
 
 @201
-Ryōma... what about you?
+Ryōma... bagaimana denganmu?
 
 @202
-You have a lot to do yourself, I know. I'm not asking for it right now. Even a verbal promise will do.
+Kau pun banyak yang harus dikerjakan, aku tahu. Aku tak memintanya sekarang. Janji lisan pun cukup.
 
 @203
-...Do you mean...
+...Maksud Tuan...
 
 @204
-Won't you take my girl?
+Maukah kau mengambil anakku?
 
 @205
-...Would someone like me really do?
+...Apakah orang sepertiku benar-benar pantas?
 
 @206
-She's of age, and she seems fond of you. I'd rest easy if you took her.
+Ia sudah cukup umur, dan tampaknya menyayangimu. Aku akan tenang bila kau mengambilnya.
 
 @207
-I'm all for it. I'd get to be Ryō-san's brother-in-law.
+Aku sangat setuju. Aku jadi bisa menjadi ipar Ryō-san.
 
 @208
-...Then I gratefully accept.
+...Kalau begitu aku menerimanya dengan hormat.
 
 @209
-Eh? I-I see! Well, ha ha ha! Splendid, splendid, a joyous day!
+Eh? B-begitukah! Nah, ha ha ha! Bagus, bagus, hari yang membahagiakan!
 
 @210
-Oh! Right, we drink tonight! Sana, did you hear that! Get the sake ready! Sana!
+Oh! Benar, malam ini kita minum! Sana, kau dengar itu! Siapkan sake! Sana!
 
 @212
 !! ...Sana?
 
 @213
-Never mind, leave her be. She must be overjoyed.
+Sudahlah, biarkan dia. Ia pasti sangat bahagia.
 
 @214
-Ha ha, I see! Well, this is wonderful!
+Ha ha, begitu! Nah, ini luar biasa!
 
 @215
-...So that's how it stands...
+...Jadi begitu keadaannya...
 
 @216
-Well, congratulations!
+Nah, selamat!
 
 @218
-Mind you, the wedding may be a good while off.
+Ingat, pernikahannya mungkin masih lama.
 
 @219
-I know.
+Aku tahu.
 
 @220
-Ryō-san, next we're going to Nagasaki.
+Ryō-san, berikutnya kita ke Nagasaki.
 
 @227
-Fellow Japanese about to come under foreign attack, and that's what they say! A narrow-minded pack of fools.
+Sesama orang Jepang hendak diserang orang asing, dan itu yang mereka katakan! Kawanan bodoh berpikiran sempit.
 

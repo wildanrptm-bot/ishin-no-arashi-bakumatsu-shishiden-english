@@ -1,177 +1,177 @@
 @1
-What is it?
+Ada apa?
 
 @2
-I'm going to fetch Kondō-san. Would you like to come along?
+Aku akan menjemput Kondō-san. Mau ikut?
 
 @4
-Shall we go?
+Mari kita pergi?
 
 @5
-By the way, where is Kondō-san?
+Ngomong-ngomong, di mana Kondō-san?
 
 @6
-At his lady's place.
+Di rumah perempuannya.
 
 @7
 Oh...
 
 @8
-Odd. We were supposed to meet here...
+Aneh. Kita seharusnya bertemu di sini...
 
 @9
-This is for Itō-sensei!
+Ini untuk Itō-sensei!
 
 @10
-Abe-san... Your sword can't cut me.
+Abe-san... Pedangmu tak bisa melukaiku.
 
 @11
-Curse you... Prepare yourself!
+Sialan kau... Siapkan dirimu!
 
 @12
-So Itō's faction is after us...!
+Jadi faksi Itō memburu kita...!
 
 @13
-Kondō-san is a target!
+Kondō-san adalah sasaran!
 
 @14
-If he's gone back ahead of us, that's bad!
+Bila ia sudah kembali lebih dulu, itu buruk!
 
 @16
-S2-san. Are you all right?
+S2-san. Kau tak apa-apa?
 
 @17
-Why did he run off without finishing you?
+Kenapa ia lari tanpa menghabisimu?
 
 @18
-Perhaps their real target is Kondō-san.
+Mungkin sasaran sebenarnya adalah Kondō-san.
 
 @19
-Let's hurry back!
+Mari cepat kembali!
 
 @20
-I have other work to attend to.
+Ada pekerjaan lain yang harus kutangani.
 
 @21
-I see. Good luck with your work, then.
+Begitu. Semoga berhasil dengan pekerjaanmu.
 
 @26
-S2-san! Okita-san has been attacked by an assassin!
+S2-san! Okita-san diserang pembunuh!
 
 @28
-What about Okita-san? Was he cut down?
+Bagaimana Okita-san? Apakah ia ditebas?
 
 @50
-Are you all right, Kondō-san?
+Kau tak apa-apa, Kondō-san?
 
 @53
-I know this is an emergency, but on no account must you push yourself and move about.
+Aku tahu ini keadaan darurat, tapi sama sekali kau tak boleh memaksakan diri bergerak.
 
 @74
-And in that moment, the Shinsengumi, the strongest band of swordsmen in the Bakumatsu, vanished from history...
+Dan pada saat itu, Shinsengumi, kumpulan pendekar pedang terkuat di Bakumatsu, lenyap dari sejarah...
 
 @89
-Yamazaki-kun, who was wounded, has suddenly taken a turn for the worse!
+Yamazaki-kun, yang terluka, tiba-tiba memburuk!
 
 @92
 Ah, Kondō-han, Hijikata-han... S2-han...
 
 @101
-Japan, however, splits into shogunate and loyalist camps and plunges into a quagmire of civil war lasting years.
+Namun Jepang terbelah menjadi kubu keshogunan dan kubu loyalis dan terjerumus ke rawa perang saudara selama bertahun-tahun.
 
 @102
-Which camp will win cannot be told here.
+Kubu mana yang menang tak bisa diceritakan di sini.
 
 @103
-All that is certain is that Japan's national strength, exhausted here, would not recover for a long time.
+Yang pasti hanyalah kekuatan nasional Jepang, yang terkuras di sini, tak akan pulih untuk waktu lama.
 
 @105
-Japan, however, splits into shogunate and loyalist camps and plunges into a quagmire of civil war lasting years.
+Namun Jepang terbelah menjadi kubu keshogunan dan kubu loyalis dan terjerumus ke rawa perang saudara selama bertahun-tahun.
 
 @106
-Which camp will win cannot be told here.
+Kubu mana yang menang tak bisa diceritakan di sini.
 
 @107
-All that is certain is that Japan's national strength, exhausted here, would not recover for a long time.
+Yang pasti hanyalah kekuatan nasional Jepang, yang terkuras di sini, tak akan pulih untuk waktu lama.
 
 @109
-Japan, however, splits into shogunate and loyalist camps and plunges into a quagmire of civil war lasting years.
+Namun Jepang terbelah menjadi kubu keshogunan dan kubu loyalis dan terjerumus ke rawa perang saudara selama bertahun-tahun.
 
 @110
-Which camp will win cannot be told here.
+Kubu mana yang menang tak bisa diceritakan di sini.
 
 @111
-All that is certain is that Japan's national strength, exhausted here, would not recover for a long time.
+Yang pasti hanyalah kekuatan nasional Jepang, yang terkuras di sini, tak akan pulih untuk waktu lama.
 
 @112
-The Four Wise Lords, appointed councillors of the new government, wage a heated war of words over the future course of politics.
+Empat Tuan Bijak, yang diangkat menjadi anggota dewan pemerintahan baru, berdebat sengit soal arah politik ke depan.
 
 @113
-Satsuma's Shimazu Hisamitsu, with Saigō and Ōkubo pulling the strings behind him, calls for punishing the Tokugawa, but is silenced by a single shout from Tosa's Yamauchi Yōdō...
+Shimazu Hisamitsu dari Satsuma, dengan Saigō dan Ōkubo menarik tali di belakangnya, menyerukan penghukuman Tokugawa, tapi dibungkam oleh satu bentakan Yamauchi Yōdō dari Tosa...
 
 @114
-In the end, in view of the Tokugawa's real strength and the merit of this bold decision, Tokugawa Yoshinobu came to hold the seat of Sanyo to the Court.
+Akhirnya, mengingat kekuatan nyata Tokugawa dan jasa keputusan berani ini, Tokugawa Yoshinobu memegang jabatan Sanyo di Istana.
 
 @115
-Kyōto and Ōsaka came under the Court's direct control and the Three Lords became independent in Kai and Suruga. The shogunate's lands were greatly reduced, yet the real power of the main Tokugawa house was preserved.
+Kyōto dan Ōsaka berada di bawah kendali langsung Istana dan Tiga Tuan menjadi merdeka di Kai dan Suruga. Tanah keshogunan banyak dikurangi, namun kekuatan nyata keluarga utama Tokugawa dipertahankan.
 
 @116
-There is no room for doubt that Japan's new order will go on to be built under the Tokugawa's leadership.
+Tak ada keraguan bahwa tatanan baru Jepang akan dibangun di bawah kepemimpinan Tokugawa.
 
 @118
-Tokugawa Yoshinobu, Sanyo to the Court, still has mountains of problems at home and abroad, and his path ahead is hard.
+Tokugawa Yoshinobu, Sanyo di Istana, masih punya segunung masalah di dalam dan luar negeri, dan jalannya ke depan berat.
 
 @121
-On this day, the shogunate issued the order of battle for the Satsuma Expedition.
+Pada hari ini, keshogunan mengeluarkan perintah tempur untuk Ekspedisi Satsuma.
 
 @122
-Satsuma, alarmed by Oguri's policy of subduing the great domains, publicly declared its support for the shogunate,
+Satsuma, yang terkejut oleh kebijakan Oguri menundukkan han-han besar, secara terbuka menyatakan dukungan pada keshogunan,
 
 @123
-but it came to light that it was secretly sheltering the remnants of the sonnō faction and working to stir up the other domains against the shogunate.
+tapi terbongkar bahwa ia diam-diam melindungi sisa-sisa faksi sonnō dan bekerja menghasut han-han lain melawan keshogunan.
 
 @124
-The shogunate sent an inquiry mission to Kagoshima, but the Satsuma Domain refused it entry.
+Keshogunan mengirim misi penyelidikan ke Kagoshima, tapi Han Satsuma menolak masuknya.
 
 @125
-Then a shogunate spy was brutally murdered, and Shōgun Yoshinobu judged that there was no room left for hesitation.
+Lalu seorang mata-mata keshogunan dibunuh secara kejam, dan Shōgun Yoshinobu menilai tak ada lagi ruang untuk ragu.
 
 @128
-On this day, the shogunate, which had been sensing signs of Satsuma's defection, issued the order of battle for the third Chōshū Expedition.
+Pada hari ini, keshogunan, yang telah merasakan tanda-tanda pembelotan Satsuma, mengeluarkan perintah tempur untuk Ekspedisi Chōshū ketiga.
 
 @129
-Seeing that the Court manoeuvres of Ōkubo and Iwakura were not going as planned and that the lords were cold towards joining the anti-shogunate alliance, the shogunate council made a last gamble.
+Melihat bahwa manuver Istana Ōkubo dan Iwakura tak berjalan sesuai rencana dan para tuan dingin terhadap bergabungnya aliansi anti-keshogunan, dewan keshogunan mengambil pertaruhan terakhir.
 
 @130
-Chōshū, utterly exhausted by the previous expedition, had no strength left to repel it.
+Chōshū, yang habis terkuras oleh ekspedisi sebelumnya, tak punya kekuatan tersisa untuk menghalaunya.
 
 @133
-The loyalist shishi lost their refuge and were captured one after another.
+Para shishi loyalis kehilangan tempat berlindung dan ditangkap satu demi satu.
 
 @135
-Shōgun Yoshinobu still has mountains of problems at home and abroad, and his path ahead is hard.
+Shōgun Yoshinobu masih punya segunung masalah di dalam dan luar negeri, dan jalannya ke depan berat.
 
 @138
-Three days later, the ship anchored off Yokohama in the evening. The sick and wounded were taken into the medical institute in Yokohama, and the remaining Shinsengumi went on to Shinagawa.
+Tiga hari kemudian, kapal berlabuh di lepas Yokohama pada sore hari. Yang sakit dan terluka dibawa ke lembaga medis di Yokohama, dan sisa Shinsengumi melanjutkan ke Shinagawa.
 
 @139
-Renamed the Kōyō Chinbutai, they fought the new government army but were soon defeated.
+Diganti nama menjadi Kōyō Chinbutai, mereka bertempur melawan pasukan pemerintahan baru tapi segera dikalahkan.
 
 @140
-After returning to Edo...
+Setelah kembali ke Edo...
 
 @141
-Kondō Isami took up position at Nagareyama, hoping for another confrontation, but was attacked by the new government army and defeated, and gave himself up. He was executed at the Itabashi execution ground.
+Kondō Isami mengambil posisi di Nagareyama, berharap pertempuran lain, tapi diserang pasukan pemerintahan baru dan dikalahkan, lalu menyerahkan diri. Ia dihukum mati di tempat eksekusi Itabashi.
 
 @142
-Okita Sōji's chronic consumption worsened and, despite Matsumoto Ryōjun's treatment, he ended his life at the age of 25.
+TBC kronis Okita Sōji memburuk dan, meski dirawat Matsumoto Ryōjun, ia mengakhiri hidupnya pada usia 25 tahun.
 
 @143
-Nagakura Shinpachi, together with Harada Sanosuke, parted ways with Kondō and the others. He joined the old shogunate army and fought in Aizu and elsewhere, then returned to the Matsumae Domain and lived out his natural life in Hokkaidō.
+Nagakura Shinpachi, bersama Harada Sanosuke, berpisah dari Kondō dan yang lain. Ia bergabung dengan pasukan bekas keshogunan dan bertempur di Aizu dan tempat lain, lalu kembali ke Han Matsumae dan menghabiskan hidupnya di Hokkaidō.
 
 @144
-Saitō Hajime distinguished himself in the Boshin War as leader of the Shinsengumi. When the fighting ended he entered the Metropolitan Police and won distinction in the Satsuma Rebellion. He lived out his days in the land of Aizu.
+Saitō Hajime menonjol dalam Perang Boshin sebagai pemimpin Shinsengumi. Setelah pertempuran berakhir ia masuk Kepolisian Metropolitan dan meraih kehormatan dalam Pemberontakan Satsuma. Ia menghabiskan hari-harinya di tanah Aizu.
 
 @145
-And Hijikata Toshizō joined the old shogunate fleet led by Enomoto Takeaki and fought the new government army at Goryōkaku. Advancing as if seeking a place to die, he was struck by an enemy bullet and killed.
+Dan Hijikata Toshizō bergabung dengan armada bekas keshogunan pimpinan Enomoto Takeaki dan bertempur melawan pasukan pemerintahan baru di Goryōkaku. Maju seolah mencari tempat mati, ia tertembak peluru musuh dan tewas.
 

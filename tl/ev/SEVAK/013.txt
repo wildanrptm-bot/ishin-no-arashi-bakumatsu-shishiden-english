@@ -1,261 +1,261 @@
 @0
-Well then, I'll be off.
+Kalau begitu, aku pergi dulu.
 
 @1
-Yes, I'll be fine from here.
+Ya, dari sini aku baik-baik saja.
 
 @2
-Be sure to cut down that Katsu bastard for me.
+Pastikan kau menebas Katsu terkutuk itu untukku.
 
 @4
-Hello? Is nobody here?
+Halo? Tak ada orang?
 
 @5
-Eek!
+Ih!
 
 @6
-Whoa, are you all right?
+Wah, kau tak apa-apa?
 
 @8
-Isn't the master of the house in?
+Apa tuan rumah tidak ada?
 
 @10
-What's this?
+Apa ini?
 
 @11
 Hee hee.
 
 @13
-...I've taken a liking to this man.
+...Aku jadi suka pada orang ini.
 
 @14
-Hey, hey?
+Hei, hei?
 
 @15
-I'm Omoto. Pleased to meet you.
+Aku Omoto. Senang berkenalan.
 
 @16
-Omoto, is it?
+Omoto, ya?
 
 @17
-Come right in. The master will be back soon.
+Silakan masuk. Tuan rumah akan segera kembali.
 
 @19
-Sakamoto Ryōma! We've finally found you!
+Sakamoto Ryōma! Akhirnya kami menemukanmu!
 
 @20
-Damn, the domain's pursuers! So many of them!
+Sial, pengejar han! Banyak sekali!
 
 @21
-The domain's pursuers! So many of them!
+Pengejar han! Banyak sekali!
 
 @22
-Ha ha, did you think you could escape? Get him!
+Ha ha, kau kira bisa lolos? Tangkap dia!
 
 @23
-Tch!
+Cih!
 
 @24
-He's running! After him, after him!
+Ia lari! Kejar, kejar!
 
 @25
-Good, catch him between us! He has no way out now!
+Bagus, tangkap dia di antara kita! Tak ada jalan keluarnya sekarang!
 
 @26
-Damn!
+Sial!
 
 @27
-(Hey, over here!)
+(Hei, ke sini!)
 
 @28
 K-Kiyokawa-san?!
 
 @29
-And you are?
+Dan kau siapa?
 
 @30
-(Never mind that, hide in this tub!)
+(Sudahlah, sembunyi di bak ini!)
 
 @31
-Thank you!
+Terima kasih!
 
 @33
-There he is! Huh? No, wrong man!
+Itu dia! Hah? Bukan, orang salah!
 
 @34
-What is the matter?
+Ada apa?
 
 @35
-...Did a big man who looked like a rōnin pass this way?
+...Apa ada orang besar yang tampak seperti rōnin lewat sini?
 
 @36
-One who looked like a rōnin? ...Ah! You mean the samurai who dashed in a great hurry into those bushes over there?
+Yang tampak seperti rōnin? ...Ah! Maksudmu samurai yang bergegas ke semak-semak sana?
 
 @37
-That's him! Don't let him get away, after him!
+Itu dia! Jangan biarkan lolos, kejar!
 
 @39
-...They're gone.
+...Mereka sudah pergi.
 
 @40
-...I'm obliged to you.
+...Aku berutang budi padamu.
 
 @41
-You're being hunted, it seems.
+Kau sedang diburu, tampaknya.
 
 @42
-You're being hunted, it seems... Care to tell me why?
+Kau sedang diburu, tampaknya... Mau ceritakan kenapa?
 
 @43
-Tell him\nDon't tell him
+Ceritakan\nJangan ceritakan
 
 @44
-I'm Sakamoto Ryōma... I left Tosa without leave, so I'm being chased.
+Aku Sakamoto Ryōma... aku meninggalkan Tosa tanpa izin, jadi aku dikejar.
 
 @45
-Sakamoto of Tosa? Then you are of the Hokushin school?
+Sakamoto dari Tosa? Kalau begitu kau dari perguruan Hokushin?
 
 @46
-How do you know my name...?
+Bagaimana kau tahu namaku...?
 
 @47
-Ha ha ha, so it is! Anyone who doesn't know the Hokushin man Sakamoto who beat Katsura of Chōshū must be an impostor!
+Ha ha ha, benar! Siapa yang tak kenal Sakamoto dari Hokushin yang mengalahkan Katsura dari Chōshū, pasti penipu!
 
 @48
-Truth be told, I am Kiyokawa Hachirō of the Great Chiba, Hokushin school.
+Sebenarnya, aku Kiyokawa Hachirō dari Chiba Besar, perguruan Hokushin.
 
 @49
-You're from the same school!
+Kau dari perguruan yang sama!
 
 @51
-Ha ha, I'm a stranger to you. When you're hunted, you can't be too careful, is that it?
+Ha ha, aku orang asing bagimu. Saat diburu, kau tak boleh terlalu percaya, begitu?
 
 @52
-But there's no need to worry. I have no designs on you.
+Tapi tak perlu khawatir. Aku tak punya maksud buruk padamu.
 
 @53
-Tell him\nDon't tell him
+Ceritakan\nJangan ceritakan
 
 @54
-...I left my domain without leave, so I'm being chased.
+...Aku meninggalkan hanku tanpa izin, jadi aku dikejar.
 
 @55
-That accent is Tosa's... I too left my domain. I am Kiyokawa Hachirō of the Hokushin Ittō-ryū.
+Logat itu Tosa... Aku pun orang yang meninggalkan han. Aku Kiyokawa Hachirō dari Hokushin Ittō-ryū.
 
 @56
-The same school as mine?!
+Perguruan yang sama denganku?!
 
 @57
-What? And what is your name?
+Apa? Dan siapa namamu?
 
 @58
 Sakamoto... Ryōma.
 
 @59
-Oh, Sakamoto-kun! I've heard the rumours. They say you beat Katsura of Chōshū!
+Oh, Sakamoto-kun! Kudengar desas-desusnya. Kata mereka kau mengalahkan Katsura dari Chōshū!
 
 @60
-That was a fluke.
+Itu kebetulan.
 
 @61
-Ah, so you are Sakamoto-kun! I hear you are close to the young master of the Chiba Dōjō.
+Ah, jadi kau Sakamoto-kun! Kudengar kau dekat dengan tuan muda Dōjō Chiba.
 
 @63
-If you don't wish to talk, I won't force you. I am Kiyokawa Hachirō of the Hokushin Ittō-ryū. If you ever come to Edo, look me up.
+Bila kau tak mau bicara, aku tak akan memaksa. Aku Kiyokawa Hachirō dari Hokushin Ittō-ryū. Bila kau ke Edo, carilah aku.
 
 @64
-The Hokushin Ittō-ryū?! The same school?!
+Hokushin Ittō-ryū?! Perguruan yang sama?!
 
 @65
-What, the same school?!
+Apa, perguruan yang sama?!
 
 @66
-Are you truly of the Chiba school?
+Kau benar-benar dari perguruan Chiba?
 
 @67
-Then you must be of the Little Chiba. I'm Great Chiba, so it's no wonder we haven't met. In that case... that Tosa accent means you're Sakamoto-kun?
+Kalau begitu kau pasti dari Chiba Kecil. Aku dari Chiba Besar, jadi wajar kita belum bertemu. Kalau begitu... logat Tosa itu berarti kau Sakamoto-kun?
 
 @68
-You've found me out.
+Kau berhasil menebak.
 
 @69
-I've heard the rumours. They say you beat Katsura of Chōshū!
+Kudengar desas-desusnya. Kata mereka kau mengalahkan Katsura dari Chōshū!
 
 @70
-That was a fluke.
+Itu kebetulan.
 
 @71
-Still, it would be trouble if those fellows came back. At this rate, they may have the checkpoints everywhere covered too.
+Tetap saja, akan merepotkan bila orang-orang itu kembali. Kalau begini, mungkin pos-pos pemeriksaan pun mereka jaga semua.
 
 @72
-I can get you safely as far as Edo, if you like. Will you leave it to me?
+Aku bisa mengantarmu dengan aman sampai Edo, bila kau mau. Mau kau serahkan padaku?
 
 @73
-There doesn't seem to be anything else for it.
+Tampaknya tak ada jalan lain.
 
 @74
-Then get into the tub on this cart again. We'll slip through like this for a while.
+Kalau begitu naik lagi ke bak di gerobak ini. Kita akan menyelinap begini untuk sementara.
 
 @75
-Me too?
+Aku juga?
 
 @76
-You will pull this cart.
+Kau akan menarik gerobak ini.
 
 @77
-What?! Why me?!
+Apa?! Kenapa aku?!
 
 @134
-Me too?
+Aku juga?
 
 @135
-You will pull this cart.
+Kau akan menarik gerobak ini.
 
 @136
-What?! Why me?!
+Apa?! Kenapa aku?!
 
 @193
-Me too?
+Aku juga?
 
 @194
-You will pull this cart.
+Kau akan menarik gerobak ini.
 
 @195
-What?! Why me?!
+Apa?! Kenapa aku?!
 
 @200
-That should do.
+Seharusnya cukup.
 
 @201
-I was suffocating, I nearly died!
+Aku sesak napas, hampir mati!
 
 @202
-From here on, you will pass as my attendant.
+Mulai sekarang, kau akan berlaku sebagai pengiringku.
 
 @203
-You're well used to travelling.
+Kau sudah terbiasa bepergian.
 
 @204
-I toured the whole country rallying support. Gathering the rōnin who had fled their domains in Kyōto for an uprising there was my plan in the first place.
+Aku berkeliling seluruh negeri menggalang dukungan. Mengumpulkan para rōnin yang lari dari han di Kyōto untuk pemberontakan di sana memang rencanaku sejak awal.
 
 @206
-It failed because of Lord Shimazu's dithering, but I'm not giving up.
+Itu gagal karena kebimbangan Tuan Shimazu, tapi aku tak menyerah.
 
 @207
-Now, Edo is close. Don't let your guard down.
+Nah, Edo sudah dekat. Jangan lengah.
 
 @208
-You're safe now. The Chiba Dōjō should shelter you from here.
+Kau aman sekarang. Dōjō Chiba seharusnya bisa melindungimu dari sini.
 
 @209
-...I'm in your debt.
+...Aku berutang budi padamu.
 
 @210
-Not at all, we're fellow loyalists. Think nothing of it. I have a private academy in Nihonbashi. Come and see me if you ever need anything.
+Sama sekali tidak, kita sesama loyalis. Jangan pikirkan. Aku punya akademi pribadi di Nihonbashi. Datanglah menemuiku bila kau butuh sesuatu.
 
 @211
-Thank you.
+Terima kasih.
 
 @212
-Then, until we meet again.
+Kalau begitu, sampai bertemu lagi.
 

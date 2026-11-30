@@ -1,23 +1,23 @@
 @0
-Y-you villains, you're gōshi, aren't you? You won't get away with this!
+K-kalian bajingan, kalian gōshi, bukan? Kalian tak akan lolos dari ini!
 
 @1
-It is for the country! I will have your life!
+Ini untuk negeri! Akan kuambil nyawamu!
 
 @2
-You don't know your place!!
+Kau tak tahu tempatmu!!
 
 @3
-Shingo! Take his head!
+Shingo! Ambil kepalanya!
 
 @4
-R-right!
+B-baik!
 
 @5
-Did we fail?!
+Apakah kita gagal?!
 
 @6
-You vermin! Die!
+Kau kutu! Mati!
 
 @8
 Shingo!

@@ -1,470 +1,470 @@
 @0
-Serve as Vice-Commander of the Shinsengumi, keeping the peace in Kyōto.
+Bertugas sebagai Wakil Komandan Shinsengumi, menjaga ketertiban Kyōto.
 
 @2
-Toshi-san, I've taken in some new men.
+Toshi-san, aku sudah menerima beberapa orang baru.
 
 @4
-The Shinsengumi's strength rose by 3!
+Kekuatan Shinsengumi naik 3!
 
 @5
-Toshi-san, now the Shinsengumi's real work begins.
+Toshi-san, sekarang pekerjaan sebenarnya Shinsengumi dimulai.
 
 @6
-Yes. It begins now.
+Ya. Dimulai sekarang.
 
 @7
-Ōishi Kuwajirō, at your service.
+Ōishi Kuwajirō, siap melayani.
 
 @8
-My name is Abe Jūrō.
+Namaku Abe Jūrō.
 
 @9
-Ogata Shuntarō here.
+Ogata Shuntarō di sini.
 
 @10
-Ōishi-kun, you'll go to the front line at once. Abe-kun, I'd like you to research gunnery. Ogata-kun seems best suited to be an inspector.
+Ōishi-kun, kau langsung ke garis depan. Abe-kun, aku ingin kau meneliti ilmu meriam. Ogata-kun tampaknya paling cocok menjadi pengawas.
 
 @11
-I'll cut them down left and right.
+Akan kutebas mereka di sana-sini.
 
 @12
-Leave it to me.
+Serahkan padaku.
 
 @13
-Understood.
+Mengerti.
 
 @14
-By the way, I overheard a rumour...
+Ngomong-ngomong, aku mendengar desas-desus...
 
 @16
-They say a band of levy-takers is lying low around Nishijin and Nijō.
+Kata mereka gerombolan penagih iuran bersembunyi di sekitar Nishijin dan Nijō.
 
 @17
 Hm...
 
 @18
-(For the time being, I'll patrol mainly around Nishijin and Nijō Castle.)
+(Untuk sementara, aku akan berpatroli terutama di sekitar Nishijin dan Kastil Nijō.)
 
 @19
-Patrol and gather information.\n(Key areas: Kawaramachi, Nakagyō, Nishijin, Nijō Castle)
+Patroli dan kumpulkan informasi.\n(Area utama: Kawaramachi, Nakagyō, Nishijin, Kastil Nijō)
 
 @20
-Shinsengumi. Official inspection!
+Shinsengumi. Pemeriksaan resmi!
 
 @21
-What? Shinsengumi?
+Apa? Shinsengumi?
 
 @22
-All of you, come with us to headquarters.
+Kalian semua, ikut kami ke markas.
 
 @23
-All of you, you're coming with us to headquarters.
+Kalian semua, ikut kami ke markas.
 
 @24
-Don't mess with us! Come outside!
+Jangan main-main dengan kami! Keluar!
 
 @26
-Hijikata Toshizō's renown rose by 40!
+Nama besar Hijikata Toshizō naik 40!
 
 @27
 Shinsengumi!
 
 @28
-Give up! We know everything.
+Menyerahlah! Kami tahu semuanya.
 
 @29
-Damn! We've been found out!
+Sial! Kita ketahuan!
 
 @31
-Hijikata Toshizō's renown rose by 30!
+Nama besar Hijikata Toshizō naik 30!
 
 @32
-Official inspection!
+Pemeriksaan resmi!
 
 @33
-Official inspection!
+Pemeriksaan resmi!
 
 @34
-!? No way... damn!
+!? Tidak mungkin... sial!
 
 @35
-He's fled out the back, don't let him escape!
+Ia kabur lewat belakang, jangan biarkan lolos!
 
 @36
-He's fled out the back, don't let him escape!
+Ia kabur lewat belakang, jangan biarkan lolos!
 
 @38
-Hijikata Toshizō's renown rose by 20!
+Nama besar Hijikata Toshizō naik 20!
 
 @39
-Toshi-san, today I'm meeting senior retainers of the domains at the Ichiriki in Gion. Come with me.
+Toshi-san, hari ini aku menemui para pejabat tinggi han di Ichiriki di Gion. Ikutlah.
 
 @41
-No, I have corps duties.
+Tidak, aku punya tugas korps.
 
 @42
-I see. Then I leave the rest to you.
+Begitu. Kalau begitu sisanya kuserahkan padamu.
 
 @43
-Let's go.
+Ayo.
 
 @44
-Toshima Kihei, official liaison of the Aizu Domain.
+Toshima Kihei, penghubung resmi Han Aizu.
 
 @45
-Ohara Tesshin, house elder of the Ōgaki Domain.
+Ohara Tesshin, tetua rumah Han Ōgaki.
 
 @46
-Sakai Magohachirō, house elder of the Kuwana Domain.
+Sakai Magohachirō, tetua rumah Han Kuwana.
 
 @47
-Okamoto Hansuke, house elder of the Hikone Domain.
+Okamoto Hansuke, tetua rumah Han Hikone.
 
 @48
-These are men of the Shinsengumi, serving under our domain.
+Ini orang-orang Shinsengumi, mengabdi di bawah han kami.
 
 @49
-Kondō Isami, Commander of the Shinsengumi.
+Kondō Isami, Komandan Shinsengumi.
 
 @50
 Hijikata Toshizō.
 
 @51
-We would have you give your all to keep the peace in Kyōto.
+Kami ingin kalian mengerahkan seluruh tenaga menjaga ketertiban Kyōto.
 
 @52
-Understood.
+Mengerti.
 
 @53
-Persuade everyone\nLeave at once
+Bujuk semua orang\nSegera pergi
 
 @54
-(Kondō-san, this is a good chance to make our presence felt.)
+(Kondō-san, ini kesempatan bagus memperlihatkan keberadaan kita.)
 
 @56
-I would like to take this opportunity to set out our convictions to you all.
+Aku ingin memanfaatkan kesempatan ini untuk menyampaikan keyakinan kami pada kalian semua.
 
 @59
-As you say, I shall return to my corps duties at once.
+Seperti yang Tuan katakan, aku akan segera kembali ke tugas korps.
 
 @60
-Then, we take our leave.
+Kalau begitu, kami permisi.
 
 @61
-Toshi-san. It seems Arakida was a spy after all.
+Toshi-san. Tampaknya Arakida ternyata mata-mata.
 
 @62
-Yes.\nWell, he's dead now.\nNo use worrying about it.
+Ya.\nYah, ia sudah mati.\nTak ada gunanya dikhawatirkan.
 
 @63
-Of course, if there are other spies, I'll show no mercy.
+Tentu, bila ada mata-mata lain, aku tak akan memberi ampun.
 
 @65
-Toshi-san. It seems that wretch Arakida has given himself away. What shall we do?
+Toshi-san. Tampaknya bajingan Arakida itu membuka kedoknya sendiri. Apa yang harus kita lakukan?
 
 @66
-Execute him\nOverlook it
+Hukum mati dia\nAbaikan
 
 @67
-Needless to say...
+Tak perlu dikatakan...
 
 @68
-I'll leave the punishment to you. Arakida is at the Yagi residence now.
+Hukumannya kuserahkan padamu. Arakida ada di kediaman Yagi sekarang.
 
 @69
-Nagakura-kun, Saitō-kun, come here.
+Nagakura-kun, Saitō-kun, ke sini.
 
 @72
-Arakida-kun, I have to cut you down. You know why, I trust?
+Arakida-kun, aku harus menebasmu. Kau tahu alasannya, kurasa?
 
 @74
-Don't let him get away.
+Jangan biarkan ia lolos.
 
 @75
-There may still be spies in the corps.
+Mungkin masih ada mata-mata di dalam korps.
 
 @76
-Patrol and gather information.\n(Key areas: Kawaramachi, Mibu, Nishijin, Nijō Castle)
+Patroli dan kumpulkan informasi.\n(Area utama: Kawaramachi, Mibu, Nishijin, Kastil Nijō)
 
 @77
-Let's wait and see for a while.
+Mari kita lihat dulu untuk sementara.
 
 @78
-Hm... I see.
+Hm... begitu.
 
 @80
-(Kusunoki Kojūrō, who died in the line of duty the other day, is suspected of having been a spy...)
+(Kusunoki Kojūrō, yang gugur dalam tugas beberapa hari lalu, dicurigai sebagai mata-mata...)
 
 @81
-(Well, it's all over now.)
+(Yah, semuanya sudah berakhir.)
 
 @82
-That Kusunoki Kojūrō seems to have been a suspicious one.
+Kusunoki Kojūrō itu tampaknya mencurigakan.
 
 @85
-Hijikata-san! Kusunoki Kojūrō has run away. What shall we do?
+Hijikata-san! Kusunoki Kojūrō melarikan diri. Apa yang harus kita lakukan?
 
 @86
-Pursue\nOverlook it
+Kejar\nAbaikan
 
 @87
-Leaving the corps is not permitted. Harada-kun, after him.
+Meninggalkan korps tidak diizinkan. Harada-kun, kejar dia.
 
 @89
-There he is!
+Itu dia!
 
 @90
-Damn...\nFound me!
+Sial...\nKetemu aku!
 
 @91
-Leave him be.
+Biarkan dia.
 
 @92
-Cough! Cough!
+Uhuk! Uhuk!
 
 @93
-What's wrong? Caught a cold?
+Ada apa? Masuk angin?
 
 @94
-Cough! No... Kyōto's winters are cold.
+Uhuk! Tidak... Musim dingin Kyōto dingin.
 
 @95
-Sickness gets in the way of duty. Rest early today.
+Sakit menghalangi tugas. Beristirahatlah lebih awal hari ini.
 
 @98
-Ah-choo!!!\nDamn it!
+Hatsyi!!!\nSialan!
 
 @99
-Hey, what is it, Sanosuke?\nCaught a cold?\nThey say fools never catch colds, though.
+Hei, ada apa, Sanosuke?\nMasuk angin?\nKata mereka orang bodoh tak pernah masuk angin, sih.
 
 @100
-Get off it.\nIt was freezing on patrol the other day, and I've been under the weather ever since.
+Sudahlah.\nHari itu dingin sekali saat patroli, dan sejak itu aku tak enak badan.
 
 @101
-Sniff... Oh, Harada-shan, you've a cold too...? Me too... sniff... my nose is all blocked...
+Hap... Oh, Harada-shan, kau juga masuk angin...? Aku juga... hap... hidungku tersumbat semua...
 
 @102
-What, Sōji too?\nHonestly. What good are you, captains, all in that state?
+Apa, Sōji juga?\nSungguh. Apa gunanya kalian, para kapten, semua begitu?
 
 @103
-S-sorry...
+M-maaf...
 
 @104
-Hey, what's the matter?\nYou all look rather unwell.
+Hei, ada apa?\nKalian semua tampak kurang sehat.
 
 @105
-Well, colds are going around, you see...
+Yah, masuk angin sedang merebak, sih...
 
 @106
-Fools!!\nMen of the Shinsengumi, laid low by a cold?!\nYou lack spirit, spirit!
+Bodoh!!\nOrang Shinsengumi, tumbang karena masuk angin?!\nKalian kurang semangat, semangat!
 
 @107
-Well, I can't say spirit will help...
+Yah, kurasa semangat tak banyak membantu...
 
 @108
-No, a cold is cured by willpower.\nBesides, everyone has gone slack lately.\nRight, Toshi-san, show them an example.
+Tidak, masuk angin disembuhkan oleh tekad.\nLagipula, semua orang jadi longgar belakangan ini.\nBenar, Toshi-san, beri mereka contoh.
 
 @109
-M-me?!
+A-aku?!
 
 @110
-You there, draw water from the well into a bucket.\nVice-Commander Hijikata will now show everyone what spirit is.
+Kau, timba air dari sumur ke ember.\nWakil Komandan Hijikata akan menunjukkan pada semua apa itu semangat.
 
 @111
-W-water?! H-hey!
+A-air?! H-hei!
 
 @112
-Come, Toshi-san!\nShow them your spirit.
+Ayo, Toshi-san!\nTunjukkan semangatmu.
 
 @113
-No choice...\nTurn it back on Kondō-san
+Tak ada pilihan...\nBalikkan pada Kondō-san
 
 @114
-All right, I'll do it!\nWatch closely!
+Baiklah, akan kulakukan!\nPerhatikan baik-baik!
 
 @115
-Yaaah! (Splash!)\nHraaah! (Splooosh!)\nU-ugh!!
+Yaaah! (Byur!)\nHraaah! (Byuuur!)\nU-ugh!!
 
 @116
 Ugh... brrr...
 
 @117
-Wow...
+Wah...
 
 @118
-Splendid! Everyone, did you see? With this spirit we'll blow the cold away! Now, Harada, you go too.
+Luar biasa! Semua, kalian lihat? Dengan semangat ini masuk angin akan terhempas! Nah, Harada, kau juga.
 
 @119
-No, here it's Kondō-san who should set the example.\nThere's no better way to tighten up the slack in the corps.
+Tidak, di sini Kondō-san yang seharusnya memberi contoh.\nTak ada cara lebih baik untuk mengencangkan korps yang longgar.
 
 @120
-I-is that so...\nVery well! Watch closely!
+B-begitukah...\nBaiklah! Perhatikan baik-baik!
 
 @121
-Hraaah! (Splash!)\nYaaah! (Splooosh!)\nU-ugh!!
+Hraaah! (Byur!)\nYaaah! (Byuuur!)\nU-ugh!!
 
 @122
-Oh, that's our Commander!\nWhat tremendous spirit!
+Oh, itulah Komandan kita!\nSemangat yang luar biasa!
 
 @123
-...Of course.\nBrrr...
+...Tentu saja.\nBrrr...
 
 @124
-There, you've seen it.\nNow, Harada, you go too!\nBrrr...
+Nah, kalian sudah lihat.\nSekarang, Harada, kau juga!\nBrrr...
 
 @125
 Gah!!!
 
 @126
-After that, the men's screams never ceased, and colds spread further, sparing only Commander Kondō...
+Setelah itu, pekik pasukan tak pernah berhenti, dan masuk angin menyebar lebih jauh, hanya menyisakan Komandan Kondō...
 
 @135
-Uncle! Where's Brother Sōji?
+Paman! Di mana Kakak Sōji?
 
 @136
-Hm? Uncle?
+Hm? Paman?
 
 @137
-Hey, isn't Brother Sōji here?\nHe promised to play with me later.
+Hei, bukankah Kakak Sōji ada di sini?\nIa berjanji bermain denganku nanti.
 
 @138
-Oh, it's Ine-chan.\nSorry, sorry, I had some business.
+Oh, Ine-chan.\nMaaf, maaf, aku ada urusan.
 
 @139
-Honestly, everyone's waiting.\nThen I'll go on ahead.\nOh, it's the usual temple, all right?
+Sungguh, semua orang sudah menunggu.\nKalau begitu aku berangkat dulu.\nOh, kuil yang biasa, kan?
 
 @140
-Yes, yes.\nWell then, shall we go...\nHuh? Hijikata-san, were you there?
+Ya, ya.\nNah, mari kita pergi...\nEh? Hijikata-san, kau di situ?
 
 @141
-Don't "were you there" me...\nI've just been seeing to your visitor. And she called me "uncle", too.
+Jangan "kau di situ" padaku...\nAku baru saja menemui tamumu. Dan ia memanggilku "paman", juga.
 
 @142
-Heh heh...\nSo much for the demon Vice-Commander, ha ha.
+Heh heh...\nJadi begitu rupanya Wakil Komandan iblis, ha ha.
 
 @143
-Oh, why not come along too, Hijikata-san?\nI'm about to play tag with the children.\nOh, but...
+Oh, kenapa tidak ikut saja, Hijikata-san?\nAku akan bermain kejar-kejaran dengan anak-anak.\nOh, tapi...
 
 @144
-But what?
+Tapi apa?
 
 @145
-You're a demon all the time, Hijikata-san, so you'd always be "it"!\nHa ha ha!
+Kau selalu jadi iblis, Hijikata-san, jadi kau akan selalu jadi "pengejar"!\nHa ha ha!
 
 @146
-What?! You dare!
+Apa?! Berani sekali!
 
 @147
-Whoa! The demon, the demon!\nRun!
+Wah! Iblisnya, iblisnya!\nLari!
 
 @148
-Hey, wait, you rascal!\nPhew... I can never beat that one.
+Hei, tunggu, bocah nakal!\nFiuh... Aku tak pernah bisa menang dari yang itu.
 
 @149
-Tag, eh...\nI used to play it a lot myself back in Hino...
+Kejar-kejaran, ya...\nDulu aku sering bermain di Hino...
 
 @150
-Ah, Toshi-san.\nCome to the back room, quickly.
+Ah, Toshi-san.\nCepat ke kamar belakang.
 
 @151
-What is it, Kondō-san?
+Ada apa, Kondō-san?
 
 @152
-Today we're all going to play karuta.\nThings are always so grim around here. It's the New Year, and it will be good for fellowship and for deepening our knowledge of waka.
+Hari ini kita semua akan bermain karuta.\nSuasana di sini selalu muram. Ini Tahun Baru, dan ini baik untuk kebersamaan serta memperdalam pengetahuan waka kita.
 
 @153
-Karuta? We aren't children...
+Karuta? Kita bukan anak-anak...
 
 @154
-Come, don't say that.\nEveryone's already gathered.\nCome along, Toshi-san.
+Sudahlah, jangan bilang begitu.\nSemua sudah berkumpul.\nAyo, Toshi-san.
 
 @155
-Now then, let's begin.\nI hope you'll show off all the learning you've built up.
+Nah, mari kita mulai.\nKuharap kalian menunjukkan semua ilmu yang sudah kalian kumpulkan.
 
 @156
-Ah, karuta, it's been ages!\nI used to play a lot with my sister.
+Ah, karuta, sudah lama sekali!\nDulu aku sering bermain dengan kakakku.
 
 @157
-I'm rather particular about karuta myself.\nMy thrust was even called lightning fast.
+Aku cukup pemilih soal karuta.\nSeranganku bahkan disebut secepat kilat.
 
 @158
-Enough big talk, let's get started.
+Cukup besar mulut, mari kita mulai.
 
 @159
-You all seem confident, but how far can you keep up with me?
+Kalian semua tampak percaya diri, tapi sampai berapa lama bisa mengikutiku?
 
 @160
-...(Hmph, they're all fired up.)
+...(Hmph, mereka semua bersemangat.)
 
 @161
-Then Kondō-san will be the reader.
+Kalau begitu Kondō-san yang akan membacakan.
 
 @162
-Right, here we go.
+Baik, mari kita mulai.
 
 @163
 Hm...
 
 @164
-W-what is it, Commander?
+A-ada apa, Komandan?
 
 @165
-...\nNo, the writing is cursive and I can't read it.\nSorry, let's call it a day.
+...\nTidak, tulisannya kursif dan aku tak bisa membacanya.\nMaaf, mari kita sudahi sampai di sini.
 
 @166
-Wh-what was that...
+A-apa itu tadi...
 
 @167
 Oh...
 
 @168
-All right, found you, Yū-bō!\nNext, Toshi-bō is it.
+Baiklah, ketemu kau, Yū-bō!\nBerikutnya, Toshi-bō, ya.
 
 @169
-Now count to ten, all right?\n(Thump)\nOh, sorry...
+Sekarang hitung sampai sepuluh, ya?\n(Deg)\nOh, maaf...
 
 @171
-Ah! D-demon!\nN-no, Hijikata-san!
+Ah! I-iblis!\nB-bukan, Hijikata-san!
 
 @172
-Who's a demon!\nDon't you still have duties to do, Okita-kun?
+Siapa iblis!\nBukankah kau masih punya tugas, Okita-kun?
 
 @173
-Well, that's...
+Yah, itu...
 
 @174
-Well, I'll let it pass today.\nNow, let this demon join your game of tag.
+Yah, hari ini kubiarkan.\nNah, biarkan iblis ini ikut bermain kejar-kejaran dengan kalian.
 
 @175
-Yes, of course!\nReally, Hijikata-san, you're mean.\nIf you wanted to join, you should have said so sooner.
+Ya, tentu saja!\nSungguh, Hijikata-san, kau jahat.\nKalau mau ikut, katakan lebih awal.
 
 @176
-Come, playing with the children clears the mind.\nLet's play with all our might!
+Ayo, bermain dengan anak-anak menyegarkan pikiran.\nMari bermain sekuat tenaga!
 
 @177
-Seeing Hijikata play like a child again, Okita sensed the kindness in his heart...
+Melihat Hijikata bermain seperti anak kecil lagi, Okita merasakan kebaikan di hatinya...
 
 @178
-A fight, a fight!
+Perkelahian, perkelahian!
 
 @181
-You want to fight me?\nAll right, draw.
+Kau ingin melawanku?\nBaiklah, hunus.
 
 @182
-That's... Hitokiri Izō?!
+Itu... Hitokiri Izō?!
 
 @183
-You bastard, a vagrant like you!
+Dasar bajingan, gelandangan sepertimu!
 
 @184
 Hmph!!
 
 @185
-Gwah! Y-you bastard!
+Gwah! B-bajingan kau!
 
 @186
-?\nStill alive...
+?\nMasih hidup...
 
 @187
 Yaaah!
@@ -473,148 +473,148 @@ Yaaah!
 Hah!
 
 @189
-Ugh! Ow, ow, ow!
+Ugh! Aduh, aduh, aduh!
 
 @190
-(I can't cut him... why?)
+(Aku tak bisa menebasnya... kenapa?)
 
 @191
-Y-you bastard, remember this!
+B-bajingan, ingat ini!
 
 @192
-You won't get away!\n...Hm!
+Kau tak akan lolos!\n...Hm!
 
 @194
 Shinsengumi...!!
 
 @195
-You're Okada Izō, aren't you?
+Kau Okada Izō, bukan?
 
 @199
-Eeek!
+Iik!
 
 @200
-Heh heh heh, be my woman.\nYou can boast of being held by a sonnō shishi.
+Heh heh heh, jadilah perempuanku.\nKau bisa membanggakan diri dipeluk shishi sonnō.
 
 @201
-S-stop it, please!
+H-hentikan, kumohon!
 
 @202
-Ouch!\nY-you, you insulted a patriot who worries for the nation!
+Aduh!\nK-kau, kau menghina patriot yang mengkhawatirkan negeri!
 
 @203
-A lout like you is no shishi!
+Bajingan sepertimu bukan shishi!
 
 @204
-Wh-what!
+A-apa!
 
 @205
-Kneel down there!\nI'll cut you down for your insolence!
+Berlutut di situ!\nAkan kutabas kau karena kurang ajar!
 
 @207
-Shut up, don't butt in!
+Diam, jangan ikut campur!
 
 @208
 ...!!!
 
 @210
-Renown rose by 30!
+Nama besar naik 30!
 
 @212
-Official inspection.
+Pemeriksaan resmi.
 
 @213
-Tch, the Shinsengumi!
+Cih, Shinsengumi!
 
 @217
-Official inspection.
+Pemeriksaan resmi.
 
 @219
-It's empty.
+Kosong.
 
 @220
-(Nobody's here...)
+(Tak ada orang di sini...)
 
 @221
-(...We've been had! There's a spy in the corps!)
+(...Kita tertipu! Ada mata-mata di dalam korps!)
 
 @222
-It seems the Ibukiya affair was a false tip after all.
+Tampaknya perkara Ibukiya ternyata laporan palsu.
 
 @223
-A false tip?
+Laporan palsu?
 
 @224
-I went in a step ahead of you, and it was empty.
+Aku masuk selangkah lebih dulu dari kalian, dan tempatnya kosong.
 
 @225
-(...We've been had! There's a spy in the corps!)
+(...Kita tertipu! Ada mata-mata di dalam korps!)
 
 @226
-Toshi-san, have you a moment?
+Toshi-san, ada waktu sebentar?
 
 @228
-I'm going to take an adopted son.
+Aku akan mengangkat anak.
 
 @229
-An adopted son? Who?
+Anak angkat? Siapa?
 
 @230
-Tani-kun's boy.
+Anak Tani-kun.
 
 @231
-The son has no particular talent above others, does he?
+Anak itu tak punya bakat menonjol dibanding yang lain, kan?
 
 @232
-He is said to be Lord Itakura's illegitimate child. For some reason Tani-kun has taken him in as an adopted son.
+Kata mereka ia anak haram Tuan Itakura. Entah kenapa Tani-kun menampungnya sebagai anak angkat.
 
 @233
-Itakura, you say? That is a proper daimyō house of Bitchū-Matsuyama. Sounds fishy.
+Itakura, katamu? Itu wangsa daimyō yang pantas dari Bitchū-Matsuyama. Kedengarannya mencurigakan.
 
 @234
-No, it seems to be true. As one entrusted with the peace of Kyōto, I want an heir of proper blood.
+Tidak, tampaknya benar. Sebagai orang yang dipercaya menjaga ketertiban Kyōto, aku ingin pewaris dengan darah yang pantas.
 
 @236
-Do as you like. I've nothing to say about it.
+Lakukan sesukamu. Aku tak punya apa-apa untuk dikatakan.
 
 @237
-Good. I'll tell the others later.
+Bagus. Akan kukatakan pada yang lain nanti.
 
 @238
-The heir of the Shinsengumi ought to be a man of strong arm and fierce courage.
+Pewaris Shinsengumi seharusnya orang dengan lengan kuat dan keberanian ganas.
 
 @239
-Roughness alone won't do from now on. He too was raised by Tani-kun, an instructor of the Hōzōin-ryū. With some experience he'll come into his own.
+Kekasaran semata tak akan cukup mulai sekarang. Ia pun dibesarkan Tani-kun, pengajar Hōzōin-ryū. Dengan sedikit pengalaman ia akan berkembang.
 
 @240
-If you say that much, do as you please.
+Bila kau bilang sejauh itu, lakukan sesukamu.
 
 @243
-That rōnin...
+Rōnin itu...
 
 @244
-Call out to him\nLet him pass
+Tegur dia\nBiarkan lewat
 
 @250
-You there, why not quit manslaying and join the naval school?
+Kau di sana, kenapa tidak berhenti membunuh orang dan bergabung dengan sekolah angkatan laut?
 
 @253
-...A runaway rōnin.
+...Rōnin buronan.
 
 @260
-Hijikata-san. This man belongs to the shogunate's Naval Training Institute, set up not long ago. He's nothing suspicious.
+Hijikata-san. Orang ini anggota Institut Pelatihan Angkatan Laut keshogunan, yang didirikan belum lama ini. Ia tak mencurigakan.
 
 @261
-The shogunate's?
+Milik keshogunan?
 
 @262
-Sakamoto-san, a moment...
+Sakamoto-san, sebentar...
 
 @265
-(You can't wander about in that getup. We of the Shinsengumi are charged with policing the radical rōnin of Kyōto.)
+(Kau tak bisa berkeliling dengan pakaian begitu. Kami dari Shinsengumi bertugas menjaga ketertiban rōshi radikal di Kyōto.)
 
 @268
-...(Was I mistaken, then?)
+...(Jadi aku salah sangka?)
 
 @269
 Kondō-sensei.
@@ -623,167 +623,167 @@ Kondō-sensei.
 Ah, Tani-kun.
 
 @271
-There's something you should hear...
+Ada sesuatu yang harus Tuan dengar...
 
 @274
-...Now that his son has become Commander Kondō's adopted son, Tani acts as if he were the Commander's right-hand man.
+...Sekarang anaknya menjadi anak angkat Komandan Kondō, Tani bertindak seolah tangan kanan Komandan.
 
 @275
-What's troublesome is his habit of informing. Thanks to him, the men spend their days walking on eggshells around him.
+Yang merepotkan adalah kebiasaannya melapor. Karena dia, pasukan menghabiskan hari dengan berjalan hati-hati di dekatnya.
 
 @277
-Look, look, it's Hijikata-han and Okita-han of the Shinsengumi!
+Lihat, lihat, itu Hijikata-han dan Okita-han dari Shinsengumi!
 
 @278
-Yes. Hijikata-han is a fine man all right. That cold gaze is irresistible.
+Ya. Hijikata-han memang lelaki tampan. Tatapan dinginnya tak tertahankan.
 
 @280
-Heh heh, Shino has her eye on Okita-han.
+Heh heh, Shino mengincar Okita-han.
 
 @281
-So that is Okita-han...
+Jadi itu Okita-han...
 
 @282
-Careful, if you stand there in a daze you'll...
+Hati-hati, bila kau berdiri melamun di situ kau akan...
 
 @285
-P-please forgive us!
+A-ampuni kami!
 
 @286
-Er... I'm so, so sorry!
+Eh... aku sungguh, sungguh minta maaf!
 
 @287
-We're terribly sorry! This girl was gazing at Okita-han...
+Kami sangat menyesal! Gadis ini sedang menatap Okita-han...
 
 @288
-Ha ha ha! Sōji, you're quite the favourite. She was so busy looking at you she didn't see me.
+Ha ha ha! Sōji, kau cukup digemari. Ia begitu sibuk menatapmu sampai tak melihatku.
 
 @289
-N-no, that's not...
+B-bukan, itu bukan...
 
 @290
-Oh, honestly, the poor thing is trembling.
+Oh, sungguh, kasihan sekali ia gemetar.
 
 @291
-F-forgive me...
+A-ampuni aku...
 
 @292
-Fine. For Sōji's sake, I'll let it go.
+Baiklah. Demi Sōji, kubiarkan.
 
 @293
-Th-thank you!
+T-terima kasih!
 
 @294
-Thank you very much!
+Terima kasih banyak!
 
 @295
-No need to be so frightened. Hijikata-san is kind to women.
+Tak perlu begitu ketakutan. Hijikata-san baik pada perempuan.
 
 @296
-There's a reason he's kind, mind you.
+Ada alasannya kenapa ia baik, lho.
 
 @297
-Did you say something, Gen-san?
+Kau bilang sesuatu, Gen-san?
 
 @298
-No, no.
+Tidak, tidak.
 
 @299
-Sōji, let's go!
+Sōji, ayo!
 
 @301
-(...Don't Kyōto women go for a man of understated charm?)
+(...Bukankah perempuan Kyōto menyukai lelaki yang tenang menawan?)
 
 @302
-Tch, I'm kind to women too, you know.
+Cih, aku juga baik pada perempuan, tahu.
 
 @304
-W-what about me?
+K-aku bagaimana?
 
 @305
-Hijikata-san. I hear a new corps called the Mimawarigumi, to police rōnin, has been set up in Kyōto.
+Hijikata-san. Kudengar korps baru bernama Mimawarigumi, untuk menjaga ketertiban rōnin, telah dibentuk di Kyōto.
 
 @307
-They say it's an elite unit made up only of the sons of hatamoto. The Shinsengumi has a rival now.
+Kata mereka itu satuan elit yang hanya berisi putra-putra hatamoto. Shinsengumi sekarang punya saingan.
 
 @308
-The Mimawarigumi, eh...
+Mimawarigumi, ya...
 
 @309
-Takeda-kun says he'll give the men drill in Naganuma-ryū military science.
+Takeda-kun bilang ia akan memberi latihan ilmu militer Naganuma-ryū pada pasukan.
 
 @310
 Naganuma-ryū?
 
 @311
-The military code of Takeda Shingen of Kai. Leave it to me.
+Kode militer Takeda Shingen dari Kai. Serahkan padaku.
 
 @312
-Let's see what it amounts to.
+Mari lihat hasilnya.
 
 @313
-In that case, for the drill I need the war fan and command baton. I ask Kondō-sensei to lend them to me.
+Kalau begitu, untuk latihan aku butuh kipas perang dan tongkat komando. Aku minta Kondō-sensei meminjamkannya.
 
 @314
-Hm. The war fan was your gift in the first place. Very well.
+Hm. Kipas perang itu hadiahmu sendiri sejak awal. Baiklah.
 
 @315
-What is that?
+Apa itu?
 
 @316
-Takeda-kun had it made for me: a commander leading a force ought to own a fine war fan at least. Splendid, isn't it?
+Takeda-kun menyuruhnya dibuat untukku: komandan yang memimpin pasukan setidaknya harus punya kipas perang yang bagus. Hebat, bukan?
 
 @318
-What's this, what's this?
+Apa ini, apa ini?
 
 @319
-Hey, what's all this about?
+Hei, apa-apaan ini?
 
 @320
-From today I, Takeda Kanryūsai, will direct the military drill. I will show no mercy to slackers, so be warned.
+Mulai hari ini aku, Takeda Kanryūsai, akan memimpin latihan militer. Aku tak akan memberi ampun pada pemalas, jadi hati-hati.
 
 @321
-What did you say?
+Apa katamu?
 
 @322
-Who do you think you are?
+Kau kira kau siapa?
 
 @323
-I am not the one giving the orders. This war fan is the proof that I act in Kondō-sensei's name. Gentlemen, take these as Kondō-sensei's orders.
+Bukan aku yang memberi perintah. Kipas perang ini bukti bahwa aku bertindak atas nama Kondō-sensei. Tuan-tuan, anggap ini perintah Kondō-sensei.
 
 @326
-Now, everyone fall in!
+Nah, semua, baris!
 
 @327
-...I can't put up with this.
+...Aku tak bisa menahan ini.
 
 @328
-You there! What are you doing! Do you refuse Kondō-sensei's orders?!
+Kau di sana! Apa yang kau lakukan! Kau menolak perintah Kondō-sensei?!
 
 @329
-...(Damn!)
+...(Sial!)
 
 @330
-Ha ha ha. Takeda-kun is quite bold toward men of equal rank or higher. That's not easy to pull off.
+Ha ha ha. Takeda-kun cukup berani pada orang yang sederajat atau lebih tinggi. Itu tak mudah.
 
 @331
-"Indeed."\n"Not so."
+"Memang."\n"Tidak juga."
 
 @332
-Indeed.
+Memang.
 
 @333
-Hmph. A fox borrowing the tiger's might, that's all.
+Hmph. Rubah meminjam kekuatan macan, itu saja.
 
 @336
-Recruit men\nBuy cannon\nDistribute to the men
+Rekrut orang\nBeli meriam\nBagikan pada pasukan
 
 @339
-Time to buy the gunnery squad a proper cannon.
+Sudah waktunya membelikan satuan meriam sebuah meriam yang layak.
 
 @340
-The Shinsengumi's armament rose by 3!
+Persenjataan Shinsengumi naik 3!
 
 @343
-The Shinsengumi's exploits seem to have been recognised by Lord Matsudaira, the Protector of Kyōto.
+Tampaknya jasa Shinsengumi telah diakui Tuan Matsudaira, Pelindung Kyōto.
 

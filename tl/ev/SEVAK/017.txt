@@ -1,200 +1,200 @@
 @0
-On the road to Kyōto from Edo
+Di jalan menuju Kyōto dari Edo
 
 @1
-Head for Kyōto
+Menuju Kyōto
 
 @3
-Hm? That man...
+Hm? Orang itu...
 
 @4
-(Damn, he's the man I saw when I attacked Katsu.)
+(Sial, itu orang yang kulihat saat menyerang Katsu.)
 
 @5
-...Must have been my imagination.
+...Pasti hanya khayalanku.
 
 @7
-Hm? What's that crowd?
+Hm? Kerumunan apa itu?
 
 @8
-What do you mean, there's no lodging for me?!
+Apa maksudmu, tak ada penginapan untukku?!
 
 @9
-My apologies. It was an oversight on my part, as the officer in charge of lodgings.
+Maaf. Itu kelalaian saya sebagai petugas penginapan.
 
 @10
-If there's no lodging, I'll simply sleep in the open. But I know what I'll do about it.
+Bila tak ada penginapan, aku akan tidur di alam terbuka. Tapi aku tahu apa yang harus kulakukan.
 
 @11
-W-what are you doing?!
+A-apa yang kau lakukan?!
 
 @12
-Wa ha ha! A campfire goes with sleeping outdoors. There's no suitable wood, so I'll smash up this hut for firewood!
+Wa ha ha! Api unggun memang pas untuk tidur di luar. Tak ada kayu yang cocok, jadi akan kuhancurkan gubuk ini untuk kayu bakar!
 
 @13
-Gah ha ha ha! It burns nicely!
+Gah ha ha ha! Bakarnya bagus!
 
 @14
-F-fire! The post town is burning! S-somebody, put it out!
+A-api! Kota pos terbakar! S-seseorang, padamkan!
 
 @15
-Shut up! Don't get in my way!
+Diam! Jangan menghalangiku!
 
 @17
-Serizawa-dono, please stop this violence!
+Serizawa-dono, hentikan kekerasan ini!
 
 @18
-Wa ha ha, what fun, what fun!
+Wa ha ha, asyik, asyik!
 
 @19
-(...What an outrageous man.)
+(...Orang yang keterlaluan.)
 
 @20
-What do you mean, there's no lodging for me?!
+Apa maksudmu, tak ada penginapan untukku?!
 
 @21
-My apologies. It was an oversight on my part, as the officer in charge of lodgings.
+Maaf. Itu kelalaian saya sebagai petugas penginapan.
 
 @22
-If there's no lodging, I'll simply sleep in the open. But I know what I'll do about it.
+Bila tak ada penginapan, aku akan tidur di alam terbuka. Tapi aku tahu apa yang harus kulakukan.
 
 @23
-W-what are you doing?!
+A-apa yang kau lakukan?!
 
 @24
-Wa ha ha! A campfire goes with sleeping outdoors. There's no suitable wood, so I'll smash up this hut for firewood!
+Wa ha ha! Api unggun memang pas untuk tidur di luar. Tak ada kayu yang cocok, jadi akan kuhancurkan gubuk ini untuk kayu bakar!
 
 @25
-Gah ha ha ha! It burns nicely!
+Gah ha ha ha! Bakarnya bagus!
 
 @26
-F-fire! The post town is burning! S-somebody, put it out!
+A-api! Kota pos terbakar! S-seseorang, padamkan!
 
 @27
-Shut up! Don't get in my way!
+Diam! Jangan menghalangiku!
 
 @29
-Serizawa-dono, please stop this violence!
+Serizawa-dono, hentikan kekerasan ini!
 
 @30
-Wa ha ha, what fun, what fun!
+Wa ha ha, asyik, asyik!
 
 @31
-(...What an outrageous man.)
+(...Orang yang keterlaluan.)
 
 @32
-Halt, halt!
+Berhenti, berhenti!
 
 @33
-Hm! You're a runaway rōnin, aren't you? State your home domain and name.
+Hm! Kau rōnin pelarian, bukan? Sebutkan han asalmu dan namamu.
 
 @34
-(The Tosa domain's hand has already reached here!)
+(Tangan Han Tosa sudah sampai di sini!)
 
 @35
-Ah! Trying to run, are you?!
+Ah! Mau lari, ya?!
 
 @36
-The Tōkaidō looks heavily guarded.
+Tōkaidō tampak dijaga ketat.
 
 @37
-Halt!
+Berhenti!
 
 @38
-Hm? You're a runaway rōnin, aren't you? State your home domain and name.
+Hm? Kau rōnin pelarian, bukan? Sebutkan han asalmu dan namamu.
 
 @39
-(The Tosa domain's hand has reached here already!)
+(Tangan Han Tosa sudah sampai di sini!)
 
 @40
-Ah! Trying to run?!
+Ah! Mau lari?!
 
 @41
-The Tōkaidō is heavily guarded.
+Tōkaidō dijaga ketat.
 
 @42
-Halt, halt!
+Berhenti, berhenti!
 
 @43
-You're a runaway rōnin, aren't you? Are you one of the Rōshigumi guarding the shōgun?
+Kau rōnin pelarian, bukan? Kau salah satu Rōshigumi yang menjaga shōgun?
 
 @44
-I got separated from the main body along the way.
+Aku terpisah dari rombongan utama di jalan.
 
 @45
-What a hopeless fellow. Go on through.
+Orang yang tak ada harapan. Lewatlah.
 
 @46
-Kiyokawa-san, I'm truly sorry, but I have some business to settle in Kyōto.
+Kiyokawa-san, sungguh maaf, tapi ada urusan yang harus kuselesaikan di Kyōto.
 
 @47
-Business?
+Urusan?
 
 @48
-There's someone I want to see.
+Ada orang yang ingin kutemui.
 
 @49
-I see. Then come back when your business is done.
+Begitu. Kalau begitu kembalilah bila urusanmu selesai.
 
 @50
-"Understood"\n"..."
+"Mengerti"\n"..."
 
 @52
-...I don't know whether I'll come back.
+...Aku tak tahu apakah akan kembali.
 
 @54
-Well, I'll think about it.
+Yah, akan kupikirkan.
 
 @55
-By the time you return, the loyalist rōnin army should have been born.
+Saat kau kembali, pasukan sukarelawan rōnin loyalis seharusnya sudah lahir.
 
 @56
-Yes, good luck to you.
+Ya, semoga berhasil.
 
 @57
-(Now, I must find Katsu-sensei.)
+(Nah, aku harus menemukan Katsu-sensei.)
 
 @58
-(Now, I must find the Tosa men.)
+(Nah, aku harus menemukan orang-orang Tosa.)
 
 @60
-Who was the rōnin who just left the corps?
+Siapa rōnin yang baru saja meninggalkan korps itu?
 
 @61
-Who knows, a deserter, probably. No matter. I meant to weed out the half-hearted sooner or later anyway.
+Entah, mungkin pembelot. Tak masalah. Lagipula aku memang berniat menyaring yang setengah hati cepat atau lambat.
 
 @62
-I'm sure that man was...
+Aku yakin orang itu adalah...
 
 @63
-You're Sakamoto Ryōma, the runaway from Tosa, aren't you?
+Kau Sakamoto Ryōma, pelarian dari Tosa, bukan?
 
 @64
-You lot don't give up.
+Kalian tak pernah menyerah.
 
 @65
-Rest easy, your crime has been pardoned. However, you must stay confined at the Kyōto residence for a while.
+Tenanglah, kejahatanmu sudah diampuni. Namun kau harus ditahan di kediaman Kyōto untuk sementara.
 
 @66
-For a while?
+Untuk sementara?
 
 @67
-Fifteen days.
+Lima belas hari.
 
 @68
-Seven days.
+Tujuh hari.
 
 @69
-Is that all?
+Hanya itu?
 
 @70
-They say a hatamoto himself put in a word with Lord Yōdō. Once your confinement ends, you'll even be allowed to travel in the Kinai. Be grateful.
+Kata mereka seorang hatamoto sendiri menyampaikan kata pada Tuan Yōdō. Begitu masa tahananmu berakhir, kau bahkan diizinkan bepergian di Kinai. Bersyukurlah.
 
 @71
-Katsu-sensei... thank you!
+Katsu-sensei... terima kasih!
 
 @72
-The outside air is sweet!
+Udara luar segar sekali!
 
 @73
 Oh, Ryōma!
@@ -203,53 +203,53 @@ Oh, Ryōma!
 Shūjirō-san!
 
 @75
-You're safe! Rest easy, your crime of leaving the domain has been forgiven!
+Kau selamat! Tenanglah, kejahatanmu meninggalkan han sudah diampuni!
 
 @76
-What?
+Apa?
 
 @77
-They say even Katsu-dono, a shogunate retainer, and Lord Shungaku of Echizen put in a word with Lord Yōdō! What on earth were you doing in Edo?
+Kata mereka bahkan Katsu-dono, pejabat keshogunan, dan Tuan Shungaku dari Echizen menyampaikan kata pada Tuan Yōdō! Apa yang sebenarnya kau lakukan di Edo?
 
 @78
 Ha ha.
 
 @79
-Only after fifteen days of confinement, mind you.
+Hanya setelah lima belas hari tahanan, tahu.
 
 @80
-Only after seven days of confinement, mind you.
+Hanya setelah tujuh hari tahanan, tahu.
 
 @82
-...I'll die of boredom.
+...Aku akan mati bosan.
 
 @83
-Don't complain. Getting off with such a light sentence for the grave crime of leaving the domain is unheard of.
+Jangan mengeluh. Lolos dengan hukuman seringan ini untuk kejahatan berat meninggalkan han itu tak pernah terdengar.
 
 @84
-...That's true.
+...Itu benar.
 
 @85
-The outside air is sweet!
+Udara luar segar sekali!
 
 @86
-Ryōma, is your confinement over?
+Ryōma, masa tahananmu sudah selesai?
 
 @87
-Just about.
+Hampir.
 
 @88
-Oh yes, do you know about the rōnin corps that came up to Kyōto to guard the shōgun?
+Oh ya, apa kau tahu korps rōnin yang naik ke Kyōto untuk menjaga shōgun?
 
 @90
-Yes.
+Ya.
 
 @92
-If you don't, there's no use telling you...
+Bila kau tak tahu, tak ada gunanya kuceritakan...
 
 @93
-They say most of that rōnin corps went back to Edo.
+Kata mereka sebagian besar korps rōnin itu kembali ke Edo.
 
 @95
-In the end, apparently Kiyokawa's persuasion failed or something... I don't know the details myself. They say part of the Rōshigumi stayed in Kyōto and began policing the sonnō-jōi rōnin.
+Akhirnya, tampaknya bujukan Kiyokawa gagal atau bagaimana... aku sendiri tak tahu detailnya. Kata mereka sebagian Rōshigumi tinggal di Kyōto dan mulai menertibkan rōnin sonnō-jōi.
 

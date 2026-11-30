@@ -1,489 +1,489 @@
 @0
-Studying naval skills in Edo as Katsu's disciple
+Belajar ilmu kelautan di Edo sebagai murid Katsu
 
 @1
-Train at the Tsukiji Naval Drill School\n(Goal: Navigation 20)
+Berlatih di Sekolah Latihan Angkatan Laut Tsukiji\n(Tujuan: Navigasi 20)
 
 @3
-The next morning...
+Keesokan paginya...
 
 @4
-Ryō-san! Ryō-san, wake up!
+Ryō-san! Ryō-san, bangun!
 
 @5
-Huh?
+Hah?
 
 @6
-You have a visitor!
+Ada tamu!
 
 @8
-It's Katsu Kaishū! A proper hatamoto, and he came without even an attendant!
+Itu Katsu Kaishū! Hatamoto sungguhan, dan ia datang tanpa pengiring pun!
 
 @10
-Oh, here you are!
+Oh, kau di sini!
 
 @11
 Ah!
 
 @12
-How long are you going to sleep? Let's go.
+Sampai kapan kau tidur? Ayo.
 
 @13
-Where to?
+Ke mana?
 
 @14
-You've signed on as disciple to me, the Navy Commissioner. Where else would we go but where the warships are?
+Kau sudah menjadi muridku, Komisaris Angkatan Laut. Mau ke mana lagi kalau bukan ke tempat kapal perang?
 
 @15
-Will you show me the ships?!
+Kau akan menunjukkan kapalnya padaku?!
 
 @16
-Of course! Now, hurry up and get ready!
+Tentu! Nah, cepat bersiap!
 
 @17
-Go\nDon't go
+Pergi\nJangan pergi
 
 @18
-Today I'm a bit...
+Hari ini aku agak...
 
 @19
-What are you grumbling about? A disciple should obey his master without fuss. Come on, let's go.
+Apa yang kau gerutukan? Murid harus menuruti gurunya tanpa banyak alasan. Ayo, kita pergi.
 
 @20
-What a pushy man.
+Orang yang memaksa sekali.
 
 @21
-A Black Ship...
+Kapal Hitam...
 
 @22
-I'll introduce you to your teacher. Hey, you there!
+Akan kuperkenalkan gurumu. Hei, kau di sana!
 
 @23
 Hm?
 
 @24
-This is Nakahama Manjirō. He was shipwrecked while fishing, rescued by an American ship, and lived over there for ten years.
+Ini Nakahama Manjirō. Ia karam saat mencari ikan, diselamatkan kapal Amerika, dan tinggal di sana sepuluh tahun.
 
 @25
-What? What is it?
+Apa? Ada apa?
 
 @26
-A new student, Sakamoto Ryōma-kun of Tosa.
+Murid baru, Sakamoto Ryōma-kun dari Tosa.
 
 @27
-Really? Tosa?! You're a Tosa man?!
+Benarkah? Tosa?! Kau orang Tosa?!
 
 @28
-Ah, of course! You're from Tosa too, Nakahama-kun!
+Ah, tentu! Kau juga dari Tosa, Nakahama-kun!
 
 @29
-Oh! From the Saitaniya!
+Oh! Dari Saitaniya!
 
 @30
-You know me?!
+Kau kenal aku?!
 
 @31
-Yeah! Ryōma the bedwetter!!
+Ya! Ryōma si tukang ngompol!!
 
 @32
-Idiot! Shh!!
+Bodoh! Ssst!!
 
 @33
-Bedwetter?
+Tukang ngompol?
 
 @34
-No, it's nothing at all... Who shouts that out loud?!
+Tidak, tidak ada apa-apa... Siapa yang meneriakkan itu di depan umum?!
 
 @35
-Sorry, sorry. You were famous, you know. You had that big sister, right?\nHow is she? Well?
+Maaf, maaf. Kau terkenal, tahu. Kau punya kakak perempuan itu, kan?\nBagaimana dia? Sehat?
 
 @36
-A-ah, yes.
+A-ah, ya.
 
 @37
-Haha! I see, I see. So you're that Ryōma! OK! I'll drill navigation and English into you thoroughly!
+Haha! Begitu, begitu. Jadi kau Ryōma itu! Baik! Akan kusuntik kau dengan navigasi dan bahasa Inggris sampai tuntas!
 
 @38
-(I don't remember this fellow at all...)
+(Aku sama sekali tak ingat orang ini...)
 
 @39
-Nakahama-kun, then I leave him to you.
+Nakahama-kun, kalau begitu kuserahkan dia padamu.
 
 @40
-Western Learning rose by 1!\nNavigation rose by 3!\nLanguages rose by 2!
+Ilmu Barat naik 1!\nNavigasi naik 3!\nBahasa naik 2!
 
 @41
-Hey, Ryōma, you've got real talent!
+Hei, Ryōma, kau benar-benar berbakat!
 
 @42
-Do I?
+Benarkah?
 
 @43
-Sure! The shogunate retainers can't understand a word I say.
+Tentu! Para pejabat keshogunan tak paham sepatah kata pun dari ucapanku.
 
 @44
-Well, that's because you speak only Tosa dialect and English...
+Yah, itu karena kau hanya bicara dialek Tosa dan bahasa Inggris...
 
 @47
-I hear you've been going to the shogunate's naval drill school?
+Kudengar kau pergi ke sekolah latihan angkatan laut keshogunan?
 
 @48
-That's right.
+Benar.
 
 @49
-Sakamoto-sama, are you a supporter of the shogunate?
+Sakamoto-sama, kau pendukung keshogunan?
 
 @50
-I dislike the shogunate, though.
+Aku tak suka keshogunan, sih.
 
 @51
-Isn't it strange for a loyalist like you, Sakamoto-sama, to become the disciple of the shogunate retainer Katsu-dono?
+Bukankah aneh bagi loyalis sepertimu, Sakamoto-sama, menjadi murid Katsu-dono, pejabat keshogunan?
 
 @52
-The world can't be split so easily into this faction or that.
+Dunia tak bisa dibagi begitu mudah ke faksi ini atau itu.
 
 @53
-I'll use anyone who can be used. And I'll become a disciple of any teacher I can respect, even an enemy.
+Aku akan memakai siapa pun yang bisa dipakai. Dan aku akan menjadi murid guru mana pun yang kuhormati, bahkan musuh.
 
 @54
-Then why do you keep company with that man who came back from abroad?
+Lalu kenapa kau bergaul dengan orang yang pulang dari luar negeri itu?
 
 @55
-You mean Nakahama Manjirō?
+Maksudmu Nakahama Manjirō?
 
 @56
-Right. We left the domain for the loyalist cause, so why are you studying foreign matters in a place like this?
+Benar. Kita meninggalkan han demi perjuangan loyalis, jadi kenapa kau mempelajari hal asing di tempat seperti ini?
 
 @57
-Knowing the enemy well is the basis of strategy.
+Mengenal musuh dengan baik adalah dasar siasat.
 
 @58
-I don't want to meddle, but the way you are now, Ryō-san, you can't be called a sonnō jōi shishi.
+Aku tak mau ikut campur, tapi dengan keadaanmu sekarang, Ryō-san, kau tak bisa disebut shishi sonnō jōi.
 
 @59
-Even to carry out jōi, there are steps to take. Take the long view. Soon I'll own a good many Black Ships like those, and take the shogunate and the foreigners alike by surprise.
+Bahkan untuk melaksanakan jōi, ada tahapannya. Pandanglah jauh ke depan. Sebentar lagi aku akan punya banyak Kapal Hitam seperti itu, dan mengejutkan keshogunan maupun orang asing.
 
 @60
-You always dodge the point with tall tales like that.
+Kau selalu menghindari inti dengan cerita besar begitu.
 
 @61
-Oh, Sakamoto-kun, is that you! You've come to Edo too!
+Oh, Sakamoto-kun, itu kau! Kau juga datang ke Edo!
 
 @62
 Takasugi-san!
 
 @63
-Perfect timing. Do you have a moment? I have something to tell you.
+Tepat sekali. Ada waktu? Ada yang ingin kusampaikan.
 
 @64
-Sure.
+Tentu.
 
 @65
-Not here. Let's change places.
+Bukan di sini. Mari pindah tempat.
 
 @66
-Heh heh, we're about to do something interesting. Will you join us?
+Heh heh, kami akan melakukan sesuatu yang menarik. Mau ikut?
 
 @67
-Something interesting?
+Sesuatu yang menarik?
 
 @68
-We burn down the foreign legation and cut down the minister!
+Kami akan membakar kedutaan asing dan menebas menterinya!
 
 @69
-What?!
+Apa?!
 
 @70
-A declaration of war. Provoke the foreigners and they will surely retaliate. We'll force the shogunate to carry out jōi!
+Pernyataan perang. Provokasi orang asing dan mereka pasti akan membalas. Kita paksa keshogunan melaksanakan jōi!
 
 @71
-"Sounds fun!"\n"Stop!"
+"Kedengarannya menyenangkan!"\n"Hentikan!"
 
 @72
-Sounds fun! Those swaggering foreigners need to be taught that some Japanese have backbone!
+Kedengarannya menyenangkan! Orang asing yang sombong itu perlu diajari bahwa ada orang Jepang yang punya nyali!
 
 @73
-Ha ha ha! Exactly!
+Ha ha ha! Tepat!
 
 @74
-But I won't do it.
+Tapi aku tak akan melakukannya.
 
 @75
-Hm? What do you mean?
+Hm? Apa maksudmu?
 
 @76
-I'm the disciple of the shogunate retainer Katsu-sensei. If I did that, it would cause him trouble.
+Aku murid Katsu-sensei, pejabat keshogunan. Bila kulakukan itu, aku akan merepotkannya.
 
 @77
-Even if you did that, the shogunate would never seriously think of jōi.
+Bahkan bila kau melakukannya, keshogunan tak akan pernah sungguh-sungguh memikirkan jōi.
 
 @78
-How do you know?
+Dari mana kau tahu?
 
 @79
-I'm a disciple of Katsu-sensei, the Navy Commissioner. As long as he's there, the shogunate will push on with its policy of opening the country.
+Aku murid Katsu-sensei, Komisaris Angkatan Laut. Selama ia ada, keshogunan akan mendorong kebijakan pembukaan negeri.
 
 @80
-What?! Are you a sabaku man?!
+Apa?! Kau orang sabaku?!
 
 @81
-Hmph, a Tosa man is a Tosa man after all, same as Yōdō! He shouts "loyalist, loyalist" with his mouth, but in truth he is a zealous supporter of the shogunate!
+Hmph, orang Tosa tetap orang Tosa, sama seperti Yōdō! Ia meneriakkan "loyalis, loyalis" dengan mulut, tapi sebenarnya pendukung keshogunan yang fanatik!
 
 @82
-I'm not for the shogunate. I'm just learning from Katsu-sensei how to build a navy.
+Aku bukan pro keshogunan. Aku hanya belajar dari Katsu-sensei cara membangun angkatan laut.
 
 @83
-You became a disciple of a shogunate retainer and still say you aren't for the shogunate? Don't talk nonsense!
+Kau menjadi murid pejabat keshogunan dan masih bilang bukan pro keshogunan? Jangan bicara omong kosong!
 
 @84
-Jōi needs a navy. The only people to learn it from are shogunate retainers, so what else can I do?
+Jōi butuh angkatan laut. Satu-satunya yang bisa mengajarinya pejabat keshogunan, jadi apa lagi yang bisa kulakukan?
 
 @85
-...Hmm. True, the Black Ships are overwhelmingly powerful. I saw their power for myself in Qing China.
+...Hmm. Benar, Kapal Hitam itu luar biasa kuat. Aku sendiri melihat kekuatannya di Qing.
 
 @86
-...Hmm. True, the Black Ships are overwhelmingly powerful.
+...Hmm. Benar, Kapal Hitam itu luar biasa kuat.
 
 @87
-To change Japan, we need many of those Black Ships.
+Untuk mengubah Jepang, kita butuh banyak Kapal Hitam seperti itu.
 
 @88
-Mm... I follow the logic, but I cannot understand your feelings about becoming a shogunate retainer's disciple. Do you have any intention of overthrowing the shogunate at all?
+Mm... logikanya kumengerti, tapi perasaanku tak bisa memahami kau menjadi murid pejabat keshogunan. Apakah kau sama sekali berniat meruntuhkan keshogunan?
 
 @89
-"I do"\n"Not yet"
+"Ya"\n"Belum"
 
 @90
-Of course we must bring down the shogunate! And for that too we need a navy!
+Tentu kita harus meruntuhkan keshogunan! Dan untuk itu pun kita butuh angkatan laut!
 
 @91
-We can't overthrow the shogunate for the time being.
+Kita belum bisa meruntuhkan keshogunan untuk sementara.
 
 @92
-What!
+Apa!
 
 @93
-The time isn't right. A half-hearted effort will never topple the shogunate.
+Waktunya belum tepat. Usaha setengah hati tak akan pernah menjatuhkan keshogunan.
 
 @94
-You...!
+Kau...!
 
 @95
-Calm down. That's why we need a navy. For jōi, and for toppling the shogunate, what we need is a power that leaves no room for argument.
+Tenanglah. Itu sebabnya kita butuh angkatan laut. Untuk jōi, dan untuk meruntuhkan keshogunan, yang kita butuhkan adalah kekuatan yang tak menyisakan ruang berdebat.
 
 @96
-...You mean to topple the shogunate with Black Ships?
+...Maksudmu meruntuhkan keshogunan dengan Kapal Hitam?
 
 @97
-That's why I'm learning naval skills.
+Itu sebabnya aku belajar ilmu kelautan.
 
 @98
-...Mm. I'll take you at your word.
+...Mm. Aku percaya kata-katamu.
 
 @99
-You'll believe me?
+Kau percaya padaku?
 
 @100
-Truth is, I once tried to learn about ships myself.
+Sebenarnya, aku pernah mencoba belajar soal kapal sendiri.
 
 @102
-But I got so seasick that I gave it up altogether.
+Tapi aku begitu mabuk laut sampai menyerah sama sekali.
 
 @103
 Ha, ha ha ha!
 
 @104
-Don't laugh. I'm suited to dry land. Indeed, as long as my feet are on the ground, I'll lose to no one.
+Jangan tertawa. Aku cocok di darat. Memang, selama kakiku di tanah, aku tak akan kalah dari siapa pun.
 
 @106
-I intend to create an army of the common people.
+Aku berniat menciptakan pasukan rakyat jelata.
 
 @108
-The upper samurai who have gorged on high stipends for three hundred years are rotten to the core and useless as soldiers.
+Para samurai atas yang menikmati gaji besar selama tiga ratus tahun busuk sampai ke tulang dan tak berguna sebagai prajurit.
 
 @109
-And yet they are proud, saying that guns are for foot soldiers, and they won't let go of their swords and spears.
+Namun mereka sombong, katanya senapan untuk prajurit kaki, dan mereka tak mau melepaskan pedang dan tombak mereka.
 
 @111
-So I will teach farmers, craftsmen and merchants to use guns. I shall call it the "Kiheitai".
+Jadi aku akan mengajari petani, pengrajin, dan pedagang memakai senapan. Aku akan menyebutnya "Kiheitai".
 
 @112
-The "Kiheitai"...
+"Kiheitai"...
 
 @113
-If samurai are the orthodox way of soldiering, then common soldiers are the unorthodox way. Combine the two, and every man of Chōshū becomes a soldier. Ha ha ha!
+Bila samurai adalah cara berperang yang ortodoks, maka prajurit rakyat adalah yang tidak ortodoks. Gabungkan keduanya, dan setiap orang Chōshū menjadi prajurit. Ha ha ha!
 
 @114
 Ryōma-san, Ryōma-san.
 
 @116
-My name is Okamoto Kenzaburō, of Tosa.
+Namaku Okamoto Kenzaburō, dari Tosa.
 
 @117
-What do you want?
+Ada perlu apa?
 
 @118
-Please don't walk around so openly. We junior inspectors have to arrest you, Ryōma-san.
+Kumohon jangan berjalan begitu terbuka. Kami, para inspektur muda, harus menangkapmu, Ryōma-san.
 
 @119
-You'd arrest me?
+Kau akan menangkapku?
 
 @120
-I respect you, Ryōma-san, so I don't want to catch you. But if my superiors are around, I'll have no choice.
+Aku menghormatimu, Ryōma-san, jadi aku tak ingin menangkapmu. Tapi bila atasku ada di dekat sini, aku tak punya pilihan.
 
 @121
-You're worried about me? I'm glad.
+Kau khawatir padaku? Aku senang.
 
 @122
 Heh heh.
 
 @123
-Thank him\nInvite him to join
+Berterima kasih\nAjak dia bergabung
 
 @124
-Thanks for going to the trouble. I'll be careful from now on.
+Terima kasih telah bersusah payah. Aku akan berhati-hati mulai sekarang.
 
 @125
-Why don't you come aboard a Black Ship with me?
+Kenapa kau tak ikut naik Kapal Hitam denganku?
 
 @126
-Eh? A Black Ship?!
+Eh? Kapal Hitam?!
 
 @127
-It's dull being a junior inspector forever, isn't it? Ordered about by the upper samurai, resented by the gōshi...
+Membosankan menjadi inspektur muda selamanya, bukan? Diperintah samurai atas, dibenci gōshi...
 
 @129
-Why not leave the domain altogether and become a disciple of Katsu-sensei? That'd be best. Do it.
+Kenapa tak tinggalkan han sama sekali dan menjadi murid Katsu-sensei? Itu yang terbaik. Lakukanlah.
 
 @130
-A d-disciple?! But I'm...
+M-murid?! Tapi aku...
 
 @131
-Well, listen to what sensei has to say first. Whether you join or not can wait till after that.
+Nah, dengarkan dulu apa kata sensei. Ikut atau tidak bisa diputuskan setelah itu.
 
 @132
 Sensei, sensei!
 
 @133
-Oh, what is it?
+Oh, ada apa?
 
 @134
-I've brought someone who wants to enter Katsu's school!
+Aku membawa orang yang ingin masuk sekolah Katsu!
 
 @135
-Oh! Is that so!
+Oh! Begitukah!
 
 @136
-I haven't decided to join yet...
+Aku belum memutuskan ikut, lho...
 
 @137
-Please let him hear your talk, sensei.
+Biarlah dia mendengar ceramahmu, sensei.
 
 @138
-Sure, come on up.
+Tentu, naiklah.
 
 @139
-Y-yes! Pardon the intrusion!
+Y-ya! Maaf mengganggu!
 
 @140
-Here, how about some tea?
+Ini, mau teh?
 
 @141
-No, I am but a lowly gōshi. To be entertained personally by a hatamoto...
+Tidak, aku hanya gōshi rendahan. Dihidangkan sendiri oleh seorang hatamoto...
 
 @142
-Sensei doesn't mind such things. Accept it.
+Sensei tak keberatan soal begituan. Terimalah.
 
 @143
-Y-yes, sir!
+Y-ya, Tuan!
 
 @144
-I hear you Tosa gōshi suffer terrible discrimination... To hell with a world like that!
+Kudengar kalian gōshi Tosa menderita diskriminasi hebat... Persetan dengan dunia seperti itu!
 
 @146
-When the very life or death of the nation called Japan is at stake, this is no time to fuss over rank among ourselves.
+Ketika hidup-mati negeri bernama Jepang sedang dipertaruhkan, bukan waktunya mempermasalahkan pangkat di antara kita.
 
 @147
-If samurai run politics only for the sake of their own houses, Japan will certainly perish.
+Bila samurai menjalankan politik hanya demi rumah mereka sendiri, Jepang pasti binasa.
 
 @149
-Listen! Only when all the people are of one heart can we defend Japan!
+Dengar! Hanya bila seluruh rakyat bersatu hati kita bisa mempertahankan Jepang!
 
 @150
-(Gulp)
+(Gluk)
 
 @151
-No, not only this country. The nations of the East must unite as one and protect themselves from the aggression of the Westerners.
+Tidak, bukan hanya negeri ini. Bangsa-bangsa Timur harus bersatu sebagai satu dan melindungi diri dari agresi orang Barat.
 
 @152
-Someday I mean to build a combined fleet of three nations, Japan, Qing China and Korea, and scare the wits out of those fellows.
+Suatu hari aku berniat membangun armada gabungan tiga negeri, Jepang, Qing, dan Korea, dan membuat orang-orang itu ketakutan setengah mati.
 
 @153
-A c-combined fleet... of three nations!!
+A-armada gabungan... tiga negeri!!
 
 @154
-How about it? Want to take on this great undertaking with Ryōma here?
+Bagaimana? Mau ikut mengambil tugas besar ini bersama Ryōma di sini?
 
 @155
-S-sensei!! I... I...!
+S-sensei!! Aku... aku...!
 
 @156
-Let's do it!
+Ayo lakukan!
 
 @157
-Is it all right for me to follow you, Ryōma-san?
+Bolehkah aku mengikutimu, Ryōma-san?
 
 @159
-H-heh heh... Count me in! No more of those idiot upper samurai for me!
+H-heh heh... Hitung aku! Tak mau lagi dengan samurai atas bodoh itu!
 
 @160
-(...Hm. Masterfully done, Sensei!)
+(...Hm. Luar biasa, Sensei!)
 
 @161
-Well, Sakamoto-kun.
+Nah, Sakamoto-kun.
 
 @162
 Katsura-san!!
 
 @163
-I came to Edo on business, and heard you were at the Chiba Dōjō. They say you're being pursued.
+Aku datang ke Edo ada urusan, dan kudengar kau di Dōjō Chiba. Kata mereka kau sedang diburu.
 
 @164
-I'm managing somehow.
+Aku bertahan entah bagaimana.
 
 @165
-Rejoice. Kyōto has finally come into the hands of us sonnō-jōi men.
+Bersukacitalah. Kyōto akhirnya jatuh ke tangan kami, kaum sonnō-jōi.
 
 @167
-Your friend Takechi is also working like a whirlwind. The efforts of Chōshū and Tosa at the Court have borne fruit, and the situation is gradually tilting toward sonnō jōi.
+Kawanmu Takechi pun bekerja seperti angin puyuh. Usaha Chōshū dan Tosa di Istana membuahkan hasil, dan keadaan berangsur miring ke sonnō jōi.
 
 @168
-So Takechi is doing his best!
+Jadi Takechi berusaha sekuat tenaga!
 
 @169
-There is just one thing that worries me.
+Hanya ada satu hal yang mengkhawatirkanku.
 
 @170
-Worries you?
+Mengkhawatirkanmu?
 
 @171
-In Kyōto now, scoundrels assassinate pro-shogunate, open-country men in the name of "Tenchū", and it's almost anarchy.
+Di Kyōto sekarang, bajingan membunuh orang pro-keshogunan dan pro-buka negeri atas nama "Tenchū", dan hampir seperti anarki.
 
 @172
-Okada Izō of Tosa and Tanaka Shinbei of Satsuma in particular have earned the title "Hitokiri", and rumour has it that the mastermind pulling the strings behind them is Takechi.
+Okada Izō dari Tosa dan Tanaka Shinbei dari Satsuma khususnya mendapat julukan "Hitokiri", dan desas-desusnya otak di balik mereka adalah Takechi.
 
 @174
-I don't like that way of doing things. It's true the shogunate's attitude changed completely after the Sakuradamon Incident, but I believe the time for such extreme measures is over.
+Aku tak suka cara begitu. Benar sikap keshogunan berubah sepenuhnya setelah Peristiwa Sakuradamon, tapi menurutku zaman untuk tindakan ekstrem seperti itu sudah lewat.
 
 @175
-"I agree"\n"No"
+"Aku setuju"\n"Tidak"
 
 @176
-I agree. Needless killing only earns resentment.
+Aku setuju. Pembunuhan tanpa guna hanya menuai kebencian.
 
 @177
-...Takechi must have his own reasons.
+...Takechi pasti punya alasannya sendiri.
 
 @178
-Some starving rōnin even use the chaos to break into merchants' houses and rob them, calling it a "jōi levy". The shogunate won't stay silent if this goes on.
+Bahkan ada rōnin kelaparan yang memanfaatkan kekacauan untuk mendobrak rumah pedagang dan merampoknya, menyebutnya "pungutan jōi". Keshogunan tak akan diam bila ini berlanjut.
 

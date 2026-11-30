@@ -2,346 +2,346 @@
 Oh, Sakamoto-sama.
 
 @1
-Hello there.
+Halo.
 
 @2
-G-good day.
+S-selamat siang.
 
 @3
-Going out?
+Mau keluar?
 
 @4
-Huh? Yes... well...
+Hah? Ya... yah...
 
 @5
-What is it?
+Ada apa?
 
 @6
-Just down the road... would you walk with me a little?
+Hanya sebentar di jalan... maukah kau berjalan bersamaku sedikit?
 
 @7
-"Sure"\n"No"
+"Tentu"\n"Tidak"
 
 @8
-All right.
+Baiklah.
 
 @9
-I'm in a hurry.
+Aku sedang tergesa.
 
 @10
-...You really can't?
+...Sungguh tak bisa?
 
 @11
-"All right"\n"No"
+"Baiklah"\n"Tidak"
 
 @12
-If you insist...
+Kalau kau memaksa...
 
 @13
-It's only a short walk.
+Hanya jalan sebentar.
 
 @14
-No.
+Tidak.
 
 @15
-I see... then never mind.
+Begitu... kalau begitu tidak apa-apa.
 
 @16
-? (She's not herself today...)
+? (Ia tak seperti biasanya hari ini...)
 
 @17
-You know, I'm going to Kyōto.
+Kau tahu, aku akan ke Kyōto.
 
 @19
-The lord's younger sister is marrying into the household of Sanjō-sama, a court noble, and I've been chosen to serve her as a lady's maid.
+Adik perempuan tuan akan menikah ke keluarga Sanjō-sama, seorang bangsawan istana, dan aku dipilih untuk melayaninya sebagai dayang.
 
 @21
-I hear Sanjō-sama is a man of ardent jōi spirit.\nI too will be able to leave cramped little Tosa and do something for the world.
+Kudengar Sanjō-sama orang yang bergelora semangat jōi.\nAku pun bisa meninggalkan Tosa kecil yang sesak dan berbuat sesuatu untuk dunia.
 
 @22
-So Kaho-san is going to become a fine shishi.
+Jadi Kaho-san akan menjadi shishi yang hebat.
 
 @23
-Yes. Sakamoto-sama, come to Kyōto one day too! And let's serve the nation's cause together!
+Ya. Sakamoto-sama, suatu hari datanglah juga ke Kyōto! Dan mari kita mengabdi pada perkara negeri bersama!
 
 @24
-"Of course"\n"I can't"
+"Tentu"\n"Aku tak bisa"
 
 @25
-Of course!
+Tentu saja!
 
 @26
-Promise?
+Janji?
 
 @27
-Yes, I promise!
+Ya, kujanjikan!
 
 @28
-I can't do that. I'm a Tosa samurai.
+Aku tak bisa. Aku samurai Tosa.
 
 @29
-Will you live in Tosa all your life? Perhaps open a sword dōjō...
+Kau akan tinggal di Tosa seumur hidup? Mungkin membuka dōjō pedang...
 
 @30
-How dull.
+Membosankan.
 
 @32
-But the only way out of Tosa is to leave the domain. That's a grave crime.
+Tapi satu-satunya jalan keluar dari Tosa adalah meninggalkan han. Itu kejahatan berat.
 
 @33
-That's true. I'm sorry for asking the impossible.
+Benar. Maafkan aku karena meminta yang mustahil.
 
 @34
-...I envy you, Kaho-san.
+...Aku iri padamu, Kaho-san.
 
 @35
-...Yes. I'll do my best, so cheer me on.
+...Ya. Aku akan berusaha sebaik mungkin, jadi doakan aku.
 
 @37
-Thank you for going out of your way to come with me.
+Terima kasih karena telah bersusah payah menemaniku.
 
 @38
-Not at all.
+Sama sekali tidak.
 
 @39
-Well, goodbye.
+Baiklah, sampai jumpa.
 
 @40
-Ah, here to see Takechi-sensei? I'll call him now.
+Ah, mau menemui Takechi-sensei? Akan kupanggil sekarang.
 
 @41
-Ah, Ryōma, come in.
+Ah, Ryōma, masuklah.
 
 @42
-Now, the shogunate has a certain plan under way.
+Nah, keshogunan sedang menjalankan suatu rencana.
 
 @44
-They mean, most presumptuously, to marry the Emperor's younger sister to that weak, useless shōgun Iemochi.
+Mereka, dengan sangat lancang, hendak menikahkan adik perempuan Kaisar dengan shōgun Iemochi yang lemah dan tak berguna itu.
 
 @45
-And this Princess Kazu was already formally engaged to Prince Arisugawa, mind you.
+Dan Putri Kazu ini sudah resmi bertunangan dengan Pangeran Arisugawa, tahu.
 
 @46
-It is a timid, stopgap scheme to make the Emperor and the shōgun kin so that the shogunate gains influence over the Court. The shogunate calls it the "Union of Court and Shogunate".
+Itu siasat pengecut untuk sementara agar Kaisar dan shōgun menjadi kerabat sehingga keshogunan memperoleh pengaruh atas Istana. Keshogunan menyebutnya "Persatuan Istana-Keshogunan".
 
 @47
-Union of Court and Shogunate...
+Persatuan Istana-Keshogunan...
 
 @48
-Sadly, it seems Lord Yōdō in Edo thinks the same way. I mean to persuade Lord Yōdō to stop supporting this scheme.
+Sayangnya, tampaknya Tuan Yōdō di Edo berpikiran sama. Aku berniat membujuk Tuan Yōdō agar berhenti mendukung siasat ini.
 
 @49
-Even if Hanpeita holds the 'white tag', a special rank among the gōshi, Yōdō is not a man to lend an ear.
+Bahkan bila Hanpeita memegang 'tag putih', pangkat istimewa di kalangan gōshi, Yōdō bukan orang yang mau mendengarkan.
 
 @50
-Listen, Ryōma.
+Dengar, Ryōma.
 
 @52
-I mean to unite the gōshi of this domain into one party and, with that strength, dye Tosa Domain entirely in the colours of imperial loyalism.
+Aku berniat menyatukan gōshi han ini dalam satu partai dan, dengan kekuatan itu, mewarnai seluruh Han Tosa dengan warna loyalisme kaisar.
 
 @53
-Imperial loyalism?
+Loyalisme kaisar?
 
 @54
-I'll free Tosa Domain from the shogunate's rule and make it a domain under the Emperor himself.
+Aku akan membebaskan Han Tosa dari kekuasaan keshogunan dan menjadikannya han di bawah Kaisar sendiri.
 
 @55
-"That's amazing!"\n"That's impossible!"
+"Luar biasa!"\n"Itu mustahil!"
 
 @56
-That's amazing! Can it be done?
+Luar biasa! Bisakah itu dilakukan?
 
 @57
-I'll do it whatever it takes. That's why I've travelled the western provinces, keeping in contact with comrades.
+Akan kulakukan apa pun caranya. Itu sebabnya aku berkeliling provinsi barat, menjalin hubungan dengan kawan-kawan.
 
 @58
-Men of purpose in Satsuma and Chōshū are working to make their own domains the vanguard of imperial loyalism.
+Orang-orang berjiwa di Satsuma dan Chōshū bekerja menjadikan han mereka sendiri garda depan loyalisme kaisar.
 
 @59
-...You mean to rally behind the Emperor and openly defy the shogunate?
+...Maksudmu menggalang kekuatan di belakang Kaisar dan menentang keshogunan secara terbuka?
 
 @60
-It's impossible. The upper samurai are die-hard shogunate men.
+Mustahil. Para samurai atas adalah pendukung keshogunan keras.
 
 @61
-It has to be done. That's why I've travelled the western provinces, keeping in contact with comrades.
+Itu harus dilakukan. Itu sebabnya aku berkeliling provinsi barat, menjalin hubungan dengan kawan-kawan.
 
 @62
-Men of purpose in Satsuma and Chōshū are working to make their own domains the vanguard of imperial loyalism. Tosa cannot be left behind.
+Orang-orang berjiwa di Satsuma dan Chōshū bekerja menjadikan han mereka garda depan loyalisme kaisar. Tosa tak boleh tertinggal.
 
 @63
-The situation differs from Satsuma and Chōshū. Tosa's upper samurai are indebted to the shogunate.
+Situasinya berbeda dari Satsuma dan Chōshū. Samurai atas Tosa berutang budi pada keshogunan.
 
 @64
-Well, leave it to me.
+Yah, serahkan padaku.
 
 @65
-Domestic Insight rose by 5!
+Wawasan Dalam Negeri naik 5!
 
 @66
-Sakamoto-san, Takechi-sensei says he has something important to tell you and wants you to come to Katsurahama.
+Sakamoto-san, Takechi-sensei bilang ada yang penting untuk disampaikan dan minta kau datang ke Katsurahama.
 
 @67
-Something important?
+Yang penting?
 
 @68
-Never mind that, just hurry.
+Sudahlah, cepatlah.
 
 @69
-Ryōma, you've come. Is this everyone?
+Ryōma, kau datang. Apa ini semua?
 
 @70
-Yes, it seems we're all here.
+Ya, tampaknya kita sudah lengkap.
 
 @71
-...Ahem.
+...Ehem.
 
 @72
-Why have we all gathered in a place like this? What's about to start?
+Kenapa kita semua berkumpul di tempat seperti ini? Apa yang akan dimulai?
 
 @73
-Shh!
+Ssst!
 
 @74
-...Japan now stands on the brink of ruin!
+...Jepang kini berada di tepi kehancuran!
 
 @76
-Hungry foreign wolves are stalking this country!
+Serigala asing yang lapar mengintai negeri ini!
 
 @77
 Mm-hm.
 
 @78
-Yet the shogunate, Japan's representative, is indecisive and wags its tail at these starving wolves!
+Namun keshogunan, perwakilan Jepang, ragu-ragu dan mengibaskan ekornya pada serigala kelaparan itu!
 
 @79
-Right... that's exactly so!
+Benar... memang begitu!
 
 @80
-The shogunate's retainers think only of protecting the shogunate and themselves!\nThey don't mind if this country becomes those wretches' prey!
+Para pejabat keshogunan hanya berpikir melindungi keshogunan dan diri mereka sendiri!\nMereka tak peduli bila negeri ini menjadi mangsa orang-orang hina itu!
 
 @81
-Unforgivable!
+Tak termaafkan!
 
 @82
-Can we leave Japan to such a shogunate? Now is the time for Japan to return to its true form!
+Bisakah kita menyerahkan Jepang pada keshogunan seperti itu? Kini saatnya Jepang kembali ke bentuk sejatinya!
 
 @83
-Its true form...?
+Bentuk sejatinya...?
 
 @84
-We must unite the three hundred lords under the Emperor in Kyōto and build a strong, centralised state!!
+Kita harus menyatukan tiga ratus tuan di bawah Kaisar di Kyōto dan membangun negara terpusat yang kuat!!
 
 @85
 Oh!!
 
 @87
-What... what a tremendous vision!
+Sungguh... sungguh gagasan yang luar biasa!
 
 @88
-Gentlemen!! Since Sekigahara we gōshi have lived oppressed and ill-treated by the upper samurai!
+Para hadirin!! Sejak Sekigahara kami, kaum gōshi, hidup tertindas dan diperlakukan buruk oleh samurai atas!
 
 @90
-But now, in this hour of national crisis, we gōshi of Tosa will rise!
+Tapi kini, di jam krisis negeri ini, kami gōshi Tosa akan bangkit!
 
 @91
-Gulp.
+Gluk.
 
 @92
-Not for the shogunate! Not for Tosa Domain! We will work for the sake of the Emperor alone!
+Bukan untuk keshogunan! Bukan untuk Han Tosa! Kami akan bekerja semata-mata demi Kaisar!
 
 @93
-N-not for the shogunate...
+B-bukan untuk keshogunan...
 
 @94
-Not for the domain...
+Bukan untuk han...
 
 @95
-For the Emperor's sake... h-how splendid!!
+Demi Kaisar... b-betapa mulianya!!
 
 @96
-Wh-whoaaaa!!
+Be-beginiiaa!!
 
 @97
-T-Takechi... I'm lost for words...
+T-Takechi... aku kehabisan kata...
 
 @98
-We gōshi, whom the upper samurai treat like insects in Tosa... to become the Emperor's own troops!
+Kami gōshi, yang diperlakukan samurai atas seperti serangga di Tosa... menjadi pasukan Kaisar sendiri!
 
 @99
-From this day we gōshi shall call ourselves the "Tosa Loyalist Party" and, under the banner of sonnō jōi, give our lives for Japan!
+Sejak hari ini kami, kaum gōshi, akan menyebut diri "Partai Loyalis Tosa" dan, di bawah panji sonnō jōi, menyerahkan nyawa demi Jepang!
 
 @100
-The Tosa... Loyalist Party!!
+Partai... Loyalis Tosa!!
 
 @101
-I'll do it! I'll do it! What do we care for the upper samurai! Or the shogunate!
+Akan kulakukan! Akan kulakukan! Apa peduli kita pada samurai atas! Atau keshogunan!
 
 @102
-Ōishi-kun, the thing we prepared.
+Ōishi-kun, barang yang kita siapkan.
 
 @103
-Here.
+Ini.
 
 @104
-Here! I want everyone's blood seal, as proof of our unshakable oath!
+Ini! Aku ingin cap darah kalian semua, sebagai bukti sumpah kita yang tak tergoyahkan!
 
 @105
-Yeaaah!!
+Yeeaah!!
 
 @106
-H-ha ha ha! Those upper samurai have made fools of us for years!
+H-ha ha ha! Para samurai atas itu bertahun-tahun mempermainkan kita!
 
 @107
-Just watch! We'll turn this country upside down!!
+Lihat saja! Kita akan menjungkirbalikkan negeri ini!!
 
 @108
-I can't stand it!! I can't keep still any longer!
+Aku tak tahan!! Aku tak bisa diam lagi!
 
 @109
-Everyone, let's do it! We'll make them feel the power of the Tosa gōshi!
+Semua, ayo lakukan! Kita buat mereka merasakan kekuatan gōshi Tosa!
 
 @110
-Ryōma, you are my sworn ally. Help me lead them.
+Ryōma, kau sekutuku yang terikat sumpah. Bantu aku memimpin mereka.
 
 @111
-"Of course"\n"I can't"
+"Tentu"\n"Aku tak bisa"
 
 @113
-I thought you'd say that!
+Kuduga kau akan bilang begitu!
 
 @114
-...It's impossible.
+...Itu mustahil.
 
 @115
-Why?
+Kenapa?
 
 @116
-I have no learning like yours, and I'm no speaker.
+Aku tak punya ilmu sepertimu, dan aku bukan pembicara.
 
 @117
-That's not the role I'm asking of you. You have what I lack. Just having you and me at the front will rouse everyone.
+Bukan peran itu yang kuminta darimu. Kau punya yang tidak kumiliki. Kehadiranmu dan aku di depan saja sudah cukup membangkitkan semangat semua.
 
 @118
-Is that how it works?
+Begitukah cara kerjanya?
 
 @119
-Yes, it is! You'll do it, won't you?
+Ya, begitu! Kau mau melakukannya, kan?
 
 @120
-"All right"\n"I can't"
+"Baiklah"\n"Aku tak bisa"
 
 @121
-If Hanpeita counts on me, I can't refuse.
+Kalau Hanpeita mengandalkanku, aku tak bisa menolak.
 
 @122
-Yes, I'm counting on you!
+Ya, aku mengandalkanmu!
 
 @123
-I'm content to have my name at the bottom of the list.
+Aku puas bila namaku ada di dasar daftar.
 
 @124
-I see... I won't force you.
+Begitu... aku tak akan memaksamu.
 
 @125
 Ryōma!
@@ -350,485 +350,485 @@ Ryōma!
 Shūjirō.
 
 @127
-I'm going to Takechi's place now. Won't you come too?
+Aku mau ke tempat Takechi sekarang. Mau ikut?
 
 @129
-All right, let's go.
+Baiklah, ayo.
 
 @130
-I have business.
+Aku ada urusan.
 
 @132
 ...Hm?
 
 @134
-(Shh! Someone is watching us.)
+(Ssst! Ada yang mengawasi kita.)
 
 @136
-(Pretend you haven't noticed and walk with me.)
+(Berpura-pura tak menyadarinya dan berjalanlah bersamaku.)
 
 @137
-Y-yes...
+Y-ya...
 
 @138
-Well! I think I'll go home today and have a drink! Ha ha ha!
+Nah! Kurasa hari ini aku pulang dan minum saja! Ha ha ha!
 
 @139
-Huh...
+Hah...
 
 @140
-(Turn there!) Yes, let's buy some sake!\nSake, sake!
+(Menoleh ke sana!) Ya, ayo beli sake!\nSake, sake!
 
 @141
 Sake, sake...
 
 @144
-Got you!!
+Kena kau!!
 
 @145
-Who are you, then? Dogging our steps...
+Kau siapa, membuntuti kami...
 
 @146
-D-damn it! Let go of me!
+S-sial! Lepaskan aku!
 
 @147
-You're... Yatarō!
+Kau... Yatarō!
 
 @148
 Yatarō?
 
 @149
-Iwasaki Yatarō... a lowborn rōnin, but I hear his talent for accounts has been recognised and he frequents Yoshida Tōyō's Shōrin-juku.
+Iwasaki Yatarō... rōnin berdarah rendah, tapi kudengar bakatnya dalam pembukuan diakui dan ia sering ke Shōrin-juku milik Yoshida Tōyō.
 
 @150
-"That's impressive"\n"That's unforgivable"
+"Itu hebat"\n"Itu tak termaafkan"
 
 @151
-That's impressive! He's lower than a gōshi, yet being recognised by the upper samurai is no small thing!
+Itu hebat! Ia lebih rendah dari gōshi, tapi diakui samurai atas bukan hal kecil!
 
 @153
-The gōshi seem to regard him as a traitor who fawns on the upper samurai.
+Kaum gōshi tampaknya menganggapnya pengkhianat yang menjilat samurai atas.
 
 @154
-Of a rank lower than a gōshi and yet fawning on the upper samurai... unforgivable.
+Berpangkat lebih rendah dari gōshi tapi menjilat samurai atas... tak termaafkan.
 
 @155
 Hmph!
 
 @156
-Yes, the gōshi regard this fellow as a traitor.
+Ya, kaum gōshi menganggap orang ini pengkhianat.
 
 @157
-Ignoring your own stupidity and envying others: that's a laugh.
+Mengabaikan kebodohan sendiri dan iri pada orang lain: lucu sekali.
 
 @158
-Why are you sniffing around us?
+Kenapa kau mengendus-endus di sekitar kami?
 
 @159
-...So that you gōshi don't plot mischief.
+...Supaya kalian gōshi tak merencanakan kejahatan.
 
 @160
-Playing the police spy, are you!
+Jadi kau mata-mata polisi, ya!
 
 @161
-Ha ha ha! A police spy is just what I've been promoted to!
+Ha ha ha! Mata-mata polisi memang jabatan yang baru kudapat!
 
 @162
-Hit him\nLet him go
+Pukul dia\nBiarkan dia pergi
 
 @163
-Scum!
+Sampah!
 
 @164
 Ugh!
 
 @165
-Stop it!\nIf he takes against us, there'll be trouble later.\nGo!
+Hentikan!\nKalau ia memusuhi kita, nanti akan ada masalah.\nPergi!
 
 @166
-Ha ha ha! Mind you don't give yourselves away.
+Ha ha ha! Awas, jangan sampai membocorkan diri kalian.
 
 @168
-Never mind. A police spy's job is to spy. Go on, be off.
+Sudahlah. Tugas mata-mata polisi ya memata-matai. Ayo, pergilah.
 
 @169
-...Mind you don't give yourselves away.
+...Awas, jangan sampai membocorkan diri kalian.
 
 @170
-This is awkward. Let's give up going to Takechi's today. See you.
+Ini merepotkan. Hari ini kita batalkan saja ke tempat Takechi. Sampai jumpa.
 
 @171
-Sakamoto, Takechi-san says he has business with you.
+Sakamoto, Takechi-san bilang ada urusan denganmu.
 
 @172
 Hanpeita?
 
 @173
-Ryōma, you've come... Nakaoka-kun, would you leave us for a moment?
+Ryōma, kau datang... Nakaoka-kun, maukah kau meninggalkan kami sebentar?
 
 @174
-Yes...
+Ya...
 
 @175
-What is it, so formal?
+Ada apa, resmi sekali?
 
 @176
-...Do you know Yoshida Tōyō?
+...Kau kenal Yoshida Tōyō?
 
 @177
-"I do"\n"I don't"
+"Kenal"\n"Tidak kenal"
 
 @178
-I know him.
+Aku kenal dia.
 
 @179
-I don't.
+Aku tidak kenal.
 
 @180
-He's Tosa's councillor. A strong-handed upper samurai, deeply trusted by Lord Yōdō and entrusted with all of Tosa in his absence.
+Ia penasihat Tosa. Samurai atas bertangan keras, sangat dipercaya Tuan Yōdō dan dipercayakan seluruh Tosa selama ia pergi.
 
 @181
-What of this Tōyō?
+Ada apa dengan Tōyō ini?
 
 @182
-These past few days I tried to change Tosa's policy by preaching the need for sonnō jōi to Tōyō, but it was useless. He's... a shogunate man through and through.
+Beberapa hari ini kucoba mengubah kebijakan Tosa dengan mengkhotbahkan perlunya sonnō jōi kepada Tōyō, tapi sia-sia. Ia... pendukung keshogunan sejati.
 
 @183
-Naturally. He's an upper samurai.
+Wajar. Ia samurai atas.
 
 @184
-The times are moving. If we dawdle, Satsuma and Chōshū will get ahead of Tosa.
+Zaman bergerak. Bila kita berlambat, Satsuma dan Chōshū akan mendahului Tosa.
 
 @185
-Get ahead of us...?
+Mendahului kita...?
 
 @186
-That aside. The problem is that Tōyō loathes us gōshi even more than the other upper samurai do.
+Selain itu. Masalahnya, Tōyō bahkan lebih membenci kami kaum gōshi daripada samurai atas lainnya.
 
 @187
-He blindly supports the shogunate's opening of the country and seems determined not to listen to a word we say.
+Ia buta mendukung pembukaan negeri oleh keshogunan dan tampaknya bertekad tak mendengar sepatah kata pun dari kita.
 
 @189
-What's more, he tells the upper samurai they're not like gōshi and should live more lavishly! In an hour of peril for our country! As long as that man lives, Tosa will not change.
+Lebih dari itu, ia bilang pada samurai atas bahwa mereka berbeda dari gōshi dan harus hidup lebih mewah! Di jam bahaya negeri kita! Selama orang itu hidup, Tosa tak akan berubah.
 
 @190
-You mean to change Tosa?
+Kau berniat mengubah Tosa?
 
 @191
-Yes. Dyeing the whole of Tosa Domain in imperial loyalism and confronting the shogunate with it is the quickest way.
+Ya. Mewarnai seluruh Han Tosa dengan loyalisme kaisar dan menghadapkan keshogunan dengannya adalah jalan tercepat.
 
 @192
-"I see"\n"That's impossible"
+"Begitu"\n"Itu mustahil"
 
 @193
 Hmm...
 
 @194
-It can't be done while the upper samurai are there.
+Itu tak bisa dilakukan selama samurai atas masih ada.
 
 @195
-No, I can win this! The old families that Tōyō dismissed hold a grudge against him. I mean to bring them to our side.
+Tidak, aku bisa menang! Keluarga-keluarga lama yang disingkirkan Tōyō menyimpan dendam padanya. Aku berniat menarik mereka ke pihak kita.
 
 @196
-Those incompetents... they'll be of no use.
+Orang-orang tak mampu itu... mereka tak akan berguna.
 
 @197
-That's exactly why they're easy to manipulate.
+Justru karena itu mereka mudah dimanipulasi.
 
 @199
-Just between us...
+Hanya di antara kita...
 
 @200
-To achieve imperial loyalism for the whole of Tosa Domain, I intend to remove Tōyō.
+Untuk mewujudkan loyalisme kaisar bagi seluruh Han Tosa, aku berniat menyingkirkan Tōyō.
 
 @201
-!! Tōyō... you'll cut him down?!
+!! Tōyō... kau akan menebasnya?!
 
 @202
-As long as the utterly stubborn Tōyō lives, our dream will never see daylight.
+Selama Tōyō yang keras kepala itu hidup, mimpi kita tak akan pernah melihat cahaya.
 
 @203
-"Indeed"\n"Don't do it"
+"Memang"\n"Jangan lakukan"
 
 @204
-Indeed...!
+Memang...!
 
 @205
-Listen. I haven't told this to anyone yet. Keep it strictly secret.
+Dengar. Aku belum menceritakan ini pada siapa pun. Rahasiakan benar-benar.
 
 @206
-Don't... cutting down Tōyō won't change Tosa.
+Jangan... menebas Tōyō tak akan mengubah Tosa.
 
 @207
-No, it will! Look at Sakuradamon! When Ii died, the shogunate's attitude changed completely! The daimyō of the Hitotsubashi faction regained power, and jōi patriots can now move freely!
+Tidak, itu akan mengubah! Lihat Sakuradamon! Saat Ii mati, sikap keshogunan berubah sepenuhnya! Para daimyō faksi Hitotsubashi kembali berkuasa, dan patriot jōi kini bisa bergerak bebas!
 
 @208
-"Indeed..."\n"This time it's different"
+"Memang..."\n"Kali ini berbeda"
 
 @209
-Indeed...
+Memang...
 
 @210
-Listen. I haven't told this to anyone yet. Keep it strictly secret.
+Dengar. Aku belum menceritakan ini pada siapa pun. Rahasiakan benar-benar.
 
 @211
-That's because Ii was in effect the head of the shogunate. Kill Tōyō, and then what of Yōdō himself? Yōdō is no fool like the shōgun Iemochi.
+Itu karena Ii praktis kepala keshogunan. Bunuh Tōyō, lalu bagaimana dengan Yōdō sendiri? Yōdō bukan orang bodoh seperti shōgun Iemochi.
 
 @212
-Call him Lord Yōdō! I will persuade him! The retired lord holds the spirit of sonnō jōi.
+Sebut dia Tuan Yōdō! Aku akan membujuknya! Tuan yang pensiun itu memegang semangat sonnō jōi.
 
 @213
-"I see"\n"That's wrong"
+"Begitu"\n"Itu salah"
 
 @214
-I see. Then perhaps...
+Begitu. Kalau begitu mungkin...
 
 @216
-I've heard that... but it's only words. At heart he's for the shogunate. Yōdō and Tōyō are the same.
+Kudengar begitu... tapi itu hanya kata-kata. Di hatinya ia pro keshogunan. Yōdō dan Tōyō sama saja.
 
 @217
-Wrong!!
+Salah!!
 
 @218
-The Yamauchi lot are all the same. They give no weight to what a gōshi says.
+Orang-orang Yamauchi semua sama. Mereka tak menghargai ucapan gōshi.
 
 @219
-I hold the white tag. I can have an audience with the lord.
+Aku memegang tag putih. Aku bisa menghadap tuan.
 
 @220
-Look at Tōyō's attitude! Even with a white tag, they think of a gōshi as nothing but a gōshi, don't they? It's impossible!
+Lihat sikap Tōyō! Bahkan dengan tag putih, mereka menganggap gōshi tetap gōshi, bukan? Mustahil!
 
 @221
-It is not impossible! The very reason I could go to Edo for sword training was Lord Yōdō's recommendation. It proves the retired lord has hopes for me!
+Bukan mustahil! Justru karena rekomendasi Tuan Yōdō aku bisa ke Edo berlatih pedang. Itu bukti tuan yang pensiun punya harapan padaku!
 
 @222
-"I see"\n"You're naive!"
+"Begitu"\n"Kau naif!"
 
 @223
-I see. If so, then perhaps...
+Begitu. Kalau begitu mungkin...
 
 @225
-Naive, you're naive... with you in Tosa, the gōshi would unite and become a threat, so you were simply sent away politely!
+Naif, kau terlalu naif... dengan kau di Tosa, gōshi akan bersatu dan menjadi ancaman, jadi kau hanya dikirim pergi dengan cara halus!
 
 @226
-Ryōma! Insult the retired lord, and I won't spare you, even you!
+Ryōma! Kau menghina tuan yang pensiun, aku tak akan mengampunimu, bahkan kau!
 
 @227
-Hanpeita, you're clever, so think it over carefully.\nYou can chase ideals all you like, but sometimes reality won't allow them.
+Hanpeita, kau cerdas, jadi pikirkan masak-masak.\nKau boleh mengejar cita-cita sepuasmu, tapi kadang kenyataan tak mengizinkannya.
 
 @228
-Enough. Go home...
+Cukup. Pulanglah...
 
 @229
-...Don't do anything that would make your lovely wife cry.
+...Jangan lakukan apa pun yang membuat istrimu yang cantik menangis.
 
 @231
-Uncle Ryōma, a letter has come!
+Paman Ryōma, ada surat!
 
 @232
-Oh, from Jū-san!
+Oh, dari Jū-san!
 
 @234
-Ryō-san, are you well? I have thrilling news.
+Ryō-san, apa kau sehat? Aku punya kabar yang menggemparkan.
 
 @235
-A jōi rōshi cut down Heusken, the confidant of Harris of America. Harris is the very man who bullied the shogunate. That should put a bit of a chill in him.
+Seorang rōshi jōi menebas Heusken, orang kepercayaan Harris dari Amerika. Harris itulah orang yang mempermainkan keshogunan. Itu mestinya membuatnya sedikit merinding.
 
 @236
-I too want to rush about like the shishi out there. I'd like to do my part for jōi with my Hokushin Ittō-ryū swordsmanship, but I have a dōjō to keep. The days drag on, and I chafe.
+Aku pun ingin bergegas seperti para shishi di luar sana. Aku ingin berbuat bagianku untuk jōi dengan ilmu pedang Hokushin Ittō-ryū-ku, tapi aku punya dōjō yang harus kujaga. Hari-hari berlalu lambat, dan aku gelisah.
 
 @237
-Surely you feel the same, Ryō-san. You are not a man to end his life shut up in Tosa.
+Kau pasti merasa sama, Ryō-san. Kau bukan orang yang akan mengakhiri hidupnya terkurung di Tosa.
 
 @238
-Ryō-san, come to Edo. You can give the domain any reason you like. Let's kick up a storm in Edo together.
+Ryō-san, datanglah ke Edo. Beri alasan apa pun pada han. Mari kita membuat badai di Edo bersama.
 
 @239
 Chiba Jūtarō
 
 @240
-What a thing to ask... they surely won't allow me to go to Edo again.
+Permintaan apa itu... mereka pasti tak akan mengizinkanku ke Edo lagi.
 
 @241
-Uncle, are you going to Edo again?
+Paman, kau akan ke Edo lagi?
 
 @242
-I'd like to, but I can't go without the domain's permission.
+Aku ingin, tapi aku tak bisa pergi tanpa izin han.
 
 @243
 Hmm.
 
 @244
-...!!\n(Someone is following me.)
+...!!\n(Seseorang membuntutiku.)
 
 @245
-You there. Do you want something?
+Kau di sana. Ada perlu apa?
 
 @247
-You've drawn your sword... stop it.\nIt would be pointless to get hurt in a place like this.
+Kau sudah menghunus pedang... hentikan.\nTak ada gunanya terluka di tempat seperti ini.
 
 @248
-Sakamoto, prepare yourself!!
+Sakamoto, bersiaplah!!
 
 @249
-It seems talking is useless.
+Tampaknya bicara tak berguna.
 
 @250
-Fight back\nRun away
+Lawan\nLari
 
 @251
-I got through that.
+Aku lolos dari itu.
 
 @252
-You there, what's this commotion?
+Kau di sana, keributan apa ini?
 
 @253
-Damn, being caught would be a nuisance. Better run.
+Sial, tertangkap akan merepotkan. Lebih baik lari.
 
 @254
-Damn, running is the only choice.
+Sial, lari satu-satunya pilihan.
 
 @255
-Stop!
+Berhenti!
 
 @256
-I've no time to play with you lot.
+Aku tak punya waktu bermain dengan kalian.
 
 @257
-Ah, stop!
+Ah, berhenti!
 
 @258
-It seems I've lost them...
+Tampaknya mereka kehilanganku...
 
 @259
-Who were they?
+Siapa mereka?
 
 @260
-Sent by the upper samurai?\nI hear they're angry about the founding of the Tosa Loyalist Party.
+Kiriman samurai atas?\nKudengar mereka marah atas berdirinya Partai Loyalis Tosa.
 
 @261
-Oh, Jaw!
+Oh, Si Rahang!
 
 @262
-Come over here a moment.
+Kemarilah sebentar.
 
 @264
-...Ryōma, I'll ask once more. I will cut down Tōyō. What do you think?
+...Ryōma, kutanya sekali lagi. Aku akan menebas Tōyō. Apa pendapatmu?
 
 @265
-"I agree"\n"I'm against it"
+"Aku setuju"\n"Aku menentang"
 
 @266
-Don't do it...
+Jangan lakukan...
 
 @267
-I see... well, never mind, let's leave that for today.\nActually, there is something I want to ask of you.
+Begitu... yah, sudahlah, kita tunda dulu hari ini.\nSebenarnya ada sesuatu yang ingin kuminta darimu.
 
 @268
-That's one way.
+Itu salah satu jalan.
 
 @269
-Mm... the problem is who will be the assassin.
+Mm... masalahnya siapa yang akan menjadi pembunuhnya.
 
 @270
-"Let me do it"\n"..."
+"Biar aku"\n"..."
 
 @272
-Well, I'll choose the assassin. There's another matter I want to ask of you.
+Yah, aku akan memilih pembunuhnya. Ada urusan lain yang ingin kuminta darimu.
 
 @273
-Let me do it.
+Biar aku.
 
 @274
-Come now, Tōyō is a skilled swordsman. Even if you managed to kill him, once you've cut down an upper samurai you can't stay in Tosa, and you'd never be able to return.
+Sudahlah, Tōyō pendekar pedang yang mahir. Bahkan bila kau berhasil membunuhnya, setelah menebas samurai atas kau tak bisa tinggal di Tosa, dan kau tak akan pernah bisa kembali.
 
 @275
-"I know"\n"I'll drop it"
+"Aku tahu"\n"Aku urungkan"
 
 @276
-I'm prepared for that.
+Aku sudah siap untuk itu.
 
 @277
-...Well said. With Ryōma going, I can rest easy.
+...Kata yang bagus. Dengan Ryōma yang pergi, aku bisa tenang.
 
 @278
-Leave it to me.
+Serahkan padaku.
 
 @279
-I'll arrange your escape from the domain. Until the time comes, let no one find out.
+Akan kusiapkan pelarianmu dari han. Sampai saatnya tiba, jangan sampai ada yang tahu.
 
 @280
-Today I have another thing to ask of you.
+Hari ini ada hal lain yang ingin kuminta darimu.
 
 @281
-...I'll drop it.
+...Aku urungkan.
 
 @282
-Well, I'll choose the assassin. There's another matter I want to ask of you.
+Yah, aku akan memilih pembunuhnya. Ada urusan lain yang ingin kuminta darimu.
 
 @284
-Do you know Kusaka Genzui-dono of Chōshū?
+Kau kenal Kusaka Genzui-dono dari Chōshū?
 
 @287
-I don't.
+Aku tidak kenal.
 
 @288
-He's a student of Shōin. Since the sensei's death, he has become one of the standard-bearers of the sonnō-jōi faction in Chōshū.
+Ia murid Shōin. Sejak kematian sensei, ia menjadi salah satu pembawa panji faksi sonnō-jōi di Chōshū.
 
 @289
-I'd like you to deliver a letter to Kusaka-dono. Will you do it?
+Aku ingin kau mengantar surat kepada Kusaka-dono. Maukah kau?
 
 @290
-"Very well"\n"I can't"
+"Baiklah"\n"Aku tak bisa"
 
 @291
-Yes. How do I get out of Tosa?
+Ya. Bagaimana aku keluar dari Tosa?
 
 @292
-Impossible. I can't leave Tosa without permission.
+Mustahil. Aku tak bisa meninggalkan Tosa tanpa izin.
 
 @293
-You've already got leave to travel the western provinces on a sword-instruction tour.
+Kau sudah punya izin berkeliling provinsi barat untuk tur pengajaran pedang.
 
 @294
-You're well prepared. What would you have done if I'd said no?
+Kau sudah siap. Apa yang akan kau lakukan bila kutolak?
 
 @295
-I wouldn't let you say no.
+Aku tak akan membiarkanmu menolak.
 
 @296
-Pfft! What a pushy man.
+Pfft! Orang yang memaksa sekali.
 
 @297
-Otherwise I couldn't be head of the Loyalist Party.
+Kalau tidak begitu, aku tak bisa menjadi kepala Partai Loyalis.
 
 @298
-When do I leave?
+Kapan aku berangkat?
 
 @299
-Right now. The letter is here.
+Sekarang juga. Suratnya di sini.
 
 @300
-You're impatient. Well, I was bored in cramped Tosa anyway.
+Kau tak sabaran. Yah, aku memang bosan di Tosa yang sesak.
 
 @301
-Now, don't gad about too much. The deadline is the second month of next year. Take longer than that and you'll be treated as having left the domain.
+Nah, jangan terlalu banyak berkeliling. Tenggatnya bulan 2 tahun depan. Lebih lama dari itu, kau akan dianggap telah meninggalkan han.
 
 @302
-Well, it's a fine opportunity. All I need is for my letter to arrive quickly. There's no hurry for the reply, so until the deadline travel the provinces and broaden your outlook.
+Yah, ini kesempatan bagus. Aku hanya perlu suratku cepat sampai. Balasannya tak buru-buru, jadi sampai tenggat berkelilinglah provinsi dan perluas wawasanmu.
 
 @303
-Understood.
+Mengerti.
 
 @304
-Carrying out Takechi Hanpeita's request\nDeadline: 30th of the 2nd month, 1862
+Menjalankan permintaan Takechi Hanpeita\nTenggat: 30 bulan 2, 1862
 
 @305
-Deliver the letter to Kusaka Genzui in Hagi
+Antar surat kepada Kusaka Genzui di Hagi
 
 @306
-Travel the provinces and make acquaintances
+Berkeliling provinsi dan cari kenalan
 
 @307
-Ryōma... I've asked someone else to carry the message to Chōshū.
+Ryōma... aku sudah meminta orang lain membawa pesan ke Chōshū.
 

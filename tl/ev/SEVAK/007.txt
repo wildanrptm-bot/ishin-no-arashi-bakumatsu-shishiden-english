@@ -1,263 +1,263 @@
 @1
-Is Shūjirō in?
+Apa Shūjirō ada?
 
 @2
-He's out. But I think he'll be back soon.
+Ia sedang keluar. Tapi kurasa ia akan segera kembali.
 
 @3
-Wait\nGo home
+Tunggu\nPulang
 
 @4
-I'll come again.
+Aku datang lagi nanti.
 
 @5
-Yes, all right.
+Ya, baiklah.
 
 @6
-Mind if I wait for him?
+Boleh aku menunggunya?
 
 @7
-Of course, come in.
+Tentu, silakan masuk.
 
 @8
-Here, some tea.
+Ini, sedikit teh.
 
 @9
-No need to trouble yourself.
+Tak perlu merepotkan diri.
 
 @10
-...Sakamoto-sama, what was Edo like?
+...Sakamoto-sama, bagaimana Edo?
 
 @11
-"A lively place"\n"A dangerous place"
+"Tempat yang ramai"\n"Tempat yang berbahaya"
 
 @12
-Lively! The domain residences from all over the country and the hatamoto mansions are packed in shoulder to shoulder, and around Nihonbashi there are shops of every kind side by side.
+Ramai! Kediaman han dari seluruh negeri dan rumah para hatamoto berjejer rapat sampai berdesakan, dan di sekitar Nihonbashi ada toko segala macam berdampingan.
 
 @13
-My, I'd love to go. I've never been out of Tosa.
+Ya ampun, aku ingin pergi. Aku belum pernah keluar dari Tosa.
 
 @14
-Going to Edo made me feel how stifling Tosa is. Life without the divide between upper samurai and gōshi is truly better, I found.
+Pergi ke Edo membuatku merasakan betapa sesaknya Tosa. Hidup tanpa pemisahan antara samurai atas dan gōshi sungguh lebih baik, menurutku.
 
 @15
 Hmm...
 
 @16
-And so many people! Since the Black Ships came, the place has been swarming with armed samurai from every domain. Since the country opened there are fewer samurai, but prices have risen and thieves have multiplied.
+Dan orangnya begitu banyak! Sejak Kapal Hitam datang, tempat itu penuh samurai bersenjata dari setiap han. Sejak negeri dibuka samurai berkurang, tapi harga naik dan pencuri bertambah.
 
 @17
-Oh, how frightening. Were you all right, Sakamoto-sama?
+Oh, menakutkan sekali. Kau tak apa-apa, Sakamoto-sama?
 
 @18
-Even the thieves seemed to think there was nothing worth taking off me.
+Bahkan para pencuri tampaknya menilai tak ada yang layak diambil dariku.
 
 @19
-Hee hee, because you're so strong?
+Hee hee, karena kau kuat?
 
 @20
-Because I look so shabby.
+Karena aku tampak kumal.
 
 @21
 Oh, hee hee hee.
 
 @22
-Shūjirō is taking his time.
+Shūjirō lama sekali.
 
 @23
-You must be hungry. I'll make something, so wait here.
+Kau pasti lapar. Akan kumasakkan sesuatu, tunggu di sini.
 
 @24
-Decline politely\nAccept the meal
+Tolak dengan halus\nTerima hidangannya
 
 @25
-I'd be much obliged.
+Aku sangat berterima kasih.
 
 @26
-No. I'll come back another time.
+Tidak. Aku datang lain waktu.
 
 @27
-Don't be shy. Why not stay a little longer?
+Jangan malu. Kenapa tidak tinggal sedikit lebih lama?
 
 @28
-"Perhaps I will"\n"No, I'm going home"
+"Mungkin aku tinggal"\n"Tidak, aku pulang"
 
 @29
-I think I will, then.
+Kalau begitu aku tinggal sebentar.
 
 @30
-No, I can't do that.
+Tidak, itu tak bisa kulakukan.
 
 @31
-Oh? Take care on the way home.
+Oh? Hati-hati di jalan pulang.
 
 @32
-Kaho-san, why haven't you been speaking Tosa dialect lately?
+Kaho-san, kenapa akhir-akhir ini kau tak lagi bicara dialek Tosa?
 
 @33
-...It's a secret.
+...Itu rahasia.
 
 @34
-You sound like a young lady of some fine house.
+Kau terdengar seperti nona muda dari keluarga bangsawan.
 
 @35
-My, what a flatterer.
+Ya ampun, pandai sekali merayu.
 
 @36
-Here, it's only whatever I had on hand.
+Ini, hanya apa yang ada.
 
 @37
-Oh, that looks delicious!
+Oh, kelihatannya lezat!
 
 @38
-Eat more slowly.
+Makanlah lebih pelan.
 
 @39
-Mm, mm, delicious.
+Mm, mm, lezat.
 
 @40
-Dropping crumbs everywhere... like a child. Hee hee!
+Rembahnya berjatuhan di mana-mana... seperti anak kecil. Hee hee!
 
 @41
-Ah, I've eaten well.
+Ah, aku sudah makan dengan baik.
 
 @42
-Was it to your taste?
+Apakah sesuai selera?
 
 @43
-"Of course"\n"A bit bland"
+"Tentu saja"\n"Agak hambar"
 
 @44
-You cook so well, you'd make a fine wife.
+Kau pandai memasak, kau akan jadi istri yang baik.
 
 @45
-Hmm. Then, would you take me?
+Hmm. Kalau begitu, maukah kau mengambilku?
 
 @46
-Wh-what?!
+A-apa?!
 
 @47
-Hee hee, did I surprise you?
+Hee hee, apa aku membuatmu kaget?
 
 @48
-Don't tease me.
+Jangan menggodaiku.
 
 @49
-It's a little bland.
+Agak hambar.
 
 @50
-And you were wolfing it down like that.
+Padahal kau menyantapnya lahap begitu.
 
 @51
-Have a drink of sake in the meantime.
+Minumlah sake dulu sementara ini.
 
 @52
-You're even giving me sake?
+Kau bahkan memberiku sake?
 
 @53
-It's quite all right. Here, have a cup.
+Tak apa-apa. Ini, minumlah satu cangkir.
 
 @54
-Accept\nHead home soon
+Terima\nSegera pulang
 
 @55
-Whoa, whoa.
+Wah, wah.
 
 @56
-I've had a splendid feast. It's about time I went home.
+Aku sudah menikmati jamuan yang luar biasa. Sudah waktunya aku pulang.
 
 @57
-Really? Don't be shy. I don't mind at all.
+Benarkah? Jangan malu. Aku sama sekali tak keberatan.
 
 @58
-"Then I won't hold back"\n"No, I'm going home"
+"Kalau begitu aku tak menahan diri"\n"Tidak, aku pulang"
 
 @59
-If you put it that way...
+Kalau kau bilang begitu...
 
 @60
-Here you are.
+Ini dia.
 
 @62
-No, I can't do that.
+Tidak, itu tak bisa kulakukan.
 
 @63
-I see. Well, take care.
+Begitu. Baiklah, hati-hati.
 
 @64
-He'll surely be back while we drink.
+Ia pasti pulang selagi kita minum.
 
 @65
-Right. ...Aah, that hits the spot!
+Benar. ...Aaah, segar sekali!
 
 @66
-I think I'll have some too.
+Kurasa aku minum sedikit juga.
 
 @67
-Allow me to pour for you.
+Izinkan aku menuangkan untukmu.
 
 @68
-Oh, how kind.
+Oh, baik sekali.
 
 @69
-Hic... still, he's not back yet.
+Hik... tapi ia belum pulang juga.
 
 @70
-No, he doesn't... he's very late.
+Tidak, ia belum... ia sangat terlambat.
 
 @71
-He's not coming back today. I'm going home, hic.
+Ia tak pulang hari ini. Aku pulang, hik.
 
 @72
-It's fine, you can stay here for the night.
+Tak apa, kau boleh menginap di sini.
 
 @73
-...What?!
+...Apa?!
 
 @74
-"Perhaps I will"\n"No, I'm going home"
+"Mungkin aku menginap"\n"Tidak, aku pulang"
 
 @75
-...W-well, I suppose so. Let's do that, whoops.
+...Y-baiklah, kurasa begitu. Ayo begitu, ups.
 
 @76
-Th-that would be bad, wouldn't it? I'm going home, whoops.
+I-itu akan buruk, bukan? Aku pulang, ups.
 
 @77
-You're swaying all over. ...You'll hurt yourself, so why not stay?
+Kau terhuyung-huyung. ...Kau akan celaka, jadi kenapa tidak menginap?
 
 @78
-"I suppose I must"\n"No, I'm going home!"
+"Sepertinya aku harus"\n"Tidak, aku pulang!"
 
 @79
-Hmm, I suppose I have no choice. Let's do that.
+Hmm, sepertinya aku tak punya pilihan. Ayo begitu.
 
 @80
-Nooo! I'm going home!
+Tidaaak! Aku pulang!
 
 @81
-You're no fun!
+Kau tak menyenangkan!
 
 @82
-It's not about fun or no fun! I'll come again.
+Bukan soal menyenangkan atau tidak! Aku datang lagi.
 
 @83
-You're so unsteady. Here, hold on to me.
+Kau begitu goyah. Ini, berpegang padaku.
 
 @84
-Ah, thank you very much... up we go.
+Ah, terima kasih banyak... ayo.
 
 @85
-Hey, where do you think you're touching!
+Hei, kau kira sedang memegang apa!
 
 @86
-Huh? S-sorry, whoa, o-oh!
+Hah? M-maaf, wah, a-oh!
 
 @87
-Eek!
+Ih!
 
 @88
-Ow...
+Aduh...
 
 @91
 Sakamoto-sama...
@@ -266,7 +266,7 @@ Sakamoto-sama...
 Kaho-san...
 
 @93
-...What are you two doing?
+...Apa yang kalian lakukan?
 
 @94
 !!
@@ -275,527 +275,527 @@ Kaho-san...
 !!
 
 @96
-B-brother! Welcome home! You're late!
+K-kakak! Selamat datang! Kau terlambat!
 
 @97
-O-oh, Shūjirō! I've been waiting for you all this time!
+O-oh, Shūjirō! Aku menunggumu sepanjang waktu!
 
 @98
-Hm? I see. Sorry about that. I drank a bit too much.
+Hm? Begitu. Maaf soal itu. Aku minum sedikit terlalu banyak.
 
 @99
-Oh, that's right! I was in the middle of my sewing!
+Oh, benar! Aku sedang menjahit!
 
 @100
-What, you two were drinking as well? Right, let's drink again!
+Apa, kalian juga minum? Bagus, ayo minum lagi!
 
 @101
-Didn't you say you'd had too much?
+Bukankah kau bilang sudah terlalu banyak?
 
 @102
-I'm a true Tosa man, aren't I? Drinking at home is different. Anyway, what did you come for?
+Aku orang Tosa sejati, bukan? Minum di rumah beda. Lagipula, kau datang untuk apa?
 
 @103
-...I've completely forgotten.
+...Aku sama sekali lupa.
 
 @104
-What? Strange fellow. Well, never mind, you can still drink, can't you?
+Apa? Orang aneh. Yah, sudahlah, kau masih bisa minum, kan?
 
 @105
-Yes, I've sobered up completely.
+Ya, aku sudah benar-benar sadar.
 
 @106
-Huh?
+Hah?
 
 @107
-Er, never mind. Come on, let's drink!
+E-eh, sudahlah. Ayo, kita minum!
 
 @108
-Right, I'll drink with you all night.
+Baiklah, akan kuminum bersamamu sepanjang malam.
 
 @111
-What is it, Tora?
+Ada apa, Tora?
 
 @112
 Ryōma-san...
 
 @113
-Come to play? Oh, I have some manjū. Want one?
+Mau bermain? Oh, aku punya manjū. Mau satu?
 
 @114
-...I'm not a child, you know.
+...Aku bukan anak kecil, tahu.
 
 @115
-Ah, sorry, an old habit. What's wrong?
+Ah, maaf, kebiasaan lama. Ada apa?
 
 @116
-...Teach me how to cut a man down.
+...Ajari aku cara menebas orang.
 
 @117
-What?! Did something happen?
+Apa?! Apa yang terjadi?
 
 @118
-No... it's nothing.
+Tidak... tak ada apa-apa.
 
 @119
-It can't be nothing, can it?
+Tak mungkin tak ada apa-apa, kan?
 
 @120
-...Excuse me!
+...Permisi!
 
 @121
-Hey! Tora!
+Hei! Tora!
 
 @122
-Ryōma! It's terrible!
+Ryōma! Celaka!
 
 @123
-Shūjirō, what is it?
+Shūjirō, ada apa?
 
 @124
-T-Tora... Toranoshin has cut down an upper samurai!
+T-Tora... Toranoshin telah menebas seorang samurai atas!
 
 @125
-What?!
+Apa?!
 
 @126
-The man he cut down was Oni Yamada, the hated bully who loves tormenting gōshi.
+Orang yang ditebasnya adalah Oni Yamada, pengganggu yang dibenci dan gemar menyiksa gōshi.
 
 @127
-...What happened?!
+...Apa yang terjadi?!
 
 @128
-Yamada, in his usual way, picked a quarrel with Tora's elder brother and insulted him all he liked, they say.
+Yamada, seperti biasa, mencari gara-gara dengan kakak Tora dan mencacinya sepuasnya, kata mereka.
 
 @129
-Tora's short-tempered brother drew his sword, and Yamada cut him down for his insolence!
+Kakak Tora yang pemarah menghunus pedang, dan Yamada menebasnya karena kurang ajar!
 
 @130
-And when Tora heard that... he took revenge for his brother?!
+Dan saat Tora mendengarnya... ia membalas dendam untuk kakaknya?!
 
 @131
-Yes! All the gōshi are gathered at Tora's house now!
+Ya! Semua gōshi berkumpul di rumah Tora sekarang!
 
 @132
-I thought Tora wasn't himself!
+Kuduga Tora memang tak seperti biasanya!
 
 @133
-Ah! It's Ryōma! With him we're as good as a hundred men!
+Ah! Ini Ryōma! Dengan dia kita sama kuat seratus orang!
 
 @134
-Hisamoto-san! Where's Tora?!
+Hisamoto-san! Di mana Tora?!
 
 @135
-Ryōma-san... I'm sorry.
+Ryōma-san... maafkan aku.
 
 @136
-The upper samurai have gathered at Oni Yamada's house and are raging that they'll kill Tora!
+Para samurai atas berkumpul di rumah Oni Yamada dan mengamuk bahwa mereka akan membunuh Tora!
 
 @137
-I won't let them kill Tora! It's war, war! We'll slaughter every upper samurai!
+Aku tak akan biarkan mereka membunuh Tora! Ini perang, perang! Kita bunuh semua samurai atas!
 
 @138
-Waaah! Let's repay the grudge of all these years!
+Waaah! Mari kita balas dendam bertahun-tahun ini!
 
 @139
-Whatever happens, we cannot hand Tora over!
+Apa pun yang terjadi, kita tak boleh menyerahkan Tora!
 
 @140
-"I'll protect Tora!"\n"Calm down!"
+"Aku akan melindungi Tora!"\n"Tenanglah!"
 
 @141
-Don't worry. I swear I'll protect Tora!
+Jangan khawatir. Aku bersumpah akan melindungi Tora!
 
 @142
-Exactly, avenging a family is a samurai's honour! Why must Tora be killed?
+Tepat, membalas keluarga adalah kehormatan samurai! Kenapa Tora harus dibunuh?
 
 @143
-Calm down!
+Tenanglah!
 
 @144
-How can I calm down! Avenging a family is a samurai's honour! Why must Tora be killed?
+Bagaimana aku bisa tenang! Membalas keluarga adalah kehormatan samurai! Kenapa Tora harus dibunuh?
 
 @145
-This is Tosa Domain. A gōshi is a samurai and yet no samurai. If he lays a hand on an upper samurai, he cannot live...
+Ini Han Tosa. Gōshi itu samurai tapi bukan samurai. Bila ia menyentuh samurai atas, ia tak bisa hidup...
 
 @146
-So we're to let Tora die?!
+Jadi kita biarkan Tora mati?!
 
 @147
-I didn't say that! But if we fight the upper samurai here, Tosa Domain will be abolished.
+Aku tak bilang begitu! Tapi bila kita melawan samurai atas di sini, Han Tosa akan dibubarkan.
 
 @148
-Who cares! Better that this rotten domain were gone!
+Siapa peduli! Lebih baik han busuk ini lenyap!
 
 @149
-Right, we're not Yamauchi's retainers!
+Benar, kita bukan pengikut Yamauchi!
 
 @150
-Damn it! If only Takechi were here at a time like this... What shall we do, Ryōma?
+Sial! Andai Takechi ada di saat seperti ini... Apa yang harus kita lakukan, Ryōma?
 
 @151
-"Leave it to me!"\n"Right, to war!"
+"Serahkan padaku!"\n"Benar, ayo perang!"
 
 @152
-Leave it to me.
+Serahkan padaku.
 
 @153
-What do you mean to do?
+Apa yang akan kau lakukan?
 
 @154
-I'll go and settle it with the upper samurai.
+Aku akan pergi dan menyelesaikannya dengan para samurai atas.
 
 @155
-That's reckless! The upper samurai will never be so reasonable.
+Itu nekat! Samurai atas tak akan pernah begitu masuk akal.
 
 @156
-Yes, we won't let you go alone!
+Ya, kami tak akan membiarkanmu pergi sendiri!
 
 @157
-That's right! If you insist on going, I'm going too!
+Benar! Kalau kau tetap pergi, aku pun ikut!
 
 @158
-That's no different from going to start a fight!
+Itu sama saja dengan pergi mencari perkelahian!
 
 @160
-Everyone, wait here. All right?
+Semua, tunggu di sini. Baik?
 
 @161
-Prepare for war! Let's show the upper samurai our mettle!
+Siapkan perang! Mari kita tunjukkan nyali kita pada samurai atas!
 
 @162
-Hey, Ryōma! Are you serious?!
+Hei, Ryōma! Kau serius?!
 
 @163
-All right! We'll cut and cut and cut them down!
+Baiklah! Kita tebas, tebas, dan tebas mereka!
 
 @164
-H-heh heh. I'm trembling with the thrill of battle.
+H-heh heh. Aku gemetar karena semangat bertempur.
 
 @165
-W-wait, please!
+T-tunggu, kumohon!
 
 @166
 Tora...
 
 @167
-What is it, Tora?
+Ada apa, Tora?
 
 @168
-It's my fault this has happened. I can't drag you all into it!
+Karena kesalahanku ini terjadi. Aku tak bisa menyeret kalian semua!
 
 @169
-What are you saying! You've done nothing wrong!
+Apa katamu! Kau tak melakukan kesalahan!
 
 @170
-That's right, it's Oni Yamada who was in the wrong! He deserved to die!
+Benar, Oni Yamada yang salah! Ia pantas mati!
 
 @171
-If Tosa Domain is abolished, won't everyone who fought have to commit seppuku?
+Kalau Han Tosa dibubarkan, bukankah semua yang bertempur harus seppuku?
 
 @172
-We were prepared for that from the start. Before that, we'll slaughter the upper samurai!
+Kami sudah siap untuk itu sejak awal. Sebelum itu, kita bunuh dulu para samurai atas!
 
 @173
-Yes... we'll do it, we'll do it.
+Ya... kita lakukan, kita lakukan.
 
 @176
-...Gah! Aaargh!!
+...Agh! Aaaargh!!
 
 @177
 ...Tora? Aaah!!
 
 @179
-T-Tora has cut open his belly!!
+T-Tora telah membelah perutnya!!
 
 @180
-What?!
+Apa?!
 
 @181
-Tora! Why were you so rash!
+Tora! Kenapa kau bertindak gegabah!
 
 @182
-Ugh!... E-everyone... don't die... in a place like this...
+Ugh!... S-semua... jangan mati... di tempat seperti ini...
 
 @183
-N-no! This is hopeless, he can't be saved!
+T-tidak! Ini sia-sia, ia tak bisa diselamatkan!
 
 @184
-...For Japan's sake... please... work... protect this country... from the foreigners, cough!
+...Demi Jepang... kumohon... bekerjalah... lindungi negeri ini... dari orang asing, uhuk!
 
 @185
-Tora! Enough! Don't talk!
+Tora! Cukup! Jangan bicara!
 
 @186
-A world with no upper samurai... or g-gōshi... ugh, urgh, gah!
+Dunia tanpa samurai atas... atau g-gōshi... ugh, urgh, gah!
 
 @187
-...Yes! I'll do it! We'll bring down the upper samurai and the shogunate, and make a Japan where everyone can walk with his head held high!
+...Ya! Akan kulakukan! Kita jatuhkan samurai atas dan keshogunan, dan buat Jepang tempat setiap orang bisa berjalan dengan kepala tegak!
 
 @188
 Ah...!
 
 @189
-Kurata! Act as his second! Don't let a brave man suffer any longer!
+Kurata! Jadilah pendamping seppuku-nya! Jangan biarkan lelaki pemberani ini menderita lebih lama!
 
 @190
 Waaaah! Toraaa!
 
 @191
-Damn it all! The day the upper samurai fall will surely come! Tora, watch from the other world!!
+Sialan! Hari runtuhnya samurai atas pasti akan datang! Tora, saksikan dari alam sana!!
 
 @192
 Tora...
 
 @193
-Hey, wait a moment.
+Hei, tunggu sebentar.
 
 @194
-You there, you!
+Kau di sana, kau!
 
 @195
-Are you listening?
+Kau mendengar?
 
 @196
-Turn around\nIgnore them
+Menoleh\nAbaikan mereka
 
 @199
-Hey! Wait!
+Hei! Tunggu!
 
 @200
-Let go!
+Lepaskan!
 
 @201
-Insolent!!
+Kurang ajar!!
 
 @202
-Your shoulder touched mine just now, didn't it?
+Bahumu menyentuhku tadi, bukan?
 
 @203
-"I beg your pardon"\n"So what?"
+"Aku minta maaf"\n"Jadi kenapa?"
 
 @204
-Please forgive me.
+Mohon maafkan aku.
 
 @205
-You're a gōshi, aren't you? When a gōshi sees us upper samurai, it is proper that he give way. And yet even after touching shoulders you'd walk past without a bow? What do you mean by it?
+Kau gōshi, bukan? Saat gōshi melihat kami samurai atas, sepatutnya ia memberi jalan. Tapi bahkan setelah menyentuh bahu kau lewat begitu saja tanpa membungkuk? Apa maksudmu?
 
 @206
-I'm apologising now.
+Aku sudah minta maaf sekarang.
 
 @207
-What did you say? Is that any attitude for an apology?
+Apa katamu? Itu sikap meminta maaf yang bagaimana?
 
 @208
-Crack!!
+PLAK!!
 
 @209
-Ugh! (He hit me...)
+Ugh! (Ia memukulku...)
 
 @210
-So what if I did?
+Memang kenapa kalau iya?
 
 @211
-You're a gōshi, aren't you? When a gōshi sees us upper samurai, it is proper that he give way. And yet even after touching shoulders you'd walk past without a bow? What do you mean by it?
+Kau gōshi, bukan? Saat gōshi melihat kami samurai atas, sepatutnya ia memberi jalan. Tapi bahkan setelah menyentuh bahu kau lewat begitu saja tanpa membungkuk? Apa maksudmu?
 
 @212
-What would you have me do?
+Apa yang kau ingin kulakukan?
 
 @213
-Y-you gōshi scum!
+D-dasar sampah gōshi!
 
 @214
-Crack!!
+PLAK!!
 
 @215
-Ugh! (He hit me...)
+Ugh! (Ia memukulku...)
 
 @216
-Such insolence!
+Kurang ajar!
 
 @217
-Thud!!
+BUMP!
 
 @218
 ...Ptui!
 
 @219
-Take off your sandals and kneel in the dirt.
+Lepas sandalmu dan berlututlah di tanah.
 
 @220
-Huh? Can't you hear?
+Hah? Tak dengar?
 
 @221
-We upper samurai can cut down a gōshi for rudeness and face no blame.
+Kami samurai atas boleh menebas gōshi karena kurang ajar tanpa dituntut.
 
 @222
-Come on, grovel, grovel! Don't you value your life?
+Ayo, merayap, merayap! Apa nyawamu tak berharga?
 
 @223
-Grovel\nIgnore them
+Merayap\nAbaikan mereka
 
 @224
-Please forgive me.
+Mohon maafkan aku.
 
 @225
-Hey! Lower your head!
+Hei! Tundukkan kepalamu!
 
 @226
-Those who won't listen get this!
+Yang tak mau mendengar dapat ini!
 
 @227
-Ha ha ha, good! Stamp on that curly head some more!
+Ha ha ha, bagus! Injak lagi kepala keriting itu!
 
 @228
-A stupid gōshi has to be taught his manners hard.
+Gōshi bodoh harus diajari sopan santun dengan keras.
 
 @229
-Quite. Fools will be fools, so we'll let it pass this once. Now be off with you!
+Tepat. Orang bodoh tetap bodoh, jadi kali ini kita biarkan. Sekarang pergilah!
 
 @230
-Have you no ears, you!
+Kau tak punya telinga, ya!
 
 @231
-Those who won't listen get the iron fist of justice! Take that!
+Yang tak mau mendengarkan dapat tinju keadilan! Rasakan!
 
 @232
-Too gentle! Kick him, kick him! Hyah!
+Terlalu lembut! Tendang dia, tendang! Hyah!
 
 @233
 Ugh!
 
 @234
-Come on, it's too early for a nap.
+Ayo, terlalu cepat untuk tidur siang.
 
 @235
-Heh heh heh. If you hate giving way so much... here!
+Heh heh heh. Kalau kau begitu benci memberi jalan... nah!
 
 @236
-Splat
+PLES
 
 @238
-Walk around with horse dung smeared on your face! Then we'll be the ones to step aside.
+Berjalanlah dengan kotoran kuda di wajahmu! Baru kami yang menyingkir.
 
 @239
-Gya ha ha! Disgusting!
+Gya ha ha! Menjijikkan!
 
 @240
-Ugh, it stinks, it stinks. Enough, cutting a wretch like this would only dirty our swords.
+Ugh, bau, bau. Sudah, menebas orang hina seperti ini hanya akan mengotori pedang kami.
 
 @241
-He says he forgives you. Be grateful.
+Katanya ia mengampunimu. Bersyukurlah.
 
 @242
-Ha ha ha! Ugh, what a stench.
+Ha ha ha! Ugh, bau sekali.
 
 @244
-Are you all right?!
+Kau tak apa-apa?!
 
 @246
-Whoa! This is terrible!
+Wah! Ini parah!
 
 @247
-And who are you?
+Dan kau siapa?
 
 @248
-Mochizuki Kameyata, a student of Takechi-sensei.
+Mochizuki Kameyata, murid Takechi-sensei.
 
 @249
-Yoshimura Toratarō, likewise. What a misfortune, though.
+Yoshimura Toratarō, sama. Sungguh malang, ya.
 
 @250
-And you?
+Dan kau?
 
 @251
-Mochizuki Kameyata, a student of Takechi-sensei.
+Mochizuki Kameyata, murid Takechi-sensei.
 
 @252
-What a misfortune, though.
+Sungguh malang, ya.
 
 @253
-What a misfortune.
+Sungguh malang.
 
 @254
-I'm all right.
+Aku tak apa-apa.
 
 @255
-That was Oni Yamada. A nasty fellow who's always picking quarrels with gōshi.
+Itu tadi Oni Yamada. Orang jahat yang selalu mencari gara-gara dengan gōshi.
 
 @256
-And the young ones at his sides?
+Dan orang-orang muda di sisinya?
 
 @257
-Oh, Gotō and Itagaki, who were promoted by Yoshida Tōyō, the man of the hour.
+Oh, Gotō dan Itagaki, yang dipromosikan Yoshida Tōyō, orang masa kini itu.
 
 @258
-Gotō and Itagaki... and who is this Yoshida Tōyō?
+Gotō dan Itagaki... dan siapa Yoshida Tōyō ini?
 
 @259
-The councillor whom Lord Yōdō trusts completely. While Lord Yōdō is in Edo, he has charge of all Tosa. I hear he doesn't think of gōshi as human beings.
+Penasihat yang sepenuhnya dipercaya Tuan Yōdō. Selagi Tuan Yōdō di Edo, ia memegang seluruh Tosa. Kudengar ia tak menganggap gōshi sebagai manusia.
 
 @260
-Tosa is a stifling place.
+Tosa tempat yang sesak.
 
 @261
-Ryōma! I'm back! Ryōma, are you there?
+Ryōma! Aku pulang! Ryōma, kau di situ?
 
 @262
-Oh, Jaw! You're back!
+Oh, Si Rahang! Kau sudah pulang!
 
 @263
-Huff, huff... Ryōma, it's terrible! Huff... w-water!
+Hah, hah... Ryōma, celaka! Hah... a-air!
 
 @264
-You haven't even been home yet? There, the well's out back... what is it, why the hurry?
+Kau bahkan belum pulang ke rumah? Ini, sumur di belakang... ada apa, kenapa buru-buru?
 
 @265
-It's grave news... glug... glug... glug... gulp, cough, cough!
+Kabar berat... gluk... gluk... gluk... gluk, uhuk, uhuk!
 
 @266
-Ryōma! So you were here!\nI'm back!
+Ryōma! Jadi kau di sini!\nAku pulang!
 
 @267
-Oh, Jaw! You're back!
+Oh, Si Rahang! Kau sudah pulang!
 
 @268
-Huff, huff... Ryōma, it's terrible!
+Hah, hah... Ryōma, celaka!
 
 @269
-You haven't even been home yet?\n...What is it, why the hurry?
+Kau bahkan belum pulang ke rumah?\n...Ada apa, kenapa buru-buru?
 
 @270
-I-it's grave news... terrible!\nCough, cough!
+I-ini kabar berat... celaka!\nUhuk, uhuk!
 
 @271
-Calm down, it's not like you.
+Tenanglah, tak seperti dirimu.
 
 @272
-...The Tairō, Ii Naosuke, has been cut down by rōnin who left Mito and Satsuma!
+...Tairō Ii Naosuke telah ditebas oleh rōnin yang meninggalkan Mito dan Satsuma!
 
 @273
-Wh-what?!
+A-apa?!
 
 @274
-...I can't believe it.
+...Aku tak percaya.
 
 @275
-No wonder. The shogunate's chief minister cut down by a dozen or so mere rōnin. Could anyone have imagined it ten years ago, or even five?
+Tak heran. Menteri utama keshogunan ditebas oleh belasan rōnin belaka. Adakah yang bisa membayangkannya sepuluh tahun lalu, atau bahkan lima?
 
 @276
-The world is at last in upheaval. If the authorities can't be relied on, we must do something before the foreigners destroy Japan.
+Dunia akhirnya bergolak. Bila penguasa tak bisa diandalkan, kita harus bertindak sebelum orang asing menghancurkan Jepang.
 
 @277
-Ha, ha ha, if rōnin could do such a great deed! Ha! Ryōma, I'm going to do it! I'll turn the world upside down! Wa ha ha ha!
+Ha, ha ha, rōnin bisa melakukan perbuatan sebesar itu! Ha! Ryōma, aku akan melakukannya! Aku akan menjungkirbalikkan dunia! Wa ha ha ha!
 
 @278
-The shock of Ii's assassination ran through Japan and brought great change to the hearts of the shishi of every domain.
+Guncangan pembunuhan Ii menjalar ke seluruh Jepang dan membawa perubahan besar di hati para shishi setiap han.
 
 @279
-The mighty image of the Tokugawa shogunate, until then absolute, began little by little to crumble.
+Citra perkasa keshogunan Tokugawa, yang sampai saat itu mutlak, mulai sedikit demi sedikit runtuh.
 
 @280
-Yet Ryōma himself, inside the cage that was Tosa Domain, could hardly contain the passion welling up in him.
+Namun Ryōma sendiri, di dalam kurungan bernama Han Tosa, nyaris tak bisa menahan gairah yang membuncah dalam dirinya.
 
 @281
-In contrast to the turbulent movement of the world, the days passed uneventfully, one month and then another.
+Berbeda dari gerak dunia yang bergolak, hari-hari berlalu tanpa kejadian, satu bulan lalu bulan berikutnya.
 

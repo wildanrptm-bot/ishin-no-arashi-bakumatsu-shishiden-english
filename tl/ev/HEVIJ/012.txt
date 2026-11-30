@@ -1,333 +1,333 @@
 @0
-Serving as Shinsengumi Vice-Commander, keeping order in Kyōto.
+Bertugas sebagai Wakil Komandan Shinsengumi, menjaga ketertiban Kyōto.
 
 @2
-Hey, Sōji.
+Hei, Sōji.
 
 @3
-Yes, what is it?
+Ya, ada apa?
 
 @4
-About the doctor's daughter...
+Soal putri dokter itu...
 
 @6
-I wanted to do something to see you two together, so I went all the way to the Nakarai house to ask them for the girl.
+Aku ingin melakukan sesuatu agar melihat kalian bersama, jadi aku pergi jauh-jauh ke rumah Nakarai untuk meminta gadis itu.
 
 @7
 Kondō-san!
 
 @8
-But they refused. Thinking about it, he is physician to the Nishi-Hongan-ji abbot. A man of loyalist leanings from the start. You might say you fell for the daughter of the enemy.
+Tapi mereka menolak. Kalau dipikir, ia dokter kepala biara Nishi-Hongan-ji. Orang yang sejak awal condong loyalis. Boleh dibilang kau jatuh cinta pada putri musuh.
 
 @9
-N-no, you've got it wrong.
+T-tidak, kau salah paham.
 
 @10
-I understand how you feel, but our standing is different from theirs. Be a samurai about it and give her up cleanly.
+Aku paham perasaanmu, tapi kedudukan kita berbeda dari mereka. Bersikaplah sebagai samurai dan lepaskan dia dengan bersih.
 
 @11
-What have you done... I can never see her again.
+Apa yang telah kau lakukan... Aku tak akan pernah bisa melihatnya lagi.
 
 @12
-Kondō-san did it with your good in mind.
+Kondō-san melakukannya demi kebaikanmu.
 
 @13
-It wasn't like that.\nI never meant to marry her, it wasn't like that...
+Bukan begitu.\nAku tak pernah bermaksud menikahinya, bukan begitu...
 
 @14
-Kondō-san, may I have a moment?
+Kondō-san, bolehkah aku bicara sebentar?
 
 @16
-I have caught wind of some interesting information from a relative of mine in Ōsaka.
+Aku mendengar informasi menarik dari kerabatku di Ōsaka.
 
 @17
-Well, what is it? Out with it.
+Nah, apa itu? Katakanlah.
 
 @18
-But, that is...
+Tapi, itu...
 
 @20
-Toshi-san is my strategist. It's all right.
+Toshi-san adalah ahli siasatku. Tak apa.
 
 @21
-...Very well. Then I shall tell you.
+...Baiklah. Kalau begitu akan kuceritakan.
 
 @22
-It is said that rōnin who fled Tosa are gathering at a zenzai shop in Dōtonbori, Ōsaka, and plotting to set the city on fire.
+Kata mereka rōnin yang melarikan diri dari Tosa berkumpul di kedai zenzai di Dōtonbori, Ōsaka, dan merancang untuk membakar kota.
 
 @23
-Oh! ...Is that certain?
+Oh! ...Itu pasti?
 
 @24
-I was thinking of leading some men there now to find out.
+Aku sedang berpikir membawa beberapa orang ke sana sekarang untuk mencari tahu.
 
 @25
-Hm. What do you say, Toshi-san?
+Hm. Bagaimana menurutmu, Toshi-san?
 
 @26
-"Go ahead."\n"I'll go."
+"Pergilah."\n"Aku yang pergi."
 
 @27
-Yes, go ahead.
+Ya, pergilah.
 
 @28
-Then I will go.
+Kalau begitu aku akan pergi.
 
 @29
-No, I'll take command.
+Tidak, aku yang memimpin.
 
 @31
-I see. I leave it to you.
+Begitu. Kuserahkan padamu.
 
 @32
-Go to the zenzai shop in Ōsaka
+Pergi ke kedai zenzai di Ōsaka
 
 @33
-Official investigation!
+Pemeriksaan resmi!
 
 @34
-What! Why is the Shinsengumi here?!
+Apa! Kenapa Shinsengumi ada di sini?!
 
 @35
-Kindly stay quiet.
+Mohon tetap tenang.
 
 @36
-Stay quiet, all of you.
+Tetap tenang, kalian semua.
 
 @37
-You bastards!
+Kalian bajingan!
 
 @38
-We have seized letters addressed to Chōshū, and arms and ammunition!
+Kami menyita surat-surat yang dialamatkan ke Chōshū, serta senjata dan amunisi!
 
 @39
-We have seized letters addressed to Chōshū, and arms and ammunition!
+Kami menyita surat-surat yang dialamatkan ke Chōshū, serta senjata dan amunisi!
 
 @40
-Well done. Withdraw!
+Bagus. Mundur!
 
 @44
-Commander, I have just returned.
+Komandan, aku baru kembali.
 
 @45
-Ah, how did it go?
+Ah, bagaimana hasilnya?
 
 @46
-Most of the rōshi were away. But we cut down one Ōri Teikichi, and seized a memorial addressed to Chōshū, along with arms and ammunition.
+Sebagian besar rōshi sedang pergi. Tapi kami menebas seorang Ōri Teikichi, dan menyita surat permohonan yang dialamatkan ke Chōshū, bersama senjata dan amunisi.
 
 @47
-Good, well done! Take a good rest.
+Bagus, kerja bagus! Beristirahatlah dengan baik.
 
 @50
-Ah, Vice-Commander Hijikata. You are working hard at your duties.
+Ah, Wakil Komandan Hijikata. Kau bekerja keras dalam tugas.
 
 @52
-Chief Yamanami. Were you consulting Itō-sensei about something?
+Kepala Staf Yamanami. Kau sedang berkonsultasi dengan Itō-sensei soal sesuatu?
 
 @53
-Oh, nothing much. I was just grieving over the end of the Mito Tengu Party.
+Oh, tidak banyak. Aku hanya berduka atas berakhirnya Partai Tengu Mito.
 
 @54
-The Mito Tengu Party...
+Partai Tengu Mito...
 
 @55
-Do you not know? They were no hotheads out to topple the shogunate. They raised troops only to carry out jōi...
+Kau tidak tahu? Mereka bukan orang berdarah panas yang hendak menumbangkan keshogunan. Mereka mengangkat pasukan hanya untuk menjalankan jōi...
 
 @56
-Incredibly, the shogunate stripped the surrendered samurai naked, crammed them into the herring warehouses at Tsuruga, and executed several hundred as though they were cutting radishes.
+Luar biasa, keshogunan menelanjangi para samurai yang menyerah, menjejalkan mereka ke gudang ikan haring di Tsuruga, dan mengeksekusi beberapa ratus orang seolah memotong lobak.
 
 @58
-Among them, I hear, were several old friends of Yamanami-kun... It is truly heartbreaking.
+Di antara mereka, kudengar, ada beberapa kawan lama Yamanami-kun... Sungguh memilukan.
 
 @63
-Today we're all going to play karuta. Last year's got called off. This year we should do it for fellowship and a deeper acquaintance with waka poetry.
+Hari ini kita semua akan bermain karuta. Tahun lalu dibatalkan. Tahun ini kita harus melakukannya untuk kebersamaan dan lebih mengenal puisi waka.
 
 @64
-Not again...
+Bukan lagi...
 
 @65
-Right, let's go, Toshi-san.
+Baik, ayo, Toshi-san.
 
 @67
-Commander. Forgive me, but who is reading this year...
+Komandan. Maafkan aku, tapi siapa yang membacakan tahun ini...
 
 @68
-Yes, this year I've asked Takeda-kun to be the reader.\nTakeda-kun, I count on you.
+Ya, tahun ini aku meminta Takeda-kun menjadi pembaca.\nTakeda-kun, kusandarkan padamu.
 
 @69
-Yes, I shall read with all due respect.
+Ya, akan kubacakan dengan segala hormat.
 
 @75
-Right, we start!\nGo ahead, Takeda-kun.
+Baik, kita mulai!\nSilakan, Takeda-kun.
 
 @76
-Yes, here we go.\nAsaborake...
+Ya, mari kita mulai.\nAsaborake...
 
 @77
-And so the fierce contest went on, until only a few cards remained...
+Demikianlah pertandingan sengit berlangsung, sampai hanya beberapa kartu tersisa...
 
 @78
-Now, ten cards remain. Shall we check how many each of you has taken?
+Nah, tinggal sepuluh kartu. Mau kita periksa berapa yang sudah diambil masing-masing?
 
 @79
-I have twenty-four.
+Aku dua puluh empat.
 
 @80
-Wow, Yamanami-san is amazing.\nI only have sixteen.
+Wah, Yamanami-san hebat.\nAku hanya enam belas.
 
 @81
-I have twenty-two.\nHeh heh... the contest is far from over.
+Aku dua puluh dua.\nHeh heh... pertandingan masih jauh dari selesai.
 
 @82
-Yes, Harada-san and Hijikata-san have twelve each.\nAnd the Commander has...
+Ya, Harada-san dan Hijikata-san masing-masing dua belas.\nDan Komandan punya...
 
 @83
-This is no fun.
+Ini tidak menyenangkan.
 
 @84
-Wh... what?
+A-apa?
 
 @85
-This is no fun.
+Ini tidak menyenangkan.
 
 @86
-Ah, w-well then, everyone,\nlet's give it our all...
+Ah, k-kalau begitu, semua,\nayo kerahkan seluruh tenaga...
 
 @87
-This is no fun.
+Ini tidak menyenangkan.
 
 @90
-With everyone frozen stiff, the second Karuta Tournament closed with Yamanami Keisuke as champion.
+Dengan semua orang membeku, Turnamen Karuta kedua ditutup dengan Yamanami Keisuke sebagai juara.
 
 @91
-Needless to say, Commander Kondō, crushed in defeat, threw a great tantrum afterwards...
+Tak perlu dikatakan, Komandan Kondō, hancur karena kalah, mengamuk hebat sesudahnya...
 
 @92
-Hey, Hijikata-san.\nHow are you?
+Hei, Hijikata-san.\nApa kabar?
 
 @93
-Oh, Heisuke.\nHm? Is that a forehead guard you're polishing?
+Oh, Heisuke.\nHm? Itu pelindung dahi yang kau gosok?
 
 @94
-Yes.\nI thought I'd give it a bit of care.
+Ya.\nKupikir aku akan merawatnya sedikit.
 
 @95
-Good, that's a commendable attitude. Dangerous fights will keep coming, after all.
+Bagus, sikap yang patut dipuji. Pertarungan berbahaya akan terus datang.
 
 @96
-True. This thing has saved my life more than once.\nI'm not about to part with it.
+Benar. Benda ini sudah lebih dari sekali menyelamatkan nyawaku.\nAku tak akan berpisah dengannya.
 
 @97
-Well now, what are you doing chatting here...\nOh? Ah, that's Tōdō-san's prized forehead guard.
+Nah, apa yang kalian obrolkan di sini...\nOh? Ah, itu pelindung dahi kesayangan Tōdō-san.
 
 @98
-Yes. What about you, don't you wear any protection?
+Ya. Kau sendiri, kau tak memakai pelindung?
 
 @99
-I don't use a forehead guard.\nWhen we turn out, I wear chain mail under my clothes.
+Aku tak memakai pelindung dahi.\nSaat kita keluar, aku memakai baju rantai di dalam pakaian.
 
 @100
-Chain mail...\nDoesn't it get in the way of your movement?
+Baju rantai...\nBukankah itu menghalangi gerakanmu?
 
 @101
-No, I've got used to it. And I can leave my body open without worrying.
+Tidak, aku sudah terbiasa. Dan aku bisa membiarkan tubuhku terbuka tanpa khawatir.
 
 @102
-Hijikata-san, do you wear anything when you turn out?
+Hijikata-san, kau memakai sesuatu saat keluar?
 
 @103
-"No, nothing."\n"My armour is complete."
+"Tidak, tak ada."\n"Pelindungku lengkap."
 
 @104
-No, I don't wear anything, but...
+Tidak, aku tak memakai apa-apa, tapi...
 
 @105
-That won't do.\nIf anything happened to the Vice-Commander, it'd be a disaster.\nBetter to wear armour, I'd say.
+Itu tak baik.\nBila sesuatu terjadi pada Wakil Komandan, itu bencana.\nSebaiknya pakai pelindung.
 
 @106
-It may be meddling, but there's a shop in Shimogyō, Kitakōji Armour, that has decent goods. Why not have a look sometime?
+Mungkin ini mencampuri, tapi ada toko di Shimogyō, Kitakōji Armour, yang barangnya lumayan. Kenapa tidak kau lihat suatu saat?
 
 @107
-Right, I'll drop by one of these days.
+Baik, akan kusinggahi suatu hari.
 
 @108
-No, my armour is complete too.\nNo need to worry.
+Tidak, pelindungku pun lengkap.\nTak perlu khawatir.
 
 @109
-Really? That's good, then.\nBetter safe than sorry, after all.
+Benarkah? Bagus kalau begitu.\nMencegah lebih baik daripada mengobati.
 
 @110
-Though with the devil's own luck Hijikata-san has, he may not need it at all.
+Walau dengan keberuntungan iblis yang dimiliki Hijikata-san, mungkin ia sama sekali tak membutuhkannya.
 
 @111
-True, even the swords might get scared and flee.
+Benar, bahkan pedang pun mungkin takut dan lari.
 
 @112
-Hmph. Listen to you.
+Hmph. Dengar saja kalian.
 
 @113
-Toshi-san, Yamanami-kun. I'd like a word with you.
+Toshi-san, Yamanami-kun. Ada yang ingin kubicarakan dengan kalian.
 
 @114
-Toshi-san. About the corps' budget, what shall we spend it on?
+Toshi-san. Soal anggaran korps, untuk apa kita pakainya?
 
 @122
-Hey, Toshi-san!
+Hei, Toshi-san!
 
 @123
-Toshi-san, I want to talk something over with you.
+Toshi-san, ada yang ingin kubicarakan denganmu.
 
 @124
-What is it?
+Apa itu?
 
 @125
-Well, let's not talk standing here.
+Yah, jangan bicara berdiri di sini.
 
 @126
-Yamanami-kun, do you mind?
+Yamanami-kun, kau keberatan?
 
 @129
-What is it?
+Ada apa?
 
 @130
-The Shinsengumi has grown, and the Mibu quarters have finally become cramped. To expand our strength further, I think we should build new headquarters and move there.
+Shinsengumi sudah berkembang, dan markas Mibu akhirnya jadi sesak. Untuk memperbesar kekuatan kita, kurasa kita harus membangun markas baru dan pindah ke sana.
 
 @131
-Where?
+Di mana?
 
 @132
-The grounds of Nishi-Hongan-ji.
+Di lingkungan Nishi-Hongan-ji.
 
 @133
-What?!
+Apa?!
 
 @134
-Nishi-Hongan-ji has long leaned to the imperial side, and sonnō-jōi shishi seem to be sheltered there. With headquarters there, we could keep them under watch.
+Nishi-Hongan-ji sudah lama condong ke pihak kaisar, dan shishi sonnō-jōi tampaknya berlindung di sana. Dengan markas di sana, kita bisa mengawasi mereka.
 
 @136
-But the monks are fiercely opposed. It's proving difficult.
+Tapi para biksu menentang keras. Ini jadi sulit.
 
 @137
-Please don't. It is unseemly for the Shinsengumi to squabble with mere priests.
+Kumohon jangan. Tak pantas Shinsengumi bertengkar dengan para biksu biasa.
 
 @138
-...What do you say, Toshi-san?
+...Bagaimana menurutmu, Toshi-san?
 
 @139
-"I favour the move."\n"I oppose the move."
+"Aku mendukung pemindahan."\n"Aku menentang pemindahan."
 
 @140
-Watching Hongan-ji is indeed a fine idea. I shall abide by the Commander's word.
+Mengawasi Hongan-ji memang ide bagus. Aku akan menaati kata Komandan.
 
 @141
-Good, it's decided.
+Bagus, sudah diputuskan.
 
 @143
-The Shinsengumi's present size is enough. Yamanami-san has a point.
+Ukuran Shinsengumi sekarang sudah cukup. Yamanami-san ada benarnya.
 
 @144
-Is that so...
+Begitukah...
 
 @145
-Oh well. Let's forget the whole matter.
+Sudahlah. Mari kita lupakan seluruh perkara ini.
 

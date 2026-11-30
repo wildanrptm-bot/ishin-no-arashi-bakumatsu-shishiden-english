@@ -1,138 +1,138 @@
 @0
-The Sekishū front is thinly held. The Shinsengumi is to go to its support.
+Front Sekishū dijaga tipis. Shinsengumi ditugaskan membantu.
 
 @1
-Toshi-san, you lead the Second Army.
+Toshi-san, kau memimpin Pasukan Kedua.
 
 @2
-Good.
+Bagus.
 
 @3
-But I hear the enemy's main force is riflemen. Will you be all right?
+Tapi kudengar kekuatan utama musuh adalah pasukan senapan. Kau akan baik-baik saja?
 
 @4
-The Shinsengumi needs nothing but swords.
+Shinsengumi hanya butuh pedang.
 
 @5
-Right!
+Baik!
 
 @6
-Shinsengumi, advance!
+Shinsengumi, maju!
 
 @7
-We'll open the breach! Don't fall behind the troops of the other domains!
+Kami akan membuka celah! Jangan tertinggal dari pasukan han lain!
 
 @9
-The Shinsengumi's exploits were the only success to be seen in the shogunate army's campaign.
+Prestasi Shinsengumi adalah satu-satunya keberhasilan yang terlihat dalam kampanye pasukan keshogunan.
 
 @10
-Even the Shinsengumi's defeat was nothing next to the sorry state of the whole shogunate army.
+Bahkan kekalahan Shinsengumi tak seberapa dibanding keadaan menyedihkan seluruh pasukan keshogunan.
 
 @11
-The Chōshū army showed its extraordinary morale, the tremendous power of its new rifles, and the genius of Ōmura Masujirō's generalship...
+Pasukan Chōshū menunjukkan semangatnya yang luar biasa, kekuatan luar biasa senapan barunya, dan kejeniusan komando Ōmura Masujirō...
 
 @12
-The shogunate army, for all its overwhelming numbers, lost battle after battle.
+Pasukan keshogunan, dengan jumlahnya yang besar, kalah dalam pertempuran demi pertempuran.
 
 @13
-The shogunate army, for all its overwhelming numbers, was simply pushed back.
+Pasukan keshogunan, dengan jumlahnya yang besar, hanya dipukul mundur.
 
 @15
-The shogunate army, once heartened by the Shinsengumi's victory, soon saw the situation reversed.
+Pasukan keshogunan, yang sempat bersemangat oleh kemenangan Shinsengumi, segera melihat keadaan berbalik.
 
 @16
-The Shinsengumi's defeat had no small effect on the rest of the shogunate army.
+Kekalahan Shinsengumi berdampak cukup besar pada sisa pasukan keshogunan.
 
 @17
-The armies of the pro-shogunate domains, who had come with equipment unchanged since Sekigahara, also exposed their low morale from long peace and their clumsy tactics.
+Pasukan han-han pro-keshogunan, yang datang dengan perlengkapan tak berubah sejak Sekigahara, juga memperlihatkan semangat rendah karena perdamaian panjang dan taktik yang canggung.
 
 @19
-The shogunate army, suddenly full of vigour after the Shinsengumi's victory, launched a surging attack, and Chōshū could only defend.
+Pasukan keshogunan, yang tiba-tiba penuh semangat setelah kemenangan Shinsengumi, melancarkan serbuan besar, dan Chōshū hanya bisa bertahan.
 
 @20
-Although the Shinsengumi's defeat had taken the edge off their start, Chōshū could only defend against the surging attack of the shogunate army with its overwhelming numbers.
+Walau awal mereka tumpul karena kekalahan Shinsengumi, Chōshū hanya bisa bertahan melawan serbuan besar pasukan keshogunan dengan jumlahnya yang besar.
 
 @21
-The shogunate army, suddenly full of vigour after the Shinsengumi's victory, launched a surging attack, and Chōshū could only defend.
+Pasukan keshogunan, yang tiba-tiba penuh semangat setelah kemenangan Shinsengumi, melancarkan serbuan besar, dan Chōshū hanya bisa bertahan.
 
 @22
-Inspired by the Shinsengumi's desperate fight, the shogunate army launched a surging attack, and Chōshū could only defend.
+Terinspirasi pertarungan habis-habisan Shinsengumi, pasukan keshogunan melancarkan serbuan besar, dan Chōshū hanya bisa bertahan.
 
 @24
-Commander. Lord Ogasawara Nagamichi, commander of the Kyūshū front, has arrived.
+Komandan. Tuan Ogasawara Nagamichi, komandan front Kyūshū, telah tiba.
 
 @25
-Kondō! Where is Kondō?! Something terrible has happened!
+Kondō! Di mana Kondō?! Terjadi sesuatu yang mengerikan!
 
 @26
-For my lord to come to such a place himself... What has happened?
+Tuan sendiri datang ke tempat seperti ini... Apa yang terjadi?
 
 @27
-His Highness has... passed away suddenly.
+Yang Mulia telah... wafat secara mendadak.
 
 @28
-!! W-what did you say!?
+!! A-apa katamu!?
 
 @29
-Regrettably, there is nothing for it but to withdraw the army.
+Sayangnya, tak ada jalan lain selain menarik mundur pasukan.
 
 @30
-Th-that's...
+I-itu...
 
 @31
-"Nothing to be done"\n"We keep fighting"
+"Tak ada yang bisa dilakukan"\n"Kita terus bertempur"
 
 @32
-Kondō-san, there is nothing to be done about this. Let's wait for the next chance.
+Kondō-san, tak ada yang bisa dilakukan soal ini. Mari tunggu kesempatan berikutnya.
 
 @33
-And so the shogunate's expeditionary army was forced to withdraw without achieving its original aim.
+Demikianlah pasukan ekspedisi keshogunan terpaksa mundur tanpa mencapai tujuan semula.
 
 @34
-What are you saying? We are winning.\nOne more push and we can finish Chōshū off.\nIf we retreat here, you will surely regret it.
+Apa katamu? Kita menang.\nSatu dorongan lagi dan kita bisa menghabisi Chōshū.\nBila kita mundur di sini, kau pasti akan menyesal.
 
 @35
-B-but... once word of His Highness's death spreads, our side's morale will collapse and the enemy will surge. We could not possibly fight.
+T-tapi... begitu kabar wafat Yang Mulia tersebar, semangat pihak kita akan runtuh dan musuh akan menyerbu. Kita tak mungkin bertempur.
 
 @36
-The soldiers do not yet know of this, do they?
+Para prajurit belum tahu soal ini, kan?
 
 @38
-Very well, so be it!
+Baiklah, jadi begitu!
 
 @39
 Ogasawara-dono!
 
 @40
-Hide the shōgun's death from the whole army! And of course the enemy must not learn of it!
+Sembunyikan wafatnya shōgun dari seluruh pasukan! Dan tentu musuh tak boleh tahu!
 
 @41
-From here we advance on Hagi Castle!
+Dari sini kita maju ke Kastil Hagi!
 
 @42
-Charge!
+Serang!
 
 @43
-Okita, can you fight?
+Okita, kau bisa bertempur?
 
 @44
-I'm in splendid form today.
+Aku dalam kondisi prima hari ini.
 
 @45
-The Shinsengumi's influence rose by 10!
+Pengaruh Shinsengumi naik 10!
 
 @46
-Damn.
+Sial.
 
 @47
-Toshi-san, are you all right!?
+Toshi-san, kau tak apa-apa!?
 
 @48
-Let's regroup and go again.
+Mari berkumpul lagi dan pergi lagi.
 
 @49
-No, we're pressing them. The outcome of the battle seems all but decided.
+Tidak, kita menekan mereka. Hasil pertempuran tampaknya hampir pasti.
 
 @50
-However high Chōshū's morale, the tide of war, once turned, could not be reversed.
+Betapa pun tinggi semangat Chōshū, arus perang yang sudah berbalik tak bisa dibalikkan lagi.
 

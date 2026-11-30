@@ -1,203 +1,203 @@
 @0
-So the new government has finally set out to subdue Hakodate.
+Jadi pemerintahan baru akhirnya bersiap menundukkan Hakodate.
 
 @1
-It's come at last. What is the enemy's strength?
+Akhirnya datang juga. Berapa kekuatan musuh?
 
 @2
-By the scouts' report: four warships, four transports, and six thousand landing troops.
+Menurut laporan pengintai: empat kapal perang, empat kapal angkut, dan enam ribu pasukan pendarat.
 
 @3
-We have seven warships, headed by the Kaiyō and the Kaiten. We can put up a fight.
+Kita punya tujuh kapal perang, dipimpin Kaiyō dan Kaiten. Kita bisa melawan.
 
 @4
-Only...
+Hanya saja...
 
 @6
-The enemy flagship is the ironclad Stonewall.
+Kapal andalan musuh adalah kapal lapis baja Stonewall.
 
 @8
-An ironclad?
+Kapal lapis baja?
 
 @9
-The biggest ship in Japan. They say it can smash a medium-sized steamer with a single blow.
+Kapal terbesar di Jepang. Kata mereka kapal itu bisa menghancurkan kapal uap ukuran sedang dengan satu hantaman.
 
 @10
-It is the monster I schemed to carry off when I escaped from Shinagawa, but never managed to. With it, Ezo's defence would have been perfect.
+Itu monster yang kurencanakan kurebut saat kabur dari Shinagawa, tapi tak pernah berhasil. Dengan kapal itu, pertahanan Ezo akan sempurna.
 
 @11
-So it fell into Satsuma and Chōshū hands...
+Jadi kapal itu jatuh ke tangan Satsuma dan Chōshū...
 
 @12
-Seize it
+Rebut kapal itu
 
 @13
-If it's such a grand ship, we may as well take it ourselves.
+Bila kapalnya sehebat itu, kita ambil saja sendiri.
 
 @15
-We strike at night, while the enemy lies in port around Miyako Bay.
+Kita menyerang malam hari, saat musuh berlabuh di sekitar Teluk Miyako.
 
 @17
-Th-that's preposterous... It can't be done!
+I-itu keterlaluan... Tak mungkin!
 
 @18
-I'm sure they think the same.
+Aku yakin mereka berpikir begitu juga.
 
 @19
-But in fact, once a steamship lets its boiler fire die, it takes a terribly long time to get moving again.
+Tapi sebenarnya, begitu kapal uap membiarkan api ketelnya mati, butuh waktu sangat lama untuk bergerak lagi.
 
 @20
-Hm... true.
+Hm... benar.
 
 @21
-That's when we hit them. Under cover of darkness we come alongside the ironclad and cut our way aboard with the landing troops.
+Saat itulah kita menyerang. Di bawah lindungan gelap kita mendekati kapal lapis baja dan menerobos naik bersama pasukan pendarat.
 
 @24
-Ha ha ha ha! What a man you are, to think up something so outrageous!
+Ha ha ha ha! Kau memang orang macam apa, sampai memikirkan hal sedemikian rupa!
 
 @25
-Well, you've astonished me. But I like it!
+Yah, kau membuatku takjub. Tapi aku suka!
 
 @26
 Enomoto-san!
 
 @27
-Let us take up that plan.
+Mari kita ambil rencana itu.
 
 @28
-B-but!
+T-tapi!
 
 @29
-Either way, against the ironclad we have no chance of winning. All we can do is gamble everything on a great reversal.
+Bagaimanapun, melawan kapal lapis baja kita tak punya peluang menang. Yang bisa kita lakukan hanyalah mempertaruhkan segalanya pada pembalikan besar.
 
 @30
-I leave the command of the operation entirely to you. Please begin preparations at once.
+Komando operasi sepenuhnya kuserahkan padamu. Tolong mulai persiapan segera.
 
 @32
-I am Kōga Gengo, the fleet commander for this raid.
+Aku Kōga Gengo, komandan armada untuk serangan ini.
 
 @33
-Right. I'm counting on you.
+Baik. Aku mengandalkanmu.
 
 @34
-However... a problem has arisen.
+Namun... muncul masalah.
 
 @36
-The flagship Kaiyō ran aground during training and sank.
+Kapal andalan Kaiyō kandas saat latihan dan tenggelam.
 
 @38
-And I was right there. My deepest apologies.
+Dan aku ada di sana saat itu. Maaf sedalam-dalamnya.
 
 @40
-We can't call off the operation. Carry on with the preparations.
+Operasi tak bisa dibatalkan. Lanjutkan persiapan.
 
 @41
-Sir.
+Siap.
 
 @42
-A report from the scouts. The new government fleet seems to be moving north. It looks set to enter Miyako Bay within days.
+Laporan dari pengintai. Armada pemerintahan baru tampaknya bergerak ke utara. Kelihatannya akan memasuki Teluk Miyako dalam beberapa hari.
 
 @43
-Then let us go.
+Kalau begitu ayo kita berangkat.
 
 @44
-Good luck.
+Semoga beruntung.
 
 @45
-All ships, set sail!
+Semua kapal, berlayar!
 
 @46
-...What a storm.
+...Badai apa ini.
 
 @47
-Hijikata-dono! The two ships behind us are out of sight!
+Hijikata-dono! Dua kapal di belakang kita tak terlihat!
 
 @48
-...Phew.
+...Fiuh.
 
 @49
-Our luck is rotten through and through. But we can't let this chance slip.
+Keberuntungan kita buruk sekali. Tapi kita tak boleh membiarkan kesempatan ini lepas.
 
 @50
-No matter. The raid goes ahead with the Kaiten alone!
+Tak apa. Serangan tetap dilanjutkan dengan Kaiten saja!
 
 @52
-Enemy fleet sighted ahead!
+Armada musuh terlihat di depan!
 
 @53
-The officers and men still seem fast asleep.
+Para perwira dan prajurit tampak masih tertidur nyenyak.
 
 @54
-Where is the ironclad?
+Di mana kapal lapis baja?
 
 @55
-At the far end.
+Di ujung sana.
 
 @56
-Stop the engines! Landing troops, all hands stand by on deck!
+Hentikan mesin! Pasukan pendarat, semua bersiap di dek!
 
 @57
-Engines stopped! Hold your course!
+Mesin berhenti! Pertahankan arah!
 
 @60
-Bring us alongside the ironclad, broadside on!
+Bawa kita merapat ke kapal lapis baja, menyamping!
 
 @61
-...The rudder...
+...Kemudi...
 
 @62
-What is it?!
+Ada apa?!
 
 @63
-The rudder won't answer! ...W-we're going to hit!
+Kemudi tak merespons! ...K-kita akan menabrak!
 
 @65
-E-enemy attack!!
+S-serangan musuh!!
 
 @66
-Hijikata-dono! We've been spotted!
+Hijikata-dono! Kita terlihat!
 
 @67
-The tide of the times is a fearsome thing. Looks like luck has deserted us completely.
+Arus zaman itu mengerikan. Tampaknya keberuntungan sudah sepenuhnya meninggalkan kita.
 
 @68
-We came alongside head-on! Only one man at a time can board like this!
+Kita merapat berhadapan! Dengan begini hanya satu orang bisa naik sekali waktu!
 
 @69
-Nothing to be done now! Never mind, board her!
+Tak ada yang bisa dilakukan sekarang! Sudahlah, naikilah!
 
 @70
-We've seized the Gatling gun!
+Kita telah merebut senapan Gatling!
 
 @72
 Aaaargh!
 
 @74
-Surrender! Hand over the ship quietly and everyone goes free!
+Menyerahlah! Serahkan kapal dengan tenang dan semua orang bebas!
 
 @75
-Take the ship's guns! Fire on all the enemy around us!
+Ambil meriam kapal! Tembaki semua musuh di sekitar kita!
 
 @76
-Damn! The Stonewall has been captured!
+Sial! Stonewall telah direbut!
 
 @77
-This is no contest! We mustn't die for nothing! Retreat! Retreat!
+Ini bukan pertandingan! Kita tak boleh mati sia-sia! Mundur! Mundur!
 
 @78
-Sweep the ship! Cut down anyone who resists!
+Sapu kapal! Tebas siapa pun yang melawan!
 
 @80
-The Shinsengumi obtained a Gatling gun.
+Shinsengumi memperoleh senapan Gatling.
 
 @81
-The Shinsengumi's morale rose by 3!
+Semangat Shinsengumi naik 3!
 
 @82
-What are you doing?! Fire! Why aren't you firing?!
+Apa yang kalian lakukan?! Tembak! Kenapa tidak menembak?!
 
 @83
-Riflemen! Aim at the officers on the enemy deck!
+Pasukan senapan! Bidik para perwira di dek musuh!
 
 @84
 Ugh!
@@ -209,47 +209,47 @@ Guh!!
 Kōga-kun!!
 
 @87
-Damn...!
+Sial...!
 
 @88
-We missed our chance! Everyone, retreat!
+Kita kehilangan kesempatan! Semua, mundur!
 
 @89
-The Shinsengumi's morale fell by 3!
+Semangat Shinsengumi turun 3!
 
 @90
-Return to Goryōkaku.
+Kembali ke Goryōkaku.
 
 @91
-As planned, Hijikata seized the ironclad and thwarted the imperial army's landing operation before it began.
+Sesuai rencana, Hijikata merebut kapal lapis baja dan menggagalkan operasi pendaratan pasukan kaisar sebelum dimulai.
 
 @92
-Hijikata-dono, you did it!
+Hijikata-dono, kau berhasil!
 
 @93
-That was a close thing.
+Itu nyaris gagal.
 
 @95
-I only hope the imperial army learns its lesson and refrains from further raids...
+Kuharap pasukan kaisar mengambil pelajaran dan menahan diri dari serangan mendadak lebih lanjut...
 
 @96
-Yet, contrary to most expectations, the respite the Hakodate government gained by the victory at Miyako Bay was a mere year or so.
+Namun, bertentangan dengan sebagian besar perkiraan, masa tenang yang diperoleh pemerintahan Hakodate berkat kemenangan di Teluk Miyako hanya sekitar setahun.
 
 @97
-Staking its prestige on it, the Meiji government set about the conquest of Hokkaidō in earnest.
+Dengan mempertaruhkan wibawanya, pemerintahan Meiji mulai menaklukkan Hokkaidō dengan sungguh-sungguh.
 
 @98
-It bought two new ironclads and now outmatched Hakodate even at sea, the one field where Hakodate had held the advantage. This time, fully on guard against surprise attack, it began its advance northward.
+Ia membeli dua kapal lapis baja baru dan kini mengungguli Hakodate bahkan di laut, satu-satunya bidang di mana Hakodate unggul. Kali ini, sepenuhnya waspada terhadap serangan mendadak, ia mulai bergerak ke utara.
 
 @99
-With the imperial army landing from three points, Hakodate, Matsumae and Toi, Hijikata and his men found no opening whatever, and in the end the enemy was allowed to land.
+Dengan pasukan kaisar mendarat dari tiga titik, Hakodate, Matsumae, dan Toi, Hijikata dan orang-orangnya tak menemukan celah apa pun, dan akhirnya musuh dibiarkan mendarat.
 
 @100
-It is no exaggeration to say that this defeat decided the fate of the Hakodate government.
+Tak berlebihan bila dikatakan kekalahan ini menentukan nasib pemerintahan Hakodate.
 
 @101
-The Kaiten returned battered all over. With the Kaiyō and two other ships sunk or wrecked, the new government now outmatched Hakodate even in naval power, its only advantage.
+Kaiten kembali dengan rusak di seluruh badan. Dengan Kaiyō dan dua kapal lain tenggelam atau hancur, pemerintahan baru kini mengungguli Hakodate bahkan dalam kekuatan laut, satu-satunya keunggulannya.
 
 @102
-One month later...\nThe Meiji government's invasion fleet, crammed with troops, bore down on Hakodate.
+Satu bulan kemudian...\nArmada invasi pemerintahan Meiji, penuh sesak pasukan, menggempur Hakodate.
 

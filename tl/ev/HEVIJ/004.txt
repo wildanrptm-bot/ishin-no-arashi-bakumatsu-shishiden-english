@@ -1,264 +1,264 @@
 @0
-We've finally reached Honjō post town.
+Akhirnya kita sampai di kota pos Honjō.
 
 @1
-Right, time for grub!
+Baiklah, waktunya makan!
 
 @2
-I'm starving too. Let's get to the inn quickly.
+Aku juga kelaparan. Ayo cepat ke penginapan.
 
 @3
-Yeah.\nNow, where have they put us up... let's see...
+Ya.\nNah, di mana mereka menempatkan kita... coba lihat...
 
 @4
-What?!
+Apa?!
 
 @8
-Fine. If there's no lodging, I'll sleep in the open. But don't think I'll take this lying down.
+Baiklah. Bila tak ada penginapan, aku akan tidur di tempat terbuka. Tapi jangan kira aku akan menerima ini begitu saja.
 
 @10
-Ha ha ha! A camp in the open needs a campfire. There's no firewood to hand, so I'll smash this hut and burn it!
+Ha ha ha! Berkemah di tempat terbuka butuh api unggun. Tak ada kayu bakar di dekat sini, jadi akan kuhancurkan gubuk ini dan kubakar!
 
 @12
-Fire! The post town is burning! Somebody put it out!
+Api! Kota pos terbakar! Ada yang tolong padamkan!
 
 @17
-Silence! This is all your fault to begin with!
+Diam! Ini semua salah kalian sejak awal!
 
 @18
-Tch...!
+Cih...!
 
 @19
-That bastard, making fools of us!
+Bajingan itu, mempermainkan kita!
 
 @20
-Stop it, Sanosuke!
+Hentikan, Sanosuke!
 
 @21
-Damn...
+Sial...
 
 @23
-Go up to Kyōto as a member of the Rōshigumi.
+Naik ke Kyōto sebagai anggota Rōshigumi.
 
 @24
-Stroll around Kyōto to prepare for future activities.
+Berkeliling Kyōto untuk menyiapkan kegiatan nanti.
 
 @25
-So this is our new roost.
+Jadi ini kandang baru kita.
 
 @26
-At last the day has come to make a name for ourselves in the capital!
+Akhirnya tiba hari kita membuat nama di ibu kota!
 
 @27
-Hee hee, you're getting ahead of yourself.
+Hee hee, kau terlalu cepat.
 
 @28
-Everyone!
+Semua!
 
 @30
-Kiyokawa-sensei is about to address us. Please gather at Shintoku-ji.
+Kiyokawa-sensei akan berbicara pada kita. Silakan berkumpul di Shintoku-ji.
 
 @32
-Gentlemen! I ask you to listen with care!
+Tuan-tuan! Kuharap kalian mendengar dengan saksama!
 
 @33
-What I have to say is simply this: for what purpose did we assemble here, in the Imperial capital, in the first place?
+Yang ingin kukatakan sederhana: untuk tujuan apa kita berkumpul di sini, di ibu kota kaisar, sejak awal?
 
 @34
-We did answer the shogunate's call. Its aim was that we should guard the shōgun on his journey to Kyōto.
+Kita memang menjawab seruan keshogunan. Tujuannya agar kita menjaga shōgun saat perjalanannya ke Kyōto.
 
 @35
-But that was entirely a pretext!
+Tapi itu seluruhnya alasan belaka!
 
 @37
-A pretext?
+Alasan?
 
 @38
-With the Imperial land in peril, it is self-evident that a samurai's duty is to give his life for the sake of the Imperial Court, and for nothing else!
+Dengan negeri kaisar dalam bahaya, sudah jelas kewajiban samurai menyerahkan nyawa demi Istana Kaisar, dan bukan untuk yang lain!
 
 @40
-Wh-what?!
+A-apa?!
 
 @41
-From now on we shall be the Emperor's own guard and the vanguard of sonnō jōi! Gentlemen, I trust there are no objections!
+Mulai sekarang kita akan menjadi pengawal Kaisar sendiri dan barisan depan sonnō jōi! Tuan-tuan, kurasa tak ada yang keberatan!
 
 @42
-...What's this? That's not what we were told.
+...Apa ini? Itu bukan yang diberitahukan pada kita.
 
 @44
-That Kiyokawa is a downright swindler.
+Kiyokawa itu benar-benar penipu.
 
 @45
-Toshi-san, what is the meaning of this?
+Toshi-san, apa arti ini?
 
 @46
-That Kiyokawa has neatly fooled the shogunate.
+Kiyokawa itu menipu keshogunan dengan rapi.
 
 @47
-He gathered rōshi with the shogunate's money, meaning to turn the whole lot into troops for the sonnō-jōi faction.
+Ia mengumpulkan rōshi dengan uang keshogunan, berniat mengubah seluruhnya menjadi pasukan faksi sonnō-jōi.
 
 @48
-What! Then we've simply been made to dance to that man's tune?!
+Apa! Jadi kita hanya disuruh menari mengikuti iramanya?!
 
 @49
-That's about it. And most of the rōshi have been talked round by that forked tongue.
+Kira-kira begitu. Dan sebagian besar rōshi sudah dibujuk oleh lidah bercabangnya.
 
 @50
-How can that be allowed?! It's treachery, plain and simple! The man isn't fit to call himself a samurai!
+Bagaimana itu bisa dibiarkan?! Itu pengkhianatan, jelas! Orang itu tak pantas menyebut dirinya samurai!
 
 @51
-Yeah... I don't like it.
+Ya... aku tak suka ini.
 
 @52
-We came all the way to Kyōto thinking we'd guard His Highness, and now we'll end up rebels against the shogunate.
+Kita datang jauh-jauh ke Kyōto dengan pikiran menjaga Yang Mulia, dan sekarang kita akan menjadi pemberontak melawan keshogunan.
 
 @54
-What shall we do? Even the shogunate's supervisors seem unable to act.
+Apa yang harus kita lakukan? Bahkan para pengawas keshogunan tampaknya tak bisa bertindak.
 
 @55
-If we're the only ones to object, we'll just be thrown out of the corps and left wandering the streets of Kyōto...
+Bila hanya kita yang menolak, kita akan diusir dari korps dan dibiarkan berkeliling jalan Kyōto...
 
 @56
 Uoooo!!
 
 @57
-What was that?
+Suara apa itu?
 
 @58
-It's the next room.
+Dari kamar sebelah.
 
 @59
-Damn Kiyokawa! Deceiving us is unforgivable!
+Sialan Kiyokawa! Menipu kita tak bisa dimaafkan!
 
 @60
-That voice is Serizawa's... he lodges here too.
+Itu suara Serizawa... ia juga menginap di sini.
 
 @61
-Is he another who can't stomach Kiyokawa's double-dealing?
+Apa ia juga tak tahan melihat kelicikan Kiyokawa?
 
 @62
-Hmph, he just can't bear that a mere rōshi has seized the lead.
+Hmph, ia hanya tak tahan karena rōnin biasa mengambil alih pimpinan.
 
 @63
-Hm... he leads a faction of his own. If we could bring it over to our side...
+Hm... ia memimpin faksi sendiri. Bila bisa kubawa ke pihak kita...
 
 @64
-A disagreeable fellow, but he has guts. And he looks good with a sword.
+Orang yang tak menyenangkan, tapi ia punya nyali. Dan ia tampak gagah dengan pedang.
 
 @65
-Come to think of it, he said his elder brother is at the Mito residence in Kyōto. His post is, I believe, official liaison...
+Kalau dipikir-pikir, katanya kakaknya ada di kediaman Mito di Kyōto. Jabatannya, kurasa, penghubung resmi...
 
 @66
-Heh, that's convenient. We might manage something.
+Heh, itu menguntungkan. Kita mungkin bisa mengusahakan sesuatu.
 
 @67
 Serizawa-sensei!
 
 @68
-Serizawa-sensei, may I have a word?
+Serizawa-sensei, bolehkah aku bicara sebentar?
 
 @69
 Ah, Kondō-sensei.
 
 @70
-I committed a grave discourtesy the other day. Allow me to apologise again.
+Aku telah melakukan kekasaran besar hari itu. Izinkan aku meminta maaf lagi.
 
 @71
-Hm? Oh, I've forgotten it already. Now, what brings you here at this late hour?
+Hm? Oh, sudah kulupakan. Nah, apa yang membawamu ke sini selarut ini?
 
 @72
-It concerns that traitor...
+Soal pengkhianat itu...
 
 @74
-Do you acknowledge that man as a samurai?
+Apakah kau mengakui orang itu sebagai samurai?
 
 @75
-...A charlatan. A worthless wretch.
+...Penipu. Bajingan tak berguna.
 
 @76
-Just so.
+Memang.
 
 @77
-...Shall we cut him down?
+...Mau kita tebas dia?
 
 @78
-However great the cause, if we cut him down on our own authority, it will only look like infighting among the rōshi.
+Betapa pun luhurnya tujuan, bila kita menebasnya atas wewenang sendiri, itu hanya akan tampak seperti perpecahan di antara para rōshi.
 
 @80
-The shogunate must take a dim view of Kiyokawa's about-face, too. If, for instance, we had the backing of Lord Matsudaira, the Protector of Kyōto and lord of Aizu...
+Keshogunan pun pasti memandang buruk perubahan sikap Kiyokawa. Bila, misalnya, kita punya dukungan Tuan Matsudaira, Pelindung Kyōto sekaligus tuan Aizu...
 
 @81
-I see... in that case I will ask my brother, who serves as the domain's official liaison. He should have influence with Aizu's liaison officers as well.
+Begitu... kalau begitu aku akan meminta bantuan kakakku, yang menjabat penghubung resmi han. Ia seharusnya berpengaruh pada para perwira penghubung Aizu juga.
 
 @84
-Hijikata-san, they say the Rōshigumi is being called back to Edo.
+Hijikata-san, kata mereka Rōshigumi dipanggil pulang ke Edo.
 
 @85
-What? Why?
+Apa? Kenapa?
 
 @86
-At Namamugi, a foreigner who crossed the Satsuma procession was cut down. They say it's to be ready in case the British, enraged by it, attack.
+Di Namamugi, orang asing yang menerobos barisan Satsuma ditebas. Kata mereka ini untuk bersiap bila Britania, murka karenanya, menyerang.
 
 @87
-No, that's a pretext too. The shogunate heard of Kiyokawa running wild in Kyōto, and this is a tidy way to call the Rōshigumi back.
+Tidak, itu pun alasan. Keshogunan mendengar Kiyokawa berbuat onar di Kyōto, dan ini cara rapi memanggil Rōshigumi pulang.
 
 @88
-Are we going back too?
+Kita pun ikut kembali?
 
 @89
-Until we have a line to the lord of Aizu, we can't leave Kyōto on our own.
+Sampai kita punya jalur ke tuan Aizu, kita tak bisa meninggalkan Kyōto sendiri.
 
 @90
-Then we'll part from the others?
+Jadi kita berpisah dari yang lain?
 
 @91
-Yes, this is a good chance. We can simply form our own corps in Kyōto.
+Ya, ini kesempatan bagus. Kita bisa membentuk korps sendiri di Kyōto.
 
 @93
-Hijikata-san, Kondō-san is calling you.
+Hijikata-san, Kondō-san memanggilmu.
 
 @94
-Gentlemen, rejoice! Toshima-dono, official liaison of the Aizu Domain, has granted our petition! We are to be placed in the service of the Protector of Kyōto!
+Tuan-tuan, bersukacitalah! Toshima-dono, penghubung resmi Han Aizu, telah mengabulkan permohonan kita! Kita akan ditempatkan dalam pengabdian Pelindung Kyōto!
 
 @95
-Is that true?
+Benarkah?
 
 @96
-Now we can raise as much hell as we like in Kyōto!
+Sekarang kita bisa membuat kekacauan sepuasnya di Kyōto!
 
 @97
-We have decided the corps' name too!
+Kami pun sudah memutuskan nama korpsnya!
 
 @99
-Tell us.
+Katakanlah.
 
 @100
-The "Shinsengumi"!
+"Shinsengumi"!
 
 @101
 ...Shinsengumi...
 
 @102
-The Shinsengumi!
+Shinsengumi!
 
 @103
-What a splendid name!
+Nama yang bagus sekali!
 
 @104
-Doesn't it?
+Bukan?
 
 @105
-So Serizawa will be the commander in chief after all?
+Jadi Serizawa tetap menjadi panglima tertinggi?
 
 @106
-There's nothing else for it. We're only independent thanks to that man's connections.
+Tak ada jalan lain. Kita hanya mandiri berkat koneksi orang itu.
 
 @107
-Besides, Serizawa Kamo of the Mito Tengu Party is a renowned hero. That will be convenient in many ways.
+Lagipula, Serizawa Kamo dari Partai Tengu Mito adalah pahlawan termasyhur. Itu akan menguntungkan dalam banyak hal.
 
 @108
-Thus the two factions of Serizawa and Kondō, thirteen men in all, broke away from the Rōshigumi and stayed on in Kyōto.
+Demikianlah dua faksi Serizawa dan Kondō, seluruhnya tiga belas orang, memisahkan diri dari Rōshigumi dan tinggal di Kyōto.
 
 @109
-And here was born the Shinsengumi, the astonishing band of rōnin that would later shake the capital to its foundations.
+Dan di sinilah lahir Shinsengumi, kawanan rōnin menakjubkan yang kelak akan mengguncang ibu kota hingga ke akarnya.
 

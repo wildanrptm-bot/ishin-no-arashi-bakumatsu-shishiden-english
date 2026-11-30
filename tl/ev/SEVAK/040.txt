@@ -1,71 +1,71 @@
 @0
-In exile in Chōshū with the other sonnō-jōi men
+Dalam pengasingan di Chōshū bersama para sonnō-jōi
 
 @1
-Visit the Shōkenkaku in Mitajiri
+Kunjungi Shōkenkaku di Mitajiri
 
 @5
-Actually, I came because I have a favour to ask.
+Sebenarnya, aku datang karena ada permintaan.
 
 @6
-Nakaoka, and Yoshida-san. What's the matter?
+Nakaoka, dan Yoshida-san. Ada apa?
 
 @8
-This is Yoshida Toshimaro-dono of Chōshū.
+Ini Yoshida Toshimaro-dono dari Chōshū.
 
 @9
-A favour? Of me?
+Permintaan? Padaku?
 
 @10
-To gather intelligence, I am looking for men to go up to Kyōto with me.
+Untuk mengumpulkan informasi, aku mencari orang untuk naik ke Kyōto bersamaku.
 
 @11
-To Kyōto? That's suicide!
+Ke Kyōto? Itu bunuh diri!
 
 @12
-I know. But ever since the Chōshū forces were driven out of the capital, no word of the centre has reached us at all.
+Aku tahu. Tapi sejak pasukan Chōshū diusir dari ibu kota, tak ada kabar dari pusat yang sampai pada kami sama sekali.
 
 @13
-If this goes on, Chōshū will be left behind and the Court's councils will be run by Satsuma and Aizu. The sonnō-jōi faction will surely be swept out of the whole country, root and branch.
+Bila begini terus, Chōshū akan ditinggalkan dan dewan Istana akan dijalankan Satsuma dan Aizu. Faksi sonnō-jōi pasti tersapu dari seluruh negeri, sampai akarnya.
 
 @14
-...You could get yourself killed.
+...Kau bisa mati.
 
 @15
-Of course, I am prepared for that.
+Tentu, aku sudah siap untuk itu.
 
 @16
-"Let's go"\n"..."
+"Ayo pergi"\n"..."
 
 @18
-Ryōma, we're going. Miyabe-dono and I will slip in too. It's about all we rōnin can do now.
+Ryōma, kami pergi. Aku dan Miyabe-dono pun akan menyelinap masuk. Hanya itu yang bisa dilakukan kaum rōnin sekarang.
 
 @19
-All right. Understood.
+Baiklah. Mengerti.
 
 @20
-Oh, thank you!
+Oh, terima kasih!
 
 @21
-We'll go up to Kyōto separately. Ryōma, we'll meet at the Tantora in Kawaramachi.
+Kami akan naik ke Kyōto secara terpisah. Ryōma, kita bertemu di Tantora di Kawaramachi.
 
 @22
-Ryōma! What we feared has finally happened!
+Ryōma! Yang kita khawatirkan akhirnya terjadi!
 
 @23
-Takechi-sensei has been thrown in prison!
+Takechi-sensei dilemparkan ke penjara!
 
 @24
 Hanpeita?!
 
 @29
-We can never go back to Tosa either. If we did, we'd be thrown in prison without a word. But we have to save Sensei somehow!
+Kita pun tak akan pernah bisa kembali ke Tosa. Bila kembali, kita akan dilempar ke penjara tanpa sepatah kata. Tapi kita harus menyelamatkan Sensei bagaimanapun caranya!
 
 @30
-If we can't go home to Tosa, there's nothing we can do...
+Bila kita tak bisa pulang ke Tosa, tak ada yang bisa kita lakukan...
 
 @31
-We must turn the tide in Kyōto back towards the imperial cause once more! That's the only way to save Sensei!
+Kita harus membelokkan arus di Kyōto kembali ke perkara kaisar sekali lagi! Hanya itu jalan menyelamatkan Sensei!
 
 @32
 Ah, Ryōma!
@@ -74,161 +74,161 @@ Ah, Ryōma!
 Hisamoto-san!
 
 @34
-The Five Nobles are staying here. Would you like to meet Lord Sanjō too?
+Lima Bangsawan menginap di sini. Maukah kau menemui Tuan Sanjō juga?
 
 @38
-I cannot forget the scalding we took from Satsuma and Aizu... You too must work to win back the loyalists' lost ground.
+Aku tak bisa melupakan hajaran yang kami terima dari Satsuma dan Aizu... Kau pun harus bekerja merebut kembali tanah yang hilang milik kaum loyalis.
 
 @39
-Yes, my lord.
+Ya, Tuanku.
 
 @41
-Kaho-san! Have you been well?
+Kaho-san! Kau sehat?
 
 @42
-Yes... but I can't help feeling anxious.
+Ya... tapi aku tak bisa menahan rasa cemas.
 
 @43
-I know. But now is the time to endure.
+Aku tahu. Tapi sekaranglah saatnya bertahan.
 
 @44
-Aren't you... Sakamoto-kun?
+Bukankah kau... Sakamoto-kun?
 
 @45
-You've a good memory.
+Ingatanmu bagus.
 
 @46
-I thought so! I hear the Tosa Loyalist Party is in danger too, but it seems you came through safely.
+Benar, kan! Kudengar Partai Loyalis Tosa juga dalam bahaya, tapi tampaknya kau lolos dengan selamat.
 
 @47
-And you are?
+Dan kau ini?
 
 @48
-Sakamoto Ryōma, who left the Tosa domain.
+Sakamoto Ryōma, yang meninggalkan han Tosa.
 
 @49
-Tosa, is it? I hear the Loyalist Party is in danger too.
+Tosa, ya? Kudengar Partai Loyalis di sana juga dalam bahaya.
 
 @50
-The fate of the Tosa gōshi hangs on the rise and fall of Chōshū.
+Nasib kaum gōshi Tosa bergantung pada pasang surut Chōshū.
 
 @51
-...True enough.
+...Itu memang benar.
 
 @53
-Chōshū has been through a terrible time.
+Chōshū sudah melalui masa yang mengerikan.
 
 @54
-So have you. I heard the story. It's a wonder you're alive.
+Kau pun begitu. Kudengar ceritanya. Ajaib kau masih hidup.
 
 @55
-In a single morning, Satsuma and Aizu overturned Chōshū's standing.
+Dalam satu pagi, Satsuma dan Aizu membalikkan kedudukan Chōshū.
 
 @57
-Whatever it takes, I mean to turn the tables in Kyōto.
+Apa pun caranya, aku berniat membalikkan keadaan di Kyōto.
 
 @58
-What of the court nobles who were driven from Kyōto?
+Bagaimana dengan para bangsawan istana yang diusir dari Kyōto?
 
 @59
-The sonnō-jōi nobles and the shishi who left their domains are hiding in Mitajiri.
+Para bangsawan sonnō-jōi dan shishi yang meninggalkan han mereka bersembunyi di Mitajiri.
 
 @60
-Oh, Sakamoto-kun. Gotenyama was fun, wasn't it?
+Oh, Sakamoto-kun. Gotenyama menyenangkan, bukan?
 
 @61
-Well, if it isn't Sakamoto-kun. You look well.
+Nah, bukankah ini Sakamoto-kun. Kau tampak sehat.
 
 @62
-...You're taking it easy.
+...Kau santai sekali.
 
 @63
-Ha ha ha, I believe. I believe the day will come when the Kiheitai I created scatters those shogunate fools and Satsuma thieves.
+Ha ha ha, aku percaya. Aku percaya akan datang hari ketika Kiheitai yang kudirikan menyapu orang-orang bodoh keshogunan dan pencuri Satsuma itu.
 
 @64
-Until then Chōshū will not die. That isn't a wish, it's a conviction.
+Sampai saat itu Chōshū tak akan mati. Itu bukan harapan, itu keyakinan.
 
 @65
-Ryōma, you came!
+Ryōma, kau datang!
 
 @66
-Many of the sonnō-jōi shishi who were in Kyōto have gathered here in Mitajiri.
+Banyak shishi sonnō-jōi yang tadinya di Kyōto telah berkumpul di sini di Mitajiri.
 
 @67
-I am Maki Izumi.
+Aku Maki Izumi.
 
 @68
-Miyabe Teizō, at your service.
+Miyabe Teizō, siap melayani.
 
 @69
-We rōnin have decided to form the Yūgekitai, a sonnō-jōi unit to help Chōshū. You should join it too.
+Kami kaum rōnin memutuskan membentuk Yūgekitai, satuan sonnō-jōi untuk membantu Chōshū. Kau pun sebaiknya ikut.
 
 @70
-"Of course"\n"Wait"
+"Tentu"\n"Tunggu"
 
 @71
-...I don't want to end up like the Tenchūgumi.
+...Aku tak ingin berakhir seperti Tenchūgumi.
 
 @72
-They were unlucky. They ended up acting alone. Taking that as a lesson, we will always fight in a joint front with the Chōshū army.
+Mereka kurang beruntung. Mereka akhirnya bertindak sendiri. Mengambil itu sebagai pelajaran, kami akan selalu bertempur dalam front bersama dengan pasukan Chōshū.
 
 @74
-If Chōshū falls, we sonnō-jōi rōnin will have nowhere left to stand. We have no choice.
+Bila Chōshū jatuh, kami rōnin sonnō-jōi tak punya tempat berpijak lagi. Kami tak punya pilihan.
 
 @75
-Understood. I'll share your fate.
+Mengerti. Aku akan berbagi nasib dengan kalian.
 
 @76
-Yes, of course I'll join.
+Ya, tentu aku ikut.
 
 @77
-Unless we turn the Court's will back to sonnō jōi, Chōshū will be destroyed and we, rōnin who left our domains, will be wiped out.
+Bila kita tak membelokkan kehendak Istana kembali ke sonnō jōi, Chōshū akan dihancurkan dan kita, rōnin yang meninggalkan han, akan dihabisi.
 
 @78
-Lie low in Bōchō
+Bersembunyi di Bōchō
 
 @81
-Actually, I came because I have a favour to ask.
+Sebenarnya, aku datang karena ada permintaan.
 
 @82
-Nakaoka, and Yoshida-san. What's the matter?
+Nakaoka, dan Yoshida-san. Ada apa?
 
 @84
-This is Yoshida Toshimaro-dono of Chōshū.
+Ini Yoshida Toshimaro-dono dari Chōshū.
 
 @85
-A favour? Of me?
+Permintaan? Padaku?
 
 @86
-To gather intelligence, I am looking for men to go up to Kyōto with me.
+Untuk mengumpulkan informasi, aku mencari orang untuk naik ke Kyōto bersamaku.
 
 @87
-To Kyōto? That's suicide!
+Ke Kyōto? Itu bunuh diri!
 
 @88
-I know. But ever since the Chōshū forces were driven out of the capital, no word of the centre has reached us at all.
+Aku tahu. Tapi sejak pasukan Chōshū diusir dari ibu kota, tak ada kabar dari pusat yang sampai pada kami sama sekali.
 
 @89
-If this goes on, Chōshū will be left behind and the Court's councils will be run by Satsuma and Aizu. The sonnō-jōi faction will surely be swept out of the whole country, root and branch.
+Bila begini terus, Chōshū akan ditinggalkan dan dewan Istana akan dijalankan Satsuma dan Aizu. Faksi sonnō-jōi pasti tersapu dari seluruh negeri, sampai akarnya.
 
 @90
-...You could get yourself killed.
+...Kau bisa mati.
 
 @91
-Of course, I am prepared for that.
+Tentu, aku sudah siap untuk itu.
 
 @92
-"Let's go"\n"..."
+"Ayo pergi"\n"..."
 
 @94
-Ryōma, we're going. Miyabe-dono and I will slip in too. It's about all we rōnin can do now.
+Ryōma, kami pergi. Aku dan Miyabe-dono pun akan menyelinap masuk. Hanya itu yang bisa dilakukan kaum rōnin sekarang.
 
 @95
-All right. Understood.
+Baiklah. Mengerti.
 
 @96
-Oh, thank you!
+Oh, terima kasih!
 
 @97
-We'll go up to Kyōto separately. Ryōma, we'll meet at the Tantora in Kawaramachi.
+Kami akan naik ke Kyōto secara terpisah. Ryōma, kita bertemu di Tantora di Kawaramachi.
 

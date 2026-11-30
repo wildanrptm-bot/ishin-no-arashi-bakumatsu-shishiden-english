@@ -1,200 +1,200 @@
 @0
-Oh, S2-dono! You came too!
+Oh, S2-dono! Kau datang juga!
 
 @1
-Hm? Who might you be?
+Hm? Kau siapa?
 
 @2
-I am S1 M1.
+Aku S1 M1.
 
 @3
-A sonnō shishi, I see. I am Nakaoka Shintarō.
+Seorang shishi sonnō, kalau begitu. Aku Nakaoka Shintarō.
 
 @4
-Many of the rōshi who were in Kyōto have gathered here in Mitajiri.
+Banyak rōshi yang tadinya di Kyōto telah berkumpul di sini di Mitajiri.
 
 @7
-We rōnin have decided to form the Yūgekitai, a sonnō-jōi army to help Chōshū. Join us.
+Kami para rōnin telah memutuskan membentuk Yūgekitai, pasukan sonnō-jōi untuk membantu Chōshū. Bergabunglah.
 
 @11
-Halt!
+Berhenti!
 
 @12
-Not likely!
+Tidak mungkin!
 
 @13
-If you're a sonnō man too, you'd best run.
+Bila kau juga orang sonnō, sebaiknya kau lari.
 
 @14
-Run away together\nStrike them down
+Kabur bersama\nTebas mereka
 
 @15
-Discretion is the better part of valour.
+Kehati-hatian adalah bagian terbaik dari keberanian.
 
 @16
-Oh, if it isn't S2-san! I'm short-sighted, so I didn't notice you.
+Oh, ini bukan S2-san! Mataku rabun, jadi aku tak melihatmu.
 
 @17
-You're in a tight spot too, Sakamoto-san.
+Kau juga dalam keadaan sulit, Sakamoto-san.
 
 @19
-Halt!
+Berhenti!
 
 @20
-Run as fast as you can!
+Lari secepat mungkin!
 
 @21
-I'll strike them down.
+Akan kutebas mereka.
 
 @22
-Oh, if it isn't S2-san! You'd best not take on the Shinsengumi.
+Oh, ini bukan S2-san! Sebaiknya kau jangan menghadapi Shinsengumi.
 
 @23
-Run after all\nFight
+Tetap kabur\nBertarung
 
 @24
-Don't let the rōnin scum escape!
+Jangan biarkan sampah rōnin itu lolos!
 
 @25
-On second thought, I'd better run.
+Kalau dipikir lagi, sebaiknya aku kabur.
 
 @26
-Leave this to me.
+Serahkan ini padaku.
 
 @27
-Defy the Shinsengumi? You're ten years too green!
+Menantang Shinsengumi? Kau sepuluh tahun terlalu muda!
 
 @28
-(Nagakura... Of all the men to face.)
+(Nagakura... Dari semua orang, dia yang kuhadapi.)
 
 @29
-I think we're safe now.
+Kurasa kita aman sekarang.
 
 @30
-Oh no! They're coming from over there too!
+Aduh! Mereka datang dari sana juga!
 
 @31
-That's it, running's our best bet!
+Itu dia, kabur pilihan terbaik kita!
 
 @32
-Fight\nRun away together
+Bertarung\nKabur bersama
 
 @33
-So it seems.
+Tampaknya begitu.
 
 @34
-I will fight.
+Aku akan bertarung.
 
 @35
-I can't go along with this. I'm off!
+Aku tak bisa ikut ini. Aku pergi!
 
 @36
-Phew, we got out of that somehow...
+Fiuh, kita lolos entah bagaimana...
 
 @37
-We'll be safe out here.
+Kita aman di luar sini.
 
 @38
-Sorry to have dragged you into that. I'm Sakamoto Ryōma.
+Maaf telah menyeretmu ke dalam itu. Aku Sakamoto Ryōma.
 
 @39
-By the way, how would you like to ride a Black Ship?
+Ngomong-ngomong, bagaimana kalau kau ingin menaiki Kapal Hitam?
 
 @40
-What?\nI'm interested
+Apa?\nAku tertarik
 
 @41
-What's this, all of a sudden?
+Apa ini, tiba-tiba?
 
 @42
-There's a naval school in Kōbe. I've been studying the navy there.
+Ada sekolah angkatan laut di Kōbe. Aku belajar ilmu kelautan di sana.
 
 @43
-We'll sail the wide seas in Black Ships.
+Kita akan mengarungi lautan luas dengan Kapal Hitam.
 
 @44
-Well? Wouldn't you like to ride one?
+Nah? Bukankah kau ingin menaikinya?
 
 @45
-Decline\nI'd like to try
+Tolak\nAku ingin mencoba
 
 @46
-I'd rather not.
+Aku lebih suka tidak.
 
 @47
-Come now, don't be so stiff.
+Ayo, jangan begitu kaku.
 
 @48
-Just come along for a bit, won't you?
+Ikutlah sebentar saja, mau?
 
 @49
-(What a pushy man...)
+(Orang yang memaksa sekali...)
 
 @50
-Can I really ride one?
+Bisakah aku benar-benar menaikinya?
 
 @51
-Sure you can!
+Tentu bisa!
 
 @52
-Then let's go to Kōbe right away.
+Kalau begitu mari kita ke Kōbe sekarang.
 
 @53
-This is Kōbe. It's still a quiet village, but it'll be bustling soon.
+Ini Kōbe. Masih desa yang tenang, tapi sebentar lagi akan ramai.
 
 @54
-This is the naval school.
+Ini sekolah angkatan laut.
 
 @55
-It's a school where you learn about Black Ships.
+Ini sekolah tempat kau belajar tentang Kapal Hitam.
 
 @56
-Well, why not join the naval school?
+Nah, kenapa tidak bergabung dengan sekolah angkatan laut?
 
 @57
-Think about it\nJoin!
+Pikirkan dulu\nGabung!
 
 @59
-What's that unsure look for? Learning about Black Ships is a kind of jōi too.
+Kenapa wajah ragu itu? Mempelajari Kapal Hitam juga sejenis jōi.
 
 @61
-With samurai swords and Japanese cannon, we'd be beaten in no time by the foreigners' Black Ships.
+Dengan pedang samurai dan meriam Jepang, kita akan dikalahkan seketika oleh Kapal Hitam orang asing.
 
 @62
-Japan has to build lots of Black Ships and grow stronger than the foreigners.
+Jepang harus membangun banyak Kapal Hitam dan menjadi lebih kuat dari orang asing.
 
 @63
-Cutting down foreigners isn't the only kind of jōi.
+Menebas orang asing bukan satu-satunya bentuk jōi.
 
 @64
-Decline\nJoin the naval school
+Tolak\nGabung sekolah angkatan laut
 
 @65
-I have other things to do...
+Aku ada urusan lain...
 
 @66
-Ah well, if that's how it is.
+Yah, kalau begitu.
 
 @67
-Well, I'll be looking forward to it.
+Baiklah, aku akan menantikannya.
 
 @68
-I want to study the Black Ships too.
+Aku ingin mempelajari Kapal Hitam juga.
 
 @69
-So you see it my way!
+Jadi kau sependapat denganku!
 
 @70
-Right, I'll introduce you to everyone. Come in.
+Baik, akan kuperkenalkan kau pada semua orang. Masuklah.
 
 @71
-Hey, everyone, we have a new comrade!
+Hei, semua, kita punya kawan baru!
 
 @72
-I am S1 M1. Pleased to meet you.
+Aku S1 M1. Senang berkenalan.
 
 @73
-I'm Kondō Chōjirō. I ran a manjū shop back in Kōchi.
+Aku Kondō Chōjirō. Aku dulu punya toko manjū di Kōchi.
 
 @74
 Sawamura Sōnojō.
@@ -203,46 +203,46 @@ Sawamura Sōnojō.
 Okamoto Kenzaburō.
 
 @76
-Shingū Umanosuke. Everyone calls me Akazura Umanosuke.
+Shingū Umanosuke. Semua orang memanggilku Akazura Umanosuke.
 
 @77
-Takamatsu Tarō. I'm related to Ryōma-san.
+Takamatsu Tarō. Aku kerabat Ryōma-san.
 
 @78
-And last, I'm Mutsu Munemitsu. I'm the only one here who's not from Tosa.
+Dan terakhir, aku Mutsu Munemitsu. Hanya aku di sini yang bukan dari Tosa.
 
 @79
-Well, everyone, get along.
+Nah, semua, rukunlah.
 
 @80
-Navigation rose by 1!
+Ilmu pelayaran naik 1!
 
 @81
-Study at the Kōbe Naval Training Institute
+Belajar di Institut Latihan Angkatan Laut Kōbe
 
 @82
-So, have you made up your mind to study the navy?
+Jadi, sudahkah kau memutuskan belajar ilmu kelautan?
 
 @83
-"Yes!"\n"No"
+"Ya!"\n"Tidak"
 
 @85
-I want to study the Black Ships too.
+Aku ingin mempelajari Kapal Hitam juga.
 
 @86
-So you see it my way!
+Jadi kau sependapat denganku!
 
 @87
-Right, I'll introduce you to everyone. Come in.
+Baik, akan kuperkenalkan kau pada semua orang. Masuklah.
 
 @88
-Hey, everyone, we have a new comrade!
+Hei, semua, kita punya kawan baru!
 
 @89
-I am S1 M1. Pleased to meet you.
+Aku S1 M1. Senang berkenalan.
 
 @90
-I'm Kondō Chōjirō. I ran a manjū shop back in Kōchi.
+Aku Kondō Chōjirō. Aku dulu punya toko manjū di Kōchi.
 
 @91
 Sawamura Sōnojō.
@@ -251,91 +251,91 @@ Sawamura Sōnojō.
 Okamoto Kenzaburō.
 
 @93
-Shingū Umanosuke. Everyone calls me Akazura Umanosuke.
+Shingū Umanosuke. Semua orang memanggilku Akazura Umanosuke.
 
 @94
-Takamatsu Tarō. I'm related to Ryōma-san.
+Takamatsu Tarō. Aku kerabat Ryōma-san.
 
 @95
-And last, I'm Mutsu Munemitsu. I'm the only one here who's not from Tosa.
+Dan terakhir, aku Mutsu Munemitsu. Hanya aku di sini yang bukan dari Tosa.
 
 @96
-Well, everyone, get along.
+Nah, semua, rukunlah.
 
 @97
-Navigation rose by 1!
+Ilmu pelayaran naik 1!
 
 @98
-Study at the Kōbe Naval Training Institute
+Belajar di Institut Latihan Angkatan Laut Kōbe
 
 @99
-S2-san, could you come here a moment?
+S2-san, bolehkah kau ke sini sebentar?
 
 @101
-You were called too, S2-han?
+Kau juga dipanggil, S2-han?
 
 @102
-I'll get straight to it. I have something to ask of you two inspectors.
+Langsung saja. Ada sesuatu yang ingin kuminta pada kalian dua pemeriksa.
 
 @104
-Our numbers have grown lately, but it seems Chōshū spies have slipped in among the recruits.
+Jumlah kita bertambah belakangan ini, tapi tampaknya mata-mata Chōshū menyelinap di antara anggota baru.
 
 @105
-I have heard of it too.
+Aku pun sudah mendengarnya.
 
 @106
-So besides your usual duties, I want you two to search for those spies.
+Jadi selain tugas biasa, aku ingin kalian berdua mencari mata-mata itu.
 
 @107
-"Leave it to me!"\n"(That's a bit of a burden...)"
+"Serahkan padaku!"\n"(Itu agak memberatkan...)"
 
 @110
-Good. Now, where would Chōshū-affiliated shishi lie low...
+Bagus. Nah, di mana shishi berafiliasi Chōshū akan bersembunyi...
 
 @111
-Around Kawaramachi and Nakagyō, I'd say.
+Di sekitar Kawaramachi dan Nakagyō, kurasa.
 
 @112
-Right. Search that area thoroughly.
+Benar. Sisir daerah itu dengan teliti.
 
 @113
-Search Kawaramachi and Nakagyō thoroughly
+Sisir Kawaramachi dan Nakagyō dengan teliti
 
 @114
-Oh! It's Arakida-san!
+Oh! Ini Arakida-san!
 
 @115
-The Shinsengumi's crackdown is getting stricter. Everyone, take great care.
+Penindakan Shinsengumi semakin ketat. Semua, berhati-hatilah.
 
 @117
-(Arakida-san is a Chōshū spy!?)
+(Arakida-san mata-mata Chōshū!?)
 
 @118
-(Should I report to Hijikata-san?)
+(Haruskah aku melapor pada Hijikata-san?)
 
 @119
-(Perhaps I should report to Hijikata-san...)
+(Mungkin sebaiknya aku melapor pada Hijikata-san...)
 
 @121
-Arakida was with rōnin at the Chōshū residence!?
+Arakida bersama rōnin di kediaman Chōshū!?
 
 @122
-I knew it...
+Sudah kuduga...
 
 @123
-Kondō-san. S2-san has caught that swine Arakida red-handed.
+Kondō-san. S2-san telah menangkap babi Arakida itu basah-basah.
 
 @124
-Shall we cut him down...
+Haruskah kita tebas dia...
 
 @127
-Nagakura-kun, Saitō-kun, S2-san, come here.
+Nagakura-kun, Saitō-kun, S2-san, ke sini.
 
 @134
-(It may be only my imagination...)
+(Mungkin ini hanya khayalanku...)
 
 @135
-(It must be only my imagination...)
+(Pasti hanya khayalanku...)
 
 @136
 Ah, S2-han.
@@ -344,110 +344,110 @@ Ah, S2-han.
 Yamazaki-san!
 
 @138
-Have you heard about Kusunoki-han?
+Kau sudah dengar soal Kusunoki-han?
 
 @139
-No.
+Belum.
 
 @140
-Word from Kondō-han: Kusunoki-han has been acting suspiciously.
+Kabar dari Kondō-han: Kusunoki-han berperilaku mencurigakan.
 
 @142
-You be careful too, S2-han.
+Kau pun hati-hati, S2-han.
 
 @143
-S2-kun, an urgent job!
+S2-kun, pekerjaan mendesak!
 
 @145
-Kusunoki Kojūrō has run away!
+Kusunoki Kojūrō telah kabur!
 
 @147
-His conduct had been odd lately, and I had just set Yamazaki-kun to look into it.
+Tingkahnya aneh belakangan ini, dan aku baru saja menugaskan Yamazaki-kun menyelidikinya.
 
 @148
-Any idea where?\n...
+Ada bayangan di mana?\n...
 
 @149
-Do you have any idea where he is?
+Apakah kau punya bayangan di mana dia?
 
 @150
-Probably at some place the Chōshū, Satsuma and Tosa rōnin frequent...
+Mungkin di tempat yang sering didatangi rōnin Chōshū, Satsuma, dan Tosa...
 
 @152
-Will you look into it?
+Maukah kau menyelidikinya?
 
 @153
-Yes\n...
+Ya\n...
 
 @154
-...Understood. I'll look for him anyway.
+...Mengerti. Aku akan mencarinya bagaimanapun.
 
 @155
-I'm counting on you!
+Aku mengandalkanmu!
 
 @156
-I'll ask one of the other men, then!
+Kalau begitu akan kuminta orang lain!
 
 @158
 Hm! Kusunoki-san!
 
 @159
-So you found me...
+Jadi kau menemukanku...
 
 @160
-You must know that leaving the corps is punishable.
+Kau pasti tahu meninggalkan korps bisa dihukum.
 
 @162
-Even if I go back and explain myself, it will be seppuku...
+Bahkan bila aku kembali dan menjelaskan, itu akan seppuku...
 
 @163
-"..."\n"That's not so!"
+"..."\n"Tidak begitu!"
 
 @164
-I will do what I can to intercede for you.
+Akan kulakukan apa yang bisa kulakukan untuk membelamu.
 
 @165
-No, it's too late...
+Tidak, sudah terlambat...
 
 @166
-If I cut you down here, I can get away...
+Bila kutebas kau di sini, aku bisa lolos...
 
 @168
-I found him, but... he drew on me...
+Aku menemukannya, tapi... ia menghunus pedang padaku...
 
 @169
-Yes. Then you had no choice. Good work.
+Ya. Kalau begitu kau tak punya pilihan. Kerja bagus.
 
 @170
-I'll spare your life... Farewell!
+Kubiarkan kau hidup... Selamat tinggal!
 
 @171
-Found you! Time for the purge!
+Ketemu kau! Waktunya pembersihan!
 
 @172
-Tch... This time you won't get away.
+Cih... Kali ini kau tak akan lolos.
 
 @173
-Found you! Time for the purge!
+Ketemu kau! Waktunya pembersihan!
 
 @174
-Tch... This time you won't escape.
+Cih... Kali ini kau tak akan lolos.
 
 @175
-Found you! Time for the purge!
+Ketemu kau! Waktunya pembersihan!
 
 @176
-Tch... This time you won't escape.
+Cih... Kali ini kau tak akan lolos.
 
 @177
-Found you! Time for the purge!
+Ketemu kau! Waktunya pembersihan!
 
 @178
-Tch... This time you won't escape.
+Cih... Kali ini kau tak akan lolos.
 
 @179
-Found you! Time for the purge!
+Ketemu kau! Waktunya pembersihan!
 
 @180
-Tch... This time you won't escape.
+Cih... Kali ini kau tak akan lolos.
 

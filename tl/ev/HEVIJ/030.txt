@@ -1,213 +1,213 @@
 @0
-What is that army?
+Pasukan apa itu?
 
 @1
-Hm? And you gentlemen are?
+Hm? Dan kalian ini siapa?
 
 @2
-The Shinsengumi.
+Shinsengumi.
 
 @3
-The Shinsengumi?! Then you have come to help Nagaoka?
+Shinsengumi?! Jadi kalian datang membantu Nagaoka?
 
 @4
-Is Nagaoka on the shogunate's side?
+Apakah Nagaoka di pihak keshogunan?
 
 @5
-Yes, it seems the talks with the imperial army have broken down.\nWe men of Kuwana and Aizu have hurried here to fight the Satsuma-Chōshū western army alongside Nagaoka.
+Ya, tampaknya perundingan dengan pasukan kaisar gagal.\nKami dari Kuwana dan Aizu bergegas ke sini untuk bertempur bersama Nagaoka melawan pasukan barat Satsuma-Chōshū.
 
 @6
-I see... Looks like we'll get a fight.
+Begitu... Tampaknya kita akan mendapat pertempuran.
 
 @7
-Marching towards Echigo.
+Bergerak menuju Echigo.
 
 @8
-Head for Nagaoka.
+Menuju Nagaoka.
 
 @22
-Kawai Tsugunosuke of the Nagaoka Domain has arrived. He wishes to see you, Hijikata-san...
+Kawai Tsugunosuke dari Han Nagaoka telah tiba. Ia ingin bertemu denganmu, Hijikata-san...
 
 @23
-I'll see him.
+Akan kuhadapi dia.
 
 @24
-I am Kawai Tsugunosuke.
+Aku Kawai Tsugunosuke.
 
 @26
-The help of the famed Shinsengumi is most welcome, but...
+Bantuan Shinsengumi yang termasyhur sangat kami sambut, tapi...
 
 @28
-Let me speak plainly.
+Biarkan aku bicara terus terang.
 
 @29
-Lately, remnants of the shogunate and reinforcements from other domains have been plundering and committing outrages in Echigo. Frankly, their kind of help is more nuisance than blessing.
+Belakangan ini, sisa-sisa keshogunan dan bala bantuan dari han lain menjarah dan melakukan kekejaman di Echigo. Terus terang, bantuan macam itu lebih merepotkan daripada berkah.
 
 @31
-...With respect, sir.
+...Dengan hormat, Tuan.
 
 @32
-The Shinsengumi is not so lenient as to let such men live.
+Shinsengumi tak begitu lunak sampai membiarkan orang semacam itu hidup.
 
 @35
-Forgive my rudeness. It seems I mistook you for mere manslayers.
+Maafkan kekasaranku. Tampaknya aku salah mengira kalian hanya pembunuh.
 
 @37
-That suits us well enough. Our work begins when men must be cut down.
+Itu cukup cocok bagi kami. Pekerjaan kami dimulai ketika orang harus ditebas.
 
 @38
-...Very well.
+...Baiklah.
 
 @39
-The imperial army's Tōsandō and Hokurikudō forces are almost upon us. I ask that you make ready for battle at once.
+Pasukan Tōsandō dan Hokurikudō pasukan kaisar hampir tiba. Aku minta kalian bersiap bertempur segera.
 
 @41
-We are outnumbered, but if we hold out a few days, reinforcements will come from Aizu and Yonezawa. Then the imperial army, weary from its long march, will break and flee in disorder.
+Jumlah kami lebih sedikit, tapi bila kita bertahan beberapa hari, bala bantuan akan datang dari Aizu dan Yonezawa. Lalu pasukan kaisar, yang letih karena perjalanan panjang, akan pecah dan lari kacau.
 
 @42
-Let us hope it goes that well.
+Semoga berjalan sebaik itu.
 
 @44
-The new government has become the private tool of Satsuma and Chōshū. To feed their own ambition they hunt down the Tokugawa without any clear charge, and they single out Aizu as their enemy only to satisfy their own grudges.
+Pemerintahan baru telah menjadi alat pribadi Satsuma dan Chōshū. Untuk memberi makan ambisi mereka sendiri, mereka memburu Tokugawa tanpa tuduhan yang jelas, dan mereka menjadikan Aizu sasaran hanya untuk memuaskan dendam mereka.
 
 @45
-Here we must show the world at least a shred of righteousness.
+Di sini kita harus menunjukkan pada dunia setidaknya secuil kebenaran.
 
 @46
-You are quite right.
+Kau benar sekali.
 
 @48
-Preparing with Nagaoka to meet the new government army.
+Bersiap bersama Nagaoka menghadapi pasukan pemerintahan baru.
 
 @49
-Wait in Nagaoka.
+Tunggu di Nagaoka.
 
 @51
-The imperial army is crossing our borders. I ask the gentlemen of the Shinsengumi to face the mountain-route army at Ojiya.
+Pasukan kaisar melintasi perbatasan kita. Aku minta tuan-tuan Shinsengumi menghadapi pasukan jalur pegunungan di Ojiya.
 
 @52
-Very well.
+Baiklah.
 
 @53
-The Shinsengumi, unbeaten in small-scale street fighting, could not show its true worth against modern weapons.
+Shinsengumi, yang tak terkalahkan dalam pertempuran jalanan berskala kecil, tak bisa menunjukkan nilai sebenarnya melawan senjata modern.
 
 @55
-We're routed! There's nothing for it but to retreat!
+Kita dipukul mundur! Tak ada jalan lain selain mundur!
 
 @57
-Meanwhile, the pro-shogunate allied army, centred on Nagaoka, repeatedly beat back the surging assaults of the overwhelming imperial army, thanks to Kawai Tsugunosuke's superb generalship.
+Sementara itu, pasukan sekutu pro-keshogunan yang berpusat di Nagaoka berkali-kali memukul mundur serbuan pasukan kaisar yang jauh lebih besar, berkat komando Kawai Tsugunosuke yang luar biasa.
 
 @58
-Just as the imperial side's reinforcements grew by the day and the battle sank into a stalemate of advance and retreat...
+Tepat ketika bala bantuan pihak kaisar bertambah setiap hari dan pertempuran tenggelam dalam kebuntuan maju-mundur...
 
 @59
-Message! Nagaoka Castle has fallen to an attack by the new government's Hokuriku army!
+Kabar! Kastil Nagaoka telah jatuh karena serangan pasukan Hokuriku pemerintahan baru!
 
 @61
-Fighting the new government army alongside Nagaoka.
+Bertempur melawan pasukan pemerintahan baru bersama Nagaoka.
 
 @62
-Wait in Nagaoka.
+Tunggu di Nagaoka.
 
 @63
-The alliance of the Ōu-Echigo domains was nearing collapse.
+Aliansi han-han Ōu-Echigo mendekati keruntuhan.
 
 @73
-Terrible news! Kawai-dono was wounded while scouting!
+Kabar buruk! Kawai-dono terluka saat mengintai!
 
 @74
-What! How is he?!
+Apa! Bagaimana keadaannya?!
 
 @75
-Not good. Panic is spreading through the Nagaoka troops and the other pro-shogunate domains.
+Tidak baik. Kepanikan menyebar di pasukan Nagaoka dan han-han pro-keshogunan lainnya.
 
 @76
-...So the eastern army relied that much on the tactical eye of one man, Kawai Tsugunosuke.
+...Jadi pasukan timur begitu bergantung pada mata taktis satu orang, Kawai Tsugunosuke.
 
 @77
-At the news of Kawai Tsugunosuke's wound, the pro-shogunate allied army at once lost its will to fight and crumbled easily before the imperial army's fierce attacks.
+Mendengar kabar luka Kawai Tsugunosuke, pasukan sekutu pro-keshogunan langsung kehilangan kehendak bertempur dan runtuh dengan mudah di hadapan serangan sengit pasukan kaisar.
 
 @78
-With Nagaoka Castle isolated, a siege was out of the question, and Hijikata and his men fled to Ōshū together with the Aizu and Yonezawa troops.
+Dengan Kastil Nagaoka terisolasi, pengepungan tak mungkin, dan Hijikata serta orang-orangnya melarikan diri ke Ōshū bersama pasukan Aizu dan Yonezawa.
 
 @79
-I never reckoned that the imperial army would commit so many troops to the Echigo front. I had judged the Tōsandō army to be the main force.
+Tak kusangka pasukan kaisar akan mengerahkan begitu banyak pasukan ke front Echigo. Aku telah menilai pasukan Tōsandō sebagai kekuatan utama.
 
 @80
-So, what do we do now?
+Jadi, apa yang kita lakukan sekarang?
 
 @81
-Retake Nagaoka Castle, of course.
+Rebut kembali Kastil Nagaoka, tentu saja.
 
 @82
-How do we take it?
+Bagaimana caranya?
 
 @83
-Flushed with taking Nagaoka Castle, the enemy is eager to subdue all of Echigo at one stroke.
+Mabuk karena telah merebut Kastil Nagaoka, musuh ingin menundukkan seluruh Echigo dalam satu gerakan.
 
 @84
-So we have the Aizu and Yonezawa troops draw the enemy forces to them.
+Jadi kita buat pasukan Aizu dan Yonezawa menarik kekuatan musuh ke mereka.
 
 @85
-Meanwhile, our Nagaoka band of men ready to die will cross the Ōnuma and Hacchō marshes behind the thinly held castle at midnight, and strike by surprise.
+Sementara itu, pasukan Nagaoka kami yang siap mati akan menyeberangi rawa Ōnuma dan Hacchō di belakang kastil yang dijaga tipis pada tengah malam, dan menyerang dengan tiba-tiba.
 
 @86
-May the Shinsengumi join the surprise attack?
+Bolehkah Shinsengumi ikut dalam serangan mendadak itu?
 
 @87
-Of course, that is my intention. But wading a marsh chest-deep will be a trial beyond imagination.
+Tentu, itu maksudku. Tapi mengarungi rawa sedalam dada akan menjadi cobaan melampaui bayangan.
 
 @88
-It can be a surprise precisely because no one thinks it can be done.
+Itu bisa menjadi serangan mendadak justru karena tak ada yang mengira hal itu mungkin.
 
 @89
-Exactly. Let us wait a little until the imperial army begins its next advance, then go on the offensive all at once.
+Tepat. Mari kita tunggu sebentar sampai pasukan kaisar memulai gerakan berikutnya, lalu kita menyerang sekaligus.
 
 @92
-Charge!
+Serang!
 
 @93
-E-enemy attack!!
+S-serangan musuh!!
 
 @94
 Gwaah!!
 
 @95
-Cease fire!
+Hentikan tembakan!
 
 @96
-Shinsengumi, charge!
+Shinsengumi, serang!
 
 @97
-Draw!
+Hunus!
 
 @98
-Shinsengumi, charge!
+Shinsengumi, serang!
 
 @99
-Did we do it?!
+Berhasilkah kita?!
 
 @100
-Every last enemy has fled!
+Semua musuh telah lari!
 
 @101
-The operation is a success. But the imperial army's main force will notice and return at once.
+Operasi berhasil. Tapi pasukan utama kaisar akan menyadarinya dan segera kembali.
 
 @102
-So it isn't over yet...
+Jadi ini belum selesai...
 
 @103
-The Shinsengumi, unbeaten in small-scale street fighting, could not show its true worth against modern weapons.
+Shinsengumi, yang tak terkalahkan dalam pertempuran jalanan berskala kecil, tak bisa menunjukkan nilai sebenarnya melawan senjata modern.
 
 @105
-We're routed! There's nothing for it but to retreat!
+Kita dipukul mundur! Tak ada jalan lain selain mundur!
 
 @106
-So close...
+Begitu dekat...
 
 @107
-At the news that the attack on Nagaoka had failed, the pro-shogunate allied army at once lost its will to fight and crumbled easily before the imperial army's fierce attacks.
+Mendengar kabar bahwa serangan ke Nagaoka gagal, pasukan sekutu pro-keshogunan langsung kehilangan kehendak bertempur dan runtuh dengan mudah di hadapan serangan sengit pasukan kaisar.
 
 @108
-The great commander Kawai Tsugunosuke was also gravely wounded and left the front. Hijikata and his men fled to Ōshū together with the Aizu and Yonezawa troops.
+Komandan besar Kawai Tsugunosuke pun terluka parah dan meninggalkan front. Hijikata dan orang-orangnya melarikan diri ke Ōshū bersama pasukan Aizu dan Yonezawa.
 

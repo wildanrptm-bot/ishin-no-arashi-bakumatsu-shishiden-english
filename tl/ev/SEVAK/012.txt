@@ -1,798 +1,798 @@
 @0
-Hello? Is nobody here?
+Halo? Tak ada orang?
 
 @1
-Eek!
+Ih!
 
 @2
-Whoa, are you all right?
+Wah, kau tak apa-apa?
 
 @4
-Isn't the master of the house in?
+Apa tuan rumah tidak ada?
 
 @6
-What's this?
+Apa ini?
 
 @7
 Hee hee.
 
 @9
-...I've taken a liking to this man.
+...Aku jadi suka pada orang ini.
 
 @10
-Hey, hey?
+Hei, hei?
 
 @11
-I'm Omoto. Pleased to meet you.
+Aku Omoto. Senang berkenalan.
 
 @12
-Omoto, is it?
+Omoto, ya?
 
 @13
-Do come in. The master will be back soon.
+Silakan masuk. Tuan rumah akan segera kembali.
 
 @14
-Oh! Is that...?!
+Oh! Itu...?!
 
 @16
-Oh! The Black Ships! It's a Black Ship!
+Oh! Kapal Hitam! Itu Kapal Hitam!
 
 @17
-Step closer\nLook around
+Mendekat\nLihat-lihat sekitar
 
 @18
-Good grief, it's huge! I really do want a ship like that!
+Ya ampun, besar sekali! Aku benar-benar ingin kapal seperti itu!
 
 @19
-Hey, you! You can't just walk in here! Who are you?
+Hei, kau! Kau tak boleh masuk begitu saja! Kau siapa?
 
 @20
-A shogunate official is keeping watch, it seems.
+Tampaknya pejabat keshogunan sedang berjaga.
 
 @21
-Call out to him\nPut him to sleep
+Panggil dia\nBuat dia tertidur
 
 @23
-Hm? Who are you?
+Hm? Kau siapa?
 
 @24
-...Pardon me!
+...Permisi!
 
 @25
 Guh!
 
 @26
-Now I can look at the ship in peace... Hm?
+Sekarang aku bisa melihat kapal dengan tenang... Hm?
 
 @27
-A Black Ship flying the shogunate's flag is about to leave port.
+Kapal Hitam berbendera keshogunan akan meninggalkan pelabuhan.
 
 @28
-Keep watching\nSneak aboard
+Terus mengawasi\nMenyelinap naik
 
 @29
-Wonderful... ships are wonderful.
+Indah... kapal memang indah.
 
 @30
-The ship for Shanghai is leaving!
+Kapal ke Shanghai akan berangkat!
 
 @31
-It's gone...
+Sudah pergi...
 
 @32
-I don't know where it's going, but I'd like a ride.
+Aku tak tahu ke mana tujuannya, tapi aku ingin menumpang.
 
 @33
-The ship for Shanghai is leaving!
+Kapal ke Shanghai akan berangkat!
 
 @34
 Shanghai?!
 
 @35
-"A Tosa samurai"\n"A cargo porter"
+"Samurai Tosa"\n"Kuli angkut"
 
 @36
-A Tosa samurai.
+Samurai Tosa.
 
 @37
-What business does a Tosa samurai have here? If none, kindly leave.
+Ada urusan apa samurai Tosa di sini? Bila tak ada, silakan pergi.
 
 @38
-Why, I'm just a cargo porter, sir.
+Ah, saya cuma kuli angkut, Tuan.
 
 @39
-A porter with a sword?
+Kuli membawa pedang?
 
 @40
-It's one more piece of baggage, you see.
+Itu satu lagi barang bawaan, Tuan.
 
 @41
-Fool! Don't wear it at your waist, it's confusing!
+Bodoh! Jangan kau bawa di pinggang, membingungkan!
 
 @42
-Sorry, sir.
+Maaf, Tuan.
 
 @43
-There's little time before the Shanghai ship leaves. Get to work!
+Tak banyak waktu sebelum kapal Shanghai berangkat. Segera bekerja!
 
 @44
-Yes, sir... (Shanghai?)
+Baik, Tuan... (Shanghai?)
 
 @45
-The Senzai-maru's at the far end! You'll be sorry if you're late!
+Senzai-maru ada di ujung sana! Kau akan menyesal kalau terlambat!
 
 @46
-Yes, sir, right away!
+Baik, Tuan, segera!
 
 @47
-(That ship seems to be bound for Shanghai... What shall I do?)
+(Kapal itu tampaknya menuju Shanghai... Apa yang harus kulakukan?)
 
 @48
-Sneak aboard\nLeave
+Menyelinap naik\nPergi
 
 @49
-(I want to see foreign lands too... Right, I'll slip aboard!)
+(Aku ingin melihat negeri asing juga... Baiklah, akan kuselinap naik!)
 
 @50
-The ship for Shanghai is leaving!
+Kapal ke Shanghai akan berangkat!
 
 @51
-Wow, I'm on a Black Ship! My first voyage!
+Wah, aku di atas Kapal Hitam! Pelayaran pertamaku!
 
 @52
-(If my stowing away is found out, it's a serious crime... Better give it up.)
+(Bila penyelundaanku ketahuan, itu kejahatan berat... Sebaiknya kuurungkan.)
 
 @53
-Urgh... Bleeeargh!
+Urgh... Buuuk!
 
 @54
-So this is the Qing Empire! The harbour is full of Black Ships!
+Jadi inilah Kekaisaran Qing! Pelabuhannya penuh Kapal Hitam!
 
 @55
-Ugh, that was awful. ...Hm?
+Ugh, tadi mengerikan. ...Hm?
 
 @56
-Are those shabby little boats Qing ships? They'd never beat the Black Ships... just like Japan.
+Apakah perahu kecil kumal itu kapal Qing? Mereka tak akan bisa mengalahkan Kapal Hitam... sama seperti Jepang.
 
 @57
-Foreign Insight rose by 5!
+Wawasan Luar Negeri naik 5!
 
 @58
-Hey, you. What are you gawking at?
+Hei, kau. Apa yang kau pandangi?
 
 @59
-...Me?
+...Aku?
 
 @60
-Oh? Sakamoto-kun? It is you, Sakamoto-kun!
+Oh? Sakamoto-kun? Kau benar Sakamoto-kun!
 
 @61
-T-Takasugi-san!! What are you doing here?!
+T-Takasugi-san!! Kau sedang apa di sini?!
 
 @62
-That's my line.
+Itu kalimatku.
 
 @63
-I wanted to see how foreign lands really are. So I mixed in with the dock hands at Nagasaki and forced my way aboard.
+Aku ingin melihat bagaimana keadaan negeri asing sebenarnya. Jadi aku menyampur dengan buruh dermaga di Nagasaki dan memaksa naik.
 
 @64
-Is this your first time in Shanghai?
+Ini pertama kalinya kau ke Shanghai?
 
 @65
-Yep.
+Ya.
 
 @66
-...You're no ordinary porter. You're a stowaway, aren't you?
+...Kau bukan kuli biasa. Kau penyelundup, bukan?
 
 @68
-I'm just a porter.
+Aku hanya kuli.
 
 @69
-I'm not out to make trouble for you. You walk like a swordsman, plain as day. And from your speech, you're a Tosa samurai, aren't you?
+Aku tak berniat membuat masalah. Cara berjalanmu seperti pendekar pedang, jelas sekali. Dan dari caramu bicara, kau samurai Tosa, bukan?
 
 @71
-No.
+Bukan.
 
 @72
-I see. You don't trust me, then?
+Begitu. Jadi kau tak percaya padaku?
 
 @74
-You've seen through me, so there's no hiding it. ...I'm a rōnin who fled Tosa.
+Kau sudah menebak, jadi tak ada gunanya menyembunyikan. ...Aku rōnin yang lari dari Tosa.
 
 @75
-What? Why would a man who left his domain be in a place like this?
+Apa? Kenapa orang yang meninggalkan hannya ada di tempat seperti ini?
 
 @76
-I wanted to see how foreign lands really are.
+Aku ingin melihat bagaimana keadaan negeri asing sebenarnya.
 
 @79
-Admirable!!
+Mengagumkan!!
 
 @80
 ?!
 
 @81
-You're admirable! You've got promise! It takes a reckless man of action like you to save Japan!
+Kau mengagumkan! Kau punya masa depan! Hanya orang nekat seperti kau yang bisa menyelamatkan Jepang!
 
 @83
-We're here on an inspection of Shanghai too. I'll pass you off as my attendant, so come along. That way no one will be suspicious.
+Kami ke sini juga untuk inspeksi Shanghai. Akan kuperkenalkan kau sebagai pengiringku, jadi ikutlah. Dengan begitu tak ada yang curiga.
 
 @84
-Accept\nDecline
+Terima\nTolak
 
 @85
-That's a help... but are you sure?
+Itu menolong... tapi kau yakin?
 
 @86
-I leave the destination to you.
+Kuserahkan tujuannya padamu.
 
 @88
-No, there's something I want to see on my own.
+Tidak, ada yang ingin kulihat sendiri.
 
 @89
-I see... Then I'll go along with you.
+Begitu... Kalau begitu aku ikut denganmu.
 
 @90
-What?
+Apa?
 
 @91
-I don't get on with those Satsuma fellows, and the shogunate fools are just boring company.
+Aku tak cocok dengan orang-orang Satsuma itu, dan para bodoh keshogunan memang membosankan.
 
 @92
-What a coincidence! Come on, Sakamoto-kun, let's go!
+Kebetulan sekali! Ayo, Sakamoto-kun, kita pergi!
 
 @93
-Why not tell me how you beat Katsura with a sword! Ha ha, it must have been a sight!
+Kenapa tak kau ceritakan bagaimana kau mengalahkan Katsura dengan pedang! Ha ha, pasti pemandangan yang hebat!
 
 @94
-I'm Takasugi Shinsaku, a Chōshū samurai. And you?
+Aku Takasugi Shinsaku, samurai Chōshū. Dan kau?
 
 @95
-You're a Chōshū man? Do you know Katsura-san?
+Kau orang Chōshū? Kau kenal Katsura-san?
 
 @96
-Oh, you know Katsura-kun!
+Oh, kau kenal Katsura-kun!
 
 @97
-And Kusaka-san, too.
+Dan Kusaka-san juga.
 
 @98
-Even Kusaka-kun!
+Bahkan Kusaka-kun!
 
 @99
-Well, what a small world! ...Hm? Could you be from the Chiba school...
+Wah, dunia sempit sekali! ...Hm? Bisa jadi kau dari perguruan Chiba...
 
 @100
-Yes, Sakamoto Ryōma.
+Ya, Sakamoto Ryōma.
 
 @101
-Sakamoto-kun! Yes, yes, Katsura-kun told me about you! Well, well, one meets the unexpected in unexpected places!
+Sakamoto-kun! Ya, ya, Katsura-kun bercerita tentangmu! Wah, wah, orang bertemu yang tak terduga di tempat yang tak terduga!
 
 @104
-I'm Sakamoto Ryōma.
+Aku Sakamoto Ryōma.
 
 @105
-Hm, I've heard that name... of the Chiba school, isn't it?
+Hm, aku pernah dengar nama itu... dari perguruan Chiba, bukan?
 
 @106
-Yes.
+Ya.
 
 @107
-I see, that's reassuring. Sakamoto-kun, let's go.
+Begitu, melegakan. Sakamoto-kun, ayo.
 
 @108
-Sakamoto-kun, let's go.
+Sakamoto-kun, ayo.
 
 @109
-Can't we go inside the city walls?
+Tak bisa masuk ke dalam tembok kota?
 
 @110
-Impossible.
+Mustahil.
 
 @111
-But this is terrible. The people here live truly wretched lives.
+Tapi ini mengerikan. Orang-orang di sini hidup benar-benar melarat.
 
 @112
-Yes, worse than I expected. They must be people burned out of their homes by the war... Qing's jōi seems to have been utterly defeated.
+Ya, lebih buruk dari dugaanku. Mereka pasti orang-orang yang kehilangan rumah karena perang... jōi Qing tampaknya benar-benar dikalahkan.
 
 @113
-Did the Qing have a jōi movement too?
+Qing pun punya gerakan jōi?
 
 @114
-Yes, I hear there's a force called the Taiping, which opposes foreigners and aims to overthrow the Qing government.
+Ya, kudengar ada kekuatan bernama Taiping, yang menentang orang asing dan bertujuan menggulingkan pemerintah Qing.
 
 @115
-...Just like today's jōi and anti-shogunate movement in Japan.
+...Persis gerakan jōi dan anti-keshogunan di Jepang sekarang.
 
 @116
-But of all things, the Qing government joined hands with the Western powers and crushed it. To protect its own position, it slaughtered its own people with foreign weapons and troops.
+Tapi anehnya, pemerintah Qing malah bergandengan tangan dengan kekuatan Barat dan menghancurkannya. Untuk melindungi kedudukannya sendiri, ia membantai rakyatnya sendiri dengan senjata dan pasukan asing.
 
 @118
-As a result, the Qing Empire can no longer hold its head up before the powers. Its strength has withered, its people have had their souls drained by opium, and everything is at the foreigners' bidding.
+Akibatnya, Kekaisaran Qing tak lagi bisa menegakkan kepala di hadapan kekuatan asing. Kekuatannya merosot, rakyatnya kehilangan jiwa karena candu, dan segalanya menurut perintah orang asing.
 
 @119
-Foreign Insight rose by 5!
+Wawasan Luar Negeri naik 5!
 
 @120
-What a terrifying number of Black Ships!
+Jumlah Kapal Hitam yang menakutkan!
 
 @121
-Yes. It chills me to think of them all coming to Japan.
+Ya. Aku merinding membayangkan mereka semua datang ke Jepang.
 
 @122
-Swords and Japanese cannon are no match for them.
+Pedang dan meriam Jepang tak bisa menandingi mereka.
 
 @124
-Foreign Insight rose by 5!
+Wawasan Luar Negeri naik 5!
 
 @125
-This district is leased from the Qing by the foreign powers. In effect, they simply seized it.
+Distrik ini disewa dari Qing oleh kekuatan asing. Praktisnya, mereka merebutnya begitu saja.
 
 @126
-What magnificent buildings. Nothing like the houses the Qing people live in.
+Gedung yang megah sekali. Beda sekali dengan rumah yang dihuni orang Qing.
 
 @127
-Off the scale. You can see how much the Westerners are making.
+Di luar batas. Kau bisa lihat berapa besar keuntungan orang Barat.
 
 @128
-Are the servants all Qing people?
+Apakah para pelayannya semua orang Qing?
 
 @129
-The only ones who profit from the Westerners are Qing officials. The common people here can't live without becoming slaves to the Westerners.
+Yang mendapat untung dari orang Barat hanya pejabat Qing. Rakyat jelata di sini tak bisa hidup tanpa menjadi budak orang Barat.
 
 @130
-Foreign Insight rose by 5!
+Wawasan Luar Negeri naik 5!
 
 @131
-The ship home is about to leave.
+Kapal pulang akan segera berangkat.
 
 @132
-Gasp... I hate ships...
+Hah... Aku benci kapal...
 
 @134
-Anyway... Sakamoto-kun. If Japan stays as it is, it will end up like the Qing...
+Bagaimanapun... Sakamoto-kun. Bila Jepang tetap begini, ia akan berakhir seperti Qing...
 
 @136
-Having seen Shanghai, I judge that jōi against the great powers is impossible. Yet if we don't expel the foreigners and overthrow the shogunate, the country will perish! So what should we do? What do you think?
+Setelah melihat Shanghai, aku menilai jōi melawan kekuatan besar itu mustahil. Namun bila kita tak mengusir orang asing dan meruntuhkan keshogunan, negeri ini akan binasa! Jadi apa yang harus kita lakukan? Apa pendapatmu?
 
 @137
-Overthrow the shogunate\nReform the shogunate\nFight to the death\nWe need Black Ships\nGive up
+Runtuhkan keshogunan\nReformasi keshogunan\nBertarung sampai mati\nKita perlu Kapal Hitam\nMenyerah
 
 @138
-We have to overthrow the shogunate first.
+Kita harus meruntuhkan keshogunan dulu.
 
 @139
-Yes! A shogunate that fawns on the Western powers is no different from the Qing government!
+Ya! Keshogunan yang menjilat kekuatan Barat tak bedanya dengan pemerintah Qing!
 
 @140
-We have to reform the rotten shogunate.
+Kita harus mereformasi keshogunan yang busuk.
 
 @141
-Too naive, Sakamoto-kun! The shogunate surely has no future!
+Terlalu naif, Sakamoto-kun! Keshogunan pasti tak punya masa depan!
 
 @142
-...All we can do is fight to the death.
+...Satu-satunya jalan adalah bertarung sampai mati.
 
 @143
-...It's a desperate plan, but it is one option. If all the people, not just the samurai, fought to the death, the foreigners might take fright and change their attitude a little.
+...Itu rencana putus asa, tapi salah satu pilihan. Bila seluruh rakyat, bukan hanya samurai, bertarung sampai mati, orang asing mungkin akan terkejut dan sedikit mengubah sikap mereka.
 
 @144
-Weapons. We have no choice but to gather Black Ships and cannon.
+Senjata. Tak ada pilihan selain mengumpulkan Kapal Hitam dan meriam.
 
 @145
-And just how do you propose to raise the money?
+Dan dari mana kau akan mendapatkan uangnya?
 
 @146
-...I don't know, but Japan, surrounded by sea, has no other way to defend itself than a strong navy.
+...Aku tak tahu, tapi Jepang yang dikelilingi laut tak punya cara mempertahankan diri selain angkatan laut yang kuat.
 
 @147
-I see... Indeed, we do need weapons.
+Begitu... Memang, kita butuh senjata.
 
 @148
-After seeing all that...
+Setelah melihat semua itu...
 
 @149
-What good will giving up do! It's up to us to do it!
+Apa gunanya menyerah! Kita yang harus melakukannya!
 
 @150
-First, I'll make those shogunate fools realise how terrifying the foreigners are. And if that doesn't wake them up, I'll simply smash the shogunate.
+Pertama, akan kusedarkan pada para bodoh keshogunan itu betapa menakutkannya orang asing. Dan bila itu tak membangunkan mereka, kuhancurkan saja keshogunannya.
 
 @151
-That's right... I'll smash the damned shogunate that killed Shōin-sensei!!
+Benar... akan kuhancurkan keshogunan sialan yang membunuh Shōin-sensei!!
 
 @155
-...After I return to Chōshū, I intend to get my lord's permission and go to Edo.
+...Setelah kembali ke Chōshū, aku berniat mendapat izin tuanku dan pergi ke Edo.
 
 @156
-If you feel like it, come to Edo too. Let's give that thoroughly rotten shogunate a scare!
+Bila kau berminat, datanglah juga ke Edo. Mari kita buat keshogunan yang busuk itu ketakutan!
 
 @158
-The ship home is about to leave.
+Kapal pulang akan segera berangkat.
 
 @161
-Anyway... Sakamoto-kun. If Japan stays as it is, it will end up like the Qing...
+Bagaimanapun... Sakamoto-kun. Bila Jepang tetap begini, ia akan berakhir seperti Qing...
 
 @163
-Having seen Shanghai, I judge that jōi against the great powers is impossible. Yet if we don't expel the foreigners and overthrow the shogunate, the country will perish! So what should we do? What do you think?
+Setelah melihat Shanghai, aku menilai jōi melawan kekuatan besar itu mustahil. Namun bila kita tak mengusir orang asing dan meruntuhkan keshogunan, negeri ini akan binasa! Jadi apa yang harus kita lakukan? Apa pendapatmu?
 
 @164
-Overthrow the shogunate\nReform the shogunate\nFight to the death\nWe need Black Ships\nGive up
+Runtuhkan keshogunan\nReformasi keshogunan\nBertarung sampai mati\nKita perlu Kapal Hitam\nMenyerah
 
 @185
-What's that fearsome band over there?
+Gerombolan menakutkan apa itu di sana?
 
 @186
-There's Sakamoto! Seize him at all costs!
+Itu Sakamoto! Tangkap dia berapa pun biayanya!
 
 @187
-Damn!
+Sial!
 
 @188
-He's running! After him!
+Ia lari! Kejar!
 
 @189
-Ryōma! This way!
+Ryōma! Lewat sini!
 
 @190
 Shūjirō!
 
 @191
-(Shūjirō, why are you in Kyōto?)
+(Shūjirō, kenapa kau ada di Kyōto?)
 
 @192
-(Tell you later, follow me.)
+(Nanti kuceritakan, ikuti aku.)
 
 @193
-You're safe here.
+Kau aman di sini.
 
 @194
-Shūjirō, why...
+Shūjirō, kenapa...
 
 @195
-Better ask him than me.
+Lebih baik tanya dia daripada aku.
 
 @198
-Ryōma, it's been a while.
+Ryōma, sudah lama.
 
 @199
 Hanpeita!!
 
 @200
-Rejoice, Ryōma! Tosa's loyalist cause has triumphed!
+Bersukacitalah, Ryōma! Perjuangan loyalis Tosa telah menang!
 
 @201
-You've... taken hold of the domain government?
+Kau... telah menguasai pemerintahan han?
 
 @202
-Nearly. It's because we removed Tōyō.
+Hampir. Itu karena kita menyingkirkan Tōyō.
 
 @203
-...You finally did it!
+...Kau akhirnya melakukannya!
 
 @204
-It's thanks to you. I'm grateful.
+Itu berkat kau. Aku berterima kasih.
 
 @205
-Thanks to that, I'm a hunted man.
+Karena itu, aku jadi orang buronan.
 
 @206
-Sorry, I caused you trouble.
+Maaf, aku merepotkanmu.
 
 @207
-Tōyō's remnants are searching for you with bloodshot eyes. It's dangerous for you in Kyōto.
+Sisa-sisa Tōyō mencari kau dengan mata merah. Berbahaya bagimu di Kyōto.
 
 @208
-Whose doing do you think this is?
+Kau kira ulah siapa ini?
 
 @209
-Don't say that. ...Ryōma, go to Edo.
+Jangan bilang begitu. ...Ryōma, pergilah ke Edo.
 
 @210
-To Edo?
+Ke Edo?
 
 @211
-It will take some time before the Loyalist Party holds the domain entirely. Wait in Edo until things blow over.
+Butuh waktu sebelum Partai Loyalis sepenuhnya menguasai han. Tunggulah di Edo sampai keadaan mereda.
 
 @212
-Why Edo?
+Kenapa Edo?
 
 @213
-Actually, there's a job I want you to do.
+Sebenarnya, ada pekerjaan yang ingin kuserahkan padamu.
 
 @215
-I want you to cut down Katsu Kaishū, a shogunate retainer and the Navy Commissioner.
+Aku ingin kau menebas Katsu Kaishū, pejabat keshogunan dan Komisaris Angkatan Laut.
 
 @216
-"Understood"\n"Why?"
+"Mengerti"\n"Kenapa?"
 
 @217
-...If you say so, I'll ask nothing. I'll do it.
+...Kalau kau bilang begitu, aku tak akan bertanya apa-apa. Akan kulakukan.
 
 @218
-You'll do it!
+Kau mau melakukannya!
 
 @219
-Hold on. You're always too quick to cut people down... What has this Katsu done?
+Tunggu. Kau selalu terlalu cepat menebas orang... Apa yang telah dilakukan Katsu ini?
 
 @220
-That man is a villain besotted with foreign ways and a leader of the pro-shogunate, open-country faction.
+Orang itu penjahat yang tergila-gila pada cara asing dan pemimpin faksi pro-keshogunan dan buka negeri.
 
 @222
-What's more, I hear he made the shogunate buy Black Ships. A man who sold his soul to the foreigners.
+Lebih dari itu, kudengar ia membuat keshogunan membeli Kapal Hitam. Orang yang menjual jiwanya pada orang asing.
 
 @223
-"Outrageous"\n"I'm jealous"
+"Keterlaluan"\n"Aku iri"
 
 @224
-Outrageous!
+Keterlaluan!
 
 @225
-Black Ships! I'm jealous!
+Kapal Hitam! Aku iri!
 
 @226
-Ryōma, what a thing to say!
+Ryōma, ucapan apa itu!
 
 @227
-Listen, Ryōma. If the shogunate gets Black Ships, the loyalist dream will vanish! Tosa will go back to being the upper samurai's world!
+Dengar, Ryōma. Bila keshogunan mendapat Kapal Hitam, mimpi loyalis akan lenyap! Tosa akan kembali menjadi dunia samurai atas!
 
 @228
-Think it over. Do you believe foreigners would sell Black Ships to the shogunate with no ulterior motive? They mean to put it in their debt and take over the whole country!
+Pikirkan. Kau yakin orang asing mau menjual Kapal Hitam pada keshogunan tanpa maksud tersembunyi? Mereka bermaksud membuatnya berutang dan mengambil alih seluruh negeri!
 
 @229
-Well, will you do it?
+Nah, mau kau melakukannya?
 
 @230
-"I'll do it"\n"Wait"
+"Akan kulakukan"\n"Tunggu"
 
 @231
-I'll do it.
+Akan kulakukan.
 
 @232
-You'll do it!
+Kau mau melakukannya!
 
 @233
-Wait. I'll meet him and see whether he should be cut down. I'll decide that myself.
+Tunggu. Aku akan menemuinya dan melihat apakah ia pantas ditebas. Aku yang akan memutuskan.
 
 @234
-...Well, fine. You'll soon see how black his heart is.
+...Yah, baiklah. Kau akan segera melihat betapa hitam hatinya.
 
 @235
-It's dangerous outside. I'll have you escorted out of Kyōto. Izō!
+Berbahaya di luar. Akan kusuruh orang mengantarmu keluar dari Kyōto. Izō!
 
 @236
-Yes, understood.
+Ya, mengerti.
 
 @237
-I'm counting on you, Ryōma.
+Aku mengandalkanmu, Ryōma.
 
 @238
-Right.
+Baik.
 
 @239
-Take care on the road.
+Hati-hati di jalan.
 
 @240
-Oh, if it isn't Izō.
+Oh, ini Izō.
 
 @241
 ...!! R-Ryōma.
 
 @242
-Hey, what's the matter, why so flustered?
+Hei, ada apa, kenapa kau begitu gelisah?
 
 @243
-N-nothing, really...
+T-tidak, sungguh...
 
 @244
-...! There's blood on you! Are you hurt?
+...! Ada darah di tubuhmu! Kau terluka?
 
 @245
-No, this isn't my blood.
+Bukan, ini bukan darahku.
 
 @246
-...You cut someone down?
+...Kau menebas seseorang?
 
 @247
-Y-yes. I did. ...Ha ha. That's right, Ryōma. Tenchū!
+Y-ya. Aku melakukannya. ...Ha ha. Benar, Ryōma. Tenchū!
 
 @248
 Izō!
 
 @249
-Tosa officials were searching for Tōyō's killer. If the killer were caught, it would be the end of Takechi-sensei and the work he's doing.
+Petugas Tosa sedang mencari pembunuh Tōyō. Bila pembunuhnya tertangkap, habislah Takechi-sensei dan pekerjaannya.
 
 @250
-That's why I cut him down. And it means you won't be caught either, Ryōma.
+Itu sebabnya kutabas dia. Dan itu berarti kau pun tak akan tertangkap, Ryōma.
 
 @251
-Why me?
+Kenapa aku?
 
 @252
-The upper samurai back home think you're Tōyō's killer, because you fled the domain just when Tōyō was killed. The officials were looking for you too.
+Samurai atas di kampung menganggap kau pembunuh Tōyō, karena kau melarikan diri dari han tepat saat Tōyō dibunuh. Para petugas pun mencarimu.
 
 @254
-Right, Ryōma? Takechi-sensei will praise me for it, won't he?
+Benar, Ryōma? Takechi-sensei akan memujiku karena ini, kan?
 
 @255
-"Yes, well done"\n"Don't cut people down needlessly"
+"Ya, kerja bagus"\n"Jangan menebas orang tanpa perlu"
 
 @256
-...Yes, well done, Izō.
+...Ya, kerja bagus, Izō.
 
 @257
-R-right.
+B-benar.
 
 @258
-Don't cut people down needlessly, Izō.
+Jangan menebas orang tanpa perlu, Izō.
 
 @261
-Sakamoto Ryōma! At last we've found you!
+Sakamoto Ryōma! Akhirnya kami menemukanmu!
 
 @262
-Damn, the domain's pursuers! What a crowd!
+Sial, pengejar han! Banyak sekali!
 
 @263
-The domain's pursuers! What a crowd!
+Pengejar han! Banyak sekali!
 
 @264
-Heh heh, think you can escape? Get him!
+Heh heh, kau kira bisa lolos? Tangkap dia!
 
 @265
-Tch!
+Cih!
 
 @266
-He's running! After him, after him!
+Ia lari! Kejar, kejar!
 
 @267
-Right, catch him in a pincer! He has no way out!
+Benar, kepung dari dua sisi! Tak ada jalan keluarnya!
 
 @268
-Damn!
+Sial!
 
 @269
-(Hey, over here!)
+(Hei, ke sini!)
 
 @270
 K-Kiyokawa-san?!
 
 @271
-Who are you?
+Kau siapa?
 
 @272
-(Never mind, hide in this tub!)
+(Sudahlah, sembunyi di bak ini!)
 
 @273
-Thanks!
+Terima kasih!
 
 @275
-There he is! Hm? No, wrong man!
+Itu dia! Hm? Bukan, orang salah!
 
 @276
-Is something the matter?
+Ada apa?
 
 @277
-...Did a big man who looked like a rōnin come this way?
+...Apa ada orang besar yang tampak seperti rōnin lewat sini?
 
 @278
-A rōnin type? ...Ah! You mean the samurai who rushed in a panic into those bushes over there?
+Orang seperti rōnin? ...Ah! Maksudmu samurai yang bergegas panik ke semak-semak sana?
 
 @279
-That's him! Don't let him escape, after him!
+Itu dia! Jangan biarkan lolos, kejar!
 
 @281
-...They've gone.
+...Mereka sudah pergi.
 
 @282
-...I'm obliged to you.
+...Aku berutang budi padamu.
 
 @283
-You're being hunted, it seems.
+Kau sedang diburu, tampaknya.
 
 @284
-You're being hunted, it seems... Care to tell me why?
+Kau sedang diburu, tampaknya... Mau ceritakan kenapa?
 
 @285
-Tell him\nDon't tell him
+Ceritakan\nJangan ceritakan
 
 @286
-I'm Sakamoto Ryōma... I left Tosa, so I'm being chased.
+Aku Sakamoto Ryōma... aku meninggalkan Tosa, jadi aku dikejar.
 
 @287
-Sakamoto of Tosa? Then you're of the Hokushin school?
+Sakamoto dari Tosa? Kalau begitu kau dari perguruan Hokushin?
 
 @288
-How do you know my name...?
+Bagaimana kau tahu namaku...?
 
 @289
-Ha ha ha, I thought so! Anyone who doesn't know Sakamoto of Hokushin, who beat Chōshū's Katsura, is an impostor!
+Ha ha ha, kuduga! Siapa yang tak kenal Sakamoto dari Hokushin, yang mengalahkan Katsura dari Chōshū, pasti penipu!
 
 @290
-Truth be told, I am Kiyokawa Hachirō of the Great Chiba, Hokushin school.
+Sebenarnya, aku Kiyokawa Hachirō dari Chiba Besar, perguruan Hokushin.
 
 @291
-You're from my school!
+Kau dari perguruanku!
 
 @293
-Ha ha, I'm a stranger to you. When you're hunted, you can't be too careful, is that it?
+Ha ha, aku orang asing bagimu. Saat diburu, kau tak boleh terlalu percaya, begitu?
 
 @294
-But there's no need to worry. I mean you no harm.
+Tapi tak perlu khawatir. Aku tak berniat jahat.
 
 @295
-Tell him\nDon't tell him
+Ceritakan\nJangan ceritakan
 
 @296
-...I left my domain, so I'm being chased.
+...Aku meninggalkan hanku, jadi aku dikejar.
 
 @297
-That accent is Tosa... I'm a domain-leaver myself. Kiyokawa Hachirō of the Hokushin Ittō-ryū.
+Logat itu Tosa... Aku pun orang yang meninggalkan han. Kiyokawa Hachirō dari Hokushin Ittō-ryū.
 
 @298
-From my school?!
+Dari perguruanku?!
 
 @299
-What? And what is your name?
+Apa? Dan siapa namamu?
 
 @300
 Sakamoto... Ryōma.
 
 @301
-Oh, Sakamoto-kun! I've heard about you. They say you beat Chōshū's Katsura!
+Oh, Sakamoto-kun! Aku pernah dengar tentangmu. Kata mereka kau mengalahkan Katsura dari Chōshū!
 
 @302
-That was a fluke.
+Itu kebetulan.
 
 @304
 ...
 
 @305
-If you don't want to talk, I won't force you. I'm Kiyokawa Hachirō of the Hokushin Ittō-ryū. If you come to Edo, look me up.
+Bila kau tak mau bicara, aku tak akan memaksa. Aku Kiyokawa Hachirō dari Hokushin Ittō-ryū. Bila kau ke Edo, carilah aku.
 
 @306
-Hokushin Ittō-ryū?! From my school?!
+Hokushin Ittō-ryū?! Dari perguruanku?!
 
 @307
-What, the same school?!
+Apa, perguruan yang sama?!
 
 @308
-Are you truly of the Chiba school?
+Kau benar-benar dari perguruan Chiba?
 
 @309
-Then you must be of the Little Chiba. I'm Great Chiba, so no wonder we haven't met. In that case... that Tosa accent means you're Sakamoto-kun?
+Kalau begitu kau pasti dari Chiba Kecil. Aku dari Chiba Besar, jadi wajar kita belum bertemu. Kalau begitu... logat Tosa itu berarti kau Sakamoto-kun?
 
 @310
-You've found me out.
+Kau berhasil menebak.
 
 @311
-I've heard about you. They say you beat Chōshū's Katsura!
+Aku pernah dengar tentangmu. Kata mereka kau mengalahkan Katsura dari Chōshū!
 
 @312
-That was a fluke.
+Itu kebetulan.
 
 @313
-But it would be troublesome if those men came back. At this rate, they may have the barriers everywhere watched.
+Tapi akan merepotkan bila orang-orang itu kembali. Kalau begini, mungkin mereka menjaga semua pos pemeriksaan.
 
 @314
-I can get you safely as far as Edo, if you like. Will you leave it to me?
+Aku bisa mengantarmu dengan aman sampai Edo, bila kau mau. Mau kau serahkan padaku?
 
 @315
-There seems no other way.
+Tampaknya tak ada jalan lain.
 
 @316
-Then get into the tub on this cart again. We'll slip through like this for a while.
+Kalau begitu naik lagi ke bak di gerobak ini. Kita akan menyelinap begini untuk sementara.
 
 @317
-Me too?
+Aku juga?
 
 @318
-You'll pull this cart.
+Kau akan menarik gerobak ini.
 
 @319
-What?! Why me?!
+Apa?! Kenapa aku?!
 
 @436
-You will pull this cart.
+Kau akan menarik gerobak ini.
 
 @439
-So it can't be done...
+Jadi tak bisa dilakukan...
 

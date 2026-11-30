@@ -1,209 +1,209 @@
 @0
-Lobbying for the Return of Rule to the Emperor
+Melobi Pengembalian Pemerintahan ke Kaisar
 
 @3
-What! Lord Yōdō has gone home to Tosa?!
+Apa! Tuan Yōdō sudah pulang ke Tosa?!
 
 @4
-They say he was suffering from a severe toothache.
+Kata mereka ia menderita sakit gigi parah.
 
 @5
-Hmm... did Satsuma's high-handed plotting against the shogunate anger him?
+Hmm... apakah ia marah karena kelicikan Satsuma terhadap keshogunan?
 
 @6
-...His old bad habit has come out again, it seems.
+...Kebiasaan buruk lamanya muncul lagi, rupanya.
 
 @8
-Damn! I'm going straight back to Tosa to persuade Lord Yōdō! You have ties to Satsuma. Stay in Kyōto and persuade their senior men.
+Sial! Aku langsung pulang ke Tosa untuk membujuk Tuan Yōdō! Kau punya hubungan dengan Satsuma. Tinggallah di Kyōto dan bujuk para pejabat tinggi mereka.
 
 @9
-Understood.
+Mengerti.
 
 @10
-Go to the Satsuma residence in Kyōto and persuade the advocates of armed overthrow
+Pergi ke kediaman Satsuma di Kyōto dan bujuk pendukung peruntuhan dengan senjata
 
 @12
-Now then... the Teradaya has caught the officials' eye, so where should I make my base?
+Sekarang... Teradaya sudah menarik perhatian para pejabat, jadi di mana sebaiknya aku berpangkalan?
 
 @13
-Kawaramachi: Tosa residence\nKawaramachi: Suya
+Kawaramachi: kediaman Tosa\nKawaramachi: Suya
 
 @14
-Now then... where should I make my base in Kyōto?
+Sekarang... di mana sebaiknya aku berpangkalan di Kyōto?
 
 @15
-Kawaramachi: Tosa residence\nFushimi: Teradaya
+Kawaramachi: kediaman Tosa\nFushimi: Teradaya
 
 @16
-The Return of Rule to the Emperor?!
+Pengembalian Pemerintahan ke Kaisar?!
 
 @17
-Yes. So I would like you to hold off raising troops against the shogunate for a while.
+Ya. Jadi aku ingin kau menunda mengangkat pasukan melawan keshogunan untuk sementara.
 
 @18
-That would trouble us... The secret plan to bring Chōshū troops up to Kyōto is already in place. Is it not, Shinagawa-san?
+Itu akan merepotkan kami... Rencana rahasia membawa pasukan Chōshū ke Kyōto sudah siap. Bukankah begitu, Shinagawa-san?
 
 @19
-Exactly. We of Chōshū could rise as early as tomorrow.
+Tepat. Kami dari Chōshū bisa bangkit besok pun bisa.
 
 @20
-Isn't that so, Nakaoka-san?
+Bukankah begitu, Nakaoka-san?
 
 @22
-Nakaoka, so this is where you were!
+Nakaoka, ternyata kau di sini!
 
 @23
-Nakaoka-san is now the strategist of Satsuma and Chōshū. He, of course, is one of those who support overthrowing the shogunate by force.
+Nakaoka-san kini adalah ahli siasat Satsuma dan Chōshū. Ia tentu termasuk yang mendukung peruntuhan keshogunan dengan kekerasan.
 
 @24
-A soft plan like the Return of Rule to the Emperor won't do! The one word that settles this is "war". Nothing else!
+Rencana lunak seperti Pengembalian Pemerintahan tak akan berhasil! Satu kata yang menyelesaikan ini adalah "perang". Tak ada yang lain!
 
 @25
-I've also come to terms with Itagaki Taisuke, who leads Tosa's Western-style army. Even if Yōdō shrinks back when the time comes to raise troops, we have it arranged for the domain's troops to march on Kyōto on his own authority.
+Aku pun sudah sepakat dengan Itagaki Taisuke, yang memimpin pasukan gaya Barat Tosa. Bahkan bila Yōdō mundur saat tiba waktunya mengangkat pasukan, kami sudah mengatur agar pasukan han bergerak ke Kyōto atas wewenangnya sendiri.
 
 @26
-Gentlemen, would you leave us for a while? I want to talk with Ryōma.
+Tuan-tuan, maukah kalian meninggalkan kami sebentar? Aku ingin bicara dengan Ryōma.
 
 @27
-Ryōma, however often you come, my answer is the same!
+Ryōma, berapa kali pun kau datang, jawabanku tetap sama!
 
 @28
-Hmm... but the shogunate will never agree.
+Hmm... tapi keshogunan tak akan pernah setuju.
 
 @29
-If it agrees, good. If it refuses, that suits me too. This plan actually has a hidden side.
+Bila setuju, bagus. Bila menolak, itu pun menguntungkan bagiku. Rencana ini sebenarnya punya sisi tersembunyi.
 
 @30
-A hidden side?
+Sisi tersembunyi?
 
 @31
-If Yōdō goes up to Kyōto to submit this plan to the shogunate, we can bring Tosa's troops to Kyōto openly, without waiting for Itagaki to act on his own, whenever that may be.
+Bila Yōdō naik ke Kyōto untuk menyampaikan rencana ini pada keshogunan, kita bisa membawa pasukan Tosa ke Kyōto secara terbuka, tanpa menunggu Itagaki bertindak sendiri, kapan pun itu.
 
 @32
-What! So the memorial on the Return of Rule is a pretext to bring the domain's troops to Kyōto!
+Apa! Jadi surat usulan Pengembalian Pemerintahan adalah alasan untuk membawa pasukan han ke Kyōto!
 
 @33
-Satsuma supports the argument too, and waits for the shogunate's reaction with its troops at hand. If the shogunate refuses the Return of Rule and clings to power, both sides can raise their troops at once.
+Satsuma mendukung alasan itu juga, dan menunggu reaksi keshogunan dengan pasukannya siap. Bila keshogunan menolak Pengembalian Pemerintahan dan berpegang pada kekuasaannya, kedua pihak bisa mengangkat pasukan sekaligus.
 
 @34
-So it would also serve as the just cause for raising troops.
+Jadi itu juga akan menjadi alasan sah untuk mengangkat pasukan.
 
 @35
-And what's more, Tosa, which has fallen behind Satsuma and Chōshū, will regain a great deal of face.
+Dan lebih dari itu, Tosa, yang tertinggal dari Satsuma dan Chōshū, akan merebut kembali banyak muka.
 
 @36
-Yes! Yes!
+Ya! Ya!
 
 @37
-Do you understand now?
+Kau sudah paham sekarang?
 
 @38
-Well, I never imagined there was such a hidden side. Good, we'll go with that plan! I'll explain it to Saigō-don myself.
+Wah, aku tak pernah membayangkan ada sisi tersembunyi begitu. Bagus, kita pakai rencana itu! Akan kujelaskan sendiri pada Saigō-don.
 
 @39
-Oh? Tosa's troops marching on Kyōto...
+Oh? Pasukan Tosa bergerak ke Kyōto...
 
 @40
-If Tosa's military strength joins Satsuma and Chōshū, we will surely beat the shogunate's army! Please hold off for a while.
+Bila kekuatan militer Tosa bergabung dengan Satsuma dan Chōshū, kita pasti mengalahkan pasukan keshogunan! Kumohon tunggu sebentar.
 
 @41
-No, we cannot wait any longer! For us of Chōshū it is truly a matter of life and death.
+Tidak, kami tak bisa menunggu lebih lama! Bagi kami dari Chōshū ini benar-benar soal hidup dan mati.
 
 @42
 Shinagawa-don!
 
 @43
-Chōshū has poured the wealth of its domain into armaments. We have reached the point where, if we wait any longer, our finances will collapse.
+Chōshū telah menumpahkan kekayaan hannya ke persenjataan. Kami sudah sampai pada titik bila menunggu lebih lama, keuangan kami akan runtuh.
 
 @44
-If we don't bring down the shogunate as soon as possible, Chōshū has no tomorrow!
+Bila kami tak segera meruntuhkan keshogunan, Chōshū tak punya hari esok!
 
 @45
-Shinagawa-don, this is one gamble we absolutely must win. If we rush it and fail, it's all for nothing. This is a moment to leave nothing to chance.
+Shinagawa-don, ini satu pertaruhan yang mutlak harus kita menangkan. Bila kita terburu-buru dan gagal, semuanya sia-sia. Ini saatnya tak meninggalkan apa pun pada kebetulan.
 
 @47
-Just a little while will do.
+Sebentar saja cukup.
 
 @48
-Sakamoto-san's argument does have a point. However, the shogunate is also building up Western-style armaments day by day, so we cannot wait long.
+Argumen Sakamoto-san memang ada benarnya. Namun keshogunan pun menumpuk persenjataan gaya Barat hari demi hari, jadi kami tak bisa menunggu lama.
 
 @49
-Oh, you'll agree?! And Shinagawa-don?
+Oh, kau setuju?! Dan Shinagawa-don?
 
 @50
-...Chōshū cannot coexist with the shogunate. If you say we will surely crush it by force in the end, we can wait a while.
+...Chōshū tak bisa hidup berdampingan dengan keshogunan. Bila kau bilang pada akhirnya kita pasti akan menghancurkannya dengan kekuatan, kami bisa menunggu sebentar.
 
 @52
-Ryōma, there's no time to rest. There is one more man we must persuade.
+Ryōma, tak ada waktu beristirahat. Ada satu orang lagi yang harus kita bujuk.
 
 @53
-Who?
+Siapa?
 
 @54
-Lord Iwakura Tomomi. He has been condemned and lives in seclusion in his home village, but though a court noble he is a schemer so formidable they call him a monster. He is Satsuma's trump card.
+Tuan Iwakura Tomomi. Ia pernah dijatuhi hukuman dan hidup menyendiri di kampung halamannya, tapi walau bangsawan istana, ia ahli siasat sehebat itu sampai dijuluki monster. Ia kartu as Satsuma.
 
 @55
-I see. So that man's scheming is behind Kyōto's sudden tilt towards overthrowing the shogunate.
+Begitu. Jadi kelicikan orang itulah yang ada di balik Kyōto yang tiba-tiba condong ke peruntuhan keshogunan.
 
 @56
-Yes. Ironically, the death of the late Emperor, the most ardent supporter of the shogunate, let Lord Iwakura pull the times towards the anti-shogunate side in one stroke.
+Ya. Ironisnya, wafatnya almarhum Kaisar, pendukung keshogunan paling berapi-api, membuat Tuan Iwakura menarik zaman ke pihak anti-keshogunan dalam satu tarikan.
 
 @57
-Whoever holds the Emperor wins. If Lord Iwakura has influence over the young Emperor's entourage, the political victory of Satsuma and Chōshū is as good as decided.
+Siapa yang memegang Kaisar, dialah yang menang. Bila Tuan Iwakura berpengaruh pada lingkungan Kaisar muda, kemenangan politik Satsuma dan Chōshū hampir pasti.
 
 @58
-You don't seem to understand. I'll come again, so think it over carefully.
+Kau tampaknya belum paham. Aku akan datang lagi, jadi pikirkan baik-baik.
 
 @59
-Ryōma. When the time comes to overthrow the shogunate, we rōnin must join the uprising too.
+Ryōma. Bila tiba waktunya meruntuhkan keshogunan, kita kaum rōnin pun harus ikut bangkit.
 
 @60
-Yes.
+Ya.
 
 @61
-You have the Kaientai, so you're fine, but I have nothing. And I can't rely any further on Chōshū, which is hard pressed for money already.
+Kau punya Kaientai, jadi kau aman, tapi aku tak punya apa-apa. Dan aku tak bisa lagi bersandar pada Chōshū yang sudah kehabisan uang.
 
 @62
-You want an army of your own?
+Kau ingin punya pasukan sendiri?
 
 @63
-I've already chosen the name. The "Rikuentai".
+Namanya sudah kupilih. "Rikuentai".
 
 @64
-Ha ha ha, so I'm the sea and you're the land!
+Ha ha ha, jadi aku di laut dan kau di darat!
 
 @65
-Like the Kaientai, it's an army of rōnin supporting Tosa. I plan to borrow Tosa's Shirakawa residence as its barracks.
+Seperti Kaientai, itu pasukan rōnin yang mendukung Tosa. Aku berencana meminjam kediaman Shirakawa milik Tosa sebagai baraknya.
 
 @66
-What, you've got that far already?
+Apa, kau sudah sampai sejauh itu?
 
 @67
-And so I have a favour to ask.
+Dan karena itu ada satu permintaanku.
 
 @68
-Money?
+Uang?
 
 @69
-The Kaientai has ways to earn money, but the Rikuentai doesn't. Even if Tosa provides funds, we'd have no means to repay them. That's no independent army.
+Kaientai punya cara mencari uang, tapi Rikuentai tidak. Bahkan bila Tosa memberi dana, kami tak punya sarana untuk mengembalikannya. Itu bukan pasukan yang mandiri.
 
 @70
-How much do you want?
+Berapa kau butuh?
 
 @71
-2000 ryō to start with. With that much, we'll manage somehow.
+2.000 ryō untuk permulaan. Dengan itu, kami bisa bertahan entah bagaimana.
 
 @72
-Give it\nDon't give it
+Beri\nJangan beri
 
 @73
-I'll provide it.
+Akan kusediakan.
 
 @75
-Sorry, I can't spare it.
+Maaf, aku tak bisa menyediakannya.
 
 @78
-Sister!!
+Kakak!!
 
 @79
 Aha! Ahahaha! Ryō-ma!
@@ -212,70 +212,70 @@ Aha! Ahahaha! Ryō-ma!
 Hyah!!
 
 @81
-Whoa, careful! I won't fall for that one.
+Wah, hati-hati! Aku tak akan termakan itu.
 
 @82
-Tch! I heard you'd been skipping sword practice, so I thought I'd knock a little spirit into you.
+Cih! Kudengar kau sudah lama tak berlatih pedang, jadi kupikir aku akan menyuntik sedikit semangat ke dalam dirimu.
 
 @83
-You never change.
+Kau tak pernah berubah.
 
 @84
-Ryōma... you've finally done it.
+Ryōma... akhirnya kau melakukannya.
 
 @85
-There's still the finishing touch to come.
+Masih ada sentuhan akhirnya nanti.
 
 @86
-You must see it through to the end.
+Kau harus menyelesaikannya sampai tuntas.
 
 @87
-I will.
+Akan kulakukan.
 
 @90
-A-aha. Come on, everyone is waiting.
+A-aha. Ayo, semua orang sudah menunggu.
 
 @91
-What, does everybody know? And I meant to surprise them.
+Apa, semua orang sudah tahu? Padahal aku ingin membuat mereka terkejut.
 
 @93
-From Tosa, from Kōchi, at the Harimaya Bridge...
+Dari Tosa, dari Kōchi, di Jembatan Harimaya...
 
 @95
-Otome, for shame! Behave yourself!
+Otome, memalukan! Bersikaplah pantas!
 
 @96
-Uncle Ryōma's song brings back memories.
+Lagu Paman Ryōma membangkitkan kenangan.
 
 @97
-Ha ha, Harui, you're all grown up now.
+Ha ha, Harui, kau sudah besar sekarang.
 
 @98
-Oh yes, Harui, this is for you.
+Oh ya, Harui, ini untukmu.
 
 @99
-It's called eau de cologne. Sprinkle it on and you smell wonderful. Use it when you want to bewitch a man.
+Namanya eau de cologne. Taburkan dan kau akan wangi. Pakailah bila kau ingin memikat lelaki.
 
 @100
-Ryōma! Harui already has a husband!
+Ryōma! Harui sudah punya suami!
 
 @101
-Oops!
+Ups!
 
 @103
-Now I shall perform a dance for you.
+Sekarang akan kutampilkan tarian untuk kalian.
 
 @104
-Otome! Where did you dig out that naginata?!
+Otome! Dari mana kau menggali naginata itu?!
 
 @105
-Oh! That's our Deva King, gallant as ever!
+Oh! Itulah Raja Deva kami, gagah seperti biasa!
 
 @106
-Look out!
+Awas!
 
 @107
-Hmm, am I a little drunk?
+Hmm, apa aku agak mabuk?
 
 @108
 Ha ha ha.
@@ -284,199 +284,199 @@ Ha ha ha.
 Ha ha ha.
 
 @110
-...It's been ages since I saw Otome laugh like this.
+...Sudah lama sekali aku tak melihat Otome tertawa begini.
 
 @112
-Ryōma, are you off?
+Ryōma, kau mau berangkat?
 
 @113
-Yes. The last great task awaits me in Kyōto.
+Ya. Tugas besar terakhir menantiku di Kyōto.
 
 @114
-Give it your all.
+Kerahkan seluruh tenagamu.
 
 @115
-I know.
+Aku tahu.
 
 @116
-Please take care.
+Tolong jaga dirimu.
 
 @117
-Keep well, all of you.
+Jagalah dirimu, kalian semua.
 
 @118
-When the work is done, come home. Take a good long rest.
+Bila pekerjaannya selesai, pulanglah. Beristirahatlah lama-lama.
 
 @120
-Ryōma, be sure you do.
+Ryōma, pastikan kau melakukannya.
 
 @121
-Wait for good news.
+Tunggu kabar baik.
 
 @122
-What, you tell me to wait before raising troops against the shogunate?!
+Apa, kau menyuruhku menunggu sebelum mengangkat pasukan melawan keshogunan?!
 
 @124
 Hmm...
 
 @125
-With this plan, we are certain to defeat the shogunate.
+Dengan rencana ini, kita pasti mengalahkan keshogunan.
 
 @126
-Very well. You may go ahead with the Return of Rule. But I remain uneasy, so I shall prepare the armed overthrow at the same time. Is that all right?
+Baiklah. Kau boleh melanjutkan Pengembalian Pemerintahan. Tapi aku tetap gelisah, jadi aku akan menyiapkan peruntuhan dengan senjata secara bersamaan. Boleh?
 
 @127
-Understood.
+Mengerti.
 
 @128
-...(This is a race against time.)
+...(Ini balapan melawan waktu.)
 
 @129
-Meanwhile, Gotō, back in Kōchi...
+Sementara itu, Gotō, kembali di Kōchi...
 
 @130
-What! The Return of Rule to the Emperor!
+Apa! Pengembalian Pemerintahan ke Kaisar!
 
 @131
-With respect, to protect the Tokugawa house, this plan is the only one left.
+Dengan hormat, untuk melindungi wangsa Tokugawa, rencana ini satu-satunya yang tersisa.
 
 @132
-That's it... Shōjirō, well spotted! You are indeed the man I took you for!
+Itu dia... Shōjirō, pengamatanmu tajam! Kau memang lelaki seperti dugaanku!
 
 @133
-Sir...
+Tuan...
 
 @134
-Ha ha ha! Now we can put Satsuma and Chōshū in their place! Good, Tosa's policy will be the Return of Rule to the Emperor!
+Ha ha ha! Sekarang kita bisa menempatkan Satsuma dan Chōshū di tempatnya! Bagus, kebijakan Tosa adalah Pengembalian Pemerintahan ke Kaisar!
 
 @135
-Ryōma! Lord Yōdō is wholly in favour of the Return of Rule!
+Ryōma! Tuan Yōdō sepenuhnya mendukung Pengembalian Pemerintahan!
 
 @136
-Good, Satsuma and Tosa are now united!
+Bagus, Satsuma dan Tosa kini bersatu!
 
 @137
-The true aim of the Return of Rule is to bring Tosa's troops up to Kyōto. Am I not right?
+Tujuan sebenarnya Pengembalian Pemerintahan adalah membawa pasukan Tosa ke Kyōto. Bukankah begitu?
 
 @138
-You are not mistaken. When the time comes to overthrow the shogunate, Tosa will fight alongside Satsuma and Chōshū.
+Kau tak salah. Bila tiba waktunya meruntuhkan keshogunan, Tosa akan bertempur bersama Satsuma dan Chōshū.
 
 @139
-Thus the Satsuma-Tosa Pact was concluded. The tide of events began to move swiftly towards a conclusion...
+Demikianlah Pakta Satsuma-Tosa disepakati. Arus peristiwa mulai bergerak cepat menuju akhir...
 
 @140
-Persuade the war-minded domains to moderation
+Bujuk han-han yang berhasrat perang agar moderat
 
 @159
-Ryōma! Terrible news!
+Ryōma! Kabar buruk!
 
 @161
-Lord Yōdō has come up to Kyōto!
+Tuan Yōdō sudah naik ke Kyōto!
 
 @162
-What are you talking about? He's here to submit the Return of Rule. That's only natural, isn't it?
+Apa maksudmu? Ia ke sini untuk menyampaikan Pengembalian Pemerintahan. Itu wajar, bukan?
 
 @163
-B-but he hasn't brought any domain troops at all!
+T-tapi ia sama sekali tak membawa pasukan han!
 
 @164
-What?!
+Apa?!
 
 @165
-He says that threatening with armed force would be disrespectful to His Highness...
+Katanya mengancam dengan kekuatan bersenjata akan kurang hormat pada Yang Mulia...
 
 @166
-Nonsense! You need strength behind you to negotiate!
+Omong kosong! Kau butuh kekuatan di belakangmu untuk berunding!
 
 @167
-Satsuma is furious. Come with me!
+Satsuma sangat marah. Ikut aku!
 
 @168
-Nakaoka-san, Sakamoto-san. What is the meaning of this?
+Nakaoka-san, Sakamoto-san. Apa arti ini?
 
 @169
-Does Tosa mean to betray us?
+Apakah Tosa berniat mengkhianati kami?
 
 @170
-No, certainly not...
+Tidak, jelas tidak...
 
 @171
-I'll go and persuade him.
+Aku akan pergi membujuknya.
 
 @172
-What will you do? There's no way you can meet Lord Yōdō.
+Apa yang akan kau lakukan? Tak mungkin kau bisa menemui Tuan Yōdō.
 
 @173
-If Yōdō won't listen, I'll have to go to Kōchi and urge the upper samurai to rise.
+Bila Yōdō tak mau mendengar, aku harus ke Kōchi dan mendesak para samurai atas bangkit.
 
 @174
-How?
+Bagaimana caranya?
 
 @175
-I'll buy the latest weapons in Nagasaki and hand them to Tosa. On the promise, of course, that Tosa joins the overthrow of the shogunate.
+Akan kubeli senjata terbaru di Nagasaki dan kuserahkan pada Tosa. Dengan janji, tentu saja, bahwa Tosa bergabung meruntuhkan keshogunan.
 
 @176
-That is a fine plan. We badly want Tosa's strength now. Satsuma will advance the money for the weapons.
+Itu rencana bagus. Kami sangat butuh kekuatan Tosa sekarang. Satsuma akan memajukan uang untuk senjatanya.
 
 @178
-Buy weapons at a foreign trading house in Nagasaki
+Beli senjata di rumah dagang asing di Nagasaki
 
 @189
-I will.
+Akan kulakukan.
 
 @224
-Oh, Sakamoto-san, did you not say you were going to Nagasaki?
+Oh, Sakamoto-san, bukankah kau bilang mau ke Nagasaki?
 
 @225
-Oh, that's right.
+Oh, benar.
 
 @226
-First I have to go to Nagasaki.
+Aku harus ke Nagasaki dulu.
 
 @227
-I am very sorry. We have just run out of guns in stock.
+Aku sangat menyesal. Stok senapan kami baru saja habis.
 
 @228
-How long would I have to wait?
+Berapa lama aku harus menunggu?
 
 @229
-It should take less than a month, I think...
+Seharusnya kurang dari sebulan, kurasa...
 
 @230
-I can't wait that long. I'll try elsewhere.
+Aku tak bisa menunggu selama itu. Akan kucoba di tempat lain.
 
 @231
-There should be a foreign trading house at Dejima as well.
+Pasti ada rumah dagang asing di Dejima juga.
 
 @232
-You are lucky! We have the newest model of gun just now. Will you buy?
+Kau beruntung! Kami baru saja punya senapan model terbaru. Mau beli?
 
 @233
-Of course.
+Tentu saja.
 
 @234
-A rifle. Breech-loading, seven shots. With this, a Minie rifle is as good as a toy.
+Senapan. Isi belakang, tujuh tembakan. Dengan ini, senapan Minie seperti mainan.
 
 @235
-What, the Minie rifle a toy?! How many can you prepare for a 4000 ryō advance?
+Apa, senapan Minie seperti mainan?! Berapa banyak bisa kau siapkan dengan uang muka 4.000 ryō?
 
 @236
-Let me see, about 1500.
+Coba kulihat, sekitar 1.500.
 
 @237
-Let me see, about 1300.
+Coba kulihat, sekitar 1.300.
 
 @238
-Take the advance from Satsuma. The rest of the money will be paid by the new government.
+Ambil uang mukanya dari Satsuma. Sisanya akan dibayar pemerintahan baru.
 
 @239
-The new government?
+Pemerintahan baru?
 
 @240
-Don't worry, it'll be formed very soon. Now, load them on at once. I'm leaving for Tosa today.
+Jangan khawatir, akan terbentuk segera. Nah, muat sekarang juga. Aku berangkat ke Tosa hari ini.
 
 @241
-Deliver the weapons to Kōchi
+Antar senjata ke Kōchi
 
 @242
 Sakamoto-kun!
@@ -485,167 +485,167 @@ Sakamoto-kun!
 Oh, Katsura-san.
 
 @244
-What do you intend? I hear you are going around preaching a soft plan like the Return of Rule to the Emperor.
+Apa maksudmu? Kudengar kau berkeliling mengkhotbahkan rencana lunak seperti Pengembalian Pemerintahan ke Kaisar.
 
 @245
-I am.
+Benar.
 
 @246
-Are you in league with the shogunate's council? Without crushing the Tokugawa house by force, Chōshū has no future!
+Kau bersekutu dengan dewan keshogunan? Tanpa menghancurkan wangsa Tokugawa dengan kekuatan, Chōshū tak punya masa depan!
 
 @247
-Do you still worship that paper tiger called the domain?
+Kau masih memuja macan kertas bernama han itu?
 
 @249
-The Great Powers are waiting for a civil war in Japan. This is no age for saying Chōshū this and Tokugawa that.
+Kekuatan besar sedang menanti perang saudara di Jepang. Ini bukan zaman untuk berkata Chōshū ini dan Tokugawa itu.
 
 @250
-In any case, hold off raising troops a little longer.
+Bagaimanapun, tahan dulu pengangkatan pasukan sedikit lebih lama.
 
 @251
-...Very well. For now, at least, I will trust you.
+...Baiklah. Setidaknya untuk sekarang, aku akan percaya padamu.
 
 @252
-I understand what you say in my head, but my heart cannot accept it.
+Aku paham kata-katamu di kepalaku, tapi hatiku tak bisa menerimanya.
 
 @253
-Let me say just this. If the tide is not turned here, we could never face the late Takasugi-kun.
+Izinkan aku katakan satu hal ini. Bila arus tak dibelokkan di sini, kita tak akan bisa menghadapi almarhum Takasugi-kun.
 
 @255
-Takasugi-san is dead?!
+Takasugi-san sudah wafat?!
 
 @256
-Yes, in the 4th month this year. It was consumption...
+Ya, di bulan 4 tahun ini. Karena TBC...
 
 @257
 Takasugi-san...
 
 @258
-If your words prove false, I will never forgive you. Understood?!
+Bila kata-katamu ternyata bohong, aku tak akan pernah memaafkanmu. Mengerti?!
 
 @259
-Sakamoto-san, how are things in Tosa?
+Sakamoto-san, bagaimana keadaan di Tosa?
 
 @260
-Oh no, I forgot.
+Aduh, aku lupa.
 
 @261
-Ah, Sakamoto! I heard you were in Kyōto with Gotō-dono.
+Ah, Sakamoto! Kudengar kau di Kyōto bersama Gotō-dono.
 
 @262
-I have something important to tell you.
+Ada sesuatu penting yang harus kusampaikan.
 
 @263
-I now have more than a thousand rifles in hand. These guns are several times better than the ones Chōshū used when it scattered the shogunate's army.
+Sekarang aku memegang lebih dari seribu senapan. Senapan ini beberapa kali lebih baik daripada yang dipakai Chōshū saat menghancurkan pasukan keshogunan.
 
 @264
-...(Gulp.)
+...(Glek.)
 
 @265
-I'll give 1000 of these to the Tosa Domain.
+Akan kuberikan 1.000 di antaranya pada Han Tosa.
 
 @266
-What! Is it really true?!
+Apa! Benarkah?!
 
 @267
-But only if Tosa rises to overthrow the shogunate.
+Tapi hanya bila Tosa bangkit meruntuhkan keshogunan.
 
 @268
-Overthrow the shogunate?!
+Meruntuhkan keshogunan?!
 
 @269
-Politics in Kyōto has moved far further than you people think.
+Politik di Kyōto sudah bergerak jauh lebih jauh dari dugaan kalian.
 
 @270
-At this rate Tosa will be left behind by the times and, worse, be branded a rebel army by Satsuma and Chōshū.
+Bila begini terus, Tosa akan ditinggalkan zaman dan, lebih buruk, dicap pasukan pemberontak oleh Satsuma dan Chōshū.
 
 @271
-R-rebel army?!
+P-pasukan pemberontak?!
 
 @272
-This is no time to argue loyalist or pro-shogunate. We have to rise now. Once the new government exists, it will be too late!
+Ini bukan saatnya berdebat loyalis atau pro-keshogunan. Kita harus bangkit sekarang. Begitu pemerintahan baru berdiri, terlambat!
 
 @273
-A new government?! Things have come that far?!
+Pemerintahan baru?! Sudah sampai sejauh itu?!
 
 @274
-Good heavens...
+Astaga...
 
 @275
-With these new guns, a thousand men will do the work of thirty thousand from another domain.
+Dengan senapan baru ini, seribu orang akan melakukan pekerjaan tiga puluh ribu orang dari han lain.
 
 @276
-But if Tosa won't change its stance, I can't hand them over. They'll go to Satsuma and Chōshū.
+Tapi bila Tosa tak mengubah pendiriannya, aku tak bisa menyerahkannya. Akan diberikan pada Satsuma dan Chōshū.
 
 @277
-Ryōma. I-I understand. Tosa will rise together with Satsuma and Chōshū. I'll make sure of it.
+Ryōma. A-aku paham. Tosa akan bangkit bersama Satsuma dan Chōshū. Akan kupastikan.
 
 @278
-Good, then I'll present them to you. I'm counting on you.
+Bagus, kalau begitu akan kuserahkan pada kalian. Kusandarkan harapan padamu.
 
 @281
-You haven't been home in ages, have you? Why not look in?
+Kau sudah lama tak pulang, bukan? Kenapa tidak mampir?
 
 @283
-We'll make arrangements for you. That's the least we can do to repay your kindness.
+Akan kami atur untukmu. Itu paling sedikit yang bisa kami lakukan untuk membalas kebaikanmu.
 
 @284
-Return to the Tosa residence in Kyōto
+Kembali ke kediaman Tosa di Kyōto
 
 @285
-Ryōma, you're back!
+Ryōma, kau kembali!
 
 @286
-How have things gone since?
+Bagaimana keadaannya sejak itu?
 
 @287
-It's proving hard going. I'm on my way to see Nagai-dono of the shogunate's council. Come along.
+Sulit sekali. Aku sedang dalam perjalanan menemui Nagai-dono dari dewan keshogunan. Ikutlah.
 
 @288
-Sakamoto-san, how are things in Tosa?
+Sakamoto-san, bagaimana keadaan di Tosa?
 
 @289
-Excellent.
+Sangat baik.
 
 @290
-I am glad to hear it.
+Aku senang mendengarnya.
 
 @291
-Gotō-san is also waiting for your return at the Tosa residence. Hurry along.
+Gotō-san pun menantikan kepulanganmu di kediaman Tosa. Bergegaslah.
 
 @292
-Nagai-dono is one of the men Lord Yoshinobu trusts most. He's more of a civil official at heart, but he has an eye for the times.
+Nagai-dono adalah salah satu orang yang paling dipercaya Tuan Yoshinobu. Ia lebih berwatak pejabat sipil, tapi ia punya mata untuk zaman.
 
 @293
-The other councillors are too hidebound to talk to. To change Lord Yoshinobu's mind, we have no choice but to win Nagai-dono over.
+Para anggota dewan lain terlalu kolot untuk diajak bicara. Untuk mengubah pikiran Tuan Yoshinobu, kita tak punya pilihan selain memenangkan Nagai-dono.
 
 @294
-Hmm... so you are the Sakamoto-kun who is pushing the Return of Rule plan.
+Hmm... jadi kau Sakamoto-kun yang mendorong rencana Pengembalian Pemerintahan.
 
 @296
-Sakamoto-kun, is it not? Do you share Gotō-dono's view?
+Sakamoto-kun, bukan? Apakah kau sependapat dengan Gotō-dono?
 
 @298
-Then, Sakamoto-kun, let me hear you.
+Kalau begitu, Sakamoto-kun, coba kudengar pendapatmu.
 
 @299
-Hmm... well, I shall consider the matter.
+Hmm... baiklah, aku akan mempertimbangkan perkara ini.
 
 @300
-I beg your kind consideration.
+Mohon pertimbangan baik Tuan.
 
 @301
-We can't rest easy yet. All we can do is keep coming back and win Nagai-dono over.
+Kita belum bisa tenang. Yang bisa kita lakukan hanyalah terus datang dan memenangkan Nagai-dono.
 
 @302
-Hmm... well, I shall consider the matter.
+Hmm... baiklah, aku akan mempertimbangkan perkara ini.
 
 @303
-I beg your kind consideration.
+Mohon pertimbangan baik Tuan.
 
 @304
-...We cannot give up here. All we can do is keep coming back and win Nagai-dono over.
+...Kita tak boleh menyerah di sini. Yang bisa kita lakukan hanyalah terus datang dan memenangkan Nagai-dono.
 
 @305
-Persuade Nagai Naoyuki at Ōsaka Castle
+Bujuk Nagai Naoyuki di Kastil Ōsaka
 
