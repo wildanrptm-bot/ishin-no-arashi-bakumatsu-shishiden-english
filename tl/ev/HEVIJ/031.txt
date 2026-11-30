@@ -1,200 +1,200 @@
 @0
-Preparing at Aizu to meet the new government army.
+Bersiap di Aizu menghadapi pasukan pemerintahan baru.
 
 @1
-Wait in Aizu-Wakamatsu.
+Tunggu di Aizu-Wakamatsu.
 
 @2
-The imperial army is already massing below Aizu Castle. What shall we do?
+Pasukan kaisar sudah berkumpul di bawah Kastil Aizu. Apa yang harus kita lakukan?
 
 @3
-The imperial army is already massing below Aizu Castle. What shall we do?
+Pasukan kaisar sudah berkumpul di bawah Kastil Aizu. Apa yang harus kita lakukan?
 
 @4
-Fight alongside Aizu\nCall for help from other domains
+Bertempur bersama Aizu\nMinta bantuan han lain
 
 @5
-It has come to this. We fight alongside Aizu.
+Sudah sampai di titik ini. Kita bertempur bersama Aizu.
 
 @6
-I'm going to Sendai.
+Aku akan ke Sendai.
 
 @7
-If that great domain goes over to the imperial side, it's the end. I'll get reinforcements out of Sendai whatever it takes.
+Bila han besar itu berpihak ke pihak kaisar, semuanya habis. Akan kudapatkan bala bantuan dari Sendai apa pun caranya.
 
 @8
-I will stay in Aizu. There is no knowing when the imperial army will attack.
+Aku akan tinggal di Aizu. Tak ada yang tahu kapan pasukan kaisar menyerang.
 
 @9
-But if Sendai doesn't move, Aizu will lose.
+Tapi bila Sendai tak bergerak, Aizu akan kalah.
 
 @10
-Even so, I cannot abandon them.
+Meski begitu, aku tak bisa meninggalkan mereka.
 
 @14
-This sword has ties to the Aizu Domain. Take it with you into battle.
+Pedang ini punya ikatan dengan Han Aizu. Bawalah ke pertempuran.
 
 @16
-Take care, Hijikata-san.
+Jaga dirimu, Hijikata-san.
 
 @17
-Now I can't expect to come out of this alive. All I can do is stake it on whatever has even a slim chance.
+Sekarang aku tak bisa berharap keluar dari ini hidup-hidup. Yang bisa kulakukan hanyalah mempertaruhkan pada apa pun yang punya peluang tipis.
 
 @18
-Some day... we'll meet in the afterlife.
+Suatu hari... kita akan bertemu di alam baka.
 
 @19
-Head for Sendai.
+Menuju Sendai.
 
 @20
-The imperial army's attack has begun!
+Serangan pasukan kaisar telah dimulai!
 
 @21
-Riflemen, hold here! Swordsmen, follow me!
+Pasukan senapan, tahan di sini! Pasukan pedang, ikuti aku!
 
 @22
-Hey. Who is that band fighting like Ashura?
+Hei. Pasukan siapa itu yang bertempur seperti Ashura?
 
 @23
-We don't know, sir. They call themselves the Shinsengumi.
+Kami tak tahu, Tuan. Mereka menyebut diri Shinsengumi.
 
 @25
-Don't meet them head on. Just threaten them with fire from a distance, and break the other forces first.
+Jangan hadapi mereka langsung. Cukup ancam dengan tembakan dari jauh, dan pecahkan pasukan lain dulu.
 
 @27
-So the ghosts of Kyōto still walk...
+Jadi arwah Kyōto masih berjalan juga...
 
 @28
-The siege of Aizu's Tsuruga Castle went on for days.
+Pengepungan Kastil Tsuruga di Aizu berlangsung berhari-hari.
 
 @29
-The tide favoured Satsuma and Chōshū throughout. At last, hopelessly outnumbered, the lord of the domain, Matsudaira Katamori, decided to surrender.
+Arusnya menguntungkan Satsuma dan Chōshū sepanjang waktu. Akhirnya, dengan jumlah yang jauh tak seimbang, tuan han itu, Matsudaira Katamori, memutuskan menyerah.
 
 @30
-With the core of the alliance gone, the dream of a northern republic to split Japan in two vanished like mist.
+Dengan hilangnya inti aliansi, mimpi republik utara yang membelah Jepang menjadi dua lenyap seperti kabut.
 
 @31
-This battle produced far too many tragic scenes for any pen or tongue to tell.
+Pertempuran ini menghasilkan terlalu banyak pemandangan tragis untuk diceritakan pena atau lidah mana pun.
 
 @32
-The people of Aizu, praised beside Satsuma for their stalwart samurai spirit and trusted most deeply by the late Emperor Kōmei...
+Rakyat Aizu, yang dipuji sejajar Satsuma karena semangat samurai mereka yang teguh dan paling dipercaya mendiang Kaisar Kōmei...
 
 @33
-were ironically branded enemies of the Court by the new government set up by the western domains.
+ironinya dicap musuh Istana oleh pemerintahan baru yang dibentuk han-han barat.
 
 @34
-The sufferings of the defeated did not end here.
+Penderitaan pihak yang kalah tak berakhir di sini.
 
 @35
-Hijikata broke out of Aizu by force and narrowly escaped with his life...
+Hijikata menerobos keluar dari Aizu dengan kekerasan dan nyaris lolos dengan nyawanya...
 
 @37
-Didn't you go to Sendai?
+Bukankah kau pergi ke Sendai?
 
 @38
-I'm the kind of man who belongs amid swords and bullets.
+Aku tipe orang yang pas di tengah pedang dan peluru.
 
 @40
 Saitō-kun!
 
 @41
-It looks like this is where it will be decided.
+Tampaknya di sinilah semuanya akan ditentukan.
 
 @42
-I am going back to Aizu. There is no knowing when the imperial army will attack.
+Aku akan kembali ke Aizu. Tak ada yang tahu kapan pasukan kaisar menyerang.
 
 @43
-But if Sendai doesn't move, Aizu will lose.
+Tapi bila Sendai tak bergerak, Aizu akan kalah.
 
 @44
-Even so, I cannot abandon them.
+Meski begitu, aku tak bisa meninggalkan mereka.
 
 @46
-Take care, Hijikata-san.
+Jaga dirimu, Hijikata-san.
 
 @47
-Now I can't expect to come out of this alive. All I can do is stake it on whatever has even a slim chance.
+Sekarang aku tak bisa berharap keluar dari ini hidup-hidup. Yang bisa kulakukan hanyalah mempertaruhkan pada apa pun yang punya peluang tipis.
 
 @48
-Some day... we'll meet in the afterlife.
+Suatu hari... kita akan bertemu di alam baka.
 
 @49
-Aizu is cornered and growing isolated.
+Aizu terdesak dan semakin terisolasi.
 
 @50
-They say Enomoto-dono, who commands the shogunate's navy, has fled Edo and come here to Sendai.
+Kata mereka Enomoto-dono, yang memimpin angkatan laut keshogunan, telah kabur dari Edo dan datang ke Sendai ini.
 
 @51
-They say Enomoto-dono, who commands the shogunate's navy, has fled Edo and come here to Sendai.
+Kata mereka Enomoto-dono, yang memimpin angkatan laut keshogunan, telah kabur dari Edo dan datang ke Sendai ini.
 
 @52
-I am Enomoto Takeaki, in charge of the fleet.
+Aku Enomoto Takeaki, yang bertanggung jawab atas armada.
 
 @54
-Whatever it takes, we must win back Sendai, which has left the alliance.
+Apa pun caranya, kita harus merebut kembali Sendai yang telah meninggalkan aliansi.
 
 @55
-It will be difficult, but... let us try.
+Itu akan sulit, tapi... mari kita coba.
 
 @56
-The game is not yet lost.
+Permainan belum berakhir.
 
 @58
-Now that Echigo has fallen to the imperial army, what I fear most is that they will use the port of Niigata.
+Karena Echigo telah jatuh ke pasukan kaisar, yang paling kukhawatirkan adalah mereka memakai pelabuhan Niigata.
 
 @59
-It will be troublesome, but before Aizu's town becomes a battlefield we must sail the fleet round into the Sea of Japan and cut off the enemy's shipping.
+Itu akan merepotkan, tapi sebelum kota Aizu menjadi medan pertempuran kita harus membawa armada berputar ke Laut Jepang dan memutus pelayaran musuh.
 
 @61
-Hijikata-dono, I would like you to join this operation too. Please command the landing force.
+Hijikata-dono, aku ingin kau ikut dalam operasi ini juga. Tolong pimpin pasukan pendaratan.
 
 @63
-Wh-what?! And then?!
+A-apa?! Lalu?!
 
 @65
-That... that can't be...
+Itu... itu tidak mungkin...
 
 @66
-What is it?
+Ada apa?
 
 @67
-...They say Aizu has surrendered.
+...Kata mereka Aizu telah menyerah.
 
 @68
-What, so soon?!
+Apa, secepat itu?!
 
 @70
-And the Sendai reinforcements?
+Dan bala bantuan Sendai?
 
 @71
-With the opposition getting in the way... they were slow raising troops and did not make it in time, it seems.
+Karena ada yang menghalangi... mereka lambat mengumpulkan pasukan dan tak sempat tiba, tampaknya.
 
 @73
-The siege of Aizu's Tsuruga Castle went on for days.
+Pengepungan Kastil Tsuruga di Aizu berlangsung berhari-hari.
 
 @74
-The tide went against the allied army throughout. At last, hopelessly outnumbered, the lord of the domain, Matsudaira Katamori, decided to surrender.
+Arusnya berpihak melawan pasukan sekutu sepanjang waktu. Akhirnya, dengan jumlah yang jauh tak seimbang, tuan han itu, Matsudaira Katamori, memutuskan menyerah.
 
 @75
-With the core of the alliance gone, the dream of a northern republic to split Japan in two vanished like mist.
+Dengan hilangnya inti aliansi, mimpi republik utara yang membelah Jepang menjadi dua lenyap seperti kabut.
 
 @76
-This battle produced far too many tragic scenes for any pen or tongue to tell.
+Pertempuran ini menghasilkan terlalu banyak pemandangan tragis untuk diceritakan pena atau lidah mana pun.
 
 @77
-The people of Aizu, praised beside Satsuma for their stalwart samurai spirit and trusted most deeply by the late Emperor Kōmei...
+Rakyat Aizu, yang dipuji sejajar Satsuma karena semangat samurai mereka yang teguh dan paling dipercaya mendiang Kaisar Kōmei...
 
 @78
-were ironically branded enemies of the Court by the new government set up by the western domains.
+ironinya dicap musuh Istana oleh pemerintahan baru yang dibentuk han-han barat.
 
 @79
-...Is it all over?
+...Apakah semuanya sudah berakhir?
 
 @80
-We still have one last trump card.
+Kita masih punya satu kartu as terakhir.
 
 @81
-A trump card?
+Kartu as?
 
 @82
 Hakodate.
@@ -203,32 +203,32 @@ Hakodate.
 Ezo (Hokkaidō)? ...Goryōkaku!
 
 @84
-Indeed, with the sea between, Enomoto-dono's navy can hold it!
+Memang, dengan laut di antaranya, angkatan laut Enomoto-dono bisa mempertahankannya!
 
 @85
-Hm... there's no other way. We'll gamble on it.
+Hm... tak ada jalan lain. Kita pertaruhkan.
 
 @86
-Fighting on, pursued by the new government army.
+Bertempur sambil terus diburu pasukan pemerintahan baru.
 
 @88
-Hijikata-san! The old shogunate's navy is anchored in Miyako Bay! It seems they plan to make a fresh start in Hakodate!
+Hijikata-san! Angkatan laut bekas keshogunan berlabuh di Teluk Miyako! Tampaknya mereka berencana memulai lagi di Hakodate!
 
 @89
-Then our only choice is to go along with them.
+Kalau begitu satu-satunya pilihan kita adalah ikut dengan mereka.
 
 @90
-Who goes there?
+Siapa di sana?
 
 @91
-Would you care to take the Shinsengumi to Ezo?
+Maukah kalian membawa Shinsengumi ke Ezo?
 
 @92
-The Shinsengumi? Hijikata-dono?!
+Shinsengumi? Hijikata-dono!?
 
 @93
-I am Enomoto Takeaki, in command of the shogunate navy. We sail shortly, so board quickly!
+Aku Enomoto Takeaki, memimpin angkatan laut keshogunan. Kami berlayar sebentar lagi, jadi naiklah cepat!
 
 @94
-I'm in your debt.
+Aku berutang budi padamu.
 
