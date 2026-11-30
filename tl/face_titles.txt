@@ -1,293 +1,293 @@
 # Short forms of card titles for the debate card face (one line of 115 px; tools/facetitle.py).
 # key<TAB>short title. Lists, the name bar and the popups keep the full title of tl/progstr.
-PROG:80010c6c	Return of Rule
+PROG:80010c6c	Restorasi Takhta
 PROG:80010cbc	Shōgun Yoshinobu
-PROG:80010d10	Satchō Alliance Drive
-PROG:80010d68	Foreign Demands
-PROG:80010ddc	Anti-Shogunate Moves
-PROG:80010e1c	The Chōshū Problem
-PROG:80010e5c	Satchō Carry Out Jōi
-PROG:80010ecc	Shinsengumi in Action
-PROG:80010f18	Intrigue in Kyōto
-PROG:80010f5c	Jōi Attacks Spread
-PROG:80010f98	Rise of Sonnō-Jōi
-PROG:8001103c	National Mediation
-PROG:80011154	Court-Shogunate Union
-PROG:800111cc	Shōgun's Succession
-PROG:80011278	Reforms Everywhere
-PROG:800112d8	Treaty and Sanction
-PROG:80011328	Strife in the Domains
-PROG:80011384	The Black Ships Arrive
-PROG:800114c4	Death of Ii Naosuke
-PROG:80011534	Why Ii Was Attacked
-PROG:8001158c	Sakuradamon Incident
-PROG:800115fc	Gesshō and Saigō
-PROG:80011668	Hashimoto Beheaded
-PROG:800116c8	Sonnō-Jōi Crackdown
-PROG:80011724	Nobles Punished
-PROG:800117ac	Manabe at the Palace
-PROG:80011824	Retainers Arrested
-PROG:800118a8	Umeda Unpin Arrested
-PROG:80011918	Shoshidai to Kyōto
-PROG:8001198c	Edict; Oust Kampaku
-PROG:80011a60	The Trade Treaty
-PROG:80011aac	Ii Becomes Tairō
-PROG:80011afc	Chōshū Turns Jōi
+PROG:80010d10	Aliansi Satchō
+PROG:80010d68	Tuntutan Asing
+PROG:80010ddc	Faksi Anti-Keshogunan
+PROG:80010e1c	Ekspedisi Chōshū
+PROG:80010e5c	Satsuma-Chōshū Jōi
+PROG:80010ecc	Shinsengumi Beraksi
+PROG:80010f18	Intrik di Kyōto
+PROG:80010f5c	Serangan Jōi
+PROG:80010f98	Bangkitnya Sonnō-Jōi
+PROG:8001103c	Perantaraan Negara
+PROG:80011154	Persatuan Istana-Sho
+PROG:800111cc	Pewaris Shōgun
+PROG:80011278	Pembaruan Sho-Han
+PROG:800112d8	Perjanjian & Sanksi
+PROG:80011328	Perpecahan Han
+PROG:80011384	Kapal Hitam Tiba
+PROG:800114c4	Wafat Ii Naosuke
+PROG:80011534	Tairō Diserang
+PROG:8001158c	Peristiwa Sakuradamon
+PROG:800115fc	Gesshō & Saigō
+PROG:80011668	Hashimoto Dipenggal
+PROG:800116c8	Tindakan pada Sonnō
+PROG:80011724	Hukuman Bangsawan
+PROG:800117ac	Manabe di Istana
+PROG:80011824	Pengikut Ditangkap
+PROG:800118a8	Umeda Unpin Ditangkap
+PROG:80011918	Shoshidai ke Kyōto
+PROG:8001198c	Maklumat & Kampaku
+PROG:80011a60	Perjanjian Dagang
+PROG:80011aac	Ii Menjadi Tairō
+PROG:80011afc	Chōshū ke Sonnō-Jōi
 PROG:80011bcc	Toba-Fushimi
-PROG:80011c38	Restoration Proclaimed
-PROG:80011ce0	Anti-Shogunate Muster
-PROG:80011d48	Daimyō to Kyōto
-PROG:80011db0	Retainers Confused
-PROG:80011e74	After the Return
-PROG:80011ee8	Rule Is Returned
-PROG:80011f40	Yoshinobu's Plan
-PROG:80011f90	The Secret Order
-PROG:80011fe0	Satchō-Aki Alliance
-PROG:80012054	Satsuma-Tosa Pact
-PROG:80012130	British, French Aims
-PROG:80012184	Yoshinobu's Thinking
-PROG:800121f0	Return of Rule Drive
-PROG:800122f0	Four Lords Disband
-PROG:8001234c	Four Lords' Aim
-PROG:800123b4	Four Lords Meet
-PROG:80012420	Restorationists Fall
-PROG:80012544	Port Delay Talks
-PROG:800125b4	Gold, Silver Outflow
-PROG:800126f8	Shogunate Decree
-PROG:8001276c	Why Yokohama?
-PROG:800127d4	Yokohama Opens
-PROG:80012840	Low Ranks Resist
-PROG:800128c0	Han Leaders' Stance
-PROG:80012930	The Russian Warship
-PROG:800129f8	Tsushima's Position
-PROG:80012a44	Russians at Tsushima
-PROG:80012b78	Mistaken Views
-PROG:80012c50	No Manners at All
-PROG:80012db8	Foreigners' Strength
-PROG:80012e20	Plight of the Qing
-PROG:80012e74	Shanghai Harbour
-PROG:80012ee0	Qing and the Powers
-PROG:80012f34	Britain Seeks Markets
-PROG:80012f80	The Arrow Incident
-PROG:80012fb4	Shōzan Assassinated
-PROG:80013014	Takechi's Seppuku
-PROG:80013070	The Prince's Decree
-PROG:800130d4	Sonnō-Jōi Purges
-PROG:8001313c	Tosa Crackdown
-PROG:800131c0	Tosa Loyalist Party
-PROG:80013254	Ashikaga Statues
-PROG:800132f4	Legation Burned
-PROG:80013340	Curbing the Faction
-PROG:800133a4	Talks Collapse
-PROG:80013414	Indemnity Paid
-PROG:8001347c	A Careless View
-PROG:80013604	Effects on Domains
-PROG:8001371c	Tenchū's Targets
-PROG:800137cc	Pressure on Shogunate
-PROG:80013838	Legation Attacked
-PROG:800138ec	Flustered Shogunate
-PROG:80013948	Arrogant Foreigners
-PROG:80013994	Killings Multiply
-PROG:80013a00	Sakashitamon Incident
-PROG:80013ac4	Emperor Kōmei Dies
-PROG:80013b7c	Kyōto Still Burns
-PROG:80013c38	Ikedaya News
-PROG:80013d18	Kinmon Incident
-PROG:80013d70	Sanyo Council Ends
-PROG:80013db8	Han Oppose Closure
-PROG:80013e78	Motives for Closure
-PROG:80013f58	Yokohama Closure
-PROG:80014010	Delegation Fine Print
-PROG:80014054	Rule Delegated
-PROG:80014098	Iemochi Returns
-PROG:800140e0	Union Men in Kyōto
-PROG:80014248	Tenchūgumi Crushed
-PROG:80014354	Seven Nobles Flee
-PROG:80014434	Union Men Summoned
-PROG:80014514	Kōmei's True Intent
-PROG:80014568	Campaign Edict
-PROG:80014638	Campaign Opposed
-PROG:800146a4	Maki's Campaign Plan
-PROG:800146e8	The Campaign Plan
-PROG:80014770	Rōshigumi Returns
-PROG:800147d0	Rōshigumi Formed
-PROG:80014840	Troops Fail to Enter
-PROG:800148a0	Attack the Satchō
-PROG:8001496c	Pressing to Open
-PROG:800149c4	Curbing the Nobles
-PROG:80014a40	Army Marches West
-PROG:80014b08	Iwashimizu Procession
-PROG:80014b7c	Kamo Procession
-PROG:80014bf8	Hisamitsu Leaves
-PROG:80014cec	Delegation Order
-PROG:80014d40	Shōgun to Kyōto
-PROG:80014d84	Yoshinobu in Kyōto
-PROG:80014dd4	Jōi Order Accepted
-PROG:80014e30	Court Decides on Jōi
-PROG:80014e94	Aizu as Protector
-PROG:80014ee0	Union Men Punished
-PROG:80014fa4	Hisamitsu's Intent
-PROG:800150e0	Faction Gains Ground
-PROG:80015148	Shogunate Post Reform
-PROG:800151fc	Marriage to Kazu
-PROG:80015268	A Reckless Pledge
-PROG:80015350	Iwakura's Advice
-PROG:800153a8	Kōmei Opposes
-PROG:80015468	Rōjū Andō's Thinking
-PROG:80015534	Kazu's Marriage
-PROG:8001559c	Nagai Uta Impeached
-PROG:80015614	Chōshū's Sea Plan
-PROG:8001571c	Satsuma Turns Jōi
-PROG:800157d4	The Catfish's Curse
-PROG:80015884	Ansei Earthquake
-PROG:80015950	Powerless Shogunate
-PROG:800159fc	Letter Received
-PROG:80015a58	Steamship Mobility
-PROG:80015aa8	Black Ship Firepower
-PROG:80015b80	Ships Were Expected
-PROG:80015c48	Magistrate Ignored
-PROG:80015d80	Warning of Powers
-PROG:80015df8	Trade Refused
-PROG:80015e54	US Envoy's Visit
-PROG:80015ec8	Nariaki's Hard Line
-PROG:80015f18	Do-Nothing Shogunate
-PROG:80015f80	Dutch Warning
-PROG:80016060	Hong Kong Acquired
-PROG:80016108	Fearsome Powers
-PROG:80016180	Power of Opium
-PROG:800161f0	British Market Policy
-PROG:80016268	Response to the War
-PROG:800163a4	Satchō Alliance Made
-PROG:80016410	Folly of Rash Jōi
-PROG:80016490	Exorbitant Indemnity
-PROG:800165c4	Chōshū Crushed
-PROG:80016640	Inoue's Truce Talks
-PROG:800166c0	A Shabby Response
-PROG:80016724	British Minister's View
-PROG:800167f4	Clash with the Elite
-PROG:8001685c	Domain Readies War
-PROG:800168b8	Kiheitai Formed
-PROG:80016928	Chōshū Prepares
-PROG:80016988	Satsuma War Lesson
-PROG:80016a10	Satsuma War Ends
-PROG:80016b74	Seize British Ships
-PROG:80016be4	Satsuma War Begins
-PROG:80016c44	US, France Hit Back
-PROG:80016d00	Reporting Jōi Action
-PROG:80016d64	Foreign Ships Shelled
-PROG:80016e20	Hyōgo Sanctioned
-PROG:80016e84	Anti-Shogunate Aim
-PROG:80016fb4	Silk Monopoly Demand
-PROG:80017048	Leaning on France
-PROG:800170b0	Yokosuka Ironworks
-PROG:8001730c	No Answer to Britain
-PROG:80017390	Oguri's Plan
-PROG:80017450	Britain Aids Domains
-PROG:80017574	Unequal Treaties Set
-PROG:80017644	Satsuma at Court
-PROG:80017710	Treaty Sanctioned
-PROG:80017760	Shōgun, Don't Resign
-PROG:800177d0	Iemochi Resigns
-PROG:80017838	Hardline Rōjū Purged
-PROG:800178b8	Delay and Journey
-PROG:80017920	Yoshinobu's Exploits
-PROG:800179fc	British Policy
-PROG:80017ac4	Paris Pact Annulled
-PROG:80017c18	Closure Talks
-PROG:80017c78	Talks with France
-PROG:80017cec	Righteous Take Power
-PROG:80017da8	Tengu Punished
-PROG:80017e04	Yoshinobu's Force
-PROG:80017e60	Tengu Head West
-PROG:80017f40	Tengu Party Aims
-PROG:80018038	Iemochi Is Shōgun
-PROG:800180a0	Counter-Strike Fruit
-PROG:80018118	Hitotsubashi Hit Back
-PROG:80018184	Hitotsubashi Punished
-PROG:800181e0	Hitotsubashi Demoted
-PROG:80018230	Succession Settled
-PROG:8001829c	Lobbying Fails
-PROG:80018310	Nanki Faction Aim
-PROG:8001837c	Hitotsubashi Aim
-PROG:800183d0	Worry Over Iesada
-PROG:800184e0	Meeting Ministers
-PROG:80018548	Shogunate Grows
-PROG:800185a8	Mending Court Ties
-PROG:8001869c	Shogunate Finances
-PROG:80018710	Structural Reform
-PROG:80018768	Arms and Aid
-PROG:800187bc	Yoshinobu's Reforms
-PROG:800187fc	Yoshinobu Is Shōgun
-PROG:800188a8	Uprisings Everywhere
-PROG:80018958	Other Treaties
-PROG:800189c0	Oust Kampaku Kujō
-PROG:80018a34	Shogunate Summoned
-PROG:80018aa0	Emperor Furious
-PROG:80018b14	Signing Defied Court
-PROG:80018b88	Treaties in China
-PROG:80018c60	Treaty Terms
-PROG:80018d4c	Trade Treaty Signed
-PROG:80018dc0	Emperor Refuses
-PROG:80018ea4	Nariaki's Intrigues
-PROG:80018f18	Nobles Mostly Jōi
-PROG:80018f70	Emperor's Jōi View
-PROG:80018fe4	Sanction Intrigues
-PROG:80019050	Sanction Not Won
-PROG:800190b4	Hopes for Sanction
-PROG:80019120	Unity under Court
-PROG:80019190	Seeking Sanction
-PROG:800193c8	Harris at Edo Castle
-PROG:80019424	Treaty Talks Begin
-PROG:800194a8	Abe Masahiro Dies
-PROG:8001959c	Progressive Hotta
-PROG:80019608	Hotta Appears
-PROG:800197b4	Dutch Treaty Signed
-PROG:8001981c	British Treaty Signed
-PROG:80019890	Russian Treaty Signed
-PROG:80019904	Powers Press Treaties
-PROG:80019a60	Shogunate Stalling
-PROG:80019ac8	Kanagawa Treaty
-PROG:80019bec	Ryōma Assassinated
-PROG:80019d24	Shinsengumi Fame
-PROG:80019f20	Shinsengumi Born
-PROG:80019fe0	Shogunate Disliked
-PROG:8001a344	Second Expedition
-PROG:8001a394	Shogunate's Response
-PROG:8001a4a8	Fear of the Shogunate
-PROG:8001a544	Expedition Opposed
-PROG:8001a5ac	Expedition Sanction
-PROG:8001a604	Iemochi Marches
-PROG:8001a6a8	French-Aided War
-PROG:8001a7f4	Expedition Ends
-PROG:8001a850	Conservatives Rule
-PROG:8001a988	Conservatives' Case
-PROG:8001abc0	Shogunate Misjudges
-PROG:8001ae9c	Anti-Shogunate Plans
+PROG:80011c38	Maklumat Restorasi
+PROG:80011ce0	Pasukan Anti-Sho
+PROG:80011d48	Daimyō ke Kyōto
+PROG:80011db0	Gegar Pengikut
+PROG:80011e74	Politik Pasca-Restorasi
+PROG:80011ee8	Restorasi Terwujud
+PROG:80011f40	Rencana Yoshinobu
+PROG:80011f90	Perintah Rahasia
+PROG:80011fe0	Aliansi Satchō-Aki
+PROG:80012054	Paksi Satsuma-Tosa
+PROG:80012130	Maksud Inggris-Prancis
+PROG:80012184	Pikiran Yoshinobu
+PROG:800121f0	Gerakan Restorasi
+PROG:800122f0	Majelis Empat Bubar
+PROG:8001234c	Tujuan Empat Tuan
+PROG:800123b4	Majelis Empat Tuan
+PROG:80012420	Restorasi Tersingkir
+PROG:80012544	Tunda Buka Pelabuhan
+PROG:800125b4	Emas & Perak Keluar
+PROG:800126f8	Maklumat Sho
+PROG:8001276c	Alasan Yokohama
+PROG:800127d4	Yokohama Dibuka
+PROG:80012840	Perlawanan Rakyat
+PROG:800128c0	Sikap Pemimpin Han
+PROG:80012930	Kapal Rusia di Tsushima
+PROG:800129f8	Posisi Tsushima
+PROG:80012a44	Rusia di Tsushima
+PROG:80012b78	Pandangan Keliru
+PROG:80012c50	Tanpa Tata Krama
+PROG:80012db8	Kekuatan Asing
+PROG:80012e20	Rakyat Qing Sengsara
+PROG:80012e74	Pelabuhan Shanghai
+PROG:80012ee0	Sikap Qing
+PROG:80012f34	Inggris Cari Pasar
+PROG:80012f80	Peristiwa Arrow
+PROG:80012fb4	Sakuma Shōzan Tewas
+PROG:80013014	Seppuku Takechi
+PROG:80013070	Maklumat Shōren'in
+PROG:800130d4	Pembersihan Sonnō-Jōi
+PROG:8001313c	Loyalis Tosa Ditindas
+PROG:800131c0	Partai Loyalis Tosa
+PROG:80013254	Patung Ashikaga
+PROG:800132f4	Kedutaan Dibakar
+PROG:80013340	Langkah pada Faksi
+PROG:800133a4	Ganti Rugi Gagal
+PROG:80013414	Bayar Ganti Rugi
+PROG:8001347c	Lengah Orang Asing
+PROG:80013604	Efek pada Han Kuat
+PROG:8001371c	Sasaran Tenchū
+PROG:800137cc	Tekanan pada Sho
+PROG:80013838	Kedutaan Diserang
+PROG:800138ec	Gegap Gempita
+PROG:80013948	Asing yang Arogan
+PROG:80013994	Pembunuhan Asing
+PROG:80013a00	Peristiwa Sakashitamon
+PROG:80013ac4	Kaisar Kōmei Wafat
+PROG:80013b7c	Api Kyōto Menyala
+PROG:80013c38	Kabar Ikedaya
+PROG:80013d18	Peristiwa Kinmon
+PROG:80013d70	Akhir Majelis Sanyo
+PROG:80013db8	Han Besar Menolak
+PROG:80013e78	Motif Tutup Yokohama
+PROG:80013f58	Masalah Yokohama
+PROG:80014010	Syarat Delegasi
+PROG:80014054	Delegasi Pemerintahan
+PROG:80014098	Iemochi ke Kyōto
+PROG:800140e0	Faksi Persatuan
+PROG:80014248	Tenchūgumi Hancur
+PROG:80014354	Tujuh Bangsawan Lari
+PROG:80014434	Persatuan Dipanggil
+PROG:80014514	Maksud Kaisar Kōmei
+PROG:80014568	Maklumat Kampanye
+PROG:80014638	Kampanye Ditolak
+PROG:800146a4	Kampanye Maki
+PROG:800146e8	Rencana Kampanye
+PROG:80014770	Rōshigumi ke Edo
+PROG:800147d0	Rōshigumi Dibentuk
+PROG:80014840	Pasukan Gagal Masuk
+PROG:800148a0	Serang Satsuma
+PROG:8001496c	Desak Buka Negeri
+PROG:800149c4	Tahan Bangsawan
+PROG:80014a40	Tentara ke Barat
+PROG:80014b08	Prosesi Iwashimizu
+PROG:80014b7c	Arak-arakan Kamo
+PROG:80014bf8	Hisamitsu Pulang
+PROG:80014cec	Perintah Delegasi
+PROG:80014d40	Shōgun ke Kyōto
+PROG:80014d84	Yoshinobu ke Kyōto
+PROG:80014dd4	Perintah Jōi Diterima
+PROG:80014e30	Istana Putuskan Jōi
+PROG:80014e94	Aizu Pelindung
+PROG:80014ee0	Persatuan Dihukum
+PROG:80014fa4	Maksud Hisamitsu
+PROG:800150e0	Faksi Makin Kuat
+PROG:80015148	Pembaruan Jabatan
+PROG:800151fc	Pernikahan Kazu
+PROG:80015268	Janji Nekat
+PROG:80015350	Nasihat Iwakura
+PROG:800153a8	Kaisar Menolak
+PROG:80015468	Pikiran Andō
+PROG:80015534	Pernikahan Putri Kazu
+PROG:8001559c	Nagai Dimakzulkan
+PROG:80015614	Perluasan Maritim
+PROG:8001571c	Satsuma ke Sonnō Jōi
+PROG:800157d4	Kutukan Lele
+PROG:80015884	Gempa Ansei
+PROG:80015950	Sho Tanpa Daya
+PROG:800159fc	Surat Diterima
+PROG:80015a58	Kapal Uap Lincah
+PROG:80015aa8	Meriam Kapal Hitam
+PROG:80015b80	Kapal Hitam Diduga
+PROG:80015c48	Magistrat Diabaikan
+PROG:80015d80	Peringatan Bahaya
+PROG:80015df8	Sho Tolak Dagang
+PROG:80015e54	Utusan Amerika
+PROG:80015ec8	Garis Keras Nariaki
+PROG:80015f18	Sho Tak Berbuat
+PROG:80015f80	Peringatan Belanda
+PROG:80016060	Hong Kong Diambil
+PROG:80016108	Kekuatan Menakutkan
+PROG:80016180	Dahsyatnya Candu
+PROG:800161f0	Pasar Inggris
+PROG:80016268	Sikap atas Perang
+PROG:800163a4	Aliansi Satsuma-Chōshū
+PROG:80016410	Jōi Nekat
+PROG:80016490	Ganti Rugi Besar
+PROG:800165c4	Chōshū Kalah Telak
+PROG:80016640	Gencatan Inoue
+PROG:800166c0	Sikap Sho Memalukan
+PROG:80016724	Pandangan Inggris
+PROG:800167f4	Bentrok Konservatif
+PROG:8001685c	Han Siap Perang
+PROG:800168b8	Kiheitai Terbentuk
+PROG:80016928	Persiapan Perang
+PROG:80016988	Pelajaran Satsuma
+PROG:80016a10	Perang Inggris Akhir
+PROG:80016b74	Rebut Kapal Inggris
+PROG:80016be4	Perang Inggris Mulai
+PROG:80016c44	AS-Prancis Membalas
+PROG:80016d00	Laporan Jōi
+PROG:80016d64	Serang Kapal Asing
+PROG:80016e20	Sanksi Hyōgo
+PROG:80016e84	Tujuan Anti-Sho
+PROG:80016fb4	Monopoli Sutra
+PROG:80017048	Sho Dekat Prancis
+PROG:800170b0	Pabrik Yokosuka
+PROG:8001730c	Politik Inggris
+PROG:80017390	Rencana Oguri
+PROG:80017450	Inggris Bantu Han
+PROG:80017574	Perjanjian Tak Setara
+PROG:80017644	Intrik Satsuma
+PROG:80017710	Sanksi Perjanjian
+PROG:80017760	Shōgun Didesak
+PROG:800177d0	Iemochi Mundur
+PROG:80017838	Rōjū Garis Keras
+PROG:800178b8	Tunda & Perjalanan
+PROG:80017920	Jasa Yoshinobu
+PROG:800179fc	Kebijakan Inggris
+PROG:80017ac4	Konvensi Paris
+PROG:80017c18	Tutup Yokohama
+PROG:80017c78	Ganti Rugi Prancis
+PROG:80017cec	Pembaru Berkuasa
+PROG:80017da8	Hukuman Tengu
+PROG:80017e04	Pasukan Yoshinobu
+PROG:80017e60	Tengu ke Barat
+PROG:80017f40	Tujuan Tengu
+PROG:80018038	Iemochi Shōgun
+PROG:800180a0	Serangan Balik
+PROG:80018118	Hitotsubashi Balas
+PROG:80018184	Hitotsubashi Dihukum
+PROG:800181e0	Hitotsubashi Turun
+PROG:80018230	Pewaris Ditetapkan
+PROG:8001829c	Lobi Gagal
+PROG:80018310	Faksi Nanki
+PROG:8001837c	Faksi Hitotsubashi
+PROG:800183d0	Iesada Lemah
+PROG:800184e0	Menteri Asing
+PROG:80018548	Sho Diperkuat
+PROG:800185a8	Hubungan Istana
+PROG:8001869c	Keuangan Sho
+PROG:80018710	Struktur Sho
+PROG:80018768	Senjata Diperluas
+PROG:800187bc	Pembaruan Yoshinobu
+PROG:800187fc	Yoshinobu Shōgun
+PROG:800188a8	Pemberontakan
+PROG:80018958	Perjanjian Lain
+PROG:800189c0	Singkirkan Kujō
+PROG:80018a34	Sho ke Kyōto
+PROG:80018aa0	Kaisar Murka
+PROG:80018b14	Menentang Istana
+PROG:80018b88	Tak Setara di Qing
+PROG:80018c60	Isi Perjanjian
+PROG:80018d4c	Perjanjian Dagang
+PROG:80018dc0	Kaisar Menolak
+PROG:80018ea4	Intrik Nariaki
+PROG:80018f18	Istana Berpihak Jōi
+PROG:80018f70	Kaisar Garis Keras
+PROG:80018fe4	Intrik Sanksi
+PROG:80019050	Sanksi Gagal
+PROG:800190b4	Harap Sanksi
+PROG:80019120	Bawah Wibawa Istana
+PROG:80019190	Cari Sanksi
+PROG:800193c8	Harris di Kastil
+PROG:80019424	Perjanjian Dagang
+PROG:800194a8	Abe Wafat
+PROG:8001959c	Hotta Maju
+PROG:80019608	Hotta Tampil
+PROG:800197b4	Perjanjian Belanda
+PROG:8001981c	Perjanjian Inggris
+PROG:80019890	Perjanjian Rusia
+PROG:80019904	Desakan Perjanjian
+PROG:80019a60	Sho Mengulur
+PROG:80019ac8	Perjanjian Kanagawa
+PROG:80019bec	Ryōma Dibunuh
+PROG:80019d24	Nama Shinsengumi
+PROG:80019f20	Lahirnya Shinsengumi
+PROG:80019fe0	Sho Merosot
+PROG:8001a344	Ekspedisi Kedua
+PROG:8001a394	Sikap Sho
+PROG:8001a4a8	Takut Kekuatan Sho
+PROG:8001a544	Ekspedisi Ditolak
+PROG:8001a5ac	Sanksi Ekspedisi
+PROG:8001a604	Iemochi Berangkat
+PROG:8001a6a8	Bantuan Prancis
+PROG:8001a7f4	Ekspedisi Berakhir
+PROG:8001a850	Konservatif Berkuasa
+PROG:8001a988	Argumen Konservatif
+PROG:8001abc0	Sho Salah Menilai
+PROG:8001ae9c	Rencana Lawan Sho
 PROG:8001af78	Kameyama Shachū
-PROG:8001afe4	Chōshū Arms
-PROG:8001b050	Students Abroad
-PROG:8001b128	Clash with Shogunate
-PROG:8001b274	Chōshū Revolts
-PROG:8001b2cc	Kōbe Naval School
-PROG:8001b32c	Military Reform
-PROG:8001b73c	Domain Reforms
-PROG:8001b900	Coastal Defence
-PROG:8001ba70	Mimawarigumi Traitor
-PROG:8001bb08	Deserter Robs Shops
-PROG:8001bb4c	Rōnin at Shinoya Inn
-PROG:8001bcc4	Takeda the Spy
-PROG:8001bd18	Sakamoto at Teradaya
-PROG:8001bdc0	Kusunoki a Spy?
-PROG:8001be94	Rōnin at Ogawa-tei
-PROG:8001bf34	Chōshū Men in Shimizu
-PROG:8001bff0	Fake Shinsengumi
-PROG:8001c0a4	Senbon Shaka-dō Plot
-PROG:8001c194	Chōshū's Grudge
-PROG:8001c1f8	Chōshū the Enemy
-PROG:8001c2e0	Fugitive Shishi
-PROG:8001c340	Shogunate Must Fall
-PROG:8001c568	Selling Out Japan
-PROG:8001c5e0	Strike on Domains
-PROG:8001c6a0	Satsuma's Expedition
-PROG:8001c6f8	Kinmon Grudge
-PROG:8001c7d8	Chōshū the Champion
+PROG:8001afe4	Persiapan Perang
+PROG:8001b050	Pelajar ke Eropa
+PROG:8001b128	Bentrok dengan Sho
+PROG:8001b274	Chōshū Memberontak
+PROG:8001b2cc	Sekolah Kōbe
+PROG:8001b32c	Militer Sho
+PROG:8001b73c	Pembaruan Han
+PROG:8001b900	Pertahanan Pesisir
+PROG:8001ba70	Pengkhianat
+PROG:8001bb08	Pembelot Merampok
+PROG:8001bb4c	Rōnin di Shinoya
+PROG:8001bcc4	Takeda Memata-matai
+PROG:8001bd18	Sakamoto di Teradaya
+PROG:8001bdc0	Kusunoki Dicurigai
+PROG:8001be94	Rōnin di Ogawa-tei
+PROG:8001bf34	Chōshū di Shimizu
+PROG:8001bff0	Shinsengumi Palsu
+PROG:8001c0a4	Senbon Shaka-dō
+PROG:8001c194	Dendam pada Satsuma
+PROG:8001c1f8	Chōshū Musuh Istana
+PROG:8001c2e0	Jasa Shishi
+PROG:8001c340	Sho Harus Jatuh
+PROG:8001c568	Sho Menjual Jepang
+PROG:8001c5e0	Serangan pada Han
+PROG:8001c6a0	Satsuma di Ekspedisi
+PROG:8001c6f8	Dendam Kinmon
+PROG:8001c7d8	Chōshū Pembela Takhta
