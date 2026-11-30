@@ -20,7 +20,7 @@ PROG:80037274	Dōjō sudah tutup. Pulang!
 PROG:80037298	Mau mendaftar?
 PROG:800372a8	Ada perlu apa hari ini?
 PROG:800372d4	Ilmu itu dalam. Mari belajar bersama.
-PROG:800372fc	Aku sudah berhenti belajar, jadi sekarang tak mengajar.
+PROG:800372fc	Aku sudah berhenti belajar, jadi tak mengajar.
 PROG:8003732c	Selamat siang, %s-san.
 PROG:80037340	Oh, pendekar terkenal %s-dono. Ada perlu apa?
 PROG:8003737c	Tak perlu sungkan, kawan. Silakan masuk.
@@ -92,7 +92,7 @@ PROG:8003a4b0	Kau tak bisa menolak.
 PROG:8003a4c8	Kabur
 PROG:8003a4d0	Bujuk
 PROG:8003a4e4	K2, itu salah paham.\nAku tak akan pernah berbuat sejahat itu!
-PROG:8003a520	Kalau begitu akan kucoba menjelaskan diriku.
+PROG:8003a520	Kalau begitu kujelaskan diriku.
 PROG:8003a544	Tak ada jalan lain.\nKita harus beradu pedang.
 PROG:8003a56c	Kalau begitu aku akan melawan %s.
 PROG:8003a598	Kau sudah terkepung rapat.

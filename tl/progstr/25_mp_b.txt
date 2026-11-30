@@ -1,8 +1,8 @@
 # MP overlay, second half 8015e745-8fffffff: persuasion openers, geisha party and drinking games, meals and bills, trust and souvenirs, meeting menus, patrol orders, hanafuda and persuasion arts, info lines, study and dōjō exams
 MP:8015e78c	Akan kutunjukkan bahwa omongan jōi tanpa akhir tak mengubah apa pun.
-MP:8015e7dc	Akan kubuat kau melihat bahwa perkelahian sia-sia di dalam negeri harus dihindari.
+MP:8015e7dc	Kubuat kau melihat: perkelahian sia-sia di dalam negeri harus dihindari.
 MP:8015e828	Kau harus paham bahwa tanpa pertarungan, tak ada perubahan sejati.
-MP:8015e870	Demi negeri, katakan isi pikiranmu dengan bebas!
+MP:8015e870	Demi negeri, katakan pikiranmu dengan bebas!
 MP:8015e8a0	Nah, akan kudengar kau sambil minum.
 MP:8015e8ec	Kalau begitu mari kudengar apa yang mau kau katakan.
 MP:8015e9dc	Hihi... kau memang orang aneh, Sakamoto-sama.\nApa gerangan yang kau pikirkan...
@@ -57,7 +57,7 @@ MP:8015f320	Aku lelah hari ini.\nTak berminat bicara panjang.
 MP:8015f358	Aku capek hari ini.\nTak sanggup bicara panjang.
 MP:8015f390	Aku lelah hari ini.\nMari simpan obrolan panjang untuk lain kali.
 MP:8015f3c0	Aku letih hari ini.\nMaafkan aku; lain hari saja.
-MP:8015f3f4	Aku kehabisan tenaga karena hari yang sibuk.\nLain hari saja, ya.
+MP:8015f3f4	Aku lelah karena hari yang sibuk.\nLain hari saja, ya.
 MP:8015f42c	Mau kita pesan makanan?
 MP:8015f444	Kalau begitu aku juga menolak.
 MP:8015f460	Baiklah kalau begitu.\nMaaf, aku pesan untuk diriku sendiri.
@@ -90,7 +90,7 @@ MP:8015f914	Sungguh, aku tak bisa menandingimu, K2.\nAyo, jangan sungkan.
 MP:8015f940	Ugh... oh, baiklah.\nHari ini aku yang traktir, silakan.
 MP:8015f984	Ha ha ha! Orang yang lucu.\nSilakan ambil.
 MP:8015f9b4	Kurang ajar...\nOh, baiklah, aku yang bayar.
-MP:8015f9f0	Bagaimana dengan tagihannya?
+MP:8015f9f0	Bagaimana tagihannya?
 MP:8015fa08	Baiklah, aku terima traktiranmu.\nYa ampun, baiknya kau.
 MP:8015fa3c	Aku ingin pesan juga, tapi hari ini uangku kurang...
 MP:8015fa70	Di sini aku yang traktir, jadi jangan sungkan.
@@ -110,11 +110,11 @@ MP:8015fd44	Ha ha ha!\nKau bisa kelaparan begitu; serahkan padaku.
 MP:8015fd80	Tak tahu malu, ya?\nBaiklah, kali ini aku yang bayar.
 MP:8015fdc0	Yah, kita saling membantu saat perlu.\nAku yang bayar.
 MP:8015fdf8	Tak sepeser pun? Ya ampun.\nTak ada jalan lain; kutanggung kau.
-MP:8015fe30	Kalau begitu aku terima dengan senang hati.
+MP:8015fe30	Kalau begitu aku terima.
 MP:8015fe50	Ah, sake bersamamu, K2, istimewa rasanya.
 MP:8015fe70	Kalau begitu aku turuti katamu.
 MP:8015fe9c	B-baiklah, aku terima dengan senang...\n...Ugh!
-MP:8015fed0	Kalau begitu aku nikmati dengan senang hati.
+MP:8015fed0	Kalau begitu kunikmati saja.
 MP:8015fef0	Tawarkan sake kepada mereka?
 MP:8015ff08	Yah, mari kita lakukan sambil minum.
 MP:8015ff34	Kalau kau tak keberatan, mari kita pesan sake.
@@ -122,8 +122,8 @@ MP:8015ff5c	%sSuasananya %s; %s.\nLalu...
 MP:8015ff74	Menyeruput sake bersama. 
 MP:8015ff8c	Sambil makan. 
 MP:8015ffa0	obrolan pun tenang
-MP:8015ffbc	obrolan berlanjut
-MP:8015ffcc	obrolan mengalir
+MP:8015ffbc	obrolan lanjut
+MP:8015ffcc	obrolan lancar
 MP:8015ffdc	Kepercayaan %s padamu naik %s.
 MP:80160004	Kau memperoleh kepercayaan dari %s.
 MP:80160028	Kau kini bisa memberi perintah kepada %s.
@@ -132,7 +132,7 @@ MP:80160074	Kau mendapat surat pengantar dari %s untuk %s.
 MP:80160090	Kau tak memperoleh kepercayaan dari %s.\n%s
 MP:801600b4	Selera kalian sepertinya tak cocok.
 MP:801600d4	Sepertinya kalian tak akur.
-MP:801600f4	Pandangan kalian berbeda.
+MP:801600f4	Pandanganmu berbeda.
 MP:80160204	Kau tak punya apa pun untuk dijadikan oleh-oleh.
 MP:80160224	Batal memberi oleh-oleh?
 MP:80160244	Beri %s sebagai oleh-oleh.\nBoleh?
@@ -174,13 +174,13 @@ MP:80160834	Hapus Pendamping
 MP:80160844	Jabatan pendamping tak bisa diubah!
 MP:80160880	Berhentikan %s. Boleh?
 MP:801608a4	%s sedang %s. Tak bisa diubah.
-MP:80160974	Aktif saat kau mencoba menang dengan merebut\nkartu yang baru dimainkan lawan atau dibuka\ndengan tanganmu.
-MP:801609dc	Catat bahwa kemampuan ini tak memberi\nkeuntungan dalam hanafuda.
+MP:80160974	Aktif saat kau mencoba menang dengan merebut\nkartu yang baru lawan mainkan atau buka\ndengan tanganmu.
+MP:801609dc	Kemampuan ini tak memberi\nuntung dalam hanafuda.
 MP:80160a10	Tega sekali kau. Kali ini ampuni aku.
 MP:80160a3c	Kau memperoleh "%s", salah satu dari lima belas\nseni bujukan. Pakailah dalam debat.
 MP:80160a7c	Gaya naik %d!
 MP:80160a94	Gaya naik %d lagi!
-MP:80160af0	Aku tak bisa membiarkanmu menang dengan mudah lagi.\nAku juga akan bermain sungguh-sungguh.
+MP:80160af0	Kau tak akan menang mudah lagi.\nAku pun akan bermain sungguh-sungguh.
 MP:80160b38	Kau sudah siap?
 MP:80160b50	Akan kusiapkan segera.
 MP:80160b68	Ya ampun, Tuan, kau memang tak mau kalah.
@@ -203,13 +203,13 @@ MP:80160f98	Maaf, semua gadis sedang keluar sekarang...
 MP:80160fd8	Perintah Anggota
 MP:80160fe8	Ganti Pendamping
 MP:80160ff8	Info Shinsengumi
-MP:80161080	Jangan meremehkan orang asing. Pelajari kekuatan mereka!
+MP:80161080	Jangan remehkan orang asing. Pelajari kekuatannya!
 MP:801610b4	Untuk memperkuat negeri kita harus menyerap lebih banyak ilmu Barat!
 MP:801610f4	Wawasan Luar Negeri naik %d!
-MP:8016110c	Untuk benar-benar mengusir orang asing, kita harus mengenal mereka dulu!
+MP:8016110c	Untuk mengusir orang asing, kita harus kenal mereka dulu!
 MP:80161148	Pelajari lebih banyak ilmu maju dari Barat.
 MP:8016116c	%s naik %d!
-MP:80161180	Membuka negeri tanpa mengenal Jepang? Berbahaya!
+MP:80161180	Buka negeri tanpa kenal Jepang? Berbahaya!
 MP:801611ac	Jangan biarkan negeri para dewa diserbu asing!
 MP:801611d4	Menang tanpa bertarung bila bisa, tapi kuasai taktik bila tak bisa!
 MP:80161224	Di setiap zaman dan negeri, orang bijaklah yang memenangi perang.
@@ -259,7 +259,7 @@ MP:801618a0	Mempelajari jurus rahasia "Kobi-sen".
 MP:801618bc	%s-dono, mari berlatih bersama!
 MP:801618dc	%s-dono, tolong beri aku pelajaran!
 MP:80161900	%s-dono, bolehkah aku menantangmu?
-MP:80161920	Nah, berlatihlah denganku hari ini!
+MP:80161920	Nah, latihan denganku hari ini!
 MP:80161940	Toshi-san, berlatihlah denganku sekali ini.
 MP:80161960	Nah, mari kita adu pedang hari ini.
 MP:8016198c	Cukup baik, Ryōma! Latihanmu terlihat!

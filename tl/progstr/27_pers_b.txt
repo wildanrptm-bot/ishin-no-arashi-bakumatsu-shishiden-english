@@ -349,7 +349,7 @@ PERS:80162b2c	Lawan tampaknya kesal%s\nAku harus menenangkan suasana di sini%s
 PERS:80162b6c	Lawan tersenyum lebar.\nInilah kesempatanku memenangkannya.
 PERS:80162b9c	Lawan tampaknya senang.\nMau kumenangkan hatinya sekaligus?
 PERS:80162bcc	.\nSekarang untuk pendapat yang kuat.
-PERS:80162bec	!\nSekarang untuk pendapat yang kuat!
+PERS:80162bec	!\nKini, pendapat yang kuat!
 PERS:80162c0c	Lawan tampaknya senang%s
 PERS:80162c24	Suasana di sini terlalu longgar...\nKalau tak kuketatkan, mereka tak akan mendengar pendapatku.
 PERS:80162c84	Suasana terlalu longgar.\nKalau tak kita ketatkan, kita tak akan sampai ke mana-mana.

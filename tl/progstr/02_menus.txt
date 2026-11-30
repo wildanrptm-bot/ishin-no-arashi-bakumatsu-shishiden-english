@@ -4,7 +4,7 @@ PROG:800204ac	Lanjut Hari
 PROG:800204bc	Lihat Info
 PROG:800204c8	Latihan di %s hingga %s-mu naik.\nBoleh?
 PROG:80020504	keterampilan
-PROG:8002050c	kemampuan
+PROG:8002050c	bakat
 PROG:80020514	Habiskan hari bebas
 PROG:80020528	Cek tujuan
 PROG:80020538	Tugas pasukan
@@ -39,6 +39,6 @@ PROG:80022884	Istirahat
 PROG:80022890	Cari Kabar
 PROG:800228a0	Temui
 PROG:800228bc	Sekolah
-COM:8015bcc8	Latih Bela Diri
+COM:8015bcc8	Bela Diri
 COM:8015ccc0	Tren{C7}
 GATE:8015ba74	Saya dari %s, %s.%s

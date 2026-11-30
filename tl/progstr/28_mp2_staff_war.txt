@@ -1,5 +1,5 @@
 # MP2 overlay (academies, dojo joining, shops, shrines, harbour, inns, doctor, work), SCOM (duel prompts), STAFF (credits; real names kept in Japanese), WAR (hex battle cries, status)
-MP2:8015b858	Ilmu Barat
+MP2:8015b858	Barat
 MP2:8015b860	Kedokteran
 MP2:8015b868	Strategi
 MP2:8015b870	Konfusianisme
@@ -90,11 +90,11 @@ MP2:8015c574	Jadi inilah %s yang termasyhur itu... Sungguh megah...
 MP2:8015c5b0	Terima kasih!
 MP2:8015c5c0	Terima kasih atas kunjunganmu.
 MP2:8015c5e0	%s bernilai %d ryō. Jual?
-MP2:8015c604	Tak bisa menjual perlengkapan yang sedang dipakai!
+MP2:8015c604	Tak bisa jual alat dipakai!
 MP2:8015c620	Dompetmu penuh!
 MP2:8015c638	Kau tak punya apa pun untuk dijual ke %s!
 MP2:8015c65c	Maaf, kami tak membeli barang di sini...
-MP2:8015c688	Kau tak bisa membawa uang lebih banyak!
+MP2:8015c688	Uangmu tak bisa lebih banyak!
 MP2:8015c6c4	%s-san, ini tak bisa. Maaf, kembalilah nanti.
 MP2:8015c6ec	%s-san, itu tak bisa. Maaf, datang lagi lain waktu, ya?
 MP2:8015c714	%s-han, maaf sekali, tapi sudikah kau kembali nanti?
@@ -301,7 +301,7 @@ STAFF:8015c038	-
 STAFF:8015c044	Skenario
 STAFF:8015c050	Staf
 STAFF:8015c074	Sakamoto Ryōma
-WAR:8015b858	Ugh, zirahku menyelamatkanku...
+WAR:8015b858	Ugh, zirahku menolongku...
 WAR:8015b874	Zirahmu hancur!
 WAR:8015b88c	Heh, terlalu lambat.
 WAR:8015b89c	Terlalu lembut.

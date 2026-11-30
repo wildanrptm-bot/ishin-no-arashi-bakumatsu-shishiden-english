@@ -12,7 +12,7 @@ COM:8015bb8c	Jadi kaukah %s.\nAngkat kepalamu!
 COM:8015bce0	Suruh %s: %s\nBoleh?
 COM:8015bd7c	Kirim %s untuk membunuh %s.\n%sYakin?
 COM:8015bdac	Berisiko, tapi 
-COM:8015bdc0	Sangat berisiko, tapi 
+COM:8015bdc0	Amat berisiko, 
 COM:8015bdd4	Saat ini tak ada yang bisa diberi perintah.
 COM:8015be04	Latih
 COM:8015be28	Pensiun
@@ -233,7 +233,7 @@ COM:8015dec4	Belum ada hasil latihan.\nBerusahalah meraih gelar ilmu pedang.
 COM:8015df14	Kau dalam perjalanan pulang ke Kōchi, latihan atas perintah domain telah selesai.\nKau punya waktu sampai bulan ke-12 tahun 1859, jadi manfaatkan untuk mengembara Jepang dan memperluas pengalaman.
 COM:8015dfa4	Kau ada di Kōchi, terikat sistem kelas Tosa.\nJalan hidupmu belum jelas, tapi 
 COM:8015e00c	untuk sekarang cukup mengikuti arus zaman.
-COM:8015e03c	Sementara itu, asahlah dirimu lewat ilmu dan bujukan.
+COM:8015e03c	Sementara, asahlah dirimu lewat ilmu dan bujukan.
 COM:8015e070	Kau berlatih di Shieikan.\nTujuan hidup Hijikata belum jelas, tapi untuk sekarang jadikan Shieikan markas dan abdikan dirimu pada ilmu pedang serta belajar.
 COM:8015e0f8	Bergabung dengan Rōshigumi keshogunan membuka jalan baru.\nPertama, mengapa tidak berkeliling Kyōto, panggung berikutnya?
 COM:8015e174	Shinsengumi dibentuk untuk menjaga perdamaian di Kyōto.\nMenggantikan gerombolan Serizawa yang gemar bersenang-senang, aturlah tugas korps seperti personalia, mencari kabar dan patroli.

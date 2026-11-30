@@ -244,7 +244,7 @@ MARCH:8015be6c	Menghadapi pasukan Chōshū Expedition yang mengagumkan, Chōshū
 MARCH:8015becc	Tetapi dengan hanya empat ribu orang dan persiapan perang dengan keshogunan yang terlambat, pertempuran sulit sejak pertempuran pertama.
 MARCH:8015bf20	Hanya empat ribu orang seluruhnya. Perbandingannya lebih dari dua puluh lawan satu. Hasilnya tampak jelas...
 MARCH:8015bf70	Menghadapi pasukan ekspedisi yang mengagumkan, Chōshū menempatkan pasukannya di garis depan Sekishū, Geishū, Kokura dan Ōshima.
-MARCH:8015bfcc	Akhirnya pasukan keshogunan bergerak menuju keempat perbatasan Chōshū, lebih dari 100.000 orang.
+MARCH:8015bfcc	Keshogunan gerakkan 100.000 lebih tentara ke empat perbatasan Chōshū.
 MARCH:8015c018	Pasukan keshogunan akhirnya bangkit dan maju ke keempat perbatasan Chōshū. Lebih dari 100.000 orang.
 MARCH:8015c068	Di pertempuran pertama, angkatan laut keshogunan merebut Ōshima, tetapi serangan kejutan armada Takasugi Shinsaku segera merebutnya kembali.
 MARCH:8015c0d0	Sementara itu armada Ryōma menuju Selat Shimonoseki untuk bertempur dengan armada keshogunan dan menembaki baterai Moji di seberang.

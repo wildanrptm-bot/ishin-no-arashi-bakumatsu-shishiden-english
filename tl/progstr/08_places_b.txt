@@ -99,7 +99,7 @@ PROG:8001e9c4	Menguasai urusan luar negeri,
 PROG:8001e9e0	Tahu urusan luar negeri,
 PROG:8001e9f4	Menempuh %s sebagai %s.
 PROG:8001ea10	tujuan
-PROG:8001ea18	cita-cita
+PROG:8001ea18	tujuan
 PROG:8001ea20	Ilmu Pedang
 PROG:8001ea2c	Pengalaman Tempur
 PROG:8001ea3c	Bilah
@@ -191,7 +191,7 @@ PROG:8001f3d0	Kirim %s untuk membujuk %s.\nBoleh?
 PROG:8001f3fc	Kau tak terpikir siapa yang bisa dibunuh.
 PROG:8001f424	Kirim %s untuk membunuh %s.\n%sBoleh?
 PROG:8001f454	Berisiko, tapi
-PROG:8001f464	Sangat berisiko, tapi
+PROG:8001f464	Sangat berisiko,
 PROG:8001f4dc	Pembunuhan
 PROG:8001f4e8	Bujukan
 PROG:8001f4fc	Latihan Bela Diri
@@ -233,7 +233,7 @@ PROG:8001f8b4	Kau berhasil menerobos.
 PROG:8001f8c8	Bodoh, kau tikus dalam perangkap sekarang!\nMenyerahlah dengan tenang!
 PROG:8001f8f8	Para polisi telah mengepungmu sepenuhnya.\nTak ada jalan lolos!
 PROG:8001f928	Cih... terkepung, ya...\nTak ada jalan lain selain bertarung.
-PROG:8001f95c	Kini pertarungan dimulai.
+PROG:8001f95c	Kini pertarungan mulai.
 PROG:8001f974	Mingkir kalau tak mau terluka!\nAku tak mau menebas siapa pun!
 PROG:8001f9dc	Hah!\n%s
 PROG:8001f9e4	Aih!\nJangan kira kau bisa lolos dari ini!
@@ -267,7 +267,7 @@ PROG:8001fec4	Para rōnin melarikan diri.\nRupanya tak sepadan untuk diurusi.
 PROG:8001ff00	Serigala Mibu kurang ajar, mati!\nSerang!
 PROG:8001ff30	Seorang rōnin menebasmu.\nKau membalas.
 PROG:8001ff58	Sh-Shinsengumi!\nSemua, lari!
-PROG:8001ff7c	Anjing keshogunan, kau mati di sini!
+PROG:8001ff7c	Anjing keshogunan, kau mati!
 PROG:8001ff9c	Oh tidak, gawat!\nL-lari!
 PROG:8001fff8	Para rōshi lewat dengan tenang.
 PROG:8001e7a4	 

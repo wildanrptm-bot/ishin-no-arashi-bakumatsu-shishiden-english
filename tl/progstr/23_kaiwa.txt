@@ -64,7 +64,7 @@ KAIWA:8015c7e4	 katanya membantu bahu kaku.
 KAIWA:8015c800	 menghilangkan lelah.
 KAIWA:8015c818	 airnya baik untuk penyakit.
 KAIWA:8015c838	 airnya baik untuk luka.
-KAIWA:8015c858	 adalah akademi ternama.
+KAIWA:8015c858	 adalah akademi tenar.
 KAIWA:8015c870	 reputasinya buruk.
 KAIWA:8015c88c	 reputasinya biasa saja.
 KAIWA:8015c8b0	Untuk latihan pedang, 
@@ -74,11 +74,11 @@ KAIWA:8015c8f0	Renpeikan adalah dōjō terkenal di Edo.
 KAIWA:8015c918	Genbukan adalah dōjō terkenal di Edo.
 KAIWA:8015c940	Shigakukan adalah dōjō ternama di Edo.
 KAIWA:8015c968	Markas Shinsengumi dekat dari sini.
-KAIWA:8015c98c	Katanya kau bisa mempelajari Kapal Hitam di Tsukiji.
-KAIWA:8015c9bc	Katanya kau bisa mempelajari Kapal Hitam di Nagasaki.
-KAIWA:8015c9ec	Katanya kau bisa mempelajari Kapal Hitam di Kōbe.
+KAIWA:8015c98c	Katanya bisa belajar Kapal Hitam di Tsukiji.
+KAIWA:8015c9bc	Katanya bisa belajar Kapal Hitam di Nagasaki.
+KAIWA:8015c9ec	Katanya bisa belajar Kapal Hitam di Kōbe.
 KAIWA:8015ca1c	 markasnya dekat sini.
-KAIWA:8015ca3c	 milik 
+KAIWA:8015ca3c	 
 KAIWA:8015ca40	 katanya cantik.
 KAIWA:8015ca5c	Studio Foto Ueno membuat foto.
 KAIWA:8015ca80	: 
@@ -99,11 +99,11 @@ KAIWA:8015cce0	Kantor Pemerintah tutup sejak Chōshū disingkirkan.
 KAIWA:8015cd18	Kantor Magistrat Fushimi kosong.
 KAIWA:8015cd40	Shinsengumi meninggalkan pos infanteri.
 KAIWA:8015cd6c	Kan'ei-ji di Koishikawa menyimpan makam para shōgun.
-KAIWA:8015cda4	Sensō-ji di Asakusa: lampion Kaminarimon yang termasyhur.
+KAIWA:8015cda4	Sensō-ji Asakusa: lampion Kaminarimon terkenal.
 KAIWA:8015cdd4	Kinkaku-ji di Nishijin: emasnya tercermin di kolam.
 KAIWA:8015ce10	Ginkaku-ji di Sakyō bersuasana indah.
 KAIWA:8015ce48	Sanjūsangen-dō di Shimizu menyimpan Kannon tak terhitung.
-KAIWA:8015ce84	Panggung tinggi Kiyomizu-dera termasyhur.
+KAIWA:8015ce84	Panggung Kiyomizu-dera termasyhur.
 KAIWA:8015ceac	Tōshō-gū memuja Gongen-sama.
 KAIWA:8015ced0	Buddha Kamakura wajahnya elok.
 KAIWA:8015cef0	Berdoalah di Tenmangū agar berhasil belajar.
@@ -125,7 +125,7 @@ KAIWA:8015d058	-sama tinggal.
 KAIWA:8015d06c	Matsushima ada di sebelah desa ini.
 KAIWA:8015d090	Gunung Fuji tampak megah dari sini.
 KAIWA:8015d0b8	Miho no Matsubara ada di dekat kota istana ini.
-KAIWA:8015d0e8	Di luar kota ada Tōjinbō, dengan matahari terbenam yang indah.\nPemandangannya luar biasa.
+KAIWA:8015d0e8	Di luar kota ada Tōjinbō, senja yang indah.\nPemandangannya luar biasa.
 KAIWA:8015d13c	Susuri pesisir Laut Jepang ke Amanohashidate, termasyhur karena garis pantainya.
 KAIWA:8015d174	Buddha Agung Nara sungguh berkah.
 KAIWA:8015d1a4	Susuri pesisir Laut Pedalaman ke Miyajima.
@@ -135,25 +135,25 @@ KAIWA:8015d494	tempat ini
 KAIWA:8015d49c	Tiap 7 tahun, pada waktu ini, 
 KAIWA:8015d4b4	 mengadakan Festival Onbashira.
 KAIWA:8015d4d4	Awal bulan ke-8, 
-KAIWA:8015d4e4	 mengadakan Festival Neputa.
-KAIWA:8015d500	 mengadakan lampion Kantō.
+KAIWA:8015d4e4	 menggelar Festival Neputa.
+KAIWA:8015d500	 gelar lampion Kantō.
 KAIWA:8015d518	 mengadakan Tanabata.
 KAIWA:8015d530	Akhir bulan ke-5, 
-KAIWA:8015d540	 mengadakan Pasar Sanja.
+KAIWA:8015d540	 menggelar Pasar Sanja.
 KAIWA:8015d558	Awal bulan ke-4 tahun 1858, 
 KAIWA:8015d570	Awal bulan ke-4, 1865, 
 KAIWA:8015d588	 mengadakan Onbashira.
-KAIWA:8015d5a0	Akhir bln ke-8, 
-KAIWA:8015d5b0	 mengadakan Owara Kaze no Bon.
+KAIWA:8015d5a0	Akhir bln 8, 
+KAIWA:8015d5b0	 gelar Owara Kaze no Bon.
 KAIWA:8015d5cc	Pertengahan bulan ke-8, 
 KAIWA:8015d5dc	 mengadakan Pasar Gion.
 KAIWA:8015d5f4	Pertengahan bulan ke-2, 
 KAIWA:8015d604	 mengadakan Eyō Saidai-ji.
 KAIWA:8015d620	 mengadakan Awa Odori.
 KAIWA:8015d638	Besok, 
-KAIWA:8015d640	 dimulainya Festival Neputa.
+KAIWA:8015d640	 dimulai Festival Neputa.
 KAIWA:8015d65c	Mulai tanggal 4, 
-KAIWA:8015d668	 dimulainya lampion Kantō.
+KAIWA:8015d668	 dimulai lampion Kantō.
 KAIWA:8015d680	Mulai tanggal 6, 
 KAIWA:8015d68c	 dimulainya Tanabata.
 KAIWA:8015d6a4	Mulai tanggal 28, 
@@ -161,7 +161,7 @@ KAIWA:8015d6b0	 dimulainya Festival Sanja.
 KAIWA:8015d6c8	Mulai tanggal 5, 
 KAIWA:8015d6d4	 dimulainya Festival Onbashira.
 KAIWA:8015d6ec	Mulai tanggal 20, 
-KAIWA:8015d6f8	 dimulainya Owara Kaze no Bon.
+KAIWA:8015d6f8	 dimulai Owara Kaze no Bon.
 KAIWA:8015d714	Mulai tanggal 15, 
 KAIWA:8015d720	 dimulainya Pasar Gion.
 KAIWA:8015d738	Mulai tanggal 10, 
@@ -231,7 +231,7 @@ KAIWA:8015e064	 sushi gaya Edonya tak ada di sembarang tempat.
 KAIWA:8015e0a0	 kiritanpo hotpot-nya: sudah pernah?
 KAIWA:8015e0c4	 telur ikannya bermutu tinggi.
 KAIWA:8015e0dc	 landak lautnya bermutu tinggi.
-KAIWA:8015e0f0	Sudah banyak toko yang kau kunjungi, Tuan?
+KAIWA:8015e0f0	Sudah banyak toko kau kunjungi, Tuan?
 KAIWA:8015e118	 yang menyajikannya.
 KAIWA:8015e128	 satu-satunya tempat.\nBelutnya yang tebal tak bisa ditolak.
 KAIWA:8015e150	 satu-satunya tempat.\nLewatkan dan kau akan menyesal.

@@ -28,7 +28,7 @@ GATE:8015bbb4	Mengaum
 GATE:8015bbc0	Terobos
 GATE:8015bbcc	...Hah!
 GATE:8015bbdc	si terkenal 
-GATE:8015bbec	Kau %s%s!\n%s%sMenyerahlah dengan tenang!
+GATE:8015bbec	Kau %s%s!\n%s%sMenyerah dengan tenang!
 GATE:8015bc14	!\n
 GATE:8015bc1c	Yaaah! Minggir!%s
 GATE:8015bc40	\nSemua! Lari!
@@ -37,17 +37,17 @@ GATE:8015bc6c	.
 GATE:8015bc74	Fiuh, nyaris.\nAku aman sekarang%s
 GATE:8015bca0	Bodoh, kau tikus dalam perangkap!\nMenyerahlah!
 GATE:8015bcd0	Tak ada jalan lain...\nKita harus bertarung%s
-GATE:8015bcf0	Minggir!!!\nAku sedang buru-buru...\nPindah, kalau tak mau mati.
+GATE:8015bcf0	Minggir!!!\nAku buru-buru...\nPindah, kalau tak mau mati.
 GATE:8015bd2c	Minggir!!!\nAku ini kuat.\nMinggir atau kau terluka.
 GATE:8015bd6c	Minggir!!!\nPindah, atau mati...
 GATE:8015bd94	Minggir!!!\nAku tak ingin membunuh tanpa perlu...\nMaaf, tapi minggir...
 GATE:8015bdd0	Ugh...
 GATE:8015bddc	Kurang ajar!\nSi pencuri makin berani saja!\nMenyerahlah dengan tenang!
-GATE:8015be24	Besar mulut untuk pejabat kecil.\nSepertinya kita memang harus berkelahi.
-GATE:8015be64	Ups, gagal.\nTak ada jalan lain, kita harus bertarung.
+GATE:8015be24	Besar mulut, pejabat kecil.\nTampaknya kita harus berkelahi.
+GATE:8015be64	Ups, gagal.\nTak ada jalan lain, kita bertarung.
 GATE:8015be98	Tak ada jalan lain, kita harus bertarung...
 GATE:8015bebc	Kalau tertangkap, akibatnya buruk. Boleh?
-GATE:8015bef0	Hm, sikap yang patut dipuji.\nTapi aku tak kenal ampun!\nTangkap pelakunya%s!
+GATE:8015bef0	Hm, sikap yang patut dipuji.\nTapi aku tak kenal ampun!\nTangkap dia%s!
 GATE:8015bf38	s
 HANA:8015b88c	 Keberuntungan lawan selalu tampak lebih baik daripada milik sendiri.\n Sebagian tamu kurang ajar berseru "Curang!", tapi kami tak pernah turun ke tipuan licik begitu, kau tahu.
 HANA:8015b924	 Sulit mengingat kartu mana yang tak perlu buru-buru diambil. Kalau begitu, kau bisa memegangnya di tangan terpisah, kanan dan kiri.\n  {C6}Catatan: trik ini tak bisa dipakai dalam permainan ini.{C7}
@@ -74,7 +74,7 @@ HANA:8015bf7c	Kasu: %s mon\n
 HANA:8015bf8c	Jumlah: %s mon\n
 HANA:8015bf9c	Hehehe... maafkan aku.\n
 HANA:8015bfb4	Ah, aku menyerah.\n
-HANA:8015bfc8	Tuan, keberuntungan tak berpihak padamu.\nMari kita berhenti di sini.\n
+HANA:8015bfc8	Tuan, keberuntungan tak berpihak.\nMari berhenti di sini.\n
 HANA:8015c004	Kejam sekali. Aku menyerah.\n
 HANA:8015c024	Tuan, kau kuat.\n
 HANA:8015c03c	Ya ampun, seri.\n
@@ -173,7 +173,7 @@ HANA:8015cd64	 Aku menarik %s (bulan %s).\n
 HANA:8015cd7c	 Aku yang membagi.\n
 HANA:8015cd90	 Kau yang membagi, Tuan.\n
 HANA:8015cdc0	{M0}: Kembali ke Menu
-HANA:8015cdd4	Bantuan Yaku
+HANA:8015cdd4	Bantu Yaku
 HANA:8015cde0	Bantuan Kartu
 HANA:8015cdec	Bulan %s
 HANA:8016fdcc	-

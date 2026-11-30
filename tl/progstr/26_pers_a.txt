@@ -1,5 +1,5 @@
 # PERS overlay, first half 8015b858-8015f7db: stat labels, introductions, persuasion / debate lines, party tricks and drinking, in dialect variants
-PERS:8015b858	Semangat
+PERS:8015b858	Jiwa
 PERS:8015b860	Ilmu
 PERS:8015b868	Pesona
 PERS:8015b870	Kefasihan

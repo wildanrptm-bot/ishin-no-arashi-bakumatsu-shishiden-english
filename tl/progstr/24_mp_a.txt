@@ -1,8 +1,8 @@
 # MP overlay, first half 8015b858-8015e744: dōjō visits, Shinsengumi / Kaientai info screens, shop and meal lines, geisha party, patrols, persuasion openers
-MP:8015b858	Sakamoto-san, maafkan aku, aku sedang sakit. Ampuni aku.
+MP:8015b858	Sakamoto-san, maafkan aku, aku sakit. Ampuni.
 MP:8015b890	Mengerti. Aku ambil %s!
 MP:8015b8b4	Sakamoto-san, sekarang tak ada kapal yang kosong!
-MP:8015b8e0	Uang tak cukup untuk berdagang!
+MP:8015b8e0	Uang tak cukup untuk dagang!
 MP:8015b928	Ilmu Pedang naik %d!
 MP:8015b940	Usir dia ke belakang dōjō!
 MP:8015b95c	Kami tak menerima penantang dōjō, tapi aku senang berlatih denganmu.
@@ -11,7 +11,7 @@ MP:8015b9b8	Ilmu Pedang naik 1!
 MP:8015b9d0	Hm, hari ini kemenangan milikku.
 MP:8015b9f8	Oh, pendekar terkenal %s-dono! Berilah kami pelajaran hari ini!
 MP:8015ba3c	Kalian berlatih bersama dan mendapat petunjuk!
-MP:8015ba60	Kami tak menerima tanding dengan aliran lain. Silakan pergi.
+MP:8015ba60	Kami tak menerima tanding aliran lain. Silakan pergi.
 MP:8015ba98	Kalau mau tanding, kembalilah saat keahlianmu sudah berkembang.
 MP:8015bacc	Tenagamu kurang untuk minta tanding!
 MP:8015baf8	Tahu diri! Baiklah, seranglah aku.
@@ -250,7 +250,7 @@ MP:8015dde0	Membuka negeri? Omong kosong!\nAkan kuluruskan pikiran itu.
 MP:8015de1c	Sonnō memang benar, tapi sebenarnya kita masih butuh keshogunan.
 MP:8015de5c	Kau masih mau bersandar pada keshogunan?\nSebaiknya kau ubah pikiran itu.
 MP:8015de94	Nah, mari minum dan bicara santai.
-MP:8015dec4	Aku tak pandai bicara, tapi kalau perlu, akan kubicarakan.
+MP:8015dec4	Aku tak pandai bicara, tapi akan kubicarakan.
 MP:8015def8	Tanpa pertarungan, tak ada yang baru lahir.\nMari kita bicarakan baik-baik.
 MP:8015df3c	Perkelahian sia-sia harus dihindari.\nMari kita bicarakan baik-baik.
 MP:8015df7c	Jōi saja tak lagi cukup.\nKau harus membuka matamu ke luar negeri, K2.
@@ -274,8 +274,8 @@ MP:8015e364	Kita tak boleh melupakan utang pada Tokugawa.\nIzinkan kutunjukkan b
 MP:8015e3b0	Izinkan kutunjukkan kebodohan bersandar pada keshogunan.
 MP:8015e3d8	Kalau begitu mari bicara santai sambil minum.
 MP:8015e408	Aku bukan pendebat hebat, tapi akan kuhadapi kau.
-MP:8015e43c	di rumah
-MP:8015e444	di penjara
+MP:8015e43c	rumah
+MP:8015e444	penjara
 MP:8015e44c	Aku tak paham omongan sonnō atau sabaku.
 MP:8015e484	Kau tak bisa membujuk pendamping.
 MP:8015e4a8	Badan terasa lemas...\nAku tak berminat berdebat.
@@ -284,9 +284,9 @@ MP:8015e518	Badan terasa lemas...\nAku sedang tak berminat berdebat.
 MP:8015e550	Badan terasa lemas...\nAku tak berminat untuk berdebat.
 MP:8015e588	Sambil minum,\nmari bicara soal negeri.
 MP:8015e5b8	Ingat utang kita pada Tokugawa.\nKutunjukkan kekeliruan sonnō.
-MP:8015e5fc	Kutunjukkan bahwa kita tak bisa melupakan kesetiaan pada Istana.
+MP:8015e5fc	Kutunjukkan kita tak bisa lupakan kesetiaan pada Istana.
 MP:8015e638	Membuka negeri? Tak mungkin.\nKatakan isi pikiranmu, %s.
 MP:8015e670	Jōi tak mungkin lagi.\nKau harus melihat ke luar negeri, %s.
-MP:8015e6b8	Perang sekarang hanya menyenangkan orang asing.\nKau harus melihatnya.
-MP:8015e6fc	Tanpa satu pertarungan besar, kita takkan bersatu.\nKau harus melihatnya.
-MP:8015e744	Kalau kau mau, baiklah.\nKita sama-sama mengkhawatirkan Jepang; mari bicara.
+MP:8015e6b8	Perang kini hanya menyenangkan orang asing.\nKau harus melihatnya.
+MP:8015e6fc	Tanpa satu pertarungan besar, kita takkan bersatu.\nKau harus lihat.
+MP:8015e744	Baiklah, kalau kau mau.\nKita sama-sama cemaskan Jepang; mari bicara.

@@ -114,7 +114,7 @@ PROG:80034e84	Jadikan %s tempat tinggalmu?\nApakah itu tidak masalah?
 PROG:80034f3c	Tampaknya toko ini tutup.
 PROG:80034f60	Tampaknya lebih baik tak mampir ke toko ini.
 PROG:80034f94	Tempat ini tutup.
-PROG:80034fb0	Keshogunan
+PROG:80034fb0	Bakufu
 PROG:80034fb8	Istana
 PROG:80034fc4	Rōnin %s
 PROG:80034fcc	%s 
@@ -194,7 +194,7 @@ PROG:80035e8c	Menabung
 PROG:80035e94	Menyantap
 PROG:80035ea0	Pesta Minum
 PROG:80035eb0	Menari
-PROG:80035f04	Tidak ada
+PROG:80035f04	Tak ada
 PROG:80035f0c	Apa hobimu?
 PROG:80035f20	Apa hobimu?
 PROG:80035f34	Aku suka %s. Dan kau, %s-sama?
@@ -290,7 +290,7 @@ PROG:80036c58	Kapal-kapal tuan Chōshū berlabuh di sini.
 PROG:80036c7c	Salah satu Tiga Taman Agung Jepang, dibuat Tokugawa Nariaki sebagai tempat istirahat bagi samurai dan rakyat biasa.
 PROG:80036cc4	Salah satu Tiga Taman Agung Jepang, dinamai Kenrokuen karena memadukan enam keunggulan.
 PROG:80036d14	Salah satu Tiga Taman Agung Jepang, taman jelajah yang elok.
-PROG:80036d40	Di Tosa-a, di Kōchi-i, di Jembatan Harima-ya\nSeorang pendeta-t membeli tusuk rambut, kulihat-aw\nYosa-koi, yosa-koi
+PROG:80036d40	Di Tosa-a, di Kōchi-i, Jembatan Harima-ya\nPendeta-t beli tusuk rambut, kulihat\nYosa-koi, yosa-koi
 PROG:80036da4	Naik kapal?
 PROG:80036db8	Terima kasih atas kerja kerasmu.
 PROG:80036dcc	Meninggalkan han berarti mati di Tosa... Sebaiknya jauhi.
