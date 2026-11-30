@@ -1,59 +1,59 @@
 @0
-Active in the Kinai
+Beraktivitas di Kinai
 
 @3
-What d'you want?!
+Mau apa?!
 
 @4
-You took the money, so hurry up and give her sister back.
+Kau sudah ambil uangnya, jadi cepat kembalikan adiknya.
 
 @5
-This has got nothing to do with you! Keep out of it!
+Ini bukan urusanmu! Jangan ikut campur!
 
 @6
-Hey...!
+Hei...!
 
 @8
-Isn't it enough that a slip of a girl made a fool of you? Do you want to get hurt too?
+Tidak cukup gadis kecil itu mempermainkanmu? Kau mau terluka juga?
 
 @9
-...Gh! Damn you!
+...Gh! Sialan kau!
 
 @10
-Are you going to give her back?
+Mau kau kembalikan dia?
 
 @11
-Ow, ow, ow! I-I'll give her back! I'll give her back!
+Aduh, aduh, aduh! A-akan kukembalikan! Akan kukembalikan!
 
 @12
-Th-thank you very much. You've been so kind.
+T-terima kasih banyak. Kau begitu baik.
 
 @13
-Now there's a remarkable girl. Slapping a yakuza in the face!
+Gadis luar biasa. Menampar muka preman!
 
 @15
-Embarrassed, are you? After the scene you just made?
+Malu, ya? Setelah semua adegan tadi?
 
 @16
-Ask what happened\nLeave
+Tanya apa yang terjadi\nPergi
 
 @17
-What happened?
+Apa yang terjadi?
 
 @19
-I won't force you if you don't want to talk. Well, so long.
+Aku tak akan memaksa bila kau tak mau bicara. Yah, sampai jumpa.
 
 @21
-Don't throw your life away.
+Jangan buang nyawamu.
 
 @23
-...I-I'm Narasaki Ryō! And you?!
+...A-aku Narasaki Ryō! Dan kau?!
 
 @24
-Ryō?! ...The same name as mine!
+Ryō?! ...Sama dengan namaku!
 
 @26
-I'm Ryōma... Sakamoto Ryōma.
+Aku Ryōma... Sakamoto Ryōma.
 
 @27
 Sakamoto... Ryōma...
@@ -62,49 +62,49 @@ Sakamoto... Ryōma...
 Izō.
 
 @31
-I'm done guarding Katsu.
+Selesai sudah tugasku menjaga Katsu.
 
 @32
-Why?
+Kenapa?
 
 @33
-I-I can't stand ships. If I stay with Katsu, I have to go aboard.
+A-aku tak tahan kapal. Kalau tetap bersama Katsu, aku harus naik kapal.
 
 @34
-You'll get used to it soon.
+Kau akan terbiasa.
 
 @35
-I-I can't, and that's that!
+A-aku tak bisa, sudah begitu!
 
 @36
-Hey! Izō!
+Hei! Izō!
 
 @37
-Leave him be.
+Biarkan dia.
 
 @38
 Sensei!
 
 @39
-He really does seem to be bad with ships. Worse than me, and I get seasick enough.
+Ia memang tampaknya payah soal kapal. Lebih payah dariku, padahal aku sudah cukup mabuk laut.
 
 @40
-Is that so...
+Begitukah...
 
 @41
-He was a dependable bodyguard, too. I owe him my life.
+Ia pun pengawal yang bisa diandalkan. Aku berutang nyawa padanya.
 
 @42
-Were you attacked, sir?
+Apa Tuan diserang?
 
 @43
-Yes, by rōnin of the radical sonnō-jōi faction. Izō cut them down so fast the eye couldn't follow.
+Ya, oleh rōnin faksi sonnō-jōi radikal. Izō menebas mereka secepat yang tak bisa ditangkap mata.
 
 @44
-When I told him killing is a bad thing, he said that if he hadn't, I'd have been the one cut down. Even I had nothing to say to that.
+Saat kukatakan membunuh itu buruk, ia bilang bila bukan karena itu, akulah yang ditebas. Bahkan aku tak bisa berkata apa-apa.
 
 @46
-It seems he's troubled by having killed men who shared his cause. It would be cruel to keep him with us any longer.
+Tampaknya ia gelisah karena telah membunuh orang yang seperjuangan. Terlalu kejam membiarkannya bersama kami lebih lama.
 
 @47
 Izō...
@@ -113,133 +113,133 @@ Izō...
 Ah, Ryō-san...
 
 @49
-What's wrong, Jū-san?
+Ada apa, Jū-san?
 
 @50
-I think I'll go back to Edo after all.
+Kurasa aku akan kembali ke Edo.
 
 @52
-I'm just not cut out to be a shishi. And I'm worried about the dōjō in Edo too.
+Aku memang tak cocok menjadi shishi. Dan aku khawatir soal dōjō di Edo.
 
 @53
-I see... Sana-san must be lonely, too.
+Begitu... Sana-san pasti kesepian juga.
 
 @54
-I'm sorry...
+Maafkan aku...
 
 @55
-It's I who should apologise for dragging you along. Take care going home.
+Aku yang seharusnya minta maaf karena menyeretmu. Hati-hati pulang.
 
 @56
-Well, so long. Do your best.
+Yah, sampai jumpa. Lakukan yang terbaik.
 
 @57
-Ryō-san, I came to Kyōto, but I keep worrying about the dōjō. I'm going back to Edo.
+Ryō-san, aku datang ke Kyōto, tapi aku terus khawatir soal dōjō. Aku kembali ke Edo.
 
 @58
-...I suppose so. Sana-san must be lonely too.
+...Mungkin begitu. Sana-san pasti kesepian juga.
 
 @59
-I'm sorry. I'm just not cut out to be a shishi.
+Maaf. Aku memang tak cocok menjadi shishi.
 
 @60
-It's I who should apologise for dragging you along. Take care going home.
+Aku yang seharusnya minta maaf karena menyeretmu. Hati-hati pulang.
 
 @61
-Well, so long. Do your best.
+Yah, sampai jumpa. Lakukan yang terbaik.
 
 @62
 Sakamoto-han.
 
 @63
-There's a very pretty girl here who says she wants to see you, Sakamoto-han.
+Ada gadis sangat cantik di sini yang bilang ingin menemuimu, Sakamoto-han.
 
 @64
-A girl?
+Gadis?
 
 @65
-Um, hello. Thank you for helping me the other day.
+Ehm, halo. Terima kasih telah menolongku hari itu.
 
 @66
-Oryō-san! How did you find this place?
+Oryō-san! Bagaimana kau menemukan tempat ini?
 
 @67
-Thanks to you, my sister came home safe.
+Berkatmu, adikku pulang dengan selamat.
 
 @68
-What's the matter?
+Ada apa?
 
 @69
-No... well, it's...
+Tidak... yah, itu...
 
 @70
-We can't talk standing here. Come in.
+Kita tak bisa bicara berdiri di sini. Masuklah.
 
 @71
-My father was a doctor. He was so devoted to the imperial cause that the shogunate inspectors arrested him in the Ansei Purge, and he died in prison.
+Ayahku seorang tabib. Ia begitu mengabdi pada perkara kaisar sehingga pengawas keshogunan menangkapnya dalam Pembersihan Ansei, dan ia meninggal di penjara.
 
 @72
-...The Ansei... Purge!
+...Pembersihan... Ansei!
 
 @73
-Since then we'd been living by renting out our house, but the house burned down in a fire...
+Sejak itu kami hidup dengan menyewakan rumah kami, tapi rumahnya terbakar dalam kebakaran...
 
 @74
-Oh dear!
+Astaga!
 
 @75
-We ran up a terrible debt, and my sister was nearly sold off by force as security.
+Kami menumpuk utang yang mengerikan, dan adikku hampir dijual paksa sebagai jaminan.
 
 @77
-You really saved us. I only wanted to thank you.
+Kau benar-benar menyelamatkan kami. Aku hanya ingin berterima kasih.
 
 @78
-I did nothing. It was all your own doing.
+Aku tak melakukan apa-apa. Itu semua karena usahamu sendiri.
 
 @79
-No, that's not so...
+Tidak, bukan begitu...
 
 @80
-But how do you mean to get by from now on?
+Tapi bagaimana kau akan hidup mulai sekarang?
 
 @82
-...You, come and work for me here.
+...Kau, datang dan bekerjalah padaku di sini.
 
 @84
-Splendid idea!
+Gagasan bagus!
 
 @85
-I've been short of help and struggling. Well? Say yes.
+Aku kekurangan tenaga dan kewalahan. Nah? Bilang ya.
 
 @86
-Just what you needed! Glad for you!
+Tepat yang kau butuhkan! Aku senang untukmu!
 
 @87
-...Is that really all right?
+...Bolehkah begitu?
 
 @88
-With a young girl here, the Teradaya will do a roaring trade!
+Dengan gadis muda di sini, Teradaya akan ramai!
 
 @89
-Well! Are you calling me an old woman?!
+Wah! Kau menyebutku wanita tua, ya?!
 
 @90
-I never said that. But I'll look forward to coming home to the Teradaya!
+Aku tak bilang begitu. Tapi aku akan menantikan pulang ke Teradaya!
 
 @91
-There! You as good as said it!
+Nah! Kau hampir mengatakannya!
 
 @92
-I didn't say it, I didn't!
+Bukan, bukan!
 
 @93
-Honestly, I'm no match for you, Sakamoto-han!
+Ya ampun, aku tak bisa melawanmu, Sakamoto-han!
 
 @94
 ...Hehehe.
 
 @95
-Ah, she laughed!
+Ah, dia tertawa!
 
 @96
 Hahahaha!
@@ -251,127 +251,127 @@ Wahah! Wahahaha!
 Hehehe, ahahaha!
 
 @99
-Ah! Good timing.
+Ah! Tepat pada waktunya.
 
 @100
-I'm about to board a Black Ship.
+Aku akan naik Kapal Hitam.
 
 @101
-Really, sir?!
+Benarkah, Tuan?!
 
 @102
-Want to come along?
+Mau ikut?
 
 @103
-Go along\nDon't go
+Ikut\nJangan ikut
 
 @105
-Not today, I think.
+Kayaknya tidak hari ini.
 
 @106
-Well, that's not like you. All right.
+Yah, itu tak seperti dirimu. Baiklah.
 
 @107
-They got him! Lord Anegakōji has been cut down by the sonnō-jōi men!
+Mereka membunuhnya! Tuan Anegakōji ditebas kaum sonnō-jōi!
 
 @108
-What?! Why?
+Apa?! Kenapa?
 
 @109
 Anegakōji?
 
 @110
-One of the court nobles at the head of the sonnō faction. And I had finally made him understand that jōi is impossible!
+Salah seorang bangsawan istana pemimpin faksi sonnō. Dan aku baru saja membuatnya paham bahwa jōi itu mustahil!
 
 @111
-...Why?
+...Kenapa?
 
 @112
-To the radical jōi men, I suppose it felt like betrayal. Damn it, why are there so many fools!
+Bagi kaum jōi radikal, mungkin itu terasa seperti pengkhianatan. Sial, kenapa orang bodoh begitu banyak!
 
 @114
-Um...
+Ehm...
 
 @116
-What's that palanquin that's been following us?
+Tandu apa itu yang mengikuti kita?
 
 @117
-You'll see soon enough.
+Kau akan segera tahu.
 
 @118
-Oh, Kaishū! Show me the Black Ships at once!
+Oh, Kaishū! Tunjukkan Kapal Hitam itu sekarang!
 
 @119
-It's just ahead, my lord.
+Sebentar lagi, Tuanku.
 
 @120
-...Show me? A court noble?
+...Menunjukkan? Seorang bangsawan istana?
 
 @121
-Lord Anegakōji Kintomo. The jōi radicals look up to him as one of their leaders.
+Tuan Anegakōji Kintomo. Kaum radikal jōi memandangnya sebagai salah satu pemimpin mereka.
 
 @122
-The one Chōshū and Takechi and the rest rally around?
+Yang dijadikan tumpuan Chōshū, Takechi, dan yang lain?
 
 @123
-Who is that samurai?
+Samurai itu siapa?
 
 @124
-This is Sakamoto Ryōma, my lord. He will be head of the school at the new naval school in Kōbe.
+Ini Sakamoto Ryōma, Tuanku. Ia akan menjadi kepala sekolah di sekolah angkatan laut baru di Kōbe.
 
 @125
-Ohoho, is that so.
+Ohoho, begitukah.
 
 @126
-There, that is a Black Ship.
+Itu, itulah Kapal Hitam.
 
 @127
-O-oh! H-h-huge, isn't it!!
+O-oh! B-b-besar sekali!!
 
 @128
-Let us board at once.
+Mari kita naik sekarang.
 
 @129
-How dreadful! It is nothing like what I imagined, truly enormous!
+Mengerikan! Sama sekali tak seperti bayanganku, sungguh raksasa!
 
 @130
-The foreign powers have a hundred, two hundred such ships, my lord.
+Kekuatan asing punya seratus, dua ratus kapal seperti ini, Tuanku.
 
 @131
-Tr-truly?!
+B-benarkah?!
 
 @132
-Truly. And several such nations have their eyes on our country.
+Benar. Dan beberapa negeri seperti itu mengincar negeri kita.
 
 @133
-...Then if the shogunate carried out jōi as Chōshū says...
+...Kalau begitu bila keshogunan melaksanakan jōi seperti kata Chōshū...
 
 @134
-Our country would be blown to pieces.
+Negeri kita akan terkoyak-koyak.
 
 @135
-Wh-what!
+A-apa!
 
 @136
-With the strength of the shogunate and the lords today, jōi is quite impossible.
+Dengan kekuatan keshogunan dan para tuan hari ini, jōi sama sekali mustahil.
 
 @138
-To stand against them, we must have a navy of our own.
+Untuk menghadapi mereka, kita harus punya angkatan laut sendiri.
 
 @139
-I understand now. The jōi faction talked me round into a dreadful mistake. My eyes are open now.
+Aku paham sekarang. Faksi jōi membujukku ke dalam kesalahan yang mengerikan. Mataku kini terbuka.
 
 @140
-I beg you, my lord, to hold back the imperial order commanding the shogunate to carry out jōi.
+Kumohon, Tuanku, tahanlah maklumat kaisar yang memerintahkan keshogunan melaksanakan jōi.
 
 @141
-Understood. I was nearly the ruin of this country.
+Mengerti. Aku hampir menjadi perusak negeri ini.
 
 @210
-My father was a doctor. He was so devoted to the imperial cause that the shogunate inspectors arrested him in the Ansei Purge and he died in prison.
+Ayahku seorang tabib. Ia begitu mengabdi pada perkara kaisar sehingga pengawas keshogunan menangkapnya dalam Pembersihan Ansei dan ia meninggal di penjara.
 
 @213
-Oh dear!
+Astaga!
 
 @245
 Ryōma!
@@ -380,308 +380,308 @@ Ryōma!
 Hisamoto-san.
 
 @247
-A letter's come for you from Katsura-san of Chōshū.
+Ada surat untukmu dari Katsura-san dari Chōshū.
 
 @248
-From Katsura-san?
+Dari Katsura-san?
 
 @249
-Are you acquainted with him?
+Kau kenal dia?
 
 @250
-He's a friend.
+Ia kawan.
 
 @251
-What?! Friends with Katsura-san himself? I envy you!
+Apa?! Berteman dengan Katsura-san sendiri? Aku iri!
 
 @252
-...Let me see.
+...Biar kulihat.
 
 @254
-Our Chōshū has at last carried out jōi. From the Shimonoseki batteries we fired indiscriminately on the foreign fleets. Ike Kurata-dono of your domain fought bravely alongside us--
+Chōshū kami akhirnya melaksanakan jōi. Dari baterai Shimonoseki kami menembaki armada asing tanpa pandang bulu. Ike Kurata-dono dari hanmu bertempur dengan gagah bersama kami--
 
 @255
-So Kurata fled Tosa and is in Chōshū too?
+Jadi Kurata lari dari Tosa dan ada di Chōshū juga?
 
 @256
---But we were soon made to feel, painfully, that it was utter folly.
+--Tapi kami segera dibuat merasakan, dengan pedih, bahwa itu kebodohan belaka.
 
 @257
-The American and French fleets began reprisals at once, the Shimonoseki batteries were smashed to pieces, and the Chōshū fleet suffered devastating blows.
+Armada Amerika dan Prancis segera membalas, baterai Shimonoseki dihancurkan, dan armada Chōshū menderita pukulan hebat.
 
 @258
-Yet once lit, the jōi fever of the Chōshū people shows no sign of cooling, and they seem ready to fight until the domain itself perishes.
+Namun sekali menyala, demam jōi rakyat Chōshū tak menunjukkan tanda mereda, dan mereka tampaknya siap bertempur sampai han itu sendiri binasa.
 
 @259
-Sakamoto-kun. It seems the time has come for us of the sonnō-jōi faction to change our thinking completely.
+Sakamoto-kun. Tampaknya tibalah waktunya bagi kami, faksi sonnō-jōi, mengubah pikiran sepenuhnya.
 
 @260
 Katsura Kogorō
 
 @261
-Katsu-sensei was right. Jōi will only succeed after Japan has built up more strength.
+Katsu-sensei benar. Jōi hanya akan berhasil setelah Jepang membangun kekuatan yang lebih besar.
 
 @262
-Have you seen Nakaoka?
+Kau sudah melihat Nakaoka?
 
 @264
-I hear he's been looking for me...
+Kudengar ia mencariku...
 
 @265
-T-terrible news!
+K-kabar buruk!
 
 @267
-Oh, Ryōma, you're here too! Ryōma! Something awful has happened!
+Oh, Ryōma, kau juga di sini! Ryōma! Sesuatu yang mengerikan terjadi!
 
 @269
-Hirai-san has been seized by the domain officials and sent back home!
+Hirai-san ditangkap petugas han dan dikirim pulang!
 
 @270
-Why Shūjirō?!
+Kenapa Shūjirō?!
 
 @271
-Lord Yōdō has come up to Kyōto!
+Tuan Yōdō telah naik ke Kyōto!
 
 @272
-I see... Damn it! So we did earn his wrath!
+Begitu... Sial! Jadi kita benar-benar memancing murkanya!
 
 @274
-...It's a long story.
+...Ceritanya panjang.
 
 @275
-Lord Yōdō preached loyalty to the Emperor, but at heart he was always for the shogunate. And he couldn't stand gōshi preaching loyalty and swaying the domain's government.
+Tuan Yōdō mengkhotbahkan kesetiaan pada Kaisar, tapi di hatinya ia selalu pro keshogunan. Dan ia tak tahan gōshi mengkhotbahkan kesetiaan dan menggeser pemerintahan han.
 
 @276
-Shūjirō and the others got a decree from the Court without Lord Yōdō's leave and used it to force Tosa into the imperial cause.
+Shūjirō dan yang lain mendapat dekret dari Istana tanpa izin Tuan Yōdō dan memakainya untuk memaksa Tosa ke pihak kaisar.
 
 @277
-His lordship's patience must have snapped at last. He gave the order to arrest every last one involved... that's how it is.
+Kesabaran Tuanku pasti akhirnya habis. Ia memberi perintah menangkap setiap orang yang terlibat... begitulah.
 
 @278
-Then Shūjirō is...!
+Jadi Shūjirō...!
 
 @279
-Yes... They say he was ordered to commit seppuku at once.
+Ya... Kata mereka ia diperintahkan seppuku seketika.
 
 @280
-What?! What did you say?! How cruel...!
+Apa?! Apa katamu?! Betapa kejam...!
 
 @281
-We of the Loyalist Party are in danger too. To Lord Yōdō we're hated enemies.
+Kami dari Partai Loyalis pun dalam bahaya. Bagi Tuan Yōdō kami musuh yang dibenci.
 
 @282
-Takechi-sensei has been sent back to Tosa as well.
+Takechi-sensei pun telah dikirim pulang ke Tosa.
 
 @284
-The sensei is known to the court nobles and to Satsuma and Chōshū. They surely can't pin a crime on him.
+Sensei dikenal para bangsawan istana dan Satsuma serta Chōshū. Mereka pasti tak bisa menjeratnya dengan tuduhan.
 
 @285
-Who can say?! Ah, has the loyalist movement in Tosa come this far only to be crushed?
+Siapa tahu?! Ah, apakah gerakan loyalis di Tosa sampai sejauh ini hanya untuk dihancurkan?
 
 @286
-Gh...! Shūjirō... Shūjirō is dead?! Why?! Why did Shūjirō have to be killed?!
+Gh...! Shūjirō... Shūjirō mati?! Kenapa?! Kenapa Shūjirō harus dibunuh?!
 
 @288
-My brother! My brother!
+Kakakku! Kakakku!
 
 @289
-...I heard.
+...Kudengar.
 
 @290
-I... I don't know what to do!
+Aku... aku tak tahu harus berbuat apa!
 
 @292
-The lady I serve is the sister of Lord Yōdō, who put my brother to death! Of course, I bear her no grudge. But... I can't go on as before...
+Nona yang kuwakili adalah adik Tuan Yōdō, yang membunuh kakakku! Tentu saja aku tak menaruh dendam padanya. Tapi... aku tak bisa melanjutkan seperti sebelumnya...
 
 @295
 Hm?!
 
 @296
-Ryōma-san... give me... something to eat...
+Ryōma-san... beri aku... sesuatu untuk dimakan...
 
 @297
-Kurata! What happened to you?!
+Kurata! Apa yang terjadi padamu?!
 
 @298
-Gobble, munch munch, gulp gulp.
+Hap, nyam nyam, gluk gluk.
 
 @299
-What happened? What became of the Tenchūgumi?
+Apa yang terjadi? Bagaimana Tenchūgumi?
 
 @300
-What happened? I heard you were in Chōshū.
+Apa yang terjadi? Kudengar kau di Chōshū.
 
 @301
-Gobble... When I heard the Emperor would make a progress to Yamato... mnf... I talked it over with Yoshimura Toratarō, Nasu Shingo, Yasuoka and the others.
+Hap... Saat kudengar Kaisar akan melakukan perjalanan ke Yamato... mnf... aku membicarakannya dengan Yoshimura Toratarō, Nasu Shingo, Yasuoka, dan yang lain.
 
 @302
-All of you together, then.
+Jadi kalian semua bersama.
 
 @303
-Ahead of the progress, we rōnin would raise an army, glug... and welcome the Emperor at Gojō in Yamato, that was our plan.
+Mendahului perjalanan itu, kami rōnin akan mengangkat pasukan, gluk... dan menyambut Kaisar di Gojō, Yamato, itulah rencana kami.
 
 @305
-We rose, but slurp... at the same moment there was a coup in Kyōto and the Union of Court and Shogunate faction seized power.
+Kami bangkit, tapi seruput... pada saat yang sama terjadi kudeta di Kyōto dan faksi Persatuan Istana-Keshogunan merebut kekuasaan.
 
 @307
-Of course the Yamato progress was cancelled. We couldn't turn back now, so we fought the armies of the domains sent to put us down...
+Tentu perjalanan ke Yamato dibatalkan. Kami tak bisa mundur, jadi kami bertempur melawan pasukan han yang dikirim menumpas kami...
 
 @308
-Gh... w-wiped out!
+Gh... d-dimusnahkan!
 
 @310
-Yoshimura-san, Shingo-san, Yasuoka-san... uh, uuh... they all d-died magnificent deaths in battle!
+Yoshimura-san, Shingo-san, Yasuoka-san... uh, uuh... mereka semua mati dengan gagah di medan perang!
 
 @311
-How terrible...
+Betapa mengerikan...
 
 @313
-What will you do now?
+Apa yang akan kau lakukan sekarang?
 
 @314
-Back to Chōshū. And one day I'll avenge them all!
+Kembali ke Chōshū. Dan suatu hari akan kubalas semuanya!
 
 @317
 Kaho-san.
 
 @318
-It's hopeless! The flame of loyalty has gone out!
+Sia-sia! Api kesetiaan telah padam!
 
 @320
-Satsuma betrayed us! They joined hands with the shogunate and Aizu and drove Chōshū out of Kyōto!
+Satsuma mengkhianati kami! Mereka bergandengan tangan dengan keshogunan dan Aizu dan mengusir Chōshū dari Kyōto!
 
 @321
-I can't follow that. Explain it properly.
+Aku tak bisa menerima itu. Jelaskan dengan benar.
 
 @322
-Satsuma had long been alarmed by Chōshū's manoeuvring at the Court.
+Satsuma sudah lama gelisah oleh gerak-gerik Chōshū di Istana.
 
 @323
-They feared that once the shogunate was overthrown, Chōshū would control everything at Court and in time a Mōri shogunate would arise...
+Mereka takut bila keshogunan runtuh, Chōshū akan menguasai segalanya di Istana dan lama-lama muncul keshogunan Mōri...
 
 @324
-Ridiculous!
+Konyol!
 
 @325
-Everyone knows how badly Chōshū and Satsuma get along. On top of that, Chōshū's monopolising ways in Kyōto seem to have left Satsuma uneasy.
+Semua orang tahu betapa buruknya hubungan Chōshū dan Satsuma. Lebih dari itu, cara Chōshū memonopoli Kyōto tampaknya membuat Satsuma gelisah.
 
 @326
-First the Teradaya, and now Satsuma has changed its mind and ruined the sonnō-jōi faction again!
+Pertama Teradaya, kini Satsuma berubah pikiran dan menghancurkan faksi sonnō-jōi lagi!
 
 @327
-His Majesty disliked foreigners, but he opposed Chōshū's radical talk of overthrowing the shogunate. So he leaned toward Satsuma, which takes the more moderate line.
+Yang Mulia tak menyukai orang asing, tapi ia menentang omongan radikal Chōshū soal meruntuhkan keshogunan. Jadi ia condong ke Satsuma yang lebih moderat.
 
 @328
-The loyalist movement in Tosa has failed, and Chōshū is completely isolated.
+Gerakan loyalis di Tosa telah gagal, dan Chōshū sepenuhnya terisolasi.
 
 @329
-The Chōshū troops were ordered out of Kyōto, and the sonnō-jōi court nobles, Lord Sanjō foremost among them, have all fled to Chōshū.
+Pasukan Chōshū diperintahkan keluar dari Kyōto, dan para bangsawan istana sonnō-jōi, dengan Tuan Sanjō di depan, semuanya lari ke Chōshū.
 
 @330
-What will you do, Kaho-san?
+Apa yang akan kau lakukan, Kaho-san?
 
 @331
-Now that my brother has been condemned and is already dead, I have no choice but to go home to Tosa...
+Karena kakakku sudah dijatuhi hukuman dan sudah mati, aku tak punya pilihan selain pulang ke Tosa...
 
 @332
-"I see"\n"Don't do it"
+"Begitu"\n"Jangan lakukan"
 
 @333
-...Kyōto will feel very lonely all at once.
+...Kyōto akan terasa sangat sepi sekaligus.
 
 @334
-Sakamoto-sama. Carry out the wish my brother could not fulfil.
+Sakamoto-sama. Wujudkanlah keinginan yang tak sempat dicapai kakakku.
 
 @335
-I know. I'll bring the shogunate down one day, you have my word!
+Aku tahu. Akan kujatuhkan keshogunan suatu hari, kujanjikan!
 
 @336
-Thank you... Then, take care.
+Terima kasih... Kalau begitu, hati-hati.
 
 @337
-...Your brother was a fine man. Even back in Tosa, you can hold your head high.
+...Kakakmu lelaki yang hebat. Bahkan di Tosa pun, kau bisa menegakkan kepalamu.
 
 @339
-What will you do back home? You'll only have to hang your head there.
+Apa yang akan kau lakukan di kampung? Kau hanya akan menundukkan kepala di sana.
 
 @340
-But I don't know what to do...
+Tapi aku tak tahu harus berbuat apa...
 
 @341
-It's for you to decide. Weren't you a shishi, Kaho-san?
+Itu untukmu yang memutuskan. Bukankah kau shishi, Kaho-san?
 
 @343
-I'm racing about to bring down the shogunate and save Japan too. Whatever people say, I mean to see it through my own way.
+Aku pun berkeliling untuk meruntuhkan keshogunan dan menyelamatkan Jepang. Apa pun kata orang, akan kuwujudkan dengan caraku sendiri.
 
 @344
-...That's right. I came to Kyōto for the imperial cause, and I've worked for it until today.
+...Benar. Aku datang ke Kyōto demi perkara kaisar, dan aku telah berjuang untuknya sampai hari ini.
 
 @345
-I'll follow Lord Sanjō to Chōshū and protect him!
+Aku akan mengikuti Tuan Sanjō ke Chōshū dan melindunginya!
 
 @346
-Good. Now that the Emperor has turned pro-shogunate, they're the only ones the anti-shogunate side can rally around!
+Bagus. Karena Kaisar telah berpihak ke keshogunan, merekalah satu-satunya yang bisa dijadikan tumpuan pihak anti-keshogunan!
 
 @347
-Thank you. Then I must hurry after Lord Sanjō.
+Terima kasih. Kalau begitu aku harus segera menyusul Tuan Sanjō.
 
 @348
-Don't do anything rash.
+Jangan berbuat nekat.
 
 @349
-You too, Sakamoto-sama...
+Kau juga, Sakamoto-sama...
 
 @351
 ...Ah! Manjūya!
 
 @353
-It's me. Manjūya, from the manjū shop.
+Ini aku. Manjūya, dari toko manjū.
 
 @354
 Chōjirō?!
 
 @355
-Yes, sir!
+Ya, Tuan!
 
 @356
-What brings you here?
+Ada apa kau ke sini?
 
 @357
-Katsu-sensei says the naval school in Kōbe is ready, and you're to come at once.
+Katsu-sensei bilang sekolah angkatan laut di Kōbe sudah siap, dan kau harus segera datang.
 
 @358
-It's finished already?! ...Hm? Why are you here?
+Sudah selesai?! ...Hm? Kenapa kau yang ke sini?
 
 @359
-Hehehe, I've joined the naval school too.
+Hehehe, aku juga sudah masuk sekolah angkatan laut.
 
 @360
-Is that so! Let's work together!
+Begitukah! Mari kita bekerja sama!
 
 @362
 ...Ah! Manjūya!
 
 @364
-It's me. Manjūya, from the manjū shop.
+Ini aku. Manjūya, dari toko manjū.
 
 @365
 Chōjirō?!
 
 @366
-Yes, sir!
+Ya, Tuan!
 
 @367
-What brings you here?
+Ada apa kau ke sini?
 
 @368
-Katsu-sensei says the naval school in Kōbe is ready, and you're to come at once.
+Katsu-sensei bilang sekolah angkatan laut di Kōbe sudah siap, dan kau harus segera datang.
 
 @369
-It's finally finished! ...Hm? Why are you here?
+Akhirnya selesai! ...Hm? Kenapa kau yang ke sini?
 
 @370
-Hehehe, I've joined the naval school too.
+Hehehe, aku juga sudah masuk sekolah angkatan laut.
 
 @371
-Is that so! Let's work together!
+Begitukah! Mari kita bekerja sama!
 
