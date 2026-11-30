@@ -5,361 +5,361 @@ Ah, Sakamoto-kun.
 Katsura-san.
 
 @2
-Well? If you're free, how about a drink?
+Nah? Kalau kau senggang, bagaimana kalau kita minum?
 
 @3
-"Sounds good"\n"Better not"
+"Boleh juga"\n"Sebaiknya tidak"
 
 @4
-I'm not in the mood.
+Aku sedang tak ingin.
 
 @5
-I see. Then another time.
+Begitu. Kalau begitu lain waktu.
 
 @6
-Now that's the spirit!
+Nah, begitu dong!
 
 @7
-You were born in Tosa, weren't you, Sakamoto-kun? What sort of place is it?
+Kau lahir di Tosa, bukan, Sakamoto-kun? Tempat seperti apa itu?
 
 @8
-A country backwater full of rough sorts, that's what. Tosa men drink so much they share the title of Japan's best with Satsuma, I reckon.
+Daerah terpencil yang penuh orang kasar, itu dia. Orang Tosa minum begitu banyak sampai berbagi gelar terbaik se-Jepang dengan Satsuma, kurasa.
 
 @9
-It must be full of mighty heroes.
+Pasti penuh pahlawan perkasa.
 
 @10
-But they're far too simple-minded. The gōshi especially.
+Tapi mereka terlalu polos. Terutama para gōshi.
 
 @11
-Gōshi... their ancestors served Lord Chōsokabe in the Sengoku age, didn't they?
+Gōshi... nenek moyang mereka mengabdi pada Tuan Chōsokabe di zaman Sengoku, bukan?
 
 @12
-In their hearts they're still the ichiryō gusoku country warriors. They still bear a grudge over Sekigahara.
+Di hati mereka masih petani-prajurit ichiryō gusoku. Mereka masih menyimpan dendam soal Sekigahara.
 
 @13
-Lord Mōri was on the Western side too, so Chōshū men hold the same grudge over Sekigahara.
+Tuan Mōri pun di pihak Barat, jadi orang Chōshū menyimpan dendam yang sama atas Sekigahara.
 
 @14
-No, it's different. In Chōshū, upper samurai and gōshi alike are true Mōri retainers.
+Tidak, lain. Di Chōshū, samurai atas maupun gōshi sama-sama pengikut Mōri sejati.
 
 @15
-Tosa was land the Eastern Tokugawa handed to the Yamauchi. So the Yamauchi upper samurai strut around lording it over us, and treat us gōshi as less than human.
+Tosa adalah tanah yang diberikan Tokugawa pihak Timur kepada Yamauchi. Jadi para samurai atas Yamauchi berjalan angkuh menindih kami, dan menganggap kami gōshi lebih rendah dari manusia.
 
 @16
-Complicated household affairs, then.
+Jadi urusan rumah tangga yang rumit.
 
 @17
-So you mean to probe the state of Tosa, do you? I'd better hear about Chōshū too, or I'll have done all the talking for nothing.
+Jadi maksudmu menyelidiki keadaan Tosa, ya? Sebaiknya aku pun mendengar soal Chōshū, kalau tidak semua bicaraku sia-sia.
 
 @18
-Ha ha ha, so be it. Then it is my turn to speak of our domain's future. Hm? Wait a moment.
+Ha ha ha, baiklah. Kalau begitu giliranku bicara soal masa depan han kami. Hm? Tunggu sebentar.
 
 @19
-Ah, Katsura-kun! So you're here!
+Ah, Katsura-kun! Ternyata kau di sini!
 
 @20
 Oh, Kusaka-kun.
 
 @21
-Hm? And who is this gentleman?
+Hm? Dan siapa gerangan orang ini?
 
 @22
-This is Sakamoto Ryōma-dono of Tosa. He is a patriot, too.
+Ini Sakamoto Ryōma-dono dari Tosa. Ia pun seorang patriot.
 
 @23
-Is that so. I am Kusaka Genzui. Katsura-san and I studied together under Shōin-sensei.
+Begitukah. Aku Kusaka Genzui. Katsura-san dan aku sama-sama belajar pada Shōin-sensei.
 
 @24
-"Who is Shōin-sensei?"\n"Go on with your story"
+"Siapa Shōin-sensei?"\n"Lanjutkan ceritamu"
 
 @25
-Who is Shōin-sensei?
+Siapa Shōin-sensei?
 
 @26
-Yoshida Shōin-sensei. He is our teacher.
+Yoshida Shōin-sensei. Dialah guru kami.
 
 @27
-A shishi must remember this man's name.
+Seorang shishi harus mengingat nama orang ini.
 
 @28
-Even before Perry's arrival he studied the threat of the foreigners, and he teaches that Japan must unite all its strength to face the great powers.
+Bahkan sebelum kedatangan Perry ia telah mengkaji ancaman orang asing, dan ia mengajarkan bahwa Jepang harus menyatukan seluruh kekuatannya untuk menghadapi kekuatan besar.
 
 @29
-Well, I never!
+Wah, baru kudengar!
 
 @30
-Yet he tried to stow away on Perry's Black Ship to go abroad, and was seized by the shogunate and condemned.
+Namun ia mencoba menyelinap ke Kapal Hitam Perry untuk pergi ke luar negeri, lalu ditangkap keshogunan dan dijatuhi hukuman.
 
 @31
-It all came from the sensei's single-minded belief that we must know the enemy...
+Semua itu berasal dari keyakinan tunggal sang guru bahwa kita harus mengenal musuh...
 
 @32
-Even so, though he is confined to his house, our lord has let him open the Shōka Sonjuku back home, and there he shows us the road this country must take.
+Meski begitu, walau ia dikurung di rumah, tuan kami mengizinkannya membuka Shōka Sonjuku di kampung halaman, dan di sana ia menunjukkan jalan yang harus ditempuh negeri ini.
 
 @33
-What a remarkable man...
+Orang yang luar biasa...
 
 @34
-Pleased to meet you... now, about that story...
+Senang berkenalan... nah, soal cerita tadi...
 
 @35
-Ah, yes. We were speaking of our domain.
+Ah, ya. Kita sedang bicara soal han kami.
 
 @36
-Shōin-sensei says that from now on Chōshū will aim to realise "sonnō jōi".
+Shōin-sensei berkata mulai sekarang Chōshū akan menuju terwujudnya "sonnō jōi".
 
 @37
-"What is sonnō?"\n"Indeed"
+"Apa itu sonnō?"\n"Memang"
 
 @38
-I understand jōi... but what's this "sonnō" you speak of?
+Aku paham jōi... tapi apa "sonnō" yang kau sebut?
 
 @39
-Revering the sovereign... with all respect, it means honouring His Majesty the Emperor.
+Menghormati sang penguasa... dengan segala hormat, artinya memuliakan Yang Mulia Kaisar.
 
 @40
 ?
 
 @41
-After all, the sovereign of Japan is Emperor Kōmei. The shogunate merely holds a commission from the Court for government and military affairs.
+Lagipula, penguasa Jepang adalah Kaisar Kōmei. Keshogunan hanya memegang mandat dari Istana untuk urusan pemerintahan dan militer.
 
 @42
-You mean the shōgun is not the head of Japan?
+Maksudmu shōgun bukan kepala Jepang?
 
 @43
-Keep your voice down. Of course real power rests with the shōgun. But the shōgun is, in the end, the Emperor's subject, and it is only natural for a subject to honour his sovereign.
+Kecilkan suaramu. Tentu kekuasaan nyata ada pada shōgun. Tapi shōgun tetap hamba Kaisar, dan wajar seorang hamba memuliakan tuannya.
 
 @44
-So Chōshū means to put the Emperor first, is that it?
+Jadi Chōshū hendak mengutamakan Kaisar, begitu?
 
 @45
-That's right.
+Betul.
 
 @46
-The Emperor hates foreigners with all his heart. His will is for jōi, yet the shogunate's policy ignores it completely.
+Kaisar membenci orang asing sepenuh hati. Kehendaknya adalah jōi, namun kebijakan keshogunan sama sekali mengabaikannya.
 
 @47
-Chōshū intends to press the shogunate, as a whole domain, to carry out jōi without fail.
+Chōshū berniat mendesak keshogunan, sebagai satu han utuh, agar menjalankan jōi tanpa gagal.
 
 @48
-"Wonderful!"\n"That's dangerous"
+"Luar biasa!"\n"Itu berbahaya"
 
 @49
-Haa! Amazing! Amazing, this land of Chōshū!
+Haa! Hebat! Hebat, tanah Chōshū ini!
 
 @50
-I told you to keep your voice down!
+Sudah kubilang kecilkan suaramu!
 
 @51
-A tozama daimyō, with his whole domain, giving the shogunate his opinion. This is a grave matter indeed.
+Seorang daimyō tozama, bersama seluruh han-nya, menyampaikan pendapat kepada keshogunan. Ini perkara berat.
 
 @52
-The sensei says the shogunate, grown used to nearly three hundred years of peace, has gone soft.
+Kata sang guru, keshogunan yang terbiasa hampir tiga ratus tahun damai telah melembek.
 
 @53
-The shogunate gone soft? A fearsome thing to say. I'd like to meet this sensei once...
+Keshogunan melembek? Ucapan yang menakutkan. Aku ingin bertemu guru itu sekali...
 
 @54
-At last, the time has come for us young shishi.
+Akhirnya, tibalah waktunya bagi kami, para shishi muda.
 
 @55
-Sakamoto-kun! Can you stand by in silence while Japan is devoured by foreign powers? We must do something!
+Sakamoto-kun! Bisakah kau berdiam diri sementara Jepang dilahap kekuatan asing? Kita harus berbuat sesuatu!
 
 @56
-You're a fine man!
+Kau orang yang baik!
 
 @57
-...Preaching to stubborn heads is pointless. If things go wrong, all you get for your trouble is punishment.
+...Menasihati kepala batu itu sia-sia. Kalau keliru, yang kau dapat hanya hukuman.
 
 @58
-We can't leave it at that.
+Kita tak bisa membiarkannya begitu.
 
 @59
-Sakamoto-kun! Can you stand by in silence while Japan is devoured by foreign powers? We must do something!
+Sakamoto-kun! Bisakah kau berdiam diri sementara Jepang dilahap kekuatan asing? Kita harus berbuat sesuatu!
 
 @60
-Well, that's true, but...
+Yah, itu benar, tapi...
 
 @61
-Hm, I may have drunk too much. Shall we go home?
+Hm, sepertinya aku kebanyakan minum. Mau pulang?
 
 @62
-Sponge off Katsura\nSplit the bill
+Menumpang pada Katsura\nBagi tagihan
 
 @63
-This is on you, isn't it?
+Ini tanggunganmu, bukan?
 
 @64
-Why should I be the one to pay?
+Kenapa aku yang harus membayar?
 
 @65
-It's only reasonable that whoever invites pays.
+Wajar bila yang mengundang yang membayar.
 
 @66
-Hm, reasonable, is it? Then I suppose I'll pay.
+Hm, wajar, ya? Kalau begitu kurasa aku yang bayar.
 
 @67
-Well then, until we meet again.
+Kalau begitu, sampai jumpa lagi.
 
 @68
-Ryō-san, got a moment?
+Ryō-san, ada waktu sebentar?
 
 @69
 ?
 
 @70
-Do you know who has just become Tairō of the shogunate?
+Kau tahu siapa yang baru menjadi Tairō keshogunan?
 
 @71
-"No idea"\n"I do"
+"Tak tahu"\n"Tahu"
 
 @72
-Not a clue.
+Tak tahu sama sekali.
 
 @73
-Ii Naosuke, the lord of Hikone Domain.
+Ii Naosuke, tuan Han Hikone.
 
 @74
-Ii something-or-other...
+Ii sesuatu...
 
 @75
-Right, Ii Naosuke. The lord of Hikone Domain.
+Benar, Ii Naosuke. Tuan Han Hikone.
 
 @76
-What about him?
+Memangnya kenapa?
 
 @77
-He's a real villain. A man utterly unlike the timid councillors we've had until now.
+Ia penjahat betulan. Orang yang sama sekali berbeda dari para penasihat penakut yang ada selama ini.
 
 @78
-Sounds good to me.
+Bagiku kedengarannya bagus.
 
 @79
-Not so fast. He's crushing the opposition and means to force the opening of the country.
+Jangan cepat. Ia menindas lawan dan berniat memaksakan pembukaan negeri.
 
 @80
-So he's of the open-country faction.
+Jadi ia dari faksi buka negeri.
 
 @81
-No, that's not it. This Ii fellow isn't acting out of concern for where this country is headed.
+Bukan itu. Si Ii ini tidak bertindak karena memikirkan arah negeri.
 
 @82
-What do you mean?
+Maksudmu apa?
 
 @83
-He's a pure shogunate supremacist. Whatever the shogunate decides is absolutely right. So it's "open the country", and that's all. He won't tolerate a single objection, that's the long and short of it.
+Ia pengagum mutlak keshogunan. Apa pun yang diputuskan keshogunan pasti benar. Jadi "buka negeri", titik. Ia tak akan menoleransi satu bantahan pun, itulah intinya.
 
 @84
-A nasty piece of work.
+Orang yang menyebalkan.
 
 @85
-Worse still. His Highness is gravely ill and an heir must be chosen, but he has no child.
+Lebih buruk lagi. Baginda sedang sakit berat dan pewaris harus dipilih, tapi ia tak punya anak.
 
 @86
 Hmm.
 
 @87
-In that case, custom is to take the shōgun from one of the Three Houses, Owari, Kishū and Mito. But Iemochi of Kishū, who has the right, is still only ten and sickly besides.
+Kalau begitu, kebiasaannya mengambil shōgun dari salah satu Tiga Rumah: Owari, Kishū, dan Mito. Tapi Iemochi dari Kishū, yang berhak, masih sepuluh tahun dan lemah pula.
 
 @88
-When no suitable man can be found among the Three Houses, candidates are put forward from the Three Lords, Tayasu, Shimizu and Hitotsubashi. So voices rose for Hitotsubashi Yoshinobu, renowned for his wisdom, as the next shōgun.
+Bila tak ada orang yang layak di antara Tiga Rumah, calon diajukan dari Tiga Tuan: Tayasu, Shimizu, dan Hitotsubashi. Maka muncul suara untuk Hitotsubashi Yoshinobu, termasyhur karena kebijaksanaannya, sebagai shōgun berikutnya.
 
 @89
-"Hold on a moment"\n"And then?"
+"Tunggu dulu"\n"Lalu?"
 
 @90
-Hold on a moment, let's skip the hard stuff. I get the gist. In short, Ii ignores those voices and says the lord of Kishū, with his better blood, should be the heir. Is that it?
+Tunggu dulu, lewati yang sulit-sulit. Aku paham intinya. Singkatnya, Ii mengabaikan suara itu dan berkata tuan Kishū, dengan darahnya yang lebih baik, yang harus menjadi pewaris. Begitu?
 
 @91
 !
 
 @92
-...How did you know?
+...Bagaimana kau tahu?
 
 @93
-It's not hard to see.
+Tidak sulit dilihat.
 
 @94
-You're a strange man, Ryō-san...
+Kau orang yang aneh, Ryō-san...
 
 @95
-You're against it, Jū-san?
+Kau menentangnya, Jū-san?
 
 @96
-And then?
+Lalu?
 
 @97
-But Ii is a stubborn conservative. He says an heir with blood closer to the shōgun is better, and means to force Yoshitomi of Kishū into the post.
+Tapi Ii konservatif keras kepala. Ia berkata pewaris yang darahnya lebih dekat ke shōgun lebih baik, dan berniat memaksakan Yoshitomi dari Kishū ke jabatan itu.
 
 @98
-But that lord of Kishū is young and frail... isn't he?
+Tapi tuan Kishū itu masih muda dan lemah... bukan?
 
 @99
-Yes. In the old days of peace it might do, but in these turbulent times we need a brilliant ruler. This is no time to be talking about Tokugawa bloodlines.
+Ya. Di masa damai dahulu mungkin bisa, tapi di zaman bergelora ini kita butuh penguasa cemerlang. Bukan waktunya bicara garis darah Tokugawa.
 
 @100
-"True"\n"No"
+"Benar"\n"Tidak"
 
 @101
-Indeed.
+Memang.
 
 @102
-That is for the high and mighty to worry about. We'd best not stick our necks in.
+Itu urusan orang-orang besar. Sebaiknya kita tak ikut campur.
 
 @103
-Ryōma, good to run into you. Have you a moment?
+Ryōma, kebetulan bertemu. Ada waktu sebentar?
 
 @105
-I'm just on my way for a drink. Care to join me?
+Aku baru mau pergi minum. Mau ikut?
 
 @106
-"Let's go"\n"No, thanks"
+"Ayo"\n"Tidak, terima kasih"
 
 @107
-Sorry. I have business today.
+Maaf. Hari ini ada urusan.
 
 @108
-I see. No, that's fine. See you.
+Begitu. Tidak, tak apa. Sampai jumpa.
 
 @109
-Of course.
+Tentu.
 
 @110
-Let me introduce you. This is Nakaoka Shintarō, from the same province as us.
+Biar kuperkenalkan. Ini Nakaoka Shintarō, dari provinsi yang sama dengan kita.
 
 @111
-Pleased to meet you.
+Senang berkenalan.
 
 @113
 Eh? Nakaoka-kun?
 
 @114
-...Pleased to meet you.
+...Senang berkenalan.
 
 @115
-Don't take offence, Ryōma. That's how he is.
+Jangan tersinggung, Ryōma. Memang begitu sifatnya.
 
 @116
 Oh? Takechi-san.
 
 @117
-Oh, Izō, you're here too.
+Oh, Izō, kau juga di sini.
 
 @118
-By the way, what's this about? Wanting a drink all of a sudden?
+Ngomong-ngomong, ada apa ini? Tiba-tiba ingin minum?
 
 @119
-Listen. The shogunate has finally gone and done it.
+Dengar. Keshogunan akhirnya benar-benar melakukannya.
 
 @120
-Done what?
+Melakukan apa?
 
 @121
-The Treaty of Amity and Commerce with America. They say it has been signed.
+Perjanjian Persahabatan dan Perdagangan dengan Amerika. Kata orang sudah ditandatangani.
 
 @122
-What?!
+Apa?!
 
 @123
 Oh?
@@ -368,304 +368,304 @@ Oh?
 ??
 
 @125
-This is plainly an unequal treaty, and Japan gets the worse of it.
+Ini jelas perjanjian tak setara, dan Jepang yang dirugikan.
 
 @126
-What makes it unequal?
+Apa yang membuatnya tak setara?
 
 @127
-Take consular jurisdiction. Even if a foreigner breaks the law in Japan, our country cannot punish him.
+Ambil contoh yurisdiksi konsuler. Bahkan bila orang asing melanggar hukum di Jepang, negeri kita tak bisa menghukumnya.
 
 @128
-And if we commit a crime in America?
+Dan kalau kita berbuat kejahatan di Amerika?
 
 @129
-That is not the point of this treaty.
+Bukan itu inti perjanjian ini.
 
 @130
-That's one-sided!
+Itu sepihak!
 
 @131
-In short, the treaty was forced on us. There is more. We must provide settlements for foreigners trading in Japan.
+Singkatnya, perjanjian itu dipaksakan pada kita. Masih ada lagi. Kita harus menyediakan permukiman bagi orang asing yang berdagang di Jepang.
 
 @132
-That is... something like Dejima, then?
+Itu... semacam Dejima, ya?
 
 @133
-If it stopped at that, fine, but as trade grows they will demand ever more land. With the treaty as their shield, we can't refuse.
+Kalau berhenti di situ, tak apa, tapi seiring dagang tumbuh mereka akan menuntut tanah makin luas. Dengan perjanjian sebagai tameng, kita tak bisa menolak.
 
 @134
-And if we sign the same kind of treaties with other countries, not only America...
+Dan bila kita menandatangani perjanjian serupa dengan negeri lain, bukan hanya Amerika...
 
 @135
-This country will be whittled away bit by bit, and in the end turned into a colony of the foreigners!
+Negeri ini akan dikikis sedikit demi sedikit, dan akhirnya dijadikan jajahan orang asing!
 
 @136
-Well, that's about the size of it. Ryōma, this is a grave state of affairs.
+Yah, kira-kira begitulah. Ryōma, ini keadaan yang gawat.
 
 @137
-"Indeed"\n"Nothing we can do"
+"Memang"\n"Tak ada yang bisa kita lakukan"
 
 @138
-With such a gap in national strength, even the shogunate could not have held out.
+Dengan jurang kekuatan negeri sebesar itu, bahkan keshogunan pun tak mungkin bertahan.
 
 @139
-Sakamoto-san. Forgive my saying so, but you understand nothing!
+Sakamoto-san. Maafkan ucapanku, tapi kau tak paham apa-apa!
 
 @140
-Hey, Nakaoka-kun! Mind your tongue!
+Hei, Nakaoka-kun! Jaga mulutmu!
 
 @141
-No, I'll say it. Even if it meant war, they should have held out!
+Tidak, akan kukatakan. Meski harus perang, mereka seharusnya bertahan!
 
 @142
-Even if Japan loses?
+Meski Jepang kalah?
 
 @143
-That won't do. We must not lose.
+Itu tak boleh. Kita tak boleh kalah.
 
 @144
-Even if we die, we won't become slaves of foreigners!
+Meski kami mati, kami tak akan menjadi budak orang asing!
 
 @145
-...That, we must avoid...
+...Itu yang harus kita hindari...
 
 @146
-A treaty on unequal terms is no good. It means Japan stands below America.
+Perjanjian dengan syarat tak setara itu tak baik. Artinya Jepang berada di bawah Amerika.
 
 @147
-Exactly. In time the foreigners mean to make slaves of every Japanese.
+Tepat. Lama-lama orang asing berniat menjadikan setiap orang Jepang budak.
 
 @148
-I-I won't stand for it!
+A-aku tak akan membiarkannya!
 
 @149
-Ryōma! Let's do it! Even if the shogunate won't, we shall be the vanguard of jōi!
+Ryōma! Ayo kita lakukan! Meski keshogunan tak mau, kitalah barisan depan jōi!
 
 @150
-Right!
+Benar!
 
 @151
-...Do what, exactly?
+...Lakukan apa, tepatnya?
 
 @152
-I-I'll cut down every foreigner I see.
+A-akan kutabas setiap orang asing yang kulihat.
 
 @153
-That's always your answer, Izō.
+Itu selalu jawabanmu, Izō.
 
 @154
-That I don't know yet. I don't know, but I'll think of something. Even if we can't now, we are bound to find a way someday.
+Itu aku belum tahu. Belum tahu, tapi akan kupikirkan sesuatu. Meski sekarang belum bisa, suatu hari pasti kita temukan jalan.
 
 @155
-I intend to unite the gōshi of Tosa into one great force.
+Aku berniat menyatukan para gōshi Tosa menjadi satu kekuatan besar.
 
 @156
-A force?
+Kekuatan?
 
 @157
-Yes. The upper samurai of Tosa, fat on their high stipends, are frantic to protect their own interests, and not one of them thinks about the country.
+Ya. Samurai atas Tosa, yang gemuk oleh tunjangan tinggi, kalang kabut menjaga kepentingan sendiri, dan tak satu pun memikirkan negeri.
 
 @158
-T-the upper samurai, I'll cut them down!
+S-samurai atas, akan kutabas mereka!
 
 @159
-What we'll do with that force I don't know yet. But we gōshi who grieve for the country have no choice but to rise.
+Untuk apa kekuatan itu nanti, aku belum tahu. Tapi kami, para gōshi yang bersedih atas negeri, tak punya pilihan selain bangkit.
 
 @160
-Yes... we have to do it!
+Ya... kita harus melakukannya!
 
 @161
-I'll see this through, mark me. Ryōma, when the time comes I'll call on you too. Agreed?
+Akan kuselesaikan ini, ingat kata-kataku. Ryōma, saat waktunya tiba akan kupanggil kau juga. Sepakat?
 
 @162
-"Of course"\n"I'll think about it"
+"Tentu"\n"Akan kupikirkan"
 
 @163
-Of course!
+Tentu!
 
 @164
-Hmm... I'll think about it.
+Hmm... akan kupikirkan.
 
 @165
-...What an indecisive man!
+...Orang yang tak bisa memutuskan!
 
 @166
-Nakaoka-kun, mind your tongue!
+Nakaoka-kun, jaga mulutmu!
 
 @167
-No, I'll say it! Sakamoto-san, the Imperial Court is in danger, and what kind of samurai doesn't rise up now?
+Tidak, akan kukatakan! Sakamoto-san, Istana Kaisar dalam bahaya, dan samurai macam apa yang tak bangkit sekarang?
 
 @168
 Nakaoka!
 
 @169
-Or what? You won't stand with us?
+Atau bagaimana? Kau tak akan berdiri bersama kami?
 
 @170
-Enough! Ryōma has his own thoughts! Ryōma, forgive him.
+Cukup! Ryōma punya pikirannya sendiri! Ryōma, maafkan dia.
 
 @171
-No. Nakaoka is right to be angry at me for not rousing myself after hearing Hanpeita's resolve.
+Tidak. Nakaoka benar marah padaku karena aku tak tergerak setelah mendengar tekad Hanpeita.
 
 @172
-When the time comes, I'll do it, I swear. But I've no learning, so without knowing what to do I can't make up my mind.
+Saat waktunya tiba, akan kulakukan, sumpahku. Tapi ilmuku kurang, jadi tanpa tahu apa yang harus dilakukan aku tak bisa memutuskan.
 
 @173
-Chanting "jōi, jōi" like a prayer I can do too. But what you mean by "doing it" isn't that, is it?
+Mendaras "jōi, jōi" seperti doa pun bisa kulakukan. Tapi yang kau maksud "melakukan" bukan itu, kan?
 
 @174
 Hm...
 
 @175
-Decide what you will do, then call me. I'll think again and give you my answer then.
+Putuskan apa yang akan kau lakukan, lalu panggil aku. Akan kupikirkan lagi dan kuberi jawaban saat itu.
 
 @176
-Understood. You're right, Ryōma.
+Mengerti. Kau benar, Ryōma.
 
 @177
-That was out of line... forgive me.
+Tadi aku keterlaluan... maafkan aku.
 
 @178
-Think nothing of it. I'll forget it.
+Sudahlah. Akan kulupakan.
 
 @179
-Oh, Ryōma. There you are.
+Oh, Ryōma. Ternyata kau di sini.
 
 @180
-What is it?
+Ada apa?
 
 @181
-Would you enter a match on the 30th of next month?
+Maukah kau ikut pertandingan pada tanggal 30 bulan depan?
 
 @182
-What, all of a sudden? We had a match just the other day.
+Apa, mendadak? Baru kemarin kita bertanding.
 
 @183
-This one is between domains. Tosa's representative can only be you.
+Kali ini antardomain. Wakil Tosa hanya bisa kau.
 
 @184
-Then it's no place for us gōshi. Leave it to the upper samurai.
+Kalau begitu bukan tempat kami para gōshi. Serahkan pada samurai atas.
 
 @185
-It's not that simple. Lord Yōdō watched the last match and named you himself.
+Tak sesederhana itu. Tuan Yōdō menonton pertandingan kemarin dan menyebut namamu sendiri.
 
 @186
-The lord? I thought he saw only upper samurai.
+Sang tuan? Kupikir ia hanya melihat samurai atas.
 
 @187
-Aye, he won't remember your name. But he hates to lose. To save Tosa's face, he can't afford to care who is upper samurai and who is gōshi.
+Betul, ia tak akan ingat namamu. Tapi ia benci kalah. Demi menjaga muka Tosa, ia tak bisa peduli siapa samurai atas dan siapa gōshi.
 
 @188
-So in Tosa, gōshi only count when it suits them.
+Jadi di Tosa, gōshi baru dihitung kalau menguntungkan.
 
 @189
-Come now, don't say that. The other gōshi expect much of you too. They want you to show the upper samurai up.
+Sudahlah, jangan bilang begitu. Para gōshi lain pun menaruh harapan besar padamu. Mereka ingin kau mempermalukan samurai atas.
 
 @190
-Is the format the same as last time?
+Formatnya sama seperti kemarin?
 
 @191
-No. This time it's a knockout.
+Tidak. Kali ini sistem gugur.
 
 @192
-Wait. Is Katsura of Chōshū entering?
+Tunggu. Apakah Katsura dari Chōshū ikut?
 
 @193
-Of course. If you keep winning, he'll be your opponent in the final. Ryōma, will you do it?
+Tentu. Kalau kau terus menang, ia lawanmu di final. Ryōma, mau kau melakukannya?
 
 @194
-"Understood"\n"No"
+"Mengerti"\n"Tidak"
 
 @195
-Then I can't lose. Aren't you entering?
+Kalau begitu aku tak boleh kalah. Bukankah kau juga ikut?
 
 @196
-I'm on the organising staff. This match is hosted by our dōjō.
+Aku bagian panitia. Pertandingan ini diselenggarakan dōjō kami.
 
 @197
-I'm counting on you. Show them there is a Sakamoto in Tosa.
+Kuharap kau berhasil. Tunjukkan bahwa ada Sakamoto di Tosa.
 
 @198
-Train in swordsmanship for the inter-domain match on the 30th of the 8th month, 1858
+Berlatih ilmu pedang untuk pertandingan antardomain pada tanggal 30 bulan 8, 1858
 
 @199
-I don't like fighting for the domain's honour. You enter, then.
+Aku tak suka bertarung demi harga diri han. Kaulah yang ikut.
 
 @200
-Don't sulk. I'm on the staff, so I can't enter. Think of it as going in my place. Please.
+Jangan merajuk. Aku panitia, jadi tak bisa ikut. Anggap saja kau menggantikanku. Kumohon.
 
 @201
-"Understood"\n"No"
+"Mengerti"\n"Tidak"
 
 @202
-...All right. I can't refuse a request from you.
+...Baiklah. Aku tak bisa menolak permintaanmu.
 
 @203
-Good, I'm counting on you. Show them there is a Sakamoto in Tosa.
+Bagus, kuharap kau berhasil. Tunjukkan bahwa ada Sakamoto di Tosa.
 
 @204
-Train in swordsmanship for the inter-domain match on the 30th of the 8th month, 1858
+Berlatih ilmu pedang untuk pertandingan antardomain pada tanggal 30 bulan 8, 1858
 
 @205
-Even if it's you asking, Hanpeita, no means no. For a start, I can't beat Katsura.
+Meski kau yang meminta, Hanpeita, tidak tetap tidak. Lagipula, aku tak bisa mengalahkan Katsura.
 
 @206
-I see.
+Begitu.
 
 @207
-...All right. Sorry to have bothered you.
+...Baiklah. Maaf sudah mengganggumu.
 
 @208
-Ryōma. Today you get special training.
+Ryōma. Hari ini kau dapat latihan khusus.
 
 @209
-Special training?
+Latihan khusus?
 
 @210
-That's right. Beat five of my mokuroku-rank students in a row.
+Betul. Kalahkan lima murid berpangkat mokuroku milikku berturut-turut.
 
 @211
-Five?!
+Lima?!
 
 @212
-Then let's begin. First man, step forward!
+Kalau begitu mari mulai. Orang pertama, maju!
 
 @213
-That's one. Good, next.
+Itu satu. Bagus, berikutnya.
 
 @214
-Hmph, still got energy to spare? Next!
+Hmph, masih ada sisa tenaga? Berikutnya!
 
 @215
-Now comes the real test.
+Sekarang ujian sebenarnya.
 
 @216
-Getting tired, are you? Right, the last three bouts!
+Mulai lelah, ya? Baik, tiga babak terakhir!
 
 @217
-Well done!
+Bagus sekali!
 
 @218
-Good. Now I'll train you myself.
+Baik. Sekarang aku sendiri yang melatihmu.
 
 @219
-Huh?
+Hah?
 
 @220
-Don't just stand there, come at me!
+Jangan berdiri saja, seranglah aku!
 
 @221
-...Then, here I come.
+...Kalau begitu, kuserang.
 
 @222
 Yaaah!
 
 @224
-(...Just what I'd expect of him. Not a single opening.)
+(...Pantas saja. Tak ada satu celah pun.)
 
 @225
-What's the matter? Strike!
+Ada apa? Serang!
 
 @226
 ...Haaaa!!
@@ -674,56 +674,56 @@ What's the matter? Strike!
 ...??
 
 @228
-Ugh! Ouch.
+Ugh! Aduh.
 
 @229
-Well?
+Bagaimana?
 
 @230
-What was that just now...?
+Tadi itu apa...?
 
 @231
-Get up! Learn it with your body. Once more.
+Bangun! Pelajari dengan tubuhmu. Sekali lagi.
 
 @232
-All right, you've managed to get it down.
+Baik, kau berhasil menguasainya.
 
 @234
-Don't you forget the thrust you just made.
+Jangan lupakan tusukan yang baru saja kau lakukan.
 
 @235
-You have learned the secret technique "Teppō Tsuki"!
+Kau telah mempelajari jurus rahasia "Teppō Tsuki"!
 
 @236
-Hm, one step short.
+Hm, kurang sedikit.
 
 @237
-Tsk! Still not enough training.
+Cih! Latihanmu masih kurang.
 
 @238
-You green fool! Come back when you've trained properly!
+Dasar bodoh hijau! Kembalilah setelah berlatih dengan benar!
 
 @239
-Haah, pathetic. What have you been doing all this time?
+Haah, menyedihkan. Apa saja yang kau lakukan selama ini?
 
 @240
-...I overrated you. Enough.
+...Aku menaksirmu terlalu tinggi. Cukup.
 
 @241
-Train in swordsmanship for the assistant instructor exam
+Berlatih ilmu pedang untuk ujian asisten guru
 
 @243
-You cannot enter the town of Kōchi during your training period.
+Kau tak boleh masuk kota Kōchi selama masa latihanmu.
 
 @244
-We cannot let a man of another domain into our land.
+Kami tak bisa membiarkan orang dari han lain masuk wilayah kami.
 
 @245
-What secretive folk.
+Orang-orangnya penuh rahasia.
 
 @246
-Entry by men of other domains is forbidden.
+Masuknya orang dari han lain dilarang.
 
 @247
-Stingy, aren't they.
+Pelit sekali, ya.
 
