@@ -1,300 +1,300 @@
 # Generic conversation lines 0x8002a000-0x8002dfff: songs, duels, drinking, geisha, news, refusals, meetings, patrol reports
-PROG:8002a030	Well then, I'll sing a Satsuma song here.\nJoin in too, K2, hey!
-PROG:8002a074	Now, I shall teach you a song of the courtiers.\nListen well and take heed...
-PROG:8002a0bc	Then allow me to sing a song of Kyōto.\nHere I go...
-PROG:8002a104	Well, I'll sing you something cheerful.\nHere goes!
-PROG:8002a144	Right, I'll sing a song for you.\nNow, lend me a clap...
-PROG:8002a178	Right, I'll show off my fine voice.\nOpen your ears to a song from the heart!
-PROG:8002a1c8	Very well, I'll sing for your entertainment.\nAhem! Now, if you'll join in...
-PROG:8002a214	Then let me share my proud voice.\nNow, lend me your hands!
-PROG:8002a258	Ha ha, your talk is so amusing.\nThen I shall try a poem chant.
-PROG:8002a2a0	Your stories are such fun.\nThen I shall chant a poem, too.
-PROG:8002a2e0	Then allow me to recite a poem as well.\nIf you will excuse me...
-PROG:8002a328	Then allow me to chant a poem.\nAhem! Excuse me...
-PROG:8002a370	Right, I'll chant my best poem.\nSo, listen up...
-PROG:8002a3b4	Ha ha ha... Now, I'll chant a poem here.\nAhem! Excuse me, then...
-PROG:8002a40c	Ho ho... Then I shall chant a poem.\nListen well and take heed...
-PROG:8002a464	Then allow me to chant a poem.\nHere I go...
-PROG:8002a4a8	My, what a merry day.\nThen let me show my act.\nA poem, then...
-PROG:8002a4f8	Say, this is getting lively.\nThen I'll chant a poem.\nAhem! Here goes...
-PROG:8002a55c	Ha, what a merry day.\nVery well, I'll chant my prized poem.\nListen carefully.
-PROG:8002a5a4	Very well, I'll chant a poem for entertainment.\nAhem! Excuse me...
-PROG:8002a5f0	What a merry day.\nThen let me chant a poem.\nAhem! Now then...
-PROG:8002a644	Oh, I won!\nI'm so glad I beat you, K2.
-PROG:8002a670	Hurrah! I won!\nI'm so happy to have beaten you, K2.
-PROG:8002a6a0	I did it! I've won!
-PROG:8002a6c0	Phew...\nI win, then.\nThat was close.
-PROG:8002a6f8	Phew...\nGood! I win.\nYou still need training, K2.
-PROG:8002a738	Chesto!\nHa ha, the win is mine.\nCome and challenge me again.
-PROG:8002a780	Phew!\nI win, it seems.\nWhat fun!
-PROG:8002a7b0	Heh heh, I seem to have won.
-PROG:8002a7c8	Ha ha, looks like I've won, eh.
-PROG:8002a7ec	Phew...\nHa ha, I win.
-PROG:8002a80c	How about that!\nHad enough, K2?
-PROG:8002a828	Phew!\nHa ha, the victory is mine, it seems.
-PROG:8002a850	Phew...\nWell, I somehow won.\nAre you all right, K2?
-PROG:8002a88c	Ugh... I-I can't take any more.
-PROG:8002a8a8	Ugh... I-I've had it...
-PROG:8002a8c4	Ugh...\nI lose...\nExcuse me a moment...
-PROG:8002a8f8	Gulp! Cough, cough...\nI yield! I lose.
-PROG:8002a92c	Ugh...\nI-I yield...
-PROG:8002a94c	Gulp!\nI-I yield, you win.
-PROG:8002a970	Ugh! I-I can't take more...
-PROG:8002a994	Ugh! Cough, cough...\nWell, I yield. I lose.
-PROG:8002a9cc	N-no... ugh!\n...I-I yield.
-PROG:8002a9f4	Ugh! I-I yield!
-PROG:8002aa0c	Ugh!\nI-I can't go on...
-PROG:8002aa2c	Then, a contest.\nUnderestimate me and you'll regret it.
-PROG:8002aa58	Then, a contest.\nI won't lose.
-PROG:8002aa74	Then let us compete.\nNo holding back.
-PROG:8002aaa0	Right, let us compete.\nDon't blame me if you lose.
-PROG:8002aad4	Right, a contest it is.
-PROG:8002aaf0	Then let's compete.\nI won't go easy, mind!
-PROG:8002ab1c	Good, that's the spirit.\nBut I'll show no mercy.
-PROG:8002ab48	Then, let's compete.
-PROG:8002ab5c	Right, a contest.\nNo going easy, mind.
-PROG:8002ab80	That's the spirit!\nAll right, let's go!
-PROG:8002abac	Insolent fool, you think you can beat me?\nCome on, then.
-PROG:8002abe0	Very well, a contest, then.
-PROG:8002abfc	I see. Then let us compete.
-PROG:8002ac20	What, no nerve?\nBut you'll keep me company a while yet.
-PROG:8002ac5c	Quite so, forcing it down is bad for you.\nShall we drink slowly, then?
-PROG:8002aca0	Of course.\nForgive me for saying something so unseemly.
-PROG:8002ace0	Indeed, there is no need to force it.\nThen let us drink at leisure.
-PROG:8002ad2c	What, not doing it?\nWell, forcing it's bad for you.\nLet's start over and drink slowly.
-PROG:8002ad84	Quite so, no need to force it.\nThen let's drink at leisure again.
-PROG:8002add4	What, you won't?\nHow dull, but have it your way.\nStill, there's sake left.
-PROG:8002ae24	Quite, I wouldn't force you.\nBut you'll keep me company yet.
-PROG:8002ae6c	Then let's stop.\nIt'd be a bother if you got sick.
-PROG:8002aea0	What, not up for it?\nWell, knowing how to drink matters.\nThen let's take it slowly.
-PROG:8002af0c	Well, if you lack confidence, stopping is wise.\nBut you'll keep me company yet.\nNow, down it, K2!
-PROG:8002af70	Quite so.\nThen let us drink at leisure again.
-PROG:8002afa4	Well, forcing it is not good.\nThen let us drink slowly.
-PROG:8002afe8	My, you hold your drink well, K2.\nBut I won't lose either.\nShall we have a contest?
-PROG:8002b034	You drink well, K2.\nBut I'm confident too.\nShall we try a drinking match?
-PROG:8002b080	You are a strong drinker, K2.\nBut I am quite strong too.\nShall we compete?
-PROG:8002b0d4	My, you're a strong drinker, K2.\nBut I won't lose.\nShall we have a drinking match?
-PROG:8002b12c	You're quite something, K2.\nBut I can hold a lot more than that.\nHow about a drinking match?
-PROG:8002b190	You drink well, K2.\nBut I won't lose, mind.\nA drinking match, then?
-PROG:8002b1f0	Ho, you're strong too, K2.\nBut I won't lose.\nShall we have a drinking match?
-PROG:8002b24c	My, you drink well, K2.\nBut I won't lose either.\nWhat about a drinking match?
-PROG:8002b2a4	Well now, you can hold your drink, K2.\nBut I won't lose, you know.\nHow about a drinking match?
-PROG:8002b300	You can drink, K2.\nBut I'm no pushover.\nUp for a drinking match?
-PROG:8002b364	You can drink, K2.\nBut I won't lose.\nHow about a speed-drinking match?
-PROG:8002b3b4	You drink well, K2.\nBut I shall not lose.\nShall we have a drinking match?
-PROG:8002b410	You drink well, K2.\nBut I will not lose.\nWould you like a drinking match?
-PROG:8002b468	I... I can't drink any more...\nYou finish it alone, please...
-PROG:8002b4ac	I can't drink any more...\nUnh... sleepy...
-PROG:8002b4e4	Oh my, K2, there are so many of you...\nYou were a ninja all along...\nUnh... I... can't...
-PROG:8002b544	K2, I... I... can't drink... any more...
-PROG:8002b578	Heh, I'm drunk, K2...\nI-I'll leave the rest to you...
-PROG:8002b5b0	I... I'm...\nZzz... zzz...
-PROG:8002b5e0	I've grown sleepy...\nI-I leave the rest to you...
-PROG:8002b618	I-I can't... any more...
-PROG:8002b638	Oh, K2...\nI'm... done for.
-PROG:8002b660	Somehow... I'm getting sleepy...\nHaaah...
-PROG:8002b69c	Oh, K2, there are three of you!\nAnd spinning round, too.\nWhy, this is...
-PROG:8002b6ec	Well... I seem to have drunk a little too much...\n...
-PROG:8002b720	Come, K2, let's call the geisha.\nLet's make a splash today.
-PROG:8002b75c	Right, today we drink and drink!\nLet's call the geisha, K2!
-PROG:8002b790	Come, K2, let's call the geisha.\nWe'll make it a lively one.
-PROG:8002b7c4	Now, K2, have the geisha called.\nYou too may make merry.
-PROG:8002b7fc	Then shall we call the geisha?\nWe must liven things up today.
-PROG:8002b840	Then shall we call the geisha now?\nThis is my one pleasure, you see.
-PROG:8002b88c	Now, time to call the pretty ones and make a splash!
-PROG:8002b8c0	Now, K2, call the geisha.\nLet us make merry today!
-PROG:8002b8f0	Now, let us call the geisha and make merry!
-PROG:8002b924	What a merry day.\nThen let's call the pretty ones and make a splash!
-PROG:8002b970	Do you know this news, K2?
-PROG:8002b990	By the way, have you heard this news?
-PROG:8002b9b8	Let me see... are you aware of this news?
-PROG:8002b9e8	Well now, do you know about this?
-PROG:8002ba10	K2, do you know of this matter?
-PROG:8002ba34	Ah yes, let me tell you this, K2.
-PROG:8002ba5c	Then let me tell you some news.
-PROG:8002ba7c	Oh yes, let me tell you something.
-PROG:8002baa0	Oh, yes.\nLet me tell you something.
-PROG:8002bac8	Let me see. Do you happen to know this?
-PROG:8002baf8	Let me see, do you know this?
-PROG:8002bb20	I think you know more than I do, K2.
-PROG:8002bb44	I know nothing worth telling you.
-PROG:8002bb70	Let me see. I've no news worth sharing. Perhaps you are better informed, K2?
-PROG:8002bbd0	Well now, I've nothing in particular to tell you.
-PROG:8002bc08	I've nothing worth telling you, K2.\nYou probably know more.
-PROG:8002bc48	Let me see... I have nothing worth imparting to you.
-PROG:8002bc84	I've nothing worth telling you just now.
-PROG:8002bcac	Hm, nothing interesting right now.\nYou probably know more, K2?
-PROG:8002bcf0	Well, I've heard nothing worth telling lately.
-PROG:8002bd20	Let me see, I have no information worth sharing at present.
-PROG:8002bd58	I have no information worth sharing in particular.
-PROG:8002bd8c	I've no news worth telling you, K2.
-PROG:8002bdb4	I've nothing to tell you, K2.
-PROG:8002bddc	I've no information to share with you, K2.
-PROG:8002be04	Got no news worth telling you, K2.
-PROG:8002be24	I've nothing worth telling you.
-PROG:8002be48	I have no tale to tell you.
-PROG:8002be6c	I've no tale worth telling you.
-PROG:8002be94	I've no information I can give you.
-PROG:8002beb8	I've no tale to tell you.
-PROG:8002bed8	I have no information for you.
-PROG:8002befc	I've nothing to tell you.
-PROG:8002bf24	W-what do you think you're doing!
-PROG:8002bf38	Hm, how dare you!
-PROG:8002bf4c	Wh-what's the idea!
-PROG:8002bf60	Now this is fun!\nI'll show you what a %s can do!
-PROG:8002bf8c	Eek! Wh-what are you doing!
-PROG:8002bfac	Eek! W-what is it!
-PROG:8002bfc4	W-what is it!
-PROG:8002bfd4	W-what the...!\nDamn you, I'll show you what a %s can do!
-PROG:8002c008	W-what's this about!
-PROG:8002c018	I won't indulge a fool.\nBest to run away.
-PROG:8002c044	Running away is the best way out!
-PROG:8002c060	Running away is the wisest course.
-PROG:8002c07c	Eek! Qu-quick, run for it!
-PROG:8002c0a0	Eek! R-run!
-PROG:8002c0b8	A cutthroat!\nSomeone help!
-PROG:8002c0d4	I won't be dragged into a stupid brawl!\nSo long.
-PROG:8002c100	I'll not humour a fool!\nFlee!
-PROG:8002c130	Ruffian! Remember this!
-PROG:8002c148	Best to run away.
-PROG:8002c160	But there's nowhere around here to talk.\nLet us meet another day.
-PROG:8002c1b8	But there is nowhere here where we can talk.\nLet us meet again another day.
-PROG:8002c20c	However, there is no place to talk around here.\nLet us meet again later.
-PROG:8002c268	But there's nowhere to talk around here.\nOh well, let's talk another time.
-PROG:8002c2c4	But there's nowhere around here to talk.\nLet's talk again another day.
-PROG:8002c318	Yet there seems no place for talk hereabouts.\nCome again another day.
-PROG:8002c36c	But there's no place to talk around here.\nLet us meet another time.
-PROG:8002c3c8	But there's no place to talk around here.\nLet us meet somewhere else another day.
-PROG:8002c424	There's no place to talk around here.\nNothing for it, let's meet another time.
-PROG:8002c47c	Yet there is no suitable place to talk here.\nWell, come again another day, somewhere else.
-PROG:8002c4dc	There is no place to talk around here.\nA pity, but let us meet another day, elsewhere.
-PROG:8002c538	However, there is no place to talk here.\nLet us meet again another day, somewhere else.
-PROG:8002c59c	But I've no time left today.\nPlease come another day.\nGood day to you.
-PROG:8002c5f0	But it's late tonight, so let us meet another time.\nExcuse me, then.
-PROG:8002c63c	But it must be too late to talk now.\nLet us meet again another day.
-PROG:8002c688	But it's too late today, so let's talk another time.
-PROG:8002c6c4	But it's late at night.\nLet's talk again another day.
-PROG:8002c708	I'll not talk at this hour of night.\nCome another day.
-PROG:8002c73c	But it's far too late to talk.\nPlease forgive me for today.\nGood day to you.
-PROG:8002c794	But it's far too late to talk.\nLet's meet again another day.
-PROG:8002c7e0	It's far too late to talk.\nCome back another time.
-PROG:8002c814	Well, if you wish to talk to me, come earlier.\nFarewell.
-PROG:8002c85c	There is no time left to talk.\nLet us meet again another day.
-PROG:8002c8ac	But it is late, so let us meet another day.\nExcuse me, then.
-PROG:8002c8fc	Forgive me, but I've nothing to say to you.\nPlease be on your way.
-PROG:8002c944	Forgive me, but I've nothing to discuss with you.\nPlease leave.
-PROG:8002c984	Forgive me, but I've no wish to talk with you.\nPlease leave.
-PROG:8002c9bc	I've no wish to talk with you.\nGo home.
-PROG:8002c9e0	Forgive me, but I've no wish to talk to you.\nPlease be gone.
-PROG:8002ca1c	I don't receive those I don't know.\nBe off.
-PROG:8002ca4c	Sorry, but I've nothing to say to you.\nPlease go.
-PROG:8002ca88	Got nothing to say to you.\nSorry, but off you go.
-PROG:8002cabc	Nothing to say to you!\nBegone at once!
-PROG:8002cae8	Forgive me, but I have nothing to say to you.\nPray take your leave.
-PROG:8002cb20	Forgive me, but I've nothing to say to you.\nPlease leave.
-PROG:8002cb5c	If we are to talk, let's go somewhere suitable.
-PROG:8002cb90	If you wish to talk, let's find somewhere suitable.
-PROG:8002cbc8	Now, if we're to talk, let's find somewhere suitable.
-PROG:8002cc04	Well, we can't talk standing here.\nLet's go somewhere.
-PROG:8002cc38	Talking on the street won't do.\nLet's find a suitable place.
-PROG:8002cc70	I'll not talk in a place like this.\nFind a place.
-PROG:8002cca4	Then, talking in the street won't do.\nLet's go in somewhere.
-PROG:8002ccd4	Then, standing here won't do.\nLet's go in somewhere.
-PROG:8002cd04	Let's not stand here talking.\nShall we go in somewhere?
-PROG:8002cd3c	Right, let's go somewhere and talk properly.
-PROG:8002cd6c	Standing here talking is pointless.\nLet us go somewhere suitable.
-PROG:8002cdb4	Well, we can't talk standing here.\nLet us go somewhere suitable.
-PROG:8002cdf8	Oh, did you want something with me?
-PROG:8002ce14	May I help you?
-PROG:8002ce2c	Who might you be?\nDo you want something with me?
-PROG:8002ce58	Oh, so you're K2?\nDo you want something with me?
-PROG:8002ce8c	Oh, and who might you be, now?
-PROG:8002ceb0	Oh, who are you?\nWhat business have you here?
-PROG:8002cee0	Oh, is there something you want with me?
-PROG:8002cefc	Oh, and who might you be?\nDid you want something with me?
-PROG:8002cf2c	So you're K2, eh?\nWhat do you want with me, out here?
-PROG:8002cf60	Who are you?\nWhat business have you with me here?
-PROG:8002cf90	How do you do. I am S1 M1.\nNow, what is your business with me?
-PROG:8002cfd4	You are called K2?\nWhat is your business with me?
-PROG:8002cff8	So you are K2.\nI have heard about you.
-PROG:8002d020	So you are K2.\nI've heard about you.
-PROG:8002d044	So you are K2.\nI have heard of you from %s.
-PROG:8002d070	Oh, you're K2, eh?\nI heard about you from %s.
-PROG:8002d09c	So you're K2.\nI've heard about you from %s.
-PROG:8002d0d0	So you are K2.\nI have heard tell of you from %s.
-PROG:8002d0fc	So you are K2?\n%s told me about you.
-PROG:8002d12c	So you're K2, then.\nI've heard of you from %s.
-PROG:8002d150	So you're K2?\nHeard about you from %s.
-PROG:8002d174	Oh, you're K2.\n%s told me about you.
-PROG:8002d19c	So you are K2.\nI have been told of you by %s.
-PROG:8002d1cc	So you are K2.\nI heard about you from %s.
-PROG:8002d1f8	You are K2, I believe?\nWhat is your business with me?
-PROG:8002d224	Oh, you're K2, aren't you?\nDo you want something with me?
-PROG:8002d254	Ah, you are K2, are you not?\nWhat business have you here?
-PROG:8002d28c	You're K2, aren't you?\nDid you want something with me?
-PROG:8002d2b4	It was K2, wasn't it?\nIs there something you want of me?
-PROG:8002d2e0	K2, wasn't it?\nWant something with me?
-PROG:8002d304	Oh, it was K2, was it?\nWhat business have you with me here?
-PROG:8002d33c	You said you were K2?\nWhat is your business with me?
-PROG:8002d368	You're K2, aren't you?\nWhat is your business here?
-PROG:8002d398	You're K2, aren't you?\nWhat do you want with me?
-PROG:8002d3bc	K2, isn't it?\nDid you want something with me?
-PROG:8002d3e4	It was K2, wasn't it?\nWhat is your business?
-PROG:8002d404	It was K2, wasn't it?\nYou came to see me, did you?
-PROG:8002d434	Oh, you're K2, if I remember right?\nDid you want to talk to me?
-PROG:8002d460	It was K2, wasn't it?\nDo you want to talk to me?
-PROG:8002d48c	Ah, you are K2, are you not?\nYou wish to speak with me?
-PROG:8002d4c4	You're K2, I believe?\nDid you want a word with me?
-PROG:8002d4ec	It was K2, wasn't it?\nIs there something you wished to say to me?
-PROG:8002d51c	Oh, you're K2, right?\nCame to see me, did you?
-PROG:8002d54c	Oh, you call yourself K2?\nCame to request an audience with me?
-PROG:8002d57c	You said you were K2?\nIs there something you wish to say to me?
-PROG:8002d5a8	You're K2, aren't you?\nDid you come to see me?
-PROG:8002d5d4	Oh, if it isn't K2.\nI wanted to see you.
-PROG:8002d5fc	Oh, if it isn't K2.\nDid you want something with me?
-PROG:8002d628	Oh, if it isn't K2.\nWhat brings you out here?
-PROG:8002d668	Well, if it isn't K2.\nDid you want something with me?
-PROG:8002d698	Hey, if it isn't K2.\nWhat are you doing in a place like this?
-PROG:8002d6cc	Oh, is it not K2?\nWhat business have you with me here?
-PROG:8002d6fc	Why, K2.\nDid you want something with me?
-PROG:8002d718	Why, K2.\nWhat brings you here?
-PROG:8002d744	Well, if it isn't K2.\nWhat are you doing out here?
-PROG:8002d778	Oh, K2.\nWhat brings you here?
-PROG:8002d7a4	Why, K2.\nDo you want something with me?
-PROG:8002d7c8	Hello, K2.\nWhat brings you here?
-PROG:8002d7f0	Why, K2, good work.\nA suspicious rōnin attacked me earlier, but luckily nobody was hurt.
-PROG:8002d84c	Hey, if it isn't K2.\nI just had a scrap with some rōnin.\nThey were a flimsy lot, though.
-PROG:8002d8b4	Well, K2.\nI've just cut down some suspicious rōnin.\nThis area will be quieter now.
-PROG:8002d900	Oh, K2.\nI've just dealt with some bandits.
-PROG:8002d92c	K2, good work.\nI've just dealt with some rōshi round here.
-PROG:8002d970	Ah, K2, I just fought some suspicious rōshi.\nNo harm done, of course.
-PROG:8002d9bc	Oh, K2.\nI've just had a clash with some rōshi.\nSmall fry, though.
-PROG:8002da00	Oh, K2, you're late.\nI've just fed some rōshi to my blade.\nHa ha ha!
-PROG:8002da60	Oh, K2.\nI just fought some rōshi and cut down a few.
-PROG:8002da9c	Hello, K2, I caught a few rōshi earlier.\nThings should be a bit quieter here now.
-PROG:8002daf4	Hello, K2, we had a report of a suspicious rōnin, so I'm investigating now.
-PROG:8002db38	Hello, K2.\nThere's a rumour of a suspicious rōnin.\nYou take care too.
-PROG:8002db70	Well, K2.\nThere's a rumour of a suspicious rōnin, so go carefully.
-PROG:8002dbb4	Oh, K2.\nThere may be suspicious characters about.\nGo carefully.
-PROG:8002dbf0	K2, good work.\nSomething suspicious happened, so go carefully.
-PROG:8002dc3c	Why, K2, there was a suspicious figure earlier, so please be careful.
-PROG:8002dc78	Oh, K2.\nThey say a suspicious type is around here...\nWell, I'll cut him down if I find him.
-PROG:8002dccc	Oh, K2, there seems to be a suspicious fellow about.\nYou watch yourself too.
-PROG:8002dd10	Why, K2, it is dangerous with suspicious men about, so do take care.
-PROG:8002dd4c	K2, good work.\nThere's a rumour that a suspicious type is lurking, so be careful.
-PROG:8002dd98	Hello, K2, all is quiet here.
-PROG:8002ddc0	Hello, K2.\nNothing has happened today.
-PROG:8002dde8	Well, K2.\nAll's quiet on my side.
-PROG:8002de10	Oh, K2.\nAll is quiet here.
-PROG:8002de30	K2, good work.\nNothing amiss at present.
-PROG:8002de60	Ah, K2, good work.\nLooks like nothing will happen today.
-PROG:8002de9c	Hello, K2, no suspicious types look likely to show up today.
-PROG:8002ded0	Oh, K2, it seems nothing will happen today.
-PROG:8002def8	Why, K2, I've seen no suspicious persons today.
-PROG:8002df2c	K2, good work.\nNothing amiss in this area.
-PROG:8002df58	You don't know when to quit.\nGive up now.
-PROG:8002df7c	You can't run any more!
-PROG:8002df94	It's useless to run, K2.
-PROG:8002dfb0	Trapped like a rat.\nGive in!
-PROG:8002dfd0	Right, don't let him get away!
-PROG:8002dfe4	Right, don't you let him go!
+PROG:8002a030	Baiklah, akan kunyanyikan lagu Satsuma di sini.\nIkut bernyanyi juga, K2, hei!
+PROG:8002a074	Nah, akan kuajari kau lagu para bangsawan istana.\nDengarkan baik-baik...
+PROG:8002a0bc	Kalau begitu izinkan aku menyanyikan lagu Kyōto.\nIni dia...
+PROG:8002a104	Baik, akan kunyanyikan sesuatu yang riang.\nIni dia!
+PROG:8002a144	Baik, akan kunyanyikan sebuah lagu untukmu.\nNah, beri tepukan...
+PROG:8002a178	Baik, akan kutunjukkan suaraku yang bagus.\nBukalah telinga untuk lagu dari hati!
+PROG:8002a1c8	Baiklah, akan kunyanyikan untuk hiburanmu.\nEhem! Nah, kalau kau mau ikut...
+PROG:8002a214	Kalau begitu biar kubagikan suaraku yang kubanggakan.\nNah, beri tepukan tanganmu!
+PROG:8002a258	Ha ha, omonganmu lucu sekali.\nKalau begitu akan kucoba melagukan puisi.
+PROG:8002a2a0	Ceritamu menyenangkan sekali.\nKalau begitu aku pun akan melagukan puisi.
+PROG:8002a2e0	Kalau begitu izinkan aku membacakan puisi juga.\nMaafkan aku...
+PROG:8002a328	Kalau begitu izinkan aku melagukan puisi.\nEhem! Maafkan aku...
+PROG:8002a370	Baik, akan kulagukan puisi terbaikku.\nJadi, dengarkan...
+PROG:8002a3b4	Ha ha ha... Nah, akan kulagukan puisi di sini.\nEhem! Kalau begitu, maafkan aku...
+PROG:8002a40c	Ho ho... Kalau begitu akan kulagukan puisi.\nDengarkan baik-baik...
+PROG:8002a464	Kalau begitu izinkan aku melagukan puisi.\nIni dia...
+PROG:8002a4a8	Aduh, hari yang riang.\nKalau begitu biar kutunjukkan aksiku.\nPuisi, kalau begitu...
+PROG:8002a4f8	Katakan, ini makin ramai.\nKalau begitu akan kulagukan puisi.\nEhem! Ini dia...
+PROG:8002a55c	Ha, hari yang riang.\nBaiklah, akan kulagukan puisi kebanggaanku.\nDengarkan dengan saksama.
+PROG:8002a5a4	Baiklah, akan kulagukan puisi untuk hiburan.\nEhem! Maafkan aku...
+PROG:8002a5f0	Hari yang riang.\nKalau begitu biar kulagukan puisi.\nEhem! Nah...
+PROG:8002a644	Oh, aku menang!\nAku senang sekali mengalahkanmu, K2.
+PROG:8002a670	Hore! Aku menang!\nAku sangat bahagia bisa mengalahkanmu, K2.
+PROG:8002a6a0	Berhasil! Aku menang!
+PROG:8002a6c0	Fiuh...\nKalau begitu aku menang.\nHampir saja.
+PROG:8002a6f8	Fiuh...\nBagus! Aku menang.\nKau masih perlu latihan, K2.
+PROG:8002a738	Chesto!\nHa ha, kemenangan milikku.\nDatang tantang aku lagi.
+PROG:8002a780	Fiuh!\nTampaknya aku menang.\nMenyenangkan!
+PROG:8002a7b0	Heh heh, tampaknya aku menang.
+PROG:8002a7c8	Ha ha, tampaknya aku menang, ya.
+PROG:8002a7ec	Fiuh...\nHa ha, aku menang.
+PROG:8002a80c	Bagaimana itu!\nSudah cukup, K2?
+PROG:8002a828	Fiuh!\nHa ha, tampaknya kemenangan milikku.
+PROG:8002a850	Fiuh...\nYah, entah bagaimana aku menang.\nKau tak apa-apa, K2?
+PROG:8002a88c	Ugh... A-aku tak tahan lagi.
+PROG:8002a8a8	Ugh... A-aku sudah habis...
+PROG:8002a8c4	Ugh...\nAku kalah...\nPermisi sebentar...
+PROG:8002a8f8	Glek! Uhuk, uhuk...\nAku menyerah! Aku kalah.
+PROG:8002a92c	Ugh...\nA-aku menyerah...
+PROG:8002a94c	Glek!\nA-aku menyerah, kau menang.
+PROG:8002a970	Ugh! A-aku tak tahan lagi...
+PROG:8002a994	Ugh! Uhuk, uhuk...\nYah, aku menyerah. Aku kalah.
+PROG:8002a9cc	T-tidak... ugh!\n...A-aku menyerah.
+PROG:8002a9f4	Ugh! A-aku menyerah!
+PROG:8002aa0c	Ugh!\nA-aku tak bisa melanjutkan...
+PROG:8002aa2c	Kalau begitu, adu.\nRemehkan aku dan kau akan menyesal.
+PROG:8002aa58	Kalau begitu, adu.\nAku tak akan kalah.
+PROG:8002aa74	Kalau begitu mari kita adu.\nJangan menahan diri.
+PROG:8002aaa0	Baik, mari kita adu.\nJangan salahkan aku bila kau kalah.
+PROG:8002aad4	Baik, jadilah adu.
+PROG:8002aaf0	Kalau begitu mari beradu.\nAku tak akan melunak, ingat!
+PROG:8002ab1c	Bagus, itu semangatnya.\nTapi aku tak akan memberi ampun.
+PROG:8002ab48	Kalau begitu, mari beradu.
+PROG:8002ab5c	Baik, adu.\nJangan melunak, ingat.
+PROG:8002ab80	Itu semangatnya!\nBaiklah, ayo!
+PROG:8002abac	Bodoh kurang ajar, kau kira bisa mengalahkanku?\nAyo, kalau begitu.
+PROG:8002abe0	Baiklah, kalau begitu adu.
+PROG:8002abfc	Begitu. Kalau begitu mari beradu.
+PROG:8002ac20	Apa, tak punya nyali?\nTapi kau tetap menemaniku sebentar lagi.
+PROG:8002ac5c	Memang, memaksakan minum itu buruk bagimu.\nMaukah kita minum pelan-pelan?
+PROG:8002aca0	Tentu saja.\nMaafkan aku karena mengatakan hal yang tak pantas.
+PROG:8002ace0	Memang, tak perlu dipaksakan.\nKalau begitu mari minum dengan tenang.
+PROG:8002ad2c	Apa, tidak dilakukan?\nYah, memaksakan itu buruk bagimu.\nMari mulai lagi dan minum pelan-pelan.
+PROG:8002ad84	Memang, tak perlu dipaksakan.\nKalau begitu mari minum tenang lagi.
+PROG:8002add4	Apa, kau tidak mau?\nMembosankan, tapi terserah kau.\nTetap saja, masih ada sake.
+PROG:8002ae24	Memang, aku tak akan memaksamu.\nTapi kau tetap menemaniku.
+PROG:8002ae6c	Kalau begitu kita hentikan.\nMerepotkan bila kau sakit.
+PROG:8002aea0	Apa, tak sanggup?\nYah, tahu cara minum itu penting.\nKalau begitu mari pelan-pelan.
+PROG:8002af0c	Yah, kalau kau kurang yakin, berhenti itu bijak.\nTapi kau tetap menemaniku.\nNah, habiskan, K2!
+PROG:8002af70	Memang.\nKalau begitu mari minum tenang lagi.
+PROG:8002afa4	Yah, memaksakan itu tak baik.\nKalau begitu mari minum pelan-pelan.
+PROG:8002afe8	Aduh, kau kuat minum, K2.\nTapi aku pun tak akan kalah.\nMaukah kita beradu?
+PROG:8002b034	Kau kuat minum, K2.\nTapi aku pun yakin.\nMaukah kita coba adu minum?
+PROG:8002b080	Kau peminum kuat, K2.\nTapi aku juga cukup kuat.\nMaukah kita beradu?
+PROG:8002b0d4	Aduh, kau peminum kuat, K2.\nTapi aku tak akan kalah.\nMaukah kita adu minum?
+PROG:8002b12c	Kau memang hebat, K2.\nTapi aku bisa menenggak jauh lebih banyak.\nBagaimana kalau adu minum?
+PROG:8002b190	Kau kuat minum, K2.\nTapi aku tak akan kalah, ingat.\nAdu minum, kalau begitu?
+PROG:8002b1f0	Ho, kau juga kuat, K2.\nTapi aku tak akan kalah.\nMaukah kita adu minum?
+PROG:8002b24c	Aduh, kau kuat minum, K2.\nTapi aku pun tak akan kalah.\nBagaimana dengan adu minum?
+PROG:8002b2a4	Nah, kau kuat minum, K2.\nTapi aku tak akan kalah, tahu.\nBagaimana kalau adu minum?
+PROG:8002b300	Kau bisa minum, K2.\nTapi aku bukan lawan mudah.\nMau adu minum?
+PROG:8002b364	Kau bisa minum, K2.\nTapi aku tak akan kalah.\nBagaimana kalau adu minum cepat?
+PROG:8002b3b4	Kau kuat minum, K2.\nTapi aku tak akan kalah.\nMaukah kita adu minum?
+PROG:8002b410	Kau kuat minum, K2.\nTapi aku tak akan kalah.\nMau adu minum?
+PROG:8002b468	A-aku... aku tak bisa minum lagi...\nTolong habiskan sendiri...
+PROG:8002b4ac	Aku tak bisa minum lagi...\nUh... mengantuk...
+PROG:8002b4e4	Astaga, K2, kalian banyak sekali...\nKau ninja sejak awal, ya...\nUh... a-aku... tak bisa...
+PROG:8002b544	K2, a-aku... aku... tak bisa minum... lagi...
+PROG:8002b578	Heh, aku mabuk, K2...\nS-sisanya kuserahkan padamu...
+PROG:8002b5b0	A-aku... aku...\nZzz... zzz...
+PROG:8002b5e0	Aku jadi mengantuk...\nS-sisanya kuserahkan padamu...
+PROG:8002b618	A-aku tak bisa... lagi...
+PROG:8002b638	Oh, K2...\nAku... habis.
+PROG:8002b660	Entah kenapa... aku jadi mengantuk...\nHaaah...
+PROG:8002b69c	Oh, K2, kalian bertiga!\nDan berputar-putar juga.\nAstaga, ini...
+PROG:8002b6ec	Yah... tampaknya aku kebanyakan minum...\n...
+PROG:8002b720	Ayo, K2, mari panggil geisha.\nMari kita buat hingar-bingar hari ini.
+PROG:8002b75c	Baik, hari ini kita minum terus!\nMari panggil geisha, K2!
+PROG:8002b790	Ayo, K2, mari panggil geisha.\nKita buat ramai.
+PROG:8002b7c4	Nah, K2, suruh panggil geisha.\nKau pun boleh bersenang-senang.
+PROG:8002b7fc	Kalau begitu maukah kita panggil geisha?\nHari ini kita harus menghidupkan suasana.
+PROG:8002b840	Kalau begitu maukah kita panggil geisha sekarang?\nIni satu-satunya kesenanganku, kau tahu.
+PROG:8002b88c	Nah, waktunya memanggil yang cantik-cantik dan membuat hingar-bingar!
+PROG:8002b8c0	Nah, K2, panggil geisha.\nMari kita bersenang-senang hari ini!
+PROG:8002b8f0	Nah, mari kita panggil geisha dan bersenang-senang!
+PROG:8002b924	Hari yang riang.\nKalau begitu mari panggil yang cantik-cantik dan buat hingar-bingar!
+PROG:8002b970	Apakah kau tahu kabar ini, K2?
+PROG:8002b990	Ngomong-ngomong, kau sudah dengar kabar ini?
+PROG:8002b9b8	Coba kulihat... apakah kau tahu kabar ini?
+PROG:8002b9e8	Nah, apakah kau tahu soal ini?
+PROG:8002ba10	K2, apakah kau tahu perkara ini?
+PROG:8002ba34	Ah ya, biar kuceritakan ini, K2.
+PROG:8002ba5c	Kalau begitu biar kuceritakan sebuah kabar.
+PROG:8002ba7c	Oh ya, biar kuceritakan sesuatu.
+PROG:8002baa0	Oh, ya.\nBiar kuceritakan sesuatu.
+PROG:8002bac8	Coba kulihat. Apakah kau kebetulan tahu ini?
+PROG:8002baf8	Coba kulihat, apakah kau tahu ini?
+PROG:8002bb20	Kurasa kau lebih tahu daripada aku, K2.
+PROG:8002bb44	Aku tak tahu apa pun yang layak kuceritakan.
+PROG:8002bb70	Coba kulihat. Aku tak punya kabar yang layak dibagi. Mungkin kau lebih tahu, K2?
+PROG:8002bbd0	Nah, aku tak punya apa pun yang istimewa untuk kuceritakan.
+PROG:8002bc08	Aku tak punya apa pun yang layak kuceritakan, K2.\nKau mungkin lebih tahu.
+PROG:8002bc48	Coba kulihat... aku tak punya apa pun yang layak kusampaikan padamu.
+PROG:8002bc84	Sekarang aku tak punya apa pun yang layak kuceritakan.
+PROG:8002bcac	Hm, tak ada yang menarik sekarang.\nKau mungkin lebih tahu, K2?
+PROG:8002bcf0	Yah, belakangan aku tak mendengar apa pun yang layak diceritakan.
+PROG:8002bd20	Coba kulihat, saat ini aku tak punya informasi yang layak dibagi.
+PROG:8002bd58	Aku tak punya informasi yang istimewa untuk dibagi.
+PROG:8002bd8c	Aku tak punya kabar yang layak kuceritakan, K2.
+PROG:8002bdb4	Aku tak punya apa pun untuk kuceritakan, K2.
+PROG:8002bddc	Aku tak punya informasi untuk kubagi denganmu, K2.
+PROG:8002be04	Tak ada kabar yang layak kuceritakan, K2.
+PROG:8002be24	Aku tak punya apa pun yang layak kuceritakan.
+PROG:8002be48	Aku tak punya kisah untuk kuceritakan.
+PROG:8002be6c	Aku tak punya kisah yang layak kuceritakan.
+PROG:8002be94	Aku tak punya informasi yang bisa kuberikan.
+PROG:8002beb8	Aku tak punya kisah untuk kuceritakan.
+PROG:8002bed8	Aku tak punya informasi untukmu.
+PROG:8002befc	Aku tak punya apa pun untuk kuceritakan.
+PROG:8002bf24	A-apa yang kau kira sedang kau lakukan!
+PROG:8002bf38	Hm, berani sekali kau!
+PROG:8002bf4c	A-apa maksudnya ini!
+PROG:8002bf60	Ini baru namanya seru!\nAkan kutunjukkan apa yang bisa dilakukan seorang %s!
+PROG:8002bf8c	Eek! A-apa yang kau lakukan!
+PROG:8002bfac	Eek! A-apa itu!
+PROG:8002bfc4	A-apa itu!
+PROG:8002bfd4	A-apa apaan...!\nSialan kau, akan kutunjukkan apa yang bisa dilakukan seorang %s!
+PROG:8002c008	A-apa-apaan ini!
+PROG:8002c018	Aku tak akan menuruti orang bodoh.\nSebaiknya lari.
+PROG:8002c044	Lari adalah jalan keluar terbaik!
+PROG:8002c060	Lari adalah jalan paling bijak.
+PROG:8002c07c	Eek! C-cepat, lari!
+PROG:8002c0a0	Eek! L-lari!
+PROG:8002c0b8	Pembunuh!\nTolong!
+PROG:8002c0d4	Aku tak akan terseret perkelahian bodoh!\nSampai jumpa.
+PROG:8002c100	Aku tak akan menuruti orang bodoh!\nLari!
+PROG:8002c130	Bajingan! Ingat ini!
+PROG:8002c148	Sebaiknya lari.
+PROG:8002c160	Tapi tak ada tempat untuk bicara di sekitar sini.\nMari bertemu lain hari.
+PROG:8002c1b8	Tapi tak ada tempat di sini untuk kita bicara.\nMari bertemu lagi lain hari.
+PROG:8002c20c	Namun, tak ada tempat untuk bicara di sekitar sini.\nMari bertemu lagi nanti.
+PROG:8002c268	Tapi tak ada tempat untuk bicara di sekitar sini.\nYah, mari bicara lain kali.
+PROG:8002c2c4	Tapi tak ada tempat untuk bicara di sekitar sini.\nMari bicara lagi lain hari.
+PROG:8002c318	Namun tampaknya tak ada tempat untuk bicara di sekitar sini.\nDatang lagi lain hari.
+PROG:8002c36c	Tapi tak ada tempat untuk bicara di sekitar sini.\nMari bertemu lain kali.
+PROG:8002c3c8	Tapi tak ada tempat untuk bicara di sekitar sini.\nMari bertemu di tempat lain lain hari.
+PROG:8002c424	Tak ada tempat untuk bicara di sekitar sini.\nTak ada jalan lain, mari bertemu lain kali.
+PROG:8002c47c	Namun tak ada tempat yang cocok untuk bicara di sini.\nYah, datang lagi lain hari, di tempat lain.
+PROG:8002c4dc	Tak ada tempat untuk bicara di sekitar sini.\nSayang sekali, tapi mari bertemu lain hari, di tempat lain.
+PROG:8002c538	Namun, tak ada tempat untuk bicara di sini.\nMari bertemu lagi lain hari, di tempat lain.
+PROG:8002c59c	Tapi hari ini aku tak punya waktu tersisa.\nTolong datang lain hari.\nSelamat siang.
+PROG:8002c5f0	Tapi sudah malam, jadi mari bertemu lain kali.\nKalau begitu, permisi.
+PROG:8002c63c	Tapi sekarang pasti sudah terlalu malam untuk bicara.\nMari bertemu lagi lain hari.
+PROG:8002c688	Tapi hari ini sudah terlalu malam, jadi mari bicara lain kali.
+PROG:8002c6c4	Tapi ini sudah malam.\nMari bicara lagi lain hari.
+PROG:8002c708	Aku tak akan bicara pada jam selarut ini.\nDatang lain hari.
+PROG:8002c73c	Tapi sudah terlalu malam untuk bicara.\nMohon maafkan aku untuk hari ini.\nSelamat siang.
+PROG:8002c794	Tapi sudah terlalu malam untuk bicara.\nMari bertemu lagi lain hari.
+PROG:8002c7e0	Sudah terlalu malam untuk bicara.\nKembalilah lain kali.
+PROG:8002c814	Yah, kalau kau ingin bicara denganku, datanglah lebih awal.\nSelamat tinggal.
+PROG:8002c85c	Tak ada waktu tersisa untuk bicara.\nMari bertemu lagi lain hari.
+PROG:8002c8ac	Tapi sudah malam, jadi mari bertemu lain hari.\nKalau begitu, permisi.
+PROG:8002c8fc	Maafkan aku, tapi aku tak punya apa pun untuk kau.\nSilakan lanjutkan perjalananmu.
+PROG:8002c944	Maafkan aku, tapi aku tak punya apa pun untuk dibicarakan denganmu.\nSilakan pergi.
+PROG:8002c984	Maafkan aku, tapi aku tak ingin bicara denganmu.\nSilakan pergi.
+PROG:8002c9bc	Aku tak ingin bicara denganmu.\nPulanglah.
+PROG:8002c9e0	Maafkan aku, tapi aku tak ingin bicara denganmu.\nSilakan pergi.
+PROG:8002ca1c	Aku tak menerima orang yang tak kukenal.\nPergilah.
+PROG:8002ca4c	Maaf, tapi aku tak punya apa pun untuk kau.\nSilakan pergi.
+PROG:8002ca88	Tak ada yang bisa kukatakan padamu.\nMaaf, tapi pergilah.
+PROG:8002cabc	Tak ada yang bisa kukatakan padamu!\nPergi sekarang juga!
+PROG:8002cae8	Maafkan aku, tapi aku tak punya apa pun untuk kau.\nKumohon pergilah.
+PROG:8002cb20	Maafkan aku, tapi aku tak punya apa pun untuk kau.\nSilakan pergi.
+PROG:8002cb5c	Bila kita mau bicara, mari pergi ke tempat yang pantas.
+PROG:8002cb90	Bila kau ingin bicara, mari cari tempat yang pantas.
+PROG:8002cbc8	Nah, bila kita mau bicara, mari cari tempat yang pantas.
+PROG:8002cc04	Yah, kita tak bisa bicara berdiri di sini.\nMari pergi ke suatu tempat.
+PROG:8002cc38	Bicara di jalan tak bisa.\nMari cari tempat yang pantas.
+PROG:8002cc70	Aku tak akan bicara di tempat seperti ini.\nCarilah tempat.
+PROG:8002cca4	Kalau begitu, bicara di jalan tak bisa.\nMari masuk ke suatu tempat.
+PROG:8002ccd4	Kalau begitu, berdiri di sini tak bisa.\nMari masuk ke suatu tempat.
+PROG:8002cd04	Mari jangan bicara berdiri di sini.\nMaukah kita masuk ke suatu tempat?
+PROG:8002cd3c	Baik, mari pergi ke suatu tempat dan bicara dengan benar.
+PROG:8002cd6c	Bicara berdiri di sini tak ada gunanya.\nMari pergi ke tempat yang pantas.
+PROG:8002cdb4	Yah, kita tak bisa bicara berdiri di sini.\nMari pergi ke tempat yang pantas.
+PROG:8002cdf8	Oh, ada yang kau inginkan dariku?
+PROG:8002ce14	Ada yang bisa kubantu?
+PROG:8002ce2c	Kau siapa?\nAda yang kau inginkan dariku?
+PROG:8002ce58	Oh, jadi kau K2?\nAda yang kau inginkan dariku?
+PROG:8002ce8c	Oh, dan kau siapa?
+PROG:8002ceb0	Oh, kau siapa?\nApa urusanmu di sini?
+PROG:8002cee0	Oh, ada sesuatu yang kau inginkan dariku?
+PROG:8002cefc	Oh, dan kau siapa?\nAda yang kau inginkan dariku?
+PROG:8002cf2c	Jadi kau K2, ya?\nApa maumu padaku, di luar sini?
+PROG:8002cf60	Kau siapa?\nApa urusanmu denganku di sini?
+PROG:8002cf90	Senang berkenalan. Aku S1 M1.\nNah, apa urusanmu denganku?
+PROG:8002cfd4	Kau dipanggil K2?\nApa urusanmu denganku?
+PROG:8002cff8	Jadi kau K2.\nAku sudah mendengar tentangmu.
+PROG:8002d020	Jadi kau K2.\nAku sudah mendengar tentangmu.
+PROG:8002d044	Jadi kau K2.\nAku mendengar tentangmu dari %s.
+PROG:8002d070	Oh, kau K2, ya?\nAku mendengar tentangmu dari %s.
+PROG:8002d09c	Jadi kau K2.\nAku mendengar tentangmu dari %s.
+PROG:8002d0d0	Jadi kau K2.\nAku mendengar cerita tentangmu dari %s.
+PROG:8002d0fc	Jadi kau K2?\n%s bercerita tentangmu.
+PROG:8002d12c	Jadi kau K2, kalau begitu.\nAku mendengar tentangmu dari %s.
+PROG:8002d150	Jadi kau K2?\nKudengar tentangmu dari %s.
+PROG:8002d174	Oh, kau K2.\n%s bercerita tentangmu.
+PROG:8002d19c	Jadi kau K2.\nAku telah diberitahu tentangmu oleh %s.
+PROG:8002d1cc	Jadi kau K2.\nAku mendengar tentangmu dari %s.
+PROG:8002d1f8	Kau K2, kurasa?\nApa urusanmu denganku?
+PROG:8002d224	Oh, kau K2, bukan?\nAda yang kau inginkan dariku?
+PROG:8002d254	Ah, kau K2, bukan?\nApa urusanmu di sini?
+PROG:8002d28c	Kau K2, bukan?\nAda yang kau inginkan dariku?
+PROG:8002d2b4	Itu K2, bukan?\nAda sesuatu yang kau inginkan dariku?
+PROG:8002d2e0	K2, bukan?\nAda yang kau inginkan dariku?
+PROG:8002d304	Oh, itu K2, ya?\nApa urusanmu denganku di sini?
+PROG:8002d33c	Katamu kau K2?\nApa urusanmu denganku?
+PROG:8002d368	Kau K2, bukan?\nApa urusanmu di sini?
+PROG:8002d398	Kau K2, bukan?\nApa maumu padaku?
+PROG:8002d3bc	K2, bukan?\nAda yang kau inginkan dariku?
+PROG:8002d3e4	Itu K2, bukan?\nApa urusanmu?
+PROG:8002d404	Itu K2, bukan?\nKau datang menemuiku, ya?
+PROG:8002d434	Oh, kau K2, kalau tidak salah ingat?\nKau ingin bicara denganku?
+PROG:8002d460	Itu K2, bukan?\nKau ingin bicara denganku?
+PROG:8002d48c	Ah, kau K2, bukan?\nKau ingin bicara denganku?
+PROG:8002d4c4	Kau K2, kurasa?\nKau ingin bicara sebentar denganku?
+PROG:8002d4ec	Itu K2, bukan?\nAda sesuatu yang ingin kau katakan padaku?
+PROG:8002d51c	Oh, kau K2, benar?\nKau datang menemuiku, ya?
+PROG:8002d54c	Oh, kau menyebut dirimu K2?\nKau datang memohon menghadapku?
+PROG:8002d57c	Katamu kau K2?\nAda sesuatu yang ingin kau katakan padaku?
+PROG:8002d5a8	Kau K2, bukan?\nKau datang menemuiku?
+PROG:8002d5d4	Oh, ini bukan K2.\nAku ingin menemuimu.
+PROG:8002d5fc	Oh, ini bukan K2.\nAda yang kau inginkan dariku?
+PROG:8002d628	Oh, ini bukan K2.\nApa yang membawamu ke sini?
+PROG:8002d668	Yah, ini bukan K2.\nAda yang kau inginkan dariku?
+PROG:8002d698	Hei, ini bukan K2.\nApa yang kau lakukan di tempat seperti ini?
+PROG:8002d6cc	Oh, bukankah ini K2?\nApa urusanmu denganku di sini?
+PROG:8002d6fc	Astaga, K2.\nAda yang kau inginkan dariku?
+PROG:8002d718	Astaga, K2.\nApa yang membawamu ke sini?
+PROG:8002d744	Yah, ini bukan K2.\nApa yang kau lakukan di luar sini?
+PROG:8002d778	Oh, K2.\nApa yang membawamu ke sini?
+PROG:8002d7a4	Astaga, K2.\nAda yang kau inginkan dariku?
+PROG:8002d7c8	Halo, K2.\nApa yang membawamu ke sini?
+PROG:8002d7f0	Astaga, K2, kerja bagus.\nSeorang rōnin mencurigakan menyerangku tadi, tapi untungnya tak ada yang terluka.
+PROG:8002d84c	Hei, ini bukan K2.\nAku baru saja berkelahi dengan beberapa rōnin.\nTapi mereka lemah.
+PROG:8002d8b4	Yah, K2.\nAku baru saja menebas beberapa rōnin mencurigakan.\nDaerah ini akan lebih tenang sekarang.
+PROG:8002d900	Oh, K2.\nAku baru saja menangani beberapa bandit.
+PROG:8002d92c	K2, kerja bagus.\nAku baru saja menangani beberapa rōshi di sekitar sini.
+PROG:8002d970	Ah, K2, aku baru bertarung dengan beberapa rōshi mencurigakan.\nTentu saja tak ada yang terluka.
+PROG:8002d9bc	Oh, K2.\nAku baru saja bentrok dengan beberapa rōshi.\nTapi cuma ikan kecil.
+PROG:8002da00	Oh, K2, kau terlambat.\nAku baru saja memberi makan bilahku dengan rōshi.\nHa ha ha!
+PROG:8002da60	Oh, K2.\nAku baru bertarung dengan beberapa rōshi dan menebas beberapa.
+PROG:8002da9c	Halo, K2, aku menangkap beberapa rōshi tadi.\nSekarang seharusnya agak lebih tenang di sini.
+PROG:8002daf4	Halo, K2, ada laporan tentang rōnin mencurigakan, jadi aku sedang menyelidiki.
+PROG:8002db38	Halo, K2.\nAda desas-desus tentang rōnin mencurigakan.\nKau pun hati-hati.
+PROG:8002db70	Yah, K2.\nAda desas-desus tentang rōnin mencurigakan, jadi berhati-hatilah.
+PROG:8002dbb4	Oh, K2.\nMungkin ada orang mencurigakan di sekitar.\nBerhati-hatilah.
+PROG:8002dbf0	K2, kerja bagus.\nTerjadi sesuatu yang mencurigakan, jadi berhati-hatilah.
+PROG:8002dc3c	Astaga, K2, tadi ada sosok mencurigakan, jadi tolong hati-hati.
+PROG:8002dc78	Oh, K2.\nKata mereka ada orang mencurigakan di sekitar sini...\nYah, akan kutebas dia bila kutemukan.
+PROG:8002dccc	Oh, K2, tampaknya ada orang mencurigakan di sekitar.\nKau pun jaga diri.
+PROG:8002dd10	Astaga, K2, berbahaya dengan orang mencurigakan di sekitar, jadi hati-hatilah.
+PROG:8002dd4c	K2, kerja bagus.\nAda desas-desus orang mencurigakan mengintai, jadi hati-hatilah.
+PROG:8002dd98	Halo, K2, semua tenang di sini.
+PROG:8002ddc0	Halo, K2.\nTak ada yang terjadi hari ini.
+PROG:8002dde8	Yah, K2.\nSemua tenang di sisiku.
+PROG:8002de10	Oh, K2.\nSemua tenang di sini.
+PROG:8002de30	K2, kerja bagus.\nSaat ini tak ada yang menyimpang.
+PROG:8002de60	Ah, K2, kerja bagus.\nTampaknya tak akan terjadi apa-apa hari ini.
+PROG:8002de9c	Halo, K2, tampaknya tak ada orang mencurigakan yang muncul hari ini.
+PROG:8002ded0	Oh, K2, tampaknya tak akan terjadi apa-apa hari ini.
+PROG:8002def8	Astaga, K2, hari ini aku tak melihat orang mencurigakan.
+PROG:8002df2c	K2, kerja bagus.\nTak ada yang menyimpang di daerah ini.
+PROG:8002df58	Kau tak tahu kapan berhenti.\nMenyerahlah sekarang.
+PROG:8002df7c	Kau tak bisa lari lagi!
+PROG:8002df94	Tak ada gunanya lari, K2.
+PROG:8002dfb0	Terjepit seperti tikus.\nMenyerahlah!
+PROG:8002dfd0	Baik, jangan biarkan dia lolos!
+PROG:8002dfe4	Baik, jangan kau biarkan dia pergi!
