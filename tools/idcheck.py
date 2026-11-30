@@ -72,10 +72,8 @@ def pairs_of(path):
             if m:
                 rows.append((m.group(1), None))
                 continue
-            if rows and rows[-1][1] is None:
-                rows[-1] = (rows[-1][0], ln)
-            elif ln.strip() and not ln.startswith('#'):
-                rows.append((None, ln))
+            if ln.strip() and not ln.startswith('#'):
+                rows.append((None, ln))      # continuation of the string above
             continue
         if not ln.strip() or ln.startswith('#'):
             continue
@@ -194,10 +192,8 @@ def parse_text(t, k):
             if m:
                 rows.append((m.group(1), None))
                 continue
-            if rows and rows[-1][1] is None:
-                rows[-1] = (rows[-1][0], ln)
-            elif ln.strip() and not ln.startswith('#'):
-                rows.append((None, ln))
+            if ln.strip() and not ln.startswith('#'):
+                rows.append((None, ln))      # continuation of the string above
             continue
         if not ln.strip() or ln.startswith('#'):
             continue
