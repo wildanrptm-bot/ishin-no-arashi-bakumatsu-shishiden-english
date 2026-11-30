@@ -1,342 +1,342 @@
 @1
-Oh, Tsuji-san. So you've come to Kyōto.
+Oh, Tsuji-san. Jadi kau datang ke Kyōto.
 
 @2
-Ah, are you Sakamoto-dono?
+Ah, kau Sakamoto-dono?
 
 @3
-I am Tsuji Shōsō, a retainer of Geishū.
+Aku Tsuji Shōsō, pengikut Geishū.
 
 @5
-The shogunate's power has waned, and it surely lacks the strength to govern the realm.
+Kekuasaan keshogunan telah memudar, dan ia jelas tak punya kekuatan untuk memerintah negeri.
 
 @6
-Unless we bring about the rule of the Imperial Court as soon as possible, the turmoil will drag on, and Japan will perish before the foreign threat.
+Bila kita tak segera mewujudkan pemerintahan Istana Kaisar, kekacauan akan berlarut, dan Jepang akan binasa sebelum ancaman asing.
 
 @7
-Hm. I think it would be wise for Geishū too to act as a loyalist force. What do you say?
+Hm. Kurasa bijak bila Geishū pun bertindak sebagai kekuatan loyalis. Bagaimana menurutmu?
 
 @8
-Naturally I have no objection. What do you say? Would you consent to meet my lord?
+Tentu saja aku tak keberatan. Bagaimana menurutmu? Maukah kau menyetujui pertemuan dengan tuanku?
 
 @9
-Oh, that's splendid! If Geishū joins us, a grand alliance of the western domains is no mere dream!
+Oh, bagus sekali! Bila Geishū bergabung, aliansi besar han-han barat bukan lagi mimpi!
 
 @10
-If you would come as far as Hiroshima, I shall arrange the meeting.
+Bila kau mau datang sampai Hiroshima, akan kuatur pertemuannya.
 
 @11
-Persuade Asano Nagamichi, lord of Geishū, at Hiroshima Castle
+Bujuk Asano Nagamichi, tuan Geishū, di Kastil Hiroshima
 
 @12
-Ah, Sakamoto-dono! Welcome! Pray wait a moment.
+Ah, Sakamoto-dono! Selamat datang! Mohon tunggu sebentar.
 
 @13
-So you are the Sakamoto-dono I have heard of.
+Jadi kau Sakamoto-dono yang kudengar itu.
 
 @14
-Sakamoto Ryōma-dono is the man behind the Satsuma-Chōshū Alliance. He has the ear of Saigō-dono of Satsuma and the Chōshū elders as well.
+Sakamoto Ryōma-dono adalah orang di balik Aliansi Satsuma-Chōshū. Ia didengar Saigō-dono dari Satsuma dan para tetua Chōshū juga.
 
 @15
-Hm, I shall hear him.
+Hm, akan kudengar.
 
 @16
-This time I will surely persuade the lord of Geishū.
+Kali ini aku pasti akan membujuk tuan Geishū.
 
 @17
-I leave it to you.
+Kuserahkan padamu.
 
 @18
-In the Chōshū Expedition, Geishū saw with its own eyes how useless the shogunate's army was. At this rate the shogunate's days are numbered.
+Dalam Ekspedisi Chōshū, Geishū menyaksikan dengan mata sendiri betapa tak bergunanya pasukan keshogunan. Bila begini, hari-hari keshogunan terhitung.
 
 @19
-Quite so.
+Memang begitu.
 
 @20
-But will Satsuma and Chōshū truly accept us?
+Tapi apakah Satsuma dan Chōshū benar-benar akan menerima kami?
 
 @21
-They need strong allies for the overthrow of the shogunate right now.
+Mereka butuh sekutu kuat untuk peruntuhan keshogunan sekarang.
 
 @22
-Hm... Then may I leave the details of concluding the alliance to you?
+Hm... Kalau begitu bolehkah kuserahkan rincian penyusunan aliansinya padamu?
 
 @23
-Understood. Let us gather representatives of Satsuma, Chōshū and Geishū at the Satsuma residence in Kyōto and sign a pact to overthrow the shogunate.
+Mengerti. Mari kita kumpulkan perwakilan Satsuma, Chōshū, dan Geishū di kediaman Satsuma di Kyōto dan menandatangani pakta peruntuhan keshogunan.
 
 @24
-Go to the Satsuma residence in Kyōto
+Pergi ke kediaman Satsuma di Kyōto
 
 @25
-This touches the very survival of the domain. Let me think a little longer.
+Ini menyangkut hidup mati han. Biarkan aku berpikir sedikit lebih lama.
 
 @26
-We must not give up here. Just one more push.
+Kita tak boleh menyerah di sini. Satu dorongan lagi.
 
 @27
-Is Saigō-don in?
+Saigō-don ada?
 
 @28
-Please wait a moment.
+Mohon tunggu sebentar.
 
 @29
-Well! So Geishū has come over to our side!
+Nah! Jadi Geishū telah berpihak pada kita!
 
 @30
-I'd like to call Tsuji Shōsō-dono to Kyōto and conclude an alliance of Satsuma, Chōshū and Geishū to overthrow the shogunate. Is that all right?
+Aku ingin memanggil Tsuji Shōsō-dono ke Kyōto dan menyelesaikan aliansi Satsuma, Chōshū, dan Geishū untuk meruntuhkan keshogunan. Boleh?
 
 @31
-I have no objection. Let us ally.
+Aku tak keberatan. Mari beraliansi.
 
 @32
-I trust we will work well together.
+Kami yakin kita akan bekerja sama dengan baik.
 
 @33
-It is we who should be asking that of you.
+Kamilah yang seharusnya mengatakan itu padamu.
 
 @34
-I'll return to the domain at once and prepare for our troops to march on Kyōto.
+Aku akan segera kembali ke han dan menyiapkan pasukan kami untuk bergerak ke Kyōto.
 
 @35
-The Satsuma-Chōshū-Geishū alliance to overthrow the shogunate was concluded.
+Aliansi Satsuma-Chōshū-Geishū untuk meruntuhkan keshogunan disepakati.
 
 @36
-With this, the anti-shogunate forces gained a decisive advantage.
+Dengan ini, kekuatan anti-keshogunan memperoleh keunggulan menentukan.
 
 @42
-I leave the Yūgekitai in Chōshū to you. With Tosa's money I mean to raise a new rōnin army in Kyōto.
+Yūgekitai di Chōshū kuserahkan padamu. Dengan uang Tosa aku berniat mengangkat pasukan rōnin baru di Kyōto.
 
 @43
-With Tosa's money?
+Dengan uang Tosa?
 
 @44
-Yes. When it comes to overthrowing the shogunate, I'd rather fight in Tosa's name. Even if a new government is formed as things stand, Tosa would only eat the dust of Satsuma and Chōshū.
+Ya. Bila soal meruntuhkan keshogunan, aku lebih suka bertempur atas nama Tosa. Bahkan bila pemerintahan baru terbentuk seperti ini, Tosa hanya akan memakan debu Satsuma dan Chōshū.
 
 @45
-You left the domain, yet in your heart you can't cast Tosa off.
+Kau meninggalkan han, namun di hatimu kau tak bisa membuang Tosa.
 
 @46
-I have already chosen the name: the Rikuentai. I mean to borrow Tosa's Shirakawa residence as the camp.
+Namanya sudah kupilih: Rikuentai. Aku berniat meminjam kediaman Shirakawa milik Tosa sebagai kemah.
 
 @48
-I'll be leaving the Yūgekitai. Is that all right?
+Aku akan keluar dari Yūgekitai. Boleh?
 
 @49
-Sure, do as you like!
+Tentu, lakukan sesukamu!
 
 @51
-How goes the imperial sanction for overthrowing the shogunate?
+Bagaimana titah kaisar untuk meruntuhkan keshogunan?
 
 @52
-All is in hand.
+Semuanya sudah di tangan.
 
 @53
 Ah, Ōkubo-don.
 
 @54
-I have already thought out a draft. All that remains is to have Lord Nakayama ask the Emperor to affix his seal, and it becomes the imperial sanction.
+Aku sudah menyusun rancangannya. Tinggal meminta Tuan Nakayama memohon Kaisar membubuhkan capnya, dan itu menjadi titah kaisar.
 
 @55
-If we raise an army, we will need the Emperor's banner.
+Bila kita mengangkat pasukan, kita butuh panji Kaisar.
 
 @56
-I would like the brocade banner they say existed in the age of the Northern and Southern Courts.
+Aku ingin panji brokat yang kata mereka ada pada zaman Istana Utara dan Selatan.
 
 @57
-What does it look like?
+Bentuknya seperti apa?
 
 @58
-It is written of in books, but I have never seen it.
+Itu tertulis di buku-buku, tapi aku belum pernah melihatnya.
 
 @59
-Just make it out of the brocade that women wear.
+Buat saja dari brokat yang dipakai perempuan.
 
 @61
-Nobody has ever seen one. If we make something that looks the part ourselves, it becomes the genuine article.
+Tak ada yang pernah melihatnya. Bila kita membuat sesuatu yang tampak seperti itu sendiri, ia menjadi benda aslinya.
 
 @62
-...What a frightening court noble.
+...Bangsawan istana yang menakutkan.
 
 @63
-Ha ha ha, with this everything should go well. Failure will not be tolerated.
+Ha ha ha, dengan ini semuanya seharusnya berjalan baik. Kegagalan tak akan ditoleransi.
 
 @64
-Is Sakamoto Ryōma-dono at home?
+Sakamoto Ryōma-dono ada di rumah?
 
 @65
-I am Sakamoto.
+Aku Sakamoto.
 
 @66
-I am Etō Shinpei, a retainer of Saga.
+Aku Etō Shinpei, pengikut Saga.
 
 @67
-I hear the uprising against the shogunate is near. My domain too feels it cannot stand idly by here.
+Kudengar pemberontakan melawan keshogunan sudah dekat. Han kami pun merasa tak bisa duduk diam di sini.
 
 @68
-The uprising is only a matter of time. The shogunate can no longer win. If Saga misses the boat now, it will regret it beyond measure.
+Pemberontakan hanya soal waktu. Keshogunan tak bisa menang lagi. Bila Saga melewatkan kapal sekarang, ia akan menyesal tak terkira.
 
 @69
-However, the retired lord detests his retainers engaging in loyalist activity. My domain devotes itself wholly to buying the latest weapons and building up its military strength.
+Namun tuan yang telah turun takhta membenci pengikutnya terlibat kegiatan loyalis. Han kami mengabdikan diri sepenuhnya membeli senjata terbaru dan membangun kekuatan militernya.
 
 @70
-Saga... if I remember, is the domain of Lord Nabeshima Kansō, renowned as a wise lord. If your domain joined the overthrow, the shogunate would be no enemy at all.
+Saga... kalau tak salah ingat, adalah han Tuan Nabeshima Kansō, yang termasyhur sebagai tuan bijak. Bila han-mu bergabung dalam peruntuhan, keshogunan sama sekali bukan lawan.
 
 @72
-Forgive me, but isn't Saga sitting on the fence, meaning to jump to the winning side once the course of the realm is settled?
+Maafkan aku, tapi bukankah Saga duduk di pagar, berniat melompat ke pihak yang menang begitu arah negeri ini jelas?
 
 @74
-Even if the truth is otherwise, the world will see it that way.
+Bahkan bila kebenarannya lain, dunia akan melihatnya begitu.
 
 @75
-I know... I know it well! But...
+Aku tahu... aku tahu betul! Tapi...
 
 @76
-Go myself\nAsk Saigō
+Pergi sendiri\nMinta Saigō
 
 @77
-I'll go and persuade Lord Nabeshima.
+Aku akan pergi membujuk Tuan Nabeshima.
 
 @78
-Oh, that is more than I hoped for! I shall return to the domain at once and inform His Lordship.
+Oh, itu melebihi harapanku! Aku akan segera kembali ke han dan memberitahu Yang Mulia.
 
 @79
-Persuade Nabeshima Kansō, the retired lord of Saga, at Saga Castle
+Bujuk Nabeshima Kansō, tuan Saga yang telah turun takhta, di Kastil Saga
 
 @80
-Hmm... shall I ask Saigō again?
+Hmm... haruskah aku meminta Saigō lagi?
 
 @81
-Ah! If it comes from Saigō-dono, who holds Kyōto's political world in his hands, His Lordship may perhaps listen!
+Ah! Bila datang dari Saigō-dono, yang memegang dunia politik Kyōto di tangannya, Yang Mulia mungkin mau mendengar!
 
 @82
-Visit Saigō Takamori at the Satsuma residence in Kyōto
+Kunjungi Saigō Takamori di kediaman Satsuma di Kyōto
 
 @83
-You will want Saigō-don. Please wait a moment.
+Kau ingin bertemu Saigō-don. Mohon tunggu sebentar.
 
 @85
-If we can win over Saga, with all its newest weapons, it's as good as a victory!
+Bila kita bisa memenangkan Saga dengan segala senjata terbarunya, itu sama dengan kemenangan!
 
 @86
-...Sakamoto-san. I am truly sorry, but with the uprising upon us, I cannot go to Saga.
+...Sakamoto-san. Aku benar-benar menyesal, tapi dengan pemberontakan di depan mata, aku tak bisa ke Saga.
 
 @88
-Go alone\nGive up
+Pergi sendiri\nMenyerah
 
 @89
-Then I'll go, even alone.
+Kalau begitu aku akan pergi, walau sendiri.
 
 @90
-Persuade Nabeshima Kansō, the retired lord of Saga, at Saga Castle
+Bujuk Nabeshima Kansō, tuan Saga yang telah turun takhta, di Kastil Saga
 
 @91
-There's no time left. We'll have to rise without Saga.
+Tak ada waktu lagi. Kita harus bangkit tanpa Saga.
 
 @94
-Sakamoto-dono, you came!
+Sakamoto-dono, kau datang!
 
 @95
-I'm sorry. I couldn't bring Saigō.
+Maafkan aku. Aku tak bisa membawa Saigō.
 
 @96
-I see. No matter.
+Begitu. Tak masalah.
 
 @97
-Anyway, would you let me meet Lord Nabeshima?
+Bagaimanapun, maukah kau membiarkanku menemui Tuan Nabeshima?
 
 @99
-So you are this Sakamoto Ryōma.
+Jadi kau Sakamoto Ryōma ini.
 
 @101
-...If Saigō does not come, then Saga is not expected to count for much, I take it?
+...Bila Saigō tak datang, berarti Saga dianggap tak begitu penting, begitu?
 
 @102
-You can hardly blame Saigō-don.
+Kau tak bisa menyalahkan Saigō-don.
 
 @104
-Your domain has had no dealings with the other domains until now, so it is only now, with the uprising near, that someone like me has come calling.
+Han Tuan sampai sekarang tak punya urusan dengan han lain, jadi baru sekarang, dengan pemberontakan sudah dekat, orang sepertiku datang berkunjung.
 
 @105
 (S-Sakamoto-dono!)
 
 @106
-Oh? You say the fault lies with me?
+Oh? Kau bilang salahku?
 
 @107
-...Well, no matter. I shall hear you out.
+...Yah, tak masalah. Akan kudengar.
 
 @108
-But will the uprising against the shogunate truly succeed?
+Tapi apakah pemberontakan melawan keshogunan akan benar-benar berhasil?
 
 @109
-We have already secured a secret pact between Satsuma, Chōshū, Tosa and Geishū.
+Kami sudah mengamankan pakta rahasia antara Satsuma, Chōshū, Tosa, dan Geishū.
 
 @110
-If it fails, it is high treason.
+Bila gagal, itu pengkhianatan besar.
 
 @111
-A shogunate that cannot even crush a single domain like Chōshū has no power to break our alliance.
+Keshogunan yang bahkan tak bisa menghancurkan satu han seperti Chōshū tak punya kekuatan untuk mematahkan aliansi kami.
 
 @113
-Very well. Saga Domain too will join the anti-shogunate army.
+Baiklah. Han Saga pun akan bergabung dengan pasukan anti-keshogunan.
 
 @114
-Thank you. But we have no time at all.
+Terima kasih. Tapi kita sama sekali tak punya waktu.
 
 @115
-I know. We shall make haste to prepare the domain's troops to march on Kyōto.
+Aku tahu. Kami akan bergegas menyiapkan pasukan han untuk bergerak ke Kyōto.
 
 @116
-I understand what you wish to say...
+Aku paham apa yang ingin kau katakan...
 
 @117
-Then...?!
+Jadi...?!
 
 @118
-But it is all too sudden; we cannot possibly make it in time for the uprising. Give me a little more time.
+Tapi ini terlalu mendadak; mustahil kami siap tepat waktu untuk pemberontakan. Beri aku sedikit waktu lagi.
 
 @119
-If the uprising is put off any longer, the shogunate will complete its armament.
+Bila pemberontakan ditunda lebih lama, keshogunan akan menyelesaikan persenjataannya.
 
 @120
-...Say what you will, it simply cannot be done.
+...Katakan apa pun, itu sungguh tak bisa dilakukan.
 
 @122
-Sakamoto-dono, I am sorry to have failed your expectations.
+Sakamoto-dono, maaf aku mengecewakan harapanmu.
 
 @123
-No, it is my own lack of ability. Please don't dwell on it.
+Tidak, ini kurangnya kemampuanku. Jangan kau pikirkan.
 
 @135
-At last it is war! I am counting on the Yūgekitai's exploits.
+Akhirnya perang! Aku mengharapkan jasa Yūgekitai.
 
 @138
-I have thought of it already. Have a look at this.
+Itu sudah kupikirkan. Lihat ini.
 
 @139
-Well now!
+Nah!
 
 @150
-But... your name is not here.
+Tapi... namamu tak ada di situ.
 
 @155
-What...?
+Apa...?
 
 @172
-...(Sakamoto-han, you've finally done something great.)
+...(Sakamoto-han, akhirnya kau melakukan sesuatu yang hebat.)
 
 @197
-On the very day, thirty-two years after Sakamoto Ryōma, a son of Japan, came into this world...
+Tepat pada hari itu, tiga puluh dua tahun setelah Sakamoto Ryōma, seorang putra Jepang, lahir ke dunia...
 
 @200
-Yes. Before anything else, I must see the foreign lands that the Satsuma and Chōshū leaders have seen.
+Ya. Sebelum apa pun, aku harus melihat negeri-negeri asing yang pernah dilihat para pemimpin Satsuma dan Chōshū.
 
 @201
-I see. So Japan is too small a stage for Sakamoto Ryōma now.
+Begitu. Jadi Jepang sudah terlalu kecil sebagai panggung bagi Sakamoto Ryōma sekarang.
 
 @215
-At the Battle of Toba-Fushimi, the allied army of Satsuma, Chōshū, Tosa and Hizen showed an overwhelming difference in firepower and crushed the shogunate army advancing westward.
+Dalam Pertempuran Toba-Fushimi, pasukan gabungan Satsuma, Chōshū, Tosa, dan Hizen memperlihatkan selisih daya tembak yang luar biasa dan menghancurkan pasukan keshogunan yang bergerak ke barat.
 
 @234
-...(Sakamoto-han, you've finally done something great.)
+...(Sakamoto-han, akhirnya kau melakukan sesuatu yang hebat.)
 
