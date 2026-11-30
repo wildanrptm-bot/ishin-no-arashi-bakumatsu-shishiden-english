@@ -1,213 +1,213 @@
 @5
-Understood. Please, go in.
+Mengerti. Silakan masuk.
 
 @10
-"That sort of thing"? I cannot let that pass!
+"Hal semacam itu"? Aku tak bisa membiarkannya lewat!
 
 @23
-Of course. But...
+Tentu saja. Tapi...
 
 @26
-...Our lord and I do not get along.
+...Aku dan tuan kami tak akur.
 
 @27
-Then what if we persuade Ōkubo Toshimichi-don and Komatsu Tatewaki-don?
+Kalau begitu bagaimana bila kita membujuk Ōkubo Toshimichi-don dan Komatsu Tatewaki-don?
 
 @28
-That might work...
+Itu mungkin berhasil...
 
 @29
-Right. We will persuade Ōkubo-don and Komatsu-don to drop Satsuma's pro-shogunate policy at once. Only after that will Saigō-don hear us out.
+Benar. Kita akan membujuk Ōkubo-don dan Komatsu-don untuk segera membuang kebijakan pro-keshogunan Satsuma. Baru setelah itu Saigō-don akan mendengar kita.
 
 @30
-I will persuade Komatsu-don. You take Ōkubo-don.
+Aku akan membujuk Komatsu-don. Kau tangani Ōkubo-don.
 
 @31
-Ōkubo-don, eh... a tough opponent.
+Ōkubo-don, ya... lawan yang berat.
 
 @32
-By the way, where is Ōkubo-don now?
+Ngomong-ngomong, di mana Ōkubo-don sekarang?
 
 @33
-Still in the home domain, I should think.
+Masih di han asal, kurasa.
 
 @34
-So I have to go to Kagoshima...
+Jadi aku harus ke Kagoshima...
 
 @35
-Persuade Ōkubo Toshimichi in Kagoshima
+Bujuk Ōkubo Toshimichi di Kagoshima
 
 @36
-That matter again?
+Perkara itu lagi?
 
 @37
-Sakamoto-san?\nWhat is the matter?
+Sakamoto-san?\nAda apa?
 
 @38
-Ōkubo-don, please hear me out.
+Ōkubo-don, tolong dengarkan aku.
 
 @39
-Hear what?
+Dengarkan apa?
 
 @40
-None other than the Satsuma-Chōshū alliance.
+Tak lain adalah aliansi Satsuma-Chōshū.
 
 @42
-Sakamoto-san, you have beaten me.
+Sakamoto-san, kau mengalahkanku.
 
 @43
-Then Ōkubo-don, you agree?
+Jadi Ōkubo-don setuju?
 
 @44
-Tell Saigō-don so, if you would.
+Tolong sampaikan itu pada Saigō-don.
 
 @46
-Report to Saigō Takamori in Kyōto
+Lapor pada Saigō Takamori di Kyōto
 
 @47
-I cannot give you an answer.
+Aku tak bisa memberi jawaban.
 
 @48
-Let us leave it for today. But I am not giving up.
+Mari kita sudahi hari ini. Tapi aku tak menyerah.
 
 @49
-Ichizō-don (Ōkubo Toshimichi) is not keen on overthrowing the shogunate.
+Ichizō-don (Ōkubo Toshimichi) tidak bergairah meruntuhkan keshogunan.
 
 @50
-It will take patient persuasion.
+Butuh bujukan yang sabar.
 
 @52
-Ōkubo-san and Komatsu-san are both for the Emperor and for overthrowing the shogunate.
+Ōkubo-san dan Komatsu-san sama-sama mendukung Kaisar dan peruntuhan keshogunan.
 
 @60
-I deserve no thanks from Nakaoka-san. It is I who should be grateful.
+Aku tak pantas diberi terima kasih oleh Nakaoka-san. Akulah yang seharusnya berterima kasih.
 
 @62
-I will guard them with my life.
+Akan kujaga mereka dengan nyawaku.
 
 @63
-There is one more thing I want to ask.
+Ada satu hal lagi yang ingin kutanyakan.
 
 @64
-What would that be?
+Apa itu?
 
 @65
-Chōshū has no forces of its own to fight the shogunate.\nThey want the newest weapons, but foreign merchants are wary of Chōshū, a jōi domain.
+Chōshū tak punya kekuatan sendiri untuk melawan keshogunan.\nMereka ingin senjata terbaru, tapi pedagang asing waspada terhadap Chōshū, han jōi.
 
 @66
-Satsuma will buy them from Britain in their place.
+Satsuma akan membelinya dari Britania sebagai ganti mereka.
 
 @67
-That will not do. Chōshū already feels indebted over this alliance, and it would be in Satsuma's debt yet again.
+Itu tak akan bisa. Chōshū sudah merasa berutang atas aliansi ini, dan itu berarti berutang lagi pada Satsuma.
 
 @68
-Understood. I will lend you only Satsuma's name, Sakamoto-san. Why not urge Glover-don in Nagasaki to trade with Chōshū?
+Mengerti. Aku hanya akan meminjamkan nama Satsuma, Sakamoto-san. Kenapa tidak kau dorong Glover-don di Nagasaki berdagang dengan Chōshū?
 
 @70
-Good, the stage is set. Once I have spoken to Glover in Nagasaki, I will bring a Chōshū representative to Kyōto.
+Bagus, panggungnya siap. Setelah bicara dengan Glover di Nagasaki, akan kubawa perwakilan Chōshū ke Kyōto.
 
 @71
-Negotiate with Glover in Nagasaki
+Berunding dengan Glover di Nagasaki
 
 @74
-And who might you be?
+Dan kau ini siapa?
 
 @75
-Saigō-don of Satsuma introduced me. I am Sakamoto Ryōma, a Tosa runaway.
+Saigō-don dari Satsuma yang memperkenalkanku. Aku Sakamoto Ryōma, buronan dari Tosa.
 
 @76
-Runaway? What business does a rōnin have with me?
+Buronan? Urusan apa rōnin denganku?
 
 @77
-It is not I who want to trade. It is Chōshū.
+Bukan aku yang ingin berdagang. Chōshū.
 
 @78
-Chōshū?! Out of the question, they are fervent jōi men!
+Chōshū?! Tak mungkin, mereka orang jōi yang berapi-api!
 
 @79
-But lately things have changed a little.
+Tapi belakangan keadaannya sedikit berubah.
 
 @81
-At Shimonoseki they learned how strong the foreigners are, and now the shogunate is about to attack them again.
+Di Shimonoseki mereka belajar betapa kuatnya orang asing, dan sekarang keshogunan hendak menyerang mereka lagi.
 
 @82
-A man named Katsura, who holds Chōshū in his hands, wants to open the country as soon as possible and get the newest weapons.
+Seorang bernama Katsura, yang memegang Chōshū di tangannya, ingin segera membuka negeri dan mendapatkan senjata terbaru.
 
 @83
-If that is true, we could gain a large new customer.
+Bila itu benar, kita bisa mendapat pelanggan besar yang baru.
 
 @84
-I'll have Chōshū send someone. Meet him and talk it over.
+Aku akan menyuruh Chōshū mengirim seseorang. Temui dia dan bicarakan.
 
 @85
-Very well. I will meet him.
+Baiklah. Akan kutemui dia.
 
 @87
 Katsura-san!
 
 @89
-Don't worry, it went splendidly!
+Jangan khawatir, semuanya berjalan sangat baik!
 
 @90
-It looks like you can buy weapons from a Nagasaki merchant named Glover. Will you send someone?
+Tampaknya kau bisa membeli senjata dari pedagang Nagasaki bernama Glover. Maukah kau mengirim seseorang?
 
 @93
-...We would be taking a favour from Satsuma.
+...Itu berarti kami menerima budi Satsuma.
 
 @94
-Worry about that after we beat the shogunate.
+Pikirkan itu setelah kita mengalahkan keshogunan.
 
 @95
-News of the Satsuma-Chōshū alliance is gradually spreading among the Chōshū men, and the backlash is terrible. They all say with one voice that they will never use weapons sent by those Satsuma thieves.
+Kabar aliansi Satsuma-Chōshū perlahan menyebar di antara orang-orang Chōshū, dan reaksinya mengerikan. Mereka semua bersuara satu: tak akan pernah memakai senjata kiriman pencuri Satsuma itu.
 
 @97
-They would rather not win than have Satsuma force a favour on them. They say they'd sooner die fighting gloriously, and they won't listen.
+Mereka lebih baik tidak menang daripada dibelit budi Satsuma. Kata mereka lebih baik mati bertempur dengan gemilang, dan mereka tak mau mendengar.
 
 @99
-No, only a Chōshū man can understand this feeling.
+Tidak, hanya orang Chōshū yang bisa memahami perasaan ini.
 
 @116
-If Chōshū sells them rice and pays the favour back, nobody owes anybody. We'd be square.
+Bila Chōshū menjual beras pada mereka dan membalas budinya, tak ada yang berutang. Kita jadi seimbang.
 
 @126
-Why not sell that rice to Satsuma?
+Kenapa tidak menjual beras itu pada Satsuma?
 
 @138
 Oh, Sakamoto-kun!
 
 @139
-Takasugi-san has come too! Glover in Nagasaki will sell us weapons!
+Takasugi-san pun datang! Glover di Nagasaki akan menjual senjata pada kita!
 
 @140
-Oh, really?!
+Oh, benarkah?!
 
 @160
-With the future of Chōshū and of Japan on your shoulders, surely a word or two with those Satsuma potato samurai is nothing to you?
+Dengan masa depan Chōshū dan Jepang di pundakmu, tentu sepatah dua patah kata dengan samurai ubi Satsuma itu bukan apa-apa bagimu?
 
 @163
-That's not fair!
+Itu tidak adil!
 
 @171
-Sakamoto-kun. I want you to see how things go in Kyōto. If the talks run into difficulty, I'd like you to step in.
+Sakamoto-kun. Aku ingin kau melihat bagaimana jalannya di Kyōto. Bila perundingan menemui kesulitan, aku ingin kau masuk.
 
 @174
-Sakamoto-san, I'm at your service.
+Sakamoto-san, aku siap melayanimu.
 
 @182
-This place is no good.
+Tempat ini tidak bagus.
 
 @237
-...Saigō-don, what do you make of these words of Katsura-san's?!
+...Saigō-don, bagaimana pendapatmu atas kata-kata Katsura-san ini?!
 
 @249
-The stronger side should make the offer. This alliance benefits Satsuma too. More than that, without it Chōshū and Satsuma alike will be crushed by the shogunate.
+Pihak yang lebih kuat seharusnya mengulurkan tawaran. Aliansi ini menguntungkan Satsuma juga. Lebih dari itu, tanpanya Chōshū dan Satsuma sama-sama akan dihancurkan keshogunan.
 
 @311
-Did we lose them?
+Apakah mereka sudah kita hindari?
 
 @314
-What's wrong?
+Ada apa?
 
 @315
-Miyoshi-kun, it seems I got the base of my finger cut without noticing. The bleeding won't stop.
+Miyoshi-kun, tampaknya pangkal jariku terpotong tanpa kusadari. Darahnya tak mau berhenti.
 
