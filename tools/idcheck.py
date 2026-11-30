@@ -165,7 +165,8 @@ def check_file(path, ref=EN_REF, widths=False):
             errs.append('%s: escapes differ: English %s, Indonesian %s' % (key, ''.join(et) or '-', ''.join(it) or '-'))
         if ef != if_:
             errs.append('%s: format conversions differ: English %s, Indonesian %s' % (key, ''.join(ef) or '-', ''.join(if_) or '-'))
-        if en[:1].isspace() != idn[:1].isspace() or en[-1:].isspace() != idn[-1:].isspace():
+        if (en[:1].isspace() != idn[:1].isspace() or en[-1:].isspace() != idn[-1:].isspace()) \
+                and not en.startswith("'"):        # "'s ..." fragments: Indonesian needs a space instead
             if ' ' in (en[:1] + en[-1:] + idn[:1] + idn[-1:]):
                 errs.append('%s: leading / trailing space differs' % key)
         if path.endswith('29_padding.txt') and len(idn.encode()) > len(en.encode()):

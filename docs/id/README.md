@@ -96,10 +96,11 @@ Alur kerja satu file:
 
 1. **UI & menu** — selesai: `01_basic`, `02_menus`, `09`–`11` (nama tempat, makanan, aksi toko),
    `18_shops_a` (seni bujukan, pangkat, pesan sistem), `19_prog_rest` (save/load, kartu kebijakan),
-   `22_init_march` (judul, pemilihan tokoh, pembuatan tokoh), `90_columns`, `gfx/labels`, `stackstr`.
-2. **UI lanjutan** — `20_com` (layar info, tujuan, bantuan), `21_gate_hana` (pos jaga + hanafuda),
-   `23_kaiwa` (obrolan umum), `24`–`28` (MP/PERS/MP2: perang, orang, staf), `29_padding`,
-   `face_titles` (judul pendek kartu debat).
+   `20_com` (layar info, tujuan, hubungan, barang, status kota), `21_gate_hana` (pos jaga dan
+   seluruh hanafuda), `22_init_march` (judul, pemilihan tokoh, pembuatan tokoh), `23_kaiwa`
+   (obrolan dan kabar warga kota), `29_padding`, `90_columns`, `gfx/labels`, `stackstr`.
+2. **UI lanjutan** — `24`–`28` (MP/PERS/MP2: perang, daftar orang, staf), `face_titles`
+   (judul pendek kartu debat).
 3. **Cerita** — `tl/ev/SEVAK` (Ryōma), `HEVIJ` (Hijikata), `FEVRE` (tokoh bebas), lalu `HEVIS`,
    `WEVAR`, `MEVAP`.
 
