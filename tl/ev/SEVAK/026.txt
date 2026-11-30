@@ -1,179 +1,179 @@
 @0
-Moving to Ōsaka, where the Satsuma residence stands.
+Pindah ke Ōsaka, tempat kediaman Satsuma berdiri.
 
 @1
-With a warrant out on me, I suppose I can't leave Ōsaka for a while.
+Dengan surat penangkapan atas namaku, kurasa aku tak bisa meninggalkan Ōsaka untuk sementara.
 
 @2
-This is dull. What am I supposed to do with myself?
+Membosankan. Apa yang harus kuperbuat dengan diriku?
 
 @3
-Under Satsuma's protection in Ōsaka
+Dalam perlindungan Satsuma di Ōsaka
 
 @4
-Lying low in Ōsaka
+Berbaring diam di Ōsaka
 
 @6
-Sakamoto-san, the domain office has given its permission. We would like to invite you all to Kagoshima.
+Sakamoto-san, kantor han telah memberi izin. Kami ingin mengundang kalian semua ke Kagoshima.
 
 @7
-But there is no cabin on the ship for your wife.
+Tapi tak ada kabin di kapal untuk istrimu.
 
 @8
-W-wife?!
+I-istri?!
 
 @10
-...I see.
+...Begitu.
 
 @11
-We will look after her with great care here at the residence.
+Kami akan menjaganya dengan sangat baik di kediaman ini.
 
 @12
-I am obliged to you.
+Aku berutang budi padamu.
 
 @13
-Please don't worry about me. Go on ahead.
+Jangan khawatirkan aku. Pergilah dulu.
 
 @14
-But there is no cabin on the ship for your wife.
+Tapi tak ada kabin di kapal untuk istrimu.
 
 @15
-W-wife?!
+I-istri?!
 
 @16
-...I see.
+...Begitu.
 
 @17
-We will look after her with great care here at the residence.
+Kami akan menjaganya dengan sangat baik di kediaman ini.
 
 @18
-I am obliged to you.
+Aku berutang budi padamu.
 
 @20
-Sakamoto-san, please stay at my house tonight.
+Sakamoto-san, silakan menginap di rumahku malam ini.
 
 @21
-I'm much obliged.
+Aku sangat berterima kasih.
 
 @22
-I'm sorry it is such a cramped house.
+Maaf rumahnya begitu sempit.
 
 @23
-? I heard you had a lot of brothers, though.
+? Kudengar kau punya banyak saudara, bukan?
 
 @24
-Ha ha, they have all gone out to play in the neighbourhood.
+Ha ha, mereka semua keluar bermain ke lingkungan sekitar.
 
 @25
-...(He's gone out of his way to be considerate.)
+(...Ia sengaja menyingkir untuk menghormati.)
 
 @26
-Visiting Kagoshima
+Mengunjungi Kagoshima
 
 @27
-Stroll around Kagoshima
+Berjalan-jalan di Kagoshima
 
 @28
-Meet people of Satsuma
+Bertemu orang-orang Satsuma
 
 @29
-Sakamoto-san, allow me to introduce you. This is Komatsu Tatewaki, a house elder of our domain.
+Sakamoto-san, izinkan aku memperkenalkan. Ini Komatsu Tatewaki, tetua rumah han kami.
 
 @30
-Komatsu, at your service.
+Komatsu, siap melayani.
 
 @32
-I hear you mean to build a navy.
+Kudengar kau berniat membangun angkatan laut.
 
 @33
-"Leave it to me"\n"We'll trade as well"
+"Serahkan padaku"\n"Kita akan berdagang juga"
 
 @34
-Yes, leave it to me.
+Ya, serahkan padaku.
 
 @35
-I'm counting on you.
+Aku mengandalkanmu.
 
 @36
-A navy is not all, sir. I mean to go into business too.
+Angkatan laut bukan segalanya, Tuan. Aku pun berniat berdagang.
 
 @37
-Business?
+Berdagang?
 
 @38
-Trade, that is. With ships, we can make a great profit.
+Perdagangan, maksudku. Dengan kapal, kita bisa memperoleh keuntungan besar.
 
 @39
-Just so. Trade is a golden goose.
+Tepat. Perdagangan itu angsa bertelur emas.
 
 @40
-But the shogunate does not allow the domains to trade. It opens only its own territory's ports, so trade will become a shogunate monopoly. And then what happens?
+Tapi keshogunan tak mengizinkan han berdagang. Ia hanya membuka pelabuhan wilayahnya sendiri, jadi perdagangan akan menjadi monopoli keshogunan. Lalu apa yang terjadi?
 
 @41
-...Money will keep rolling into the shogunate.
+...Uang akan terus mengalir ke keshogunan.
 
 @42
-The shogunate's might faded for one reason only: it had no money. With money coming in and weapons in hand, it will no longer need to defer to the domains.
+Kekuatan keshogunan pudar hanya karena satu alasan: tak punya uang. Dengan uang masuk dan senjata di tangan, ia tak perlu lagi menghormati han.
 
 @43
-Any domain that goes against its wishes will be beaten down like Chōshū and swept away one after another.
+Han mana pun yang menentang keinginannya akan dipukul seperti Chōshū dan disapu bersih satu demi satu.
 
 @46
-By the way, Sakamoto-san.
+Ngomong-ngomong, Sakamoto-san.
 
 @47
-Ryōma-dono, a letter has come for you.
+Ryōma-dono, ada surat untukmu.
 
 @48
-Sakamoto-sama, a letter has come for you.
+Sakamoto-sama, ada surat untukmu.
 
 @49
-Oh? A letter...
+Oh? Surat...
 
 @50
-To Saitani Umetarō\n\nChōshū is truly something.
+Kepada Saitani Umetarō\n\nChōshū sungguh luar biasa.
 
 @51
-Takasugi, who had fled to Kyūshū, came back and brilliantly overthrew the conservative government of Chōshū. The domain's rule is once more in the hands of the loyalists.
+Takasugi, yang lari ke Kyūshū, kembali dan dengan brilian menumbangkan pemerintahan konservatif Chōshū. Pemerintahan han sekali lagi di tangan kaum loyalis.
 
 @52
-First, with Ike Kurata of our own domain, he seized the Chōshū fleet at Mitajiri, brought it off Hagi and menaced the conservative government.
+Pertama, bersama Ike Kurata dari han kita sendiri, ia merebut armada Chōshū di Mitajiri, membawanya ke lepas Hagi dan mengancam pemerintahan konservatif.
 
 @53
-The Kiheitai under Yamagata Aritomo answered the call, and after fierce fighting they scattered the pro-shogunate upper-samurai army. Their skill was dazzling, and I was truly amazed.
+Kiheitai di bawah Yamagata Aritomo menyahut panggilan, dan setelah pertempuran sengit mereka mencerai-beraikan pasukan samurai atas pro-keshogunan. Keahlian mereka memukau, dan aku benar-benar takjub.
 
 @54
-The loyalists' position remains as harsh as ever. But as long as Chōshū lives, there is still hope.
+Posisi kaum loyalis tetap sekeras sebelumnya. Tapi selama Chōshū hidup, masih ada harapan.
 
 @55
-The key to changing the times lies in Satsuma, where you are.\nIshikawa Seinosuke
+Kunci mengubah zaman ada di Satsuma, tempatmu.\nIshikawa Seinosuke
 
 @56
-Nakaoka! So Kurata is doing his part too!
+Nakaoka! Jadi Kurata pun berbuat bagiannya!
 
 @57
-Do you know Ōkubo Ichiō, the shogunate's Magistrate of Finance?
+Kau kenal Ōkubo Ichiō, Magistrat Keuangan keshogunan?
 
 @58
-He was Katsu-sensei's mentor.
+Ia guru Katsu-sensei.
 
 @59
-Ah, so that is how he knows you, Sakamoto-san.
+Ah, jadi begitu ia mengenalmu, Sakamoto-san.
 
 @60
-What? Ōkubo-san is in Ōsaka?
+Apa? Ōkubo-san ada di Ōsaka?
 
 @61
-I met him at the Castle Warden's lower residence.
+Aku bertemu dengannya di kediaman bawah Penjaga Kastil.
 
 @62
-No.
+Tidak.
 
 @63
-I met him at the Castle Warden's lower residence. They say he was Katsu Kaishū's mentor, a most admirable man.
+Aku bertemu dengannya di kediaman bawah Penjaga Kastil. Kata mereka ia guru Katsu Kaishū, orang yang sangat terhormat.
 
 @64
-Visit Ōkubo Ichiō at the Ōsaka Castle Warden's lower residence
+Kunjungi Ōkubo Ichiō di kediaman bawah Penjaga Kastil Ōsaka
 
 @66
 Ryō-! ...
@@ -182,356 +182,356 @@ Ryō-! ...
 Ah, Ōkubo-san.
 
 @68
-(Come over here!)
+(Kemari!)
 
 @69
-Who are you? What is your business?
+Kau siapa? Ada perlu apa?
 
 @70
-I am Sakamoto Ryōma, Katsu-sensei's foremost pupil.
+Aku Sakamoto Ryōma, murid utama Katsu-sensei.
 
 @71
-What, Katsu-dono's? Then you are from the naval school!
+Apa, murid Katsu-dono? Kalau begitu kau dari sekolah angkatan laut!
 
 @72
-What are you doing in a place like this?! You are taken for the leader of the Tosa radicals. If the shogunate inspectors find you, you are a dead man.
+Apa yang kau lakukan di tempat seperti ini?! Kau dianggap pemimpin kaum radikal Tosa. Bila pengawas keshogunan menemukanmu, kau mati.
 
 @74
-What have you been doing?
+Apa yang kau lakukan selama ini?
 
 @75
-I am being looked after by Satsuma.
+Aku diasuh Satsuma.
 
 @76
-Satsuma, is it? Then you are safe for the moment, at least...
+Satsuma, ya? Kalau begitu setidaknya kau aman untuk sementara...
 
 @77
-Is Katsu-sensei all right?
+Apa Katsu-sensei baik-baik saja?
 
 @78
-Yes, it seems he got off with confinement to his house. But as long as Oguri is there, he may never return to the centre of politics.
+Ya, tampaknya ia lolos dengan tahanan rumah. Tapi selama Oguri ada, ia mungkin tak akan pernah kembali ke pusat politik.
 
 @79
-This Oguri...
+Oguri ini...
 
 @80
-Oguri Tadamasa, a man of the first rank. Character and ideas aside, no one in the shogunate's council today surpasses him in wit and nerve.
+Oguri Tadamasa, orang kelas satu. Soal watak dan gagasan lain, tapi tak ada di dewan keshogunan hari ini yang melebihinya dalam kecerdikan dan nyali.
 
 @81
-That good?
+Sehebat itu?
 
 @82
-Yes, and that is the danger. No one is more loyal to the shogunate than he. He would sell Japan for the sake of the Tokugawa.
+Ya, dan itulah bahayanya. Tak ada yang lebih setia pada keshogunan daripada dia. Ia akan menjual Jepang demi Tokugawa.
 
 @84
-What Oguri and the hardliners aim for is a Tokugawa dictatorship, with the domains themselves abolished.
+Yang dituju Oguri dan kaum garis keras adalah kediktatoran Tokugawa, dengan han-han itu sendiri dibubarkan.
 
 @85
-What?!
+Apa?!
 
 @86
-A shogunate with no money cannot possibly manage that. To bring it about, Oguri means to borrow an enormous sum from France and buy ships and weapons.
+Keshogunan tanpa uang tak mungkin mengelola itu. Untuk mewujudkannya, Oguri berniat meminjam jumlah raksasa dari Prancis dan membeli kapal serta senjata.
 
 @87
-Most likely Ezo or thereabouts is pledged as security.
+Kemungkinan besar Ezo atau sekitar itu dijaminkan sebagai jaminan.
 
 @89
-What happened in Qing China is about to happen here in Japan.
+Apa yang terjadi di Qing sebentar lagi terjadi di Jepang.
 
 @90
-(If we don't hurry and bring down the shogunate, Chōshū and Satsuma will both be wiped out.)
+(Bila kita tak bergegas meruntuhkan keshogunan, Chōshū dan Satsuma sama-sama akan dihabisi.)
 
 @91
-Whoa!
+Wah!
 
 @93
-Ow! Where d'you think you're looking?!
+Aduh! Ke mana saja matamu?!
 
 @94
-Sorry, sorry.
+Maaf, maaf.
 
 @95
-...A busy town.
+...Kota yang sibuk.
 
 @97
-I've been had! Someone's picked my pocket!
+Aku tertipu! Seseorang menggaruk kantongku!
 
 @98
-Heh, easy pickings.
+Heh, mudah sekali.
 
 @99
-What's this?! What a pittance!
+Apa ini?! Sedikit sekali!
 
 @100
-Taking from a poor man like this goes against my nature.
+Mengambil dari orang miskin seperti ini bertentangan dengan watakku.
 
 @101
-Sakamoto-san, someone has brought in something you dropped.
+Sakamoto-san, seseorang datang membawa barang yang kau jatuhkan.
 
 @102
-Something I dropped? Ah, my purse!
+Barang yang kujatuhkan? Ah, dompetku!
 
 @103
-Huh, there's more in it than before...??
+Hah, isinya lebih banyak dari sebelumnya...??
 
 @104
-Oh, this is something! So this is where weapons get made.
+Oh, ini dia! Jadi di sinilah senjata dibuat.
 
 @105
-Domestic Insight rose by 1!
+Wawasan Dalam Negeri naik 1!
 
 @106
-Foreign Insight rose by 2!
+Wawasan Luar Negeri naik 2!
 
 @107
-Foreign Insight rose by 1!
+Wawasan Luar Negeri naik 1!
 
 @108
-Ah, Sakamoto-san. Please come in.
+Ah, Sakamoto-san. Silakan masuk.
 
 @109
-...I'm thinking of starting a company.
+...Aku sedang berpikir mendirikan perusahaan.
 
 @110
-A "company"?
+Perusahaan?
 
 @111
-A group that makes money from other people's investment. If Satsuma becomes the investor, we will return the profit made from trade.
+Kelompok yang mencari uang dari investasi orang lain. Bila Satsuma menjadi penanam modal, kami akan mengembalikan keuntungan dari perdagangan.
 
 @112
-In effect, we could trade far more than now, behind the shogunate's back?
+Praktisnya, kita bisa berdagang jauh lebih banyak daripada sekarang, di belakang keshogunan?
 
 @113
-Yes. It looks like a band of rōnin, so even if the shogunate finds us, the investors will not be troubled.
+Ya. Bentuknya kelihatan seperti kawanan rōnin, jadi bahkan bila keshogunan menemukan kami, para penanam modal tak akan tersangkut.
 
 @115
-What is more, we can buy weapons from abroad.
+Lebih dari itu, kita bisa membeli senjata dari luar negeri.
 
 @116
 Oh!
 
 @117
-And when war comes, we can fight as a navy.
+Dan bila perang datang, kita bisa bertempur sebagai angkatan laut.
 
 @118
-Hmm, interesting! Understood. I will ask Lord Hisamitsu to have Satsuma invest in this company.
+Hmm, menarik! Mengerti. Akan kuminta Tuan Hisamitsu agar Satsuma menanam modal di perusahaan ini.
 
 @119
 Ah, Kichinosuke-don!
 
 @120
-Ichizō-don, what is the matter?
+Ichizō-don, ada apa?
 
 @121
-The shogunate is going to attack Chōshū again.
+Keshogunan akan menyerang Chōshū lagi.
 
 @123
-...And who might this be?
+...Dan siapa ini?
 
 @124
-This is Sakamoto of Tosa.
+Ini Sakamoto dari Tosa.
 
 @125
-If Chōshū is crushed by the shogunate, Satsuma will not rest easy either.
+Bila Chōshū dihancurkan keshogunan, Satsuma pun tak akan tenang.
 
 @127
-The shogunate has borrowed an enormous sum from France and is buying weapons.
+Keshogunan telah meminjam jumlah raksasa dari Prancis dan membeli senjata.
 
 @128
-France?!
+Prancis?!
 
 @129
-In a few years it will be a mighty power that nobody can stand against. And the next target will be the strongest tozama of all, Satsuma...
+Dalam beberapa tahun ia akan menjadi kekuatan besar yang tak bisa dilawan siapa pun. Dan sasaran berikutnya adalah tozama terkuat dari semuanya, Satsuma...
 
 @130
-How do you know that?
+Dari mana kau tahu itu?
 
 @131
-Sakamoto-san is a pupil of the shogunate retainer Katsu Kaishū.
+Sakamoto-san murid Katsu Kaishū, pejabat keshogunan.
 
 @132
-It's what I heard from Ōkubo Ichiō-dono, Katsu-sensei's mentor.
+Itu yang kudengar dari Ōkubo Ichiō-dono, guru Katsu-sensei.
 
 @134
-Strike Satsuma, and the country is the shogunate's. Behind it, France will feast on Japan. That, I think, is how it would go.
+Serang Satsuma, dan negeri ini milik keshogunan. Di belakangnya, Prancis akan menyantap Jepang. Kurasa begitulah jalannya.
 
 @136
-That is serious. Satsuma will oppose the second expedition.
+Itu serius. Satsuma akan menentang ekspedisi kedua.
 
 @137
 Ah, Sakamoto-san.
 
 @138
-I understand what you have told me. Our domain wants to mend relations with Chōshū and prepare for the shogunate's offensive.
+Aku paham apa yang kau sampaikan. Han kami ingin memperbaiki hubungan dengan Chōshū dan bersiap menghadapi serangan keshogunan.
 
 @139
-Truly?!
+Sungguh?!
 
 @140
-Now that the Sanyo Council has broken down in Kyōto, the Court-and-Shogunate lords are not to be relied on.
+Karena Dewan Sanyo di Kyōto telah bubar, para tuan Istana-Keshogunan tak bisa diandalkan.
 
 @141
-But... the men of Chōshū will not agree.
+Tapi... orang-orang Chōshū tak akan setuju.
 
 @142
-Then we must persuade them!
+Kalau begitu kita harus membujuk mereka!
 
 @143
-May I ask you to take that on, Sakamoto-san?
+Bolehkah kuserahkan itu padamu, Sakamoto-san?
 
 @144
-"Of course"\n"No"
+"Tentu"\n"Tidak"
 
 @146
-...I'm not sure I can do it.
+...Aku tak yakin bisa melakukannya.
 
 @147
-I beg you, find a way somehow.
+Kumohon, carilah jalan entah bagaimana.
 
 @148
-I owe Satsuma a great debt... I'll try.
+Aku berutang banyak pada Satsuma... akan kucoba.
 
 @149
-We are grateful.
+Kami berterima kasih.
 
 @150
-...I'm thinking of starting a company.
+...Aku sedang berpikir mendirikan perusahaan.
 
 @151
-A "company"?
+Perusahaan?
 
 @152
-A group that makes money from other people's investment. If Satsuma becomes the investor, we will return the profit made from trade.
+Kelompok yang mencari uang dari investasi orang lain. Bila Satsuma menjadi penanam modal, kami akan mengembalikan keuntungan dari perdagangan.
 
 @153
-In effect, we could trade far more than now, behind the shogunate's back?
+Praktisnya, kita bisa berdagang jauh lebih banyak daripada sekarang, di belakang keshogunan?
 
 @154
-Yes. It looks like a band of rōnin, so even if the shogunate finds us, the investors will not be troubled.
+Ya. Bentuknya kelihatan seperti kawanan rōnin, jadi bahkan bila keshogunan menemukan kami, para penanam modal tak akan tersangkut.
 
 @156
-What is more, we can buy weapons from abroad.
+Lebih dari itu, kita bisa membeli senjata dari luar negeri.
 
 @157
 Oh!
 
 @158
-And when war comes, we can fight as a navy.
+Dan bila perang datang, kita bisa bertempur sebagai angkatan laut.
 
 @159
-Hmm, interesting! Understood. I will ask Lord Hisamitsu to have Satsuma invest in this company.
+Hmm, menarik! Mengerti. Akan kuminta Tuan Hisamitsu agar Satsuma menanam modal di perusahaan ini.
 
 @160
-Domestic Insight rose by 4!
+Wawasan Dalam Negeri naik 4!
 
 @161
-Foreign Insight rose by 4!
+Wawasan Luar Negeri naik 4!
 
 @162
-We will send you to Nagasaki on a Satsuma ship. Komatsu-don will make the arrangements for the company in Kameyama.
+Kami akan mengirimmu ke Nagasaki dengan kapal Satsuma. Komatsu-don akan mengurus perusahaan di Kameyama.
 
 @163
-You are a samurai who left his domain, aren't you?
+Kau samurai yang meninggalkan hannya, bukan?
 
 @165
-I'm a townsman, but I want to be a samurai.
+Aku orang kota, tapi aku ingin menjadi samurai.
 
 @166
-Oh? A samurai?
+Oh? Samurai?
 
 @167
-If I leave my domain, can I become a samurai?
+Bila aku meninggalkan hanku, bisakah aku menjadi samurai?
 
 @168
-Why do you want to be a samurai, boy?
+Kenapa kau ingin menjadi samurai, Nak?
 
 @169
-They're dashing.
+Karena mereka gagah.
 
 @170
-Dashing? Why?
+Gagah? Kenapa?
 
 @171
-Because they put their lives on the line.
+Karena mereka mempertaruhkan nyawa.
 
 @172
-Hm. But you can't just stake your life on anything. What would you stake yours for?
+Hm. Tapi kau tak bisa mempertaruhkan nyawa untuk apa saja. Untuk apa kau akan mempertaruhkan nyawamu?
 
 @173
-For my lord, of course!
+Untuk tuanku, tentu saja!
 
 @174
-Don't. There's no sense dying for something so petty.
+Jangan. Tak ada gunanya mati untuk hal begitu sepele.
 
 @175
-Are you making fun of Lord Hisamitsu?!
+Kau mempermainkan Tuan Hisamitsu?!
 
 @176
-No. By the time you're grown, domains will be gone and Japan will be one.
+Bukan. Saat kau dewasa, han-han akan lenyap dan Jepang akan menjadi satu.
 
 @177
-Japan... will be one?
+Jepang... akan menjadi satu?
 
 @178
-A strong Japan that foreigners can't look down on. Saigō-don and I are working for that.
+Jepang yang kuat yang tak bisa dipandang rendah orang asing. Saigō-don dan aku bekerja untuk itu.
 
 @180
-If you're a man and you stake your life, do it with the resolve to save a whole country.
+Bila kau lelaki dan mempertaruhkan nyawa, lakukanlah dengan tekad menyelamatkan seluruh negeri.
 
 @181
 ...Uwaaaah, Chesuto!!
 
 @183
-I'll do it! I'll be a fine samurai who saves Japan too!
+Akan kulakukan! Aku pun akan menjadi samurai hebat yang menyelamatkan Jepang!
 
 @184
-Ha ha, now that is encouraging.
+Ha ha, itu baru melegakan.
 
 @185
-Sakamoto-san, thank you!
+Sakamoto-san, terima kasih!
 
 @186
-I came all the way to Satsuma to raise money for the company, but things aren't going as I hoped...
+Aku datang jauh-jauh ke Satsuma untuk mengumpulkan modal perusahaan, tapi keadaannya tak berjalan seperti harapanku...
 
 @187
-Hmm... Komatsu-san, the house elder, might be easier to talk to...
+Hmm... Komatsu-san, tetua rumah itu, mungkin lebih mudah diajak bicara...
 
 @188
-I understand what you have told me. Our domain wants to mend relations with Chōshū and prepare for the shogunate's offensive.
+Aku paham apa yang kau sampaikan. Han kami ingin memperbaiki hubungan dengan Chōshū dan bersiap menghadapi serangan keshogunan.
 
 @189
-Truly?!
+Sungguh?!
 
 @190
-Now that the Sanyo Council has broken down in Kyōto, the Court-and-Shogunate lords are not to be relied on.
+Karena Dewan Sanyo di Kyōto telah bubar, para tuan Istana-Keshogunan tak bisa diandalkan.
 
 @191
-But... the men of Chōshū will not agree.
+Tapi... orang-orang Chōshū tak akan setuju.
 
 @192
-Then we must persuade them!
+Kalau begitu kita harus membujuk mereka!
 
 @193
-May I ask you to take that on, Sakamoto-san?
+Bolehkah kuserahkan itu padamu, Sakamoto-san?
 
 @194
-"Of course"\n"No"
+"Tentu"\n"Tidak"
 
 @196
-...I'm not sure I can do it.
+...Aku tak yakin bisa melakukannya.
 
 @197
-I beg you, find a way somehow.
+Kumohon, carilah jalan entah bagaimana.
 
 @198
-I owe Satsuma a great debt... I'll try.
+Aku berutang banyak pada Satsuma... akan kucoba.
 
 @199
-Domestic Insight rose by 4!
+Wawasan Dalam Negeri naik 4!
 
 @200
-Foreign Insight rose by 4!
+Wawasan Luar Negeri naik 4!
 
 @201
-We will send you to Nagasaki on a Satsuma ship. Komatsu-don will make the arrangements for the company in Kameyama.
+Kami akan mengirimmu ke Nagasaki dengan kapal Satsuma. Komatsu-don akan mengurus perusahaan di Kameyama.
 
