@@ -1,470 +1,470 @@
 @0
-Active as captain of the Kaientai
+Aktif sebagai kapten Kaientai
 
 @1
-Trade to earn funds
+Berdagang untuk mencari dana
 
 @4
-Godai-san, is it?
+Godai-san, ya?
 
 @5
-A man from the Uwajima Domain wants to ask you to operate a ship for him.
+Orang dari Han Uwajima ingin meminta kau mengoperasikan kapal untuknya.
 
 @6
-We would like you to sail our domain's ship, the Iroha-maru, loaded with weapons and goods, to Ōsaka.
+Kami ingin kau melayarkan kapal han kami, Iroha-maru, bermuatan senjata dan barang dagangan, ke Ōsaka.
 
 @7
-Accept\nDecline
+Terima\nTolak
 
 @8
-Gladly.
+Dengan senang hati.
 
 @9
-We are grateful.
+Kami berterima kasih.
 
 @10
-"Today I set out, a ship at her first lessons: the Iroha-maru."
+"Hari ini aku berlayar, kapal yang baru belajar abjad: Iroha-maru."
 
 @11
-Godai-don, other domains that have woken up to trade may send me requests like this one.
+Godai-don, han-han lain yang sudah sadar akan perdagangan mungkin akan mengirim permintaan seperti ini.
 
 @12
-While we're at it, why not found a trading company funded jointly by the domains, to bring the western domains closer together?
+Sekalian saja, kenapa tidak kita dirikan perusahaan dagang bermodal bersama han-han, untuk mendekatkan han-han barat?
 
 @13
-That is a fine idea. I was talking about just that with Hirosawa-san of Chōshū.
+Ide bagus. Aku justru sedang membicarakannya dengan Hirosawa-san dari Chōshū.
 
 @14
-Things are getting busy. Well then, I'll hop over to Ōsaka for a bit.
+Keadaan jadi sibuk. Baiklah, aku akan melompat ke Ōsaka sebentar.
 
 @15
-Sorry, but I have no men to spare.
+Maaf, tapi aku tak punya orang yang bisa kuluangkan.
 
 @17
-BOOOOOM!!
+DUAAAR!!
 
 @18
-!! W-what's happening?!
+!! A-apa yang terjadi?!
 
 @19
-We've collided with a Kishū ship! The ship is sinking! Please evacuate!
+Kita bertabrakan dengan kapal Kishū! Kapalnya tenggelam! Tolong evakuasi!
 
 @20
-What?!
+Apa?!
 
 @21
-That day, the Iroha-maru, with Ryōma aboard, collided head-on with a Kishū ship and sank, wrecked beyond repair.
+Hari itu, Iroha-maru dengan Ryōma di atasnya bertabrakan langsung dengan kapal Kishū dan tenggelam, rusak tak bisa diperbaiki.
 
 @22
-The Kishū ship Meikō-maru, several times the size of the Iroha-maru, had only a few scratches on her hull and could sail on almost unhindered.
+Kapal Kishū Meikō-maru, beberapa kali lebih besar dari Iroha-maru, hanya tergores sedikit di lambungnya dan bisa berlayar hampir tanpa hambatan.
 
 @23
-The fault clearly lay with the Kishū side, but Kishū, trading on its prestige, ignored Ryōma and his men and sailed on to its destination, Nagasaki.
+Kesalahannya jelas di pihak Kishū, tapi Kishū, bersandar pada gengsinya, mengabaikan Ryōma dan orang-orangnya dan berlayar terus ke tujuannya, Nagasaki.
 
 @24
-...They take me for a mere rōnin and look down on me! I won't take this lying down!
+...Mereka menganggapku rōnin biasa dan memandang rendah! Aku tak akan menerima ini begitu saja!
 
 @25
-In the world to come, everything has to be judged equally by law. I'll make them see that, so brace yourselves.
+Di dunia yang akan datang, segala hal harus dinilai setara oleh hukum. Akan kubuat mereka melihatnya, jadi bersiaplah.
 
 @26
-I'm going to the magistrate's office in Nagasaki! We'll settle it there! Call Nagaoka and Nakajima!
+Aku akan ke kantor magistrat di Nagasaki! Kita selesaikan di sana! Panggil Nagaoka dan Nakajima!
 
 @27
-Head for the magistrate's office in Nagasaki
+Menuju kantor magistrat di Nagasaki
 
 @29
-Enough talk!
+Cukup bicaranya!
 
 @30
-So, assassins from Kishū!
+Jadi begitulah, para pembunuh upahan dari Kishū!
 
 @31
-They mean to bury the fact of the collision! If we don't settle this quickly, our own necks are in danger.
+Mereka bermaksud mengubur fakta tabrakan itu! Bila kita tak segera menyelesaikannya, leher kita sendiri yang terancam.
 
 @32
-Sakamoto-san, you've been through a terrible time.
+Sakamoto-san, kau mengalami hal yang mengerikan.
 
 @33
-What a troublemaker the man is. We'll squeeze plenty out of Kishū, so rest easy! Right, Yatarō?
+Orang yang merepotkan sekali. Akan kita peras banyak dari Kishū, jadi tenanglah! Benar, Yatarō?
 
 @34
-Leave it to me.
+Serahkan padaku.
 
 @35
-Nagaoka, Nakajima, I'm leaving the petition to the magistrate's office to you. I'm counting on you.
+Nagaoka, Nakajima, permohonan ke kantor magistrat kuserahkan pada kalian. Kusandarkan harapan padamu.
 
 @37
-Understood.
+Mengerti.
 
 @38
-Good, our side is ready. The law is on our side too. All that's left is public opinion.
+Bagus, pihak kita siap. Hukum pun di pihak kita. Tinggal opini publik.
 
 @39
-Ryōma wrote a song of his own and had the Kaientai men sing it at the top of their voices in the entertainment quarters all over town.
+Ryōma menulis lagu sendiri dan menyuruh orang-orang Kaientai menyanyikannya sekeras-kerasnya di tempat hiburan di seluruh kota.
 
 @40
-"For sinking our ship, the reparation: we'll take no money, we'll take your domain."
+"Karena menenggelamkan kapal kami, ganti ruginya: kami tak minta uang, kami minta han-mu."
 
 @41
-The effect was enormous. The song became all the rage in Nagasaki in no time, and the whole town sided with Ryōma and his men.
+Efeknya luar biasa. Lagu itu menjadi buah bibir di Nagasaki dalam sekejap, dan seluruh kota memihak Ryōma dan orang-orangnya.
 
 @42
-The sight of a mere rōnin refusing to give an inch to Kishū, one of the Three Houses of the Tokugawa, gave the townspeople an indescribable thrill.
+Pemandangan seorang rōnin biasa menolak mengalah sedikit pun pada Kishū, salah satu dari Tiga Wangsa Tokugawa, membuat warga kota tergetar tak terkira.
 
 @43
-It was also a scene that symbolised the decline of the shogunate's authority.
+Itu juga pemandangan yang melambangkan kemunduran wibawa keshogunan.
 
 @44
-In the end Kishū gave in and agreed to pay almost the whole of the compensation proposed by the mediator, Godai Tomoatsu.
+Akhirnya Kishū menyerah dan setuju membayar hampir seluruh ganti rugi yang diusulkan perantara, Godai Tomoatsu.
 
 @45
-The Kaientai obtained 15000 in funds!
+Kaientai memperoleh dana 15.000!
 
 @46
-Trade to earn funds
+Berdagang untuk mencari dana
 
 @47
-Ryōma, help me.
+Ryōma, tolong aku.
 
 @48
 Gotō.
 
 @49
-In Kyōto, the Four Wise Lords are holding a council of lords right now. Lord Shimazu, the lord of Uwajima, Lord Shungaku of Echizen, and Lord Yōdō...
+Di Kyōto, Empat Tuan Bijak sedang mengadakan dewan para tuan sekarang. Tuan Shimazu, tuan Uwajima, Tuan Shungaku dari Echizen, dan Tuan Yōdō...
 
 @51
-They say Satsuma wants to join with Chōshū, fight the shogunate and destroy the Tokugawa house.
+Kata mereka Satsuma ingin bergabung dengan Chōshū, melawan keshogunan dan menghancurkan wangsa Tokugawa.
 
 @52
-Of course it does. Both the Shimazu and the Mōri carry a grudge from losing at Sekigahara, handed down through the generations.
+Tentu saja. Shimazu dan Mōri sama-sama membawa dendam karena kalah di Sekigahara, diwarisi turun-temurun.
 
 @53
-The times are leaning towards overthrowing the shogunate. But Lord Yōdō is dead set against overthrowing it by force. As things stand, Satsuma and Chōshū will keep the initiative and Tosa will have no standing left.
+Zaman condong ke peruntuhan keshogunan. Tapi Tuan Yōdō sangat menentang meruntuhkannya dengan kekerasan. Bila begini, Satsuma dan Chōshū akan terus memegang inisiatif dan Tosa tak akan punya kedudukan lagi.
 
 @54
-That's what you get for being loyalist yesterday and pro-shogunate tomorrow.
+Itulah akibatnya menjadi loyalis kemarin dan pro-keshogunan besok.
 
 @55
-I know full well how selfish it sounds. I'm asking you anyway. Isn't there a plan that saves Lord Yōdō's face and still puts Tosa on a par with Satsuma and Chōshū?
+Aku tahu betul betapa egoisnya itu terdengar. Aku tetap memintanya. Bukankah ada rencana yang menyelamatkan muka Tuan Yōdō dan tetap menempatkan Tosa sejajar dengan Satsuma dan Chōshū?
 
 @56
-Don't ask the impossible.
+Jangan minta yang mustahil.
 
 @57
-You of all people are sure to think up something extraordinary. I'm not asking for Tosa's sake. It's to save this country. Please, I beg you.
+Kau, dari semua orang, pasti bisa memikirkan sesuatu yang luar biasa. Aku tak memintanya demi Tosa. Ini untuk menyelamatkan negeri ini. Kumohon.
 
 @58
-...True, if the shogunate is overthrown by force, Japan will fall into terrible civil strife. (Edo, where the Chiba Dōjō folk and Katsu-sensei live, may become a sea of fire.)
+...Benar, bila keshogunan diruntuhkan dengan kekerasan, Jepang akan jatuh ke perang saudara yang mengerikan. (Edo, tempat orang-orang Dōjō Chiba dan Katsu-sensei tinggal, bisa menjadi lautan api.)
 
 @59
-As things are, the country will belong to Satsuma and Chōshū. We'd only get Shimazu and Mōri shōguns in place of the Tokugawa shōgun. What would the overthrow be for then?!
+Bila begini, negeri akan menjadi milik Satsuma dan Chōshū. Kita hanya akan mendapat shōgun Shimazu dan Mōri menggantikan shōgun Tokugawa. Lalu untuk apa peruntuhannya?!
 
 @61
-"I'll think of something"\n"Give it up"
+"Akan kupikirkan sesuatu"\n"Menyerahlah"
 
 @62
-But there's nothing to be done.
+Tapi tak ada yang bisa dilakukan.
 
 @63
-Ryōma! Don't say that, think it through with me!
+Ryōma! Jangan bilang begitu, pikirkan bersamaku!
 
 @64
-If it comes to all-out war between the shogunate and Satsuma-Chōshū, Kyōto and Edo will be a sea of fire!
+Bila sampai terjadi perang habis-habisan antara keshogunan dan Satsuma-Chōshū, Kyōto dan Edo akan menjadi lautan api!
 
 @65
-If the war drags on, Japan's strength will be drained. That is exactly what the Great Powers want!
+Bila perang berlarut, kekuatan Jepang akan terkuras. Itu justru yang diinginkan kekuatan besar!
 
 @66
-"Wait a moment"\n"Don't be ridiculous"
+"Tunggu sebentar"\n"Jangan konyol"
 
 @67
-Gotō, enough of this nonsense. I can't go along with you any further.
+Gotō, cukup omong kosongnya. Aku tak bisa ikut lebih jauh.
 
 @69
-It has come to this: there is no way but to fight.
+Sudah sampai di sini: tak ada jalan lain selain bertempur.
 
 @72
-Wait! I'm thinking about it right now!
+Tunggu! Aku sedang memikirkannya sekarang!
 
 @73
-"Make the shogunate return power"\n"Armed force is the only way"
+"Buat keshogunan mengembalikan kekuasaan"\n"Kekuatan bersenjata satu-satunya jalan"
 
 @74
-Gotō, in times like these there's no choice but to rely on force.
+Gotō, di masa seperti ini tak ada pilihan selain bersandar pada kekuatan.
 
 @76
-If Tosa doesn't show the spirit to overthrow the shogunate by force here, it will be left behind by Satsuma and Chōshū.
+Bila Tosa tak menunjukkan semangat meruntuhkan keshogunan dengan kekuatan bersenjata di sini, ia akan ditinggalkan Satsuma dan Chōshū.
 
 @77
 Grrr...
 
 @78
-Domestic Insight rose by 5!
+Wawasan Dalam Negeri naik 5!
 
 @79
-Foreign Insight rose by 5!
+Wawasan Luar Negeri naik 5!
 
 @80
-Gotō, precisely because times are like this, there is a way.
+Gotō, justru karena zaman seperti ini, ada jalan.
 
 @81
-R-really? What is it?!
+B-benarkah? Apa itu?!
 
 @82
-Get Yōdō moving. Make the shogunate hand back its power.
+Gerakkan Yōdō. Buat keshogunan mengembalikan kekuasaannya.
 
 @84
-If the shogunate itself offers to return rule to the Court, what cause would Satsuma and Chōshū have to strike down the Tokugawa? They'd have nowhere to bring down the sword they've raised, would they?
+Bila keshogunan sendiri menawarkan mengembalikan pemerintahan ke Istana, alasan apa yang dimiliki Satsuma dan Chōshū untuk menumbangkan Tokugawa? Mereka tak punya tempat untuk menurunkan pedang yang sudah diangkat, bukan?
 
 @85
 ...Oh!
 
 @86
-Why didn't I think of that!! If Lord Yōdō advises Lord Yoshinobu and achieves the Return of Rule to the Emperor, we can outwit Satsuma and Chōshū!
+Kenapa aku tak memikirkannya!! Bila Tuan Yōdō menasihati Tuan Yoshinobu dan mewujudkan Pengembalian Pemerintahan ke Kaisar, kita bisa mengakali Satsuma dan Chōshū!
 
 @87
-Yes. Tosa takes the initiative, the Tokugawa house survives, and only the shogunate is abolished. For you lot, it's a masterstroke that snatches victory from defeat.
+Ya. Tosa mengambil inisiatif, wangsa Tokugawa bertahan, dan hanya keshogunan yang dihapuskan. Bagi kalian, itu langkah jenius yang merampas kemenangan dari kekalahan.
 
 @88
-That's it, it's the only way!! Ryōma! You're no ordinary man after all!
+Itu dia, hanya itulah jalannya!! Ryōma! Kau memang bukan orang biasa!
 
 @89
-"Of course"\n"Never mind that"
+"Tentu saja"\n"Sudahlah"
 
 @90
-Only just noticed, have you?
+Baru sadar, ya?
 
 @91
-Ha ha ha! Right, I'm off to Kyōto at once! I'll take you on the domain's ship, so you come too!
+Ha ha ha! Baiklah, aku langsung ke Kyōto! Akan kubawa kau dengan kapal han, jadi ikutlah!
 
 @92
-Spare me the flattery. If that's settled, let's hurry up to Kyōto.
+Sudahlah, tak perlu menjilat. Bila sudah selesai, mari kita bergegas ke Kyōto.
 
 @93
-All right! I'll take you on the domain's ship!
+Baiklah! Akan kubawa kau dengan kapal han!
 
 @94
-Sakamoto-san, what on earth is going on?
+Sakamoto-san, apa yang sebenarnya terjadi?
 
 @96
-You're making enemies of Satsuma and Chōshū. Do you mean to help Tosa, which you gave up on once? And on top of that, to save the Tokugawa house...
+Kau membuat Satsuma dan Chōshū jadi musuh. Kau berniat menolong Tosa, yang pernah kau tinggalkan? Dan di atas itu, menyelamatkan wangsa Tokugawa...
 
 @97
-I'm nobody's watchdog, not Satsuma's or Chōshū's. And I certainly haven't sunk to being a lackey of Tosa or the Tokugawa.
+Aku bukan penjaga siapa pun, bukan Satsuma, bukan Chōshū. Dan aku jelas tak merosot jadi kaki tangan Tosa atau Tokugawa.
 
 @98
-Then whose side are you on?
+Lalu kau di pihak siapa?
 
 @99
-Japan's.
+Jepang.
 
 @100
-J-Japan?
+J-Jepang?
 
 @101
-Listen. If Satsuma and Chōshū bring down the shogunate by force, who gets the most credit for it?
+Dengar. Bila Satsuma dan Chōshū meruntuhkan keshogunan dengan kekerasan, siapa yang paling berjasa atasnya?
 
 @102
-Hmm. Saigō of Satsuma... or Katsura of Chōshū.
+Hmm. Saigō dari Satsuma... atau Katsura dari Chōshū.
 
 @103
-Britain.
+Britania.
 
 @105
-Britain, which has kept supplying weapons to Satsuma and Chōshū in opposition to France, who backs the shogunate, will hold the strongest voice over them.
+Britania, yang terus memasok senjata pada Satsuma dan Chōshū berseberangan dengan Prancis yang mendukung keshogunan, akan memegang suara terkuat atas mereka.
 
 @106
 Ah!!
 
 @107
-Then it's no different from the shogunate crushing Satsuma and Chōshū. The only difference is whether it's France or Britain that takes Japan over.
+Maka tak bedanya dengan keshogunan menghancurkan Satsuma dan Chōshū. Bedanya hanya apakah Prancis atau Britania yang mengambil alih Jepang.
 
 @109
-This revolution has to be achieved by Japanese hands alone. The Return of Rule to the Emperor is the only means that can do that and also spare us the weakening of the nation by civil war.
+Revolusi ini harus diwujudkan oleh tangan Jepang sendiri. Pengembalian Pemerintahan ke Kaisar adalah satu-satunya cara untuk itu sekaligus menghindarkan kita dari pelemahan bangsa oleh perang saudara.
 
 @110
-S-Sakamoto-san! What a man you are... how magnificent! I'm ashamed of my own narrow mind!
+S-Sakamoto-san! Orang macam apa kau ini... sungguh agung! Aku malu akan pikiran sempitku sendiri!
 
 @111
-Stop it, you're giving me the creeps.
+Sudahlah, kau membuatku merinding.
 
 @112
-Return to the Kameyama Shachū in Nagasaki
+Kembali ke Kameyama Shachū di Nagasaki
 
 @113
-Ryōma, what is that?
+Ryōma, apa itu?
 
 @114
-The outline of the new government.
+Garis besar pemerintahan baru.
 
 @115
-What, a new government?!
+Apa, pemerintahan baru?!
 
 @116
-Satsuma and Chōshū have told me nothing of their plans for after the shogunate falls. Even if the shogunate hands power back to the Court, what can court nobles who have never done any politics accomplish?
+Satsuma dan Chōshū tak pernah memberitahuku rencana mereka setelah keshogunan jatuh. Bahkan bila keshogunan mengembalikan kekuasaan ke Istana, apa yang bisa dicapai para bangsawan istana yang tak pernah menjalankan politik?
 
 @117
-I see... so you've thought even about what comes after? Let me see.
+Begitu... jadi kau memikirkan sampai setelahnya? Coba kulihat.
 
 @118
-There are eight points in all, but the one that matters now is the first.
+Ada delapan pasal, tapi yang penting sekarang adalah yang pertama.
 
 @119
-"Point one. The power to govern the realm shall be returned to the Imperial Court, and all decrees shall issue from the Court."
+"Pasal satu. Kekuasaan memerintah negeri dikembalikan ke Istana Kaisar, dan segala titah keluar dari Istana."
 
 @120
-The rest covers how the country should be run once the new government is in place.
+Sisanya membahas bagaimana negeri harus dijalankan setelah pemerintahan baru berdiri.
 
 @121
-"Point two. Upper and lower assemblies shall be set up with members, and every pending matter shall be decided by public discussion."
+"Pasal dua. Majelis tinggi dan rendah dibentuk dengan para anggota, dan setiap perkara yang tertunda diputuskan melalui musyawarah."
 
 @122
-"Point three. Capable men from all over the land shall be employed regardless of rank, and offices that exist in name only and serve no purpose shall be abolished."
+"Pasal tiga. Orang-orang cakap dari seluruh negeri dipekerjakan tanpa memandang pangkat, dan jabatan yang hanya ada namanya serta tak berguna dihapuskan."
 
 @123
-"Point four. Relations with foreign countries shall be conducted with the broad consent of public discussion, and new, fair treaties shall be concluded."
+"Pasal empat. Hubungan dengan negara asing dijalankan dengan persetujuan luas musyawarah, dan perjanjian baru yang adil akan disepakati."
 
 @124
-"Point five. Drawing on the good points of the ancient codes, a new and enduring great code shall be drawn up."
+"Pasal lima. Mengambil kebaikan undang-undang kuno, undang-undang besar yang baru dan langgeng akan disusun."
 
 @125
-"Point six. The navy shall be expanded."
+"Pasal enam. Angkatan laut diperluas."
 
 @126
-"Point seven. An Imperial Guard shall be established to protect the capital."
+"Pasal tujuh. Pasukan Pengawal Kaisar dibentuk untuk melindungi ibu kota."
 
 @127
-"Point eight. Gold, silver and prices shall be brought into line with those of other nations."
+"Pasal delapan. Emas, perak, dan harga disesuaikan dengan negara-negara lain."
 
 @129
-This is what they call "democracy" in the West.
+Inilah yang di Barat disebut "demokrasi".
 
 @130
-I'm amazed. Where did you pick up such a trick?
+Aku kagum. Dari mana kau mendapat akal-akalan begitu?
 
 @131
-Never mind that, listen.
+Sudahlah, dengarkan.
 
 @132
-We can only put this to Satsuma and Chōshū if we moderates hold the initiative in overthrowing the shogunate. What we must prevent, at all costs, is a coalition shogunate of Satsuma and Chōshū.
+Kita hanya bisa mengajukan ini pada Satsuma dan Chōshū bila kaum moderat memegang inisiatif dalam meruntuhkan keshogunan. Yang harus kita cegah mati-matian adalah keshogunan koalisi Satsuma dan Chōshū.
 
 @133
-I know. The Return of Rule to the Emperor: we have no choice but to make it happen.
+Aku tahu. Pengembalian Pemerintahan ke Kaisar: kita tak punya pilihan selain mewujudkannya.
 
 @134
-Mr Sakamoto, would you like to have the Taikyoku-maru converted into a steamship?
+Tuan Sakamoto, maukah kau mengubah Taikyoku-maru menjadi kapal uap?
 
 @135
-Mr Sakamoto, would you not like to have the Taikyoku-maru made into a steamship?
+Tuan Sakamoto, tidakkah kau ingin Taikyoku-maru dijadikan kapal uap?
 
 @136
-Can that be done? How much would it cost?
+Bisakah itu dilakukan? Berapa biayanya?
 
 @137
-10000 ryō.
+10.000 ryō.
 
 @138
 Hmm.
 
 @139
-If you are in the middle of trading, we can always do it another time.
+Bila kau sedang berdagang, kita bisa melakukannya kapan saja lain kali.
 
 @140
-(10000 ryō... I could just about manage that.)
+(10.000 ryō... kira-kira bisa kuusahakan.)
 
 @141
-"Convert it"\n"Don't convert it"
+"Ubah"\n"Jangan ubah"
 
 @142
-All right, do it.
+Baiklah, lakukan.
 
 @143
-It will be done shortly. Please wait a little.
+Akan selesai tak lama lagi. Mohon tunggu sebentar.
 
 @144
-It is finished.
+Sudah selesai.
 
 @145
-I have added cannon free of charge.
+Kutambahkan meriam tanpa biaya.
 
 @146
-Much obliged!
+Terima kasih banyak!
 
 @147
-Since we're at it, let's change her name too. From today this ship is the Ōteki-maru!
+Sekalian saja, mari kita ganti namanya juga. Mulai hari ini kapal ini adalah Ōteki-maru!
 
 @148
-(I don't have the funds...)
+(Aku tak punya dananya...)
 
 @149
-It's a bit tight. Forget it.
+Agak berat. Sudahlah.
 
 @150
-Mr Sakamoto, I hear you went through a terrible ordeal.
+Tuan Sakamoto, kudengar kau mengalami cobaan mengerikan.
 
 @152
-What do you say? Shall we try to raise that Iroha-maru?
+Bagaimana? Maukah kita coba mengangkat Iroha-maru itu?
 
 @153
-What?! Can that really be done?!
+Apa?! Benarkah bisa dilakukan?!
 
 @154
-From the state of the accident, it should not be impossible. Expenses and repairs would come to about 20000 ryō, though.
+Dari keadaan kecelakaannya, seharusnya tidak mustahil. Tapi biaya dan perbaikannya sekitar 20.000 ryō.
 
 @155
-"Please do"\n"Forget it"
+"Tolong lakukan"\n"Sudahlah"
 
 @156
-Oh! By all means, please do!
+Oh! Tentu saja, tolong lakukan!
 
 @157
-Understood. I will send a salvage fleet at once. I will have the raised ship brought round for you.
+Mengerti. Akan kukirim armada penyelamat segera. Akan kusuruh kapal yang terangkat dibawa ke sini untukmu.
 
 @158
-Much obliged!
+Terima kasih banyak!
 
 @159
-I'm short of cash, so I'll give up.
+Uangku kurang, jadi kuurungkan.
 
 @160
-I see.
+Begitu.
 
 @161
-Sakamoto-sama, please do stay a while today.
+Sakamoto-sama, tinggallah sebentar hari ini.
 
 @162
-Hm... I can't just sit around.
+Hm... Aku tak bisa hanya duduk diam.
 
 @163
-No, no. We are husband and wife. It's strange for us not to be together.
+Tidak, tidak. Kita suami istri. Aneh bila kita tak bersama.
 
 @164
-Oh, very well.
+Oh, baiklah.
 
 @165
-...You're right. All right, I'll stay with you today.
+...Kau benar. Baiklah, aku akan menemanimu hari ini.
 
 @166
-Really? I'm so happy!
+Benarkah? Aku senang sekali!
 
 @167
 Ryōma-dono.
 
 @168
-Hmm... Isn't "Ryōma-dono" odd for a wife calling her husband?
+Hmm... Bukankah "Ryōma-dono" aneh untuk istri memanggil suaminya?
 
 @169
-Oh? ...Is it?
+Oh? ...Begitukah?
 
 @170
-I... I'm embarrassed.
+A-aku malu.
 
 @171
-Then... um...
+Kalau begitu... um...
 
 @173
-M-my husband...
+S-suamiku...
 
 @176
 Pfft.
@@ -473,26 +473,26 @@ Pfft.
 Hee hee.
 
 @178
-Ha, I'm the one who's embarrassed! Let's keep it the way it was!
+Ha, justru aku yang malu! Biarlah seperti semula!
 
 @179
-Ryōma-dono, you haven't practised for a while. Aren't your skills getting rusty?
+Ryōma-dono, kau sudah lama tak berlatih. Bukankah keahlianmu mulai tumpul?
 
 @180
-What's with that outfit? Hm? Don't tell me...
+Pakaian apa itu? Hm? Jangan-jangan...
 
 @182
-You're too good for me, Ryōma-dono. I'm no match at all.
+Kau terlalu kuat untukku, Ryōma-dono. Aku sama sekali tak bisa menandingi.
 
 @183
-It's been a while since I worked up a good sweat.
+Sudah lama aku tak berkeringat begini.
 
 @184
-Ow, ow, ow.
+Aduh, aduh, aduh.
 
 @185
-You held back, didn't you?
+Kau menahan diri, bukan?
 
 @186
-No, no, Sana-san. You've grown very strong.
+Tidak, tidak, Sana-san. Kau sudah menjadi sangat kuat.
 
