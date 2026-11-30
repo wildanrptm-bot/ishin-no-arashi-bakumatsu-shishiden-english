@@ -1,315 +1,315 @@
 @0
-Ryōma! You've done it at last!!
+Ryōma! Kau akhirnya berhasil!!
 
 @1
 Ah, Nakaoka!
 
 @2
-Is your wound all right?
+Lukamu tak apa-apa?
 
 @3
-Look at the state of me. I can't even relieve myself alone, so I lean on Oryō for everything.
+Lihat keadaanku. Aku bahkan tak bisa buang air sendiri, jadi aku bersandar pada Oryō untuk segalanya.
 
 @4
-At the Teradaya, they say Oryō-san's warning saved you from disaster.
+Di Teradaya, kata mereka peringatan Oryō-san menyelamatkanmu dari bencana.
 
 @5
-Yes. I owe my life to Oryō.
+Ya. Aku berutang nyawa pada Oryō.
 
 @7
-Phew, it's hot in here! Why not just hold the wedding with Oryō-san now? I'll be your go-between.
+Fuh, panas di sini! Kenapa tidak langsung adakan pernikahan dengan Oryō-san sekarang? Aku akan jadi perantaranya.
 
 @9
-A wedding?! You mean take Oryō along with me?
+Pernikahan?! Maksudmu membawa Oryō bersamaku?
 
 @10
-Nothing to be so surprised about. After this incident the magistrate's office has Oryō-san on its list too. We can't leave her at the Teradaya.
+Tak perlu kaget. Setelah peristiwa ini kantor magistrat pun memiliki Oryō-san dalam daftarnya. Kita tak bisa meninggalkan dia di Teradaya.
 
 @11
-Marry her\nDon't marry her
+Nikahi dia\nJangan nikahi dia
 
 @12
-Oryō, will you come with me?
+Oryō, mau kau ikut denganku?
 
 @13
-Y-yes!!
+Y-ya!!
 
 @14
-Good, that settles it!
+Bagus, selesai sudah!
 
 @15
-I can't do that.
+Aku tak bisa melakukan itu.
 
 @17
-I've decided never to take a wife in this life. I have no choice but to take her along, but there will be no wedding.
+Aku sudah memutuskan tak akan beristri dalam hidup ini. Aku tak punya pilihan selain membawanya, tapi tak akan ada pernikahan.
 
 @20
-Yes, I'll manage somehow.
+Ya, aku akan bertahan entah bagaimana.
 
 @21
-Look at the state of me. I can't even relieve myself alone, so I lean on Sana-san for everything.
+Lihat keadaanku. Aku bahkan tak bisa buang air sendiri, jadi aku bersandar pada Sana-san untuk segalanya.
 
 @22
-Why not just hold the wedding with Sana-san now? I'll be your go-between.
+Kenapa tidak langsung adakan pernikahan dengan Sana-san sekarang? Aku akan jadi perantaranya.
 
 @24
-A wedding?! You mean take Sana-san along with me?
+Pernikahan?! Maksudmu membawa Sana-san bersamaku?
 
 @25
-You've made her a promise, haven't you?
+Kau sudah berjanji padanya, bukan?
 
 @27
-If I run off with my teacher's daughter and keep her waiting any longer, he'll be furious...
+Bila aku lari dengan putri guruku dan membuatnya menunggu lebih lama, ia akan murka...
 
 @28
-All right, let's do it!
+Baiklah, ayo lakukan!
 
 @30
-Good, that settles it!
+Bagus, selesai sudah!
 
 @31
-Look at the state of me. I can't even relieve myself alone, so I lean on Kaho-san for everything.
+Lihat keadaanku. Aku bahkan tak bisa buang air sendiri, jadi aku bersandar pada Kaho-san untuk segalanya.
 
 @32
-Why not just hold the wedding with Kaho-san now? I'll be your go-between.
+Kenapa tidak langsung adakan pernikahan dengan Kaho-san sekarang? Aku akan jadi perantaranya.
 
 @33
-We... wed...?!
+Ka-kami... menikah...?!
 
 @34
-A wedding?! You mean take Kaho-san along with me?
+Pernikahan?! Maksudmu membawa Kaho-san bersamaku?
 
 @35
-You've made her a promise, haven't you?
+Kau sudah berjanji padanya, bukan?
 
 @37
-The late Shūjirō would glare and object, I suppose... but I can't leave her stuck in the Satsuma residence forever...
+Almarhum Shūjirō pasti melotot dan menolak, kurasa... tapi aku tak bisa membiarkannya terkurung di kediaman Satsuma selamanya...
 
 @38
-All right, let's do it!
+Baiklah, ayo lakukan!
 
 @39
-Really?!
+Benarkah?!
 
 @40
-Yes!
+Ya!
 
 @41
-Good, that settles it!
+Bagus, selesai sudah!
 
 @42
-Sakamoto-san, thank you for all your trouble this time.
+Sakamoto-san, terima kasih atas semua kerepotan kali ini.
 
 @43
 Saigō-don.
 
 @44
-I heard about the wedding. What do you say? Will you come to Satsuma?
+Kudengar soal pernikahannya. Bagaimana? Maukah kau datang ke Satsuma?
 
 @45
-To Satsuma?
+Ke Satsuma?
 
 @46
-Since it's a happy occasion, you could recover from your wound at the same time...
+Karena ini peristiwa bahagia, kau bisa sekalian menyembuhkan lukamu...
 
 @48
-That sounds fine. I'm bored to death!
+Kedengarannya bagus. Aku bosan setengah mati!
 
 @49
-Yes, the Kyōto and Ōsaka area is dangerous.
+Ya, wilayah Kyōto dan Ōsaka berbahaya.
 
 @50
-A trip to Satsuma with my new bride isn't bad at all. Let's do it.
+Perjalanan ke Satsuma bersama pengantin baruku sama sekali tidak buruk. Ayo lakukan.
 
 @51
-There is still so much I have to do.
+Masih banyak yang harus kulakukan.
 
 @52
-Don't worry, leave the rest to me. You just concentrate on healing your wound.
+Jangan khawatir, serahkan sisanya padaku. Kau fokus menyembuhkan lukamu.
 
 @53
-I see. Then I'll take some rest for a while.
+Begitu. Kalau begitu aku akan beristirahat untuk sementara.
 
 @54
-That's best.
+Itu yang terbaik.
 
 @55
-Sakamoto-san, the ship your Shachū bought is arriving.
+Sakamoto-san, kapal yang dibeli Shachū-mu akan tiba.
 
 @56
-A ship?!
+Kapal?!
 
 @57
-We will see you to Kagoshima.
+Kami akan mengantarmu ke Kagoshima.
 
 @58
-A ship... at last our own ship is coming!
+Kapal... akhirnya kapal kita sendiri datang!
 
 @59
-We will take you there on a Satsuma ship.
+Kami akan membawamu ke sana dengan kapal Satsuma.
 
 @60
-Please, take your time and enjoy the journey.
+Silakan nikmati perjalanannya dengan tenang.
 
 @61
-To Sakamoto Otome-dono
+Kepada Sakamoto Otome-dono
 
 @62
-I climbed to the summit of Mount Kirishima to see the Heavenly Reverse Halberd, travelling all the way with my wife.
+Aku mendaki ke puncak Gunung Kirishima untuk melihat Tombak Langit Terbalik, menempuh seluruh perjalanan bersama istriku.
 
 @63
-The road was terribly hard for a woman's feet, but we finally clambered to the top and saw the Heavenly Reverse Halberd.
+Jalannya sangat berat untuk kaki perempuan, tapi akhirnya kami merangkak ke puncak dan melihat Tombak Langit Terbalik.
 
 @64
-What a view!
+Pemandangan yang luar biasa!
 
 @65
-What is that?
+Apa itu?
 
 @66
-They say that when the gods descended from heaven, one of them thrust his halberd into the peak upside down.
+Kata mereka, saat para dewa turun dari langit, salah satunya menancapkan tombaknya terbalik di puncak.
 
 @67
-Oh, really?
+Oh, benarkah?
 
 @68
-It's true\nI don't believe it
+Benar\nAku tak percaya
 
 @69
-Yes.
+Ya.
 
 @70
-That's obviously a made-up story.
+Itu jelas cerita karangan.
 
 @72
 Hup!
 
 @73
-Hey, what are you doing?!
+Hei, apa yang kau lakukan?!
 
 @75
-What a thing to do...
+Perbuatan apa itu...
 
 @76
-Oh, there's nothing for it. Let me see.
+Oh, tak ada jalan lain. Biar kulihat.
 
 @79
 Oryō!?
 
 @80
-Ha ha, it came out, it came out! I knew it was fake!
+Ha ha, keluar, keluar! Aku tahu itu palsu!
 
 @81
-It was cast copper, made by men.
+Itu tembaga cor, buatan manusia.
 
 @82
-Well, it's nothing special at all.
+Yah, sama sekali bukan apa-apa yang istimewa.
 
 @83
-It was barely four shaku five sun long.
+Panjangnya hampir tak sampai empat shaku lima sun.
 
 @84
-...What a shocking woman.
+...Perempuan yang mengagetkan.
 
 @85
-I don't believe in gods and buddhas.
+Aku tak percaya dewa dan buddha.
 
 @86
-What are you doing?
+Apa yang kau lakukan?
 
 @87
-Men made it anyway, I'm sure. Hmph!
+Lagipula itu buatan manusia, pasti. Hmph!
 
 @88
-It was cast copper, made by men.
+Itu tembaga cor, buatan manusia.
 
 @89
-Look, it came out! Pah, it's nothing special.
+Lihat, keluar! Pah, bukan apa-apa yang istimewa.
 
 @90
-It was barely four shaku five sun long.
+Panjangnya hampir tak sampai empat shaku lima sun.
 
 @91
-People are all like that. Shōguns and daimyō are propped up on high, so they look great, but talk to them and they turn out to be ordinary men.
+Orang-orang semua begitu. Shōgun dan daimyō ditopang tinggi-tinggi, jadi tampak hebat, tapi bila diajak bicara ternyata lelaki biasa.
 
 @93
-Then, as before, I put it back again.
+Lalu, seperti sebelumnya, kukembalikan lagi.
 
 @95
-What are you writing?
+Apa yang kau tulis?
 
 @96
-A letter to my sister Otome.
+Surat untuk kakakku Otome.
 
 @97
-Your sister must be someone very special to you.
+Kakakmu pasti orang yang sangat istimewa bagimu.
 
 @98
-That she is... I wonder if she's keeping well.
+Memang... aku harap ia baik-baik saja.
 
 @99
-Amazing. Is that Sakurajima?
+Menakjubkan. Itu Sakurajima?
 
 @100
-It is! Whoa! It's belching out a tremendous amount of smoke!
+Itu! Wah! Ia mengeluarkan asap yang luar biasa banyaknya!
 
 @101
-It really is...
+Benar sekali...
 
 @104
-Here!
+Ini!
 
 @106
-W-wait, Ryōma-dono!
+T-tunggu, Ryōma-dono!
 
 @107
-Ha ha, can you see well now?
+Ha ha, sekarang kau bisa melihat dengan baik?
 
 @110
-Th... thank you.
+Te-terima kasih.
 
 @111
-Well, you're awfully meek today.
+Nah, kau sangat penurut hari ini.
 
 @112
-Honestly... you're mean.
+Sudahlah... kau jahat.
 
 @113
-This is a fine hot spring. It should be good for the wound.
+Ini pemandian air panas yang bagus. Seharusnya baik untuk lukamu.
 
 @116
-May I join you?
+Boleh aku ikut?
 
 @117
-Eh? Oh, a-all right.
+Eh? Oh, b-baiklah.
 
 @119
-Ahh... that feels lovely.
+Ahh... nikmat sekali.
 
 @120
-...(This is bad.)
+...(Ini buruk.)
 
 @121
-? What's the matter?
+? Ada apa?
 
 @122
-N-nothing at all.
+T-tidak ada apa-apa.
 
 @124
 Sakamoto-san.
 
 @125
-Saigō-don, you're back in Kagoshima?
+Saigō-don, kau sudah kembali ke Kagoshima?
 
 @126
-The ship your Shachū bought is arriving.
+Kapal yang dibeli Shachū-mu akan tiba.
 
 @127
-A ship?!
+Kapal?!
 
 @128
-We will see you to Kagoshima harbour.
+Kami akan mengantarmu ke pelabuhan Kagoshima.
 
 @129
-A ship... at last our own ship is coming!
+Kapal... akhirnya kapal kita sendiri datang!
 
