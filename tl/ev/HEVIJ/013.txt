@@ -1,38 +1,38 @@
 @0
-Vice-Commander Hijikata!
+Wakil Komandan Hijikata!
 
 @1
-Oh, Yamazaki.\nWhat is it?
+Oh, Yamazaki.\nAda apa?
 
 @2
-Terrible news!\nChief Yamanami has deserted!
+Kabar buruk!\nKepala Staf Yamanami melarikan diri!
 
 @5
-He left this note behind...
+Ia meninggalkan catatan ini...
 
 @7
-I am, after all, the Chief of the Shinsengumi.
+Lagipula aku adalah Kepala Staf Shinsengumi.
 
 @8
-That my words are not heeded is solely because Kondō-dono has been led astray by the flattery of Hijikata Toshizō.
+Bahwa kata-kataku tak didengar semata-mata karena Kondō-dono telah disesatkan oleh sanjungan Hijikata Toshizō.
 
 @9
-I cannot share life and death with such a Commander.
+Aku tak bisa berbagi hidup dan mati dengan Komandan seperti itu.
 
 @11
-Leaving a letter behind, how very like Yamanami-san. He could have slipped away quietly.
+Meninggalkan surat, khas Yamanami-san. Ia bisa saja menyelinap pergi diam-diam.
 
 @12
-He can't have gone far yet. Will you send men after him?
+Ia belum bisa pergi jauh. Mau kau kirim orang mengejarnya?
 
 @13
-...Naturally.
+...Tentu saja.
 
 @15
-I can't let a man who breaks the code go free.
+Aku tak bisa membiarkan orang yang melanggar kode berkeliaran bebas.
 
 @16
-Who will you send after him?
+Siapa yang akan kau kirim mengejarnya?
 
 @17
 Nagakura Shinpachi\nSaitō Hajime\nHarada Sanosuke\nTōdō Heisuke\nOkita Sōji
@@ -41,28 +41,28 @@ Nagakura Shinpachi\nSaitō Hajime\nHarada Sanosuke\nTōdō Heisuke\nOkita Sōji
 Nagakura-kun.
 
 @19
-Yes?
+Ya?
 
 @20
-I'm counting on you.
+Kusandarkan padamu.
 
 @21
-Oh, very well. All right, then.
+Oh, baiklah. Baik, kalau begitu.
 
 @22
 Nagakura-kun.
 
 @23
-Yes?
+Ya?
 
 @24
-I'm counting on you.
+Kusandarkan padamu.
 
 @25
-Oh, very well. All right, then.
+Oh, baiklah. Baik, kalau begitu.
 
 @26
-Call Nagakura-kun for me.
+Panggilkan Nagakura-kun untukku.
 
 @27
 Yamanami-dono!
@@ -71,34 +71,34 @@ Yamanami-dono!
 Oh! Nagakura-kun...
 
 @29
-Desertion means seppuku. You can no longer escape.
+Melarikan diri berarti seppuku. Kau tak bisa lolos lagi.
 
 @30
-And if I refuse?
+Dan bila aku menolak?
 
 @31
-By the Commander's order, I must cut you down.
+Atas perintah Komandan, aku harus menebasmu.
 
 @32
-The Commander? You mean the Vice-Commander, surely?
+Komandan? Maksudmu Wakil Komandan, bukan?
 
 @33
-Yamanami-dono, accept your fate.
+Yamanami-dono, terimalah takdirmu.
 
 @34
-So this is the end...
+Jadi inilah akhirnya...
 
 @35
-Nagakura-kun. I have one last favour to ask.
+Nagakura-kun. Ada satu permintaan terakhirku.
 
 @36
-I'm listening.
+Aku mendengar.
 
 @37
-There is a woman in Gion called Akesato. I wish to see her once more at the end. Call it lingering attachment, but could you arrange it for me?
+Ada seorang perempuan di Gion bernama Akesato. Aku ingin menemuinya sekali lagi pada akhirnya. Sebutlah itu keterikatan, tapi bisakah kau mengaturnya untukku?
 
 @38
-Akesato-dono, is it... Very well.
+Akesato-dono, ya... Baiklah.
 
 @39
 Yamanami-han!
@@ -113,115 +113,115 @@ Yamanami-han...
 Akesato...
 
 @44
-He got away... Well, this means I'll have to commit seppuku.
+Ia lolos... Yah, ini berarti aku harus melakukan seppuku.
 
 @45
-My apologies. I let him get away.
+Maafkan aku. Aku membiarkannya lolos.
 
 @47
-I wasn't good enough. I had him all but caught, and then...
+Aku kurang cakap. Aku hampir menangkapnya, lalu...
 
 @48
-No. Yamanami-kun is dead.
+Tidak. Yamanami-kun sudah mati.
 
 @50
-If it got out that the Shinsengumi's Chief had deserted, we could never keep discipline, inside the corps or out. The deserter was cut down by you. That is how it stands. Understood?
+Bila tersiar bahwa Kepala Staf Shinsengumi melarikan diri, kita tak akan pernah bisa menjaga disiplin, di dalam maupun di luar korps. Si pembelot ditebas olehmu. Begitulah keadaannya. Mengerti?
 
 @52
 Saitō-kun.
 
 @54
-I'm counting on you.
+Kusandarkan padamu.
 
 @56
 Saitō-kun.
 
 @58
-I'm counting on you.
+Kusandarkan padamu.
 
 @60
-Call Saitō-kun for me.
+Panggilkan Saitō-kun untukku.
 
 @61
-Yamanami-san, so you're here.
+Yamanami-san, jadi kau di sini.
 
 @62
 Saitō-kun...
 
 @63
-You have surely guessed my errand.
+Kau pasti sudah menduga tugas ini.
 
 @64
-To send the one man I least want as an enemy... that is just like Hijikata-kun.
+Mengirim orang yang paling tak ingin kujadikan musuh... itu khas Hijikata-kun.
 
 @65
-I am honoured. I'll take that as praise.
+Aku merasa terhormat. Akan kuterima itu sebagai pujian.
 
 @66
-Come, cut me down.
+Ayo, tebas aku.
 
 @67
-You mean to take your own life, I presume.
+Kau berniat mengakhiri nyawamu sendiri, kurasa.
 
 @68
-A samurai's mercy... I am grateful.
+Budi seorang samurai... aku berterima kasih.
 
 @70
-Magnificent! I have seen it through. Farewell!
+Gemilang! Aku telah menyelesaikannya. Selamat tinggal!
 
 @72
-Vice-Commander. It is all done.
+Wakil Komandan. Semuanya sudah selesai.
 
 @73
-I see... Well done.
+Begitu... Kerja bagus.
 
 @74
-Damn. Have I lost my edge?
+Sial. Apa aku sudah kehilangan ketajamanku?
 
 @75
-My apologies. I let him get away.
+Maafkan aku. Aku membiarkannya lolos.
 
 @78
-No. Yamanami-kun is dead.
+Tidak. Yamanami-kun sudah mati.
 
 @80
-If it got out that the Shinsengumi's Chief had deserted, we could never keep discipline, inside the corps or out. The deserter was cut down by you. That is how it stands. Understood?
+Bila tersiar bahwa Kepala Staf Shinsengumi melarikan diri, kita tak akan pernah bisa menjaga disiplin, di dalam maupun di luar korps. Si pembelot ditebas olehmu. Begitulah keadaannya. Mengerti?
 
 @81
-I have no excuse.
+Aku tak punya alasan.
 
 @82
 Sanosuke.
 
 @83
-I know, I know. I'll go and be back in no time.
+Aku tahu, aku tahu. Aku pergi dan segera kembali.
 
 @84
-Take some of the men.
+Bawa beberapa orang.
 
 @85
-No need.
+Tak perlu.
 
 @86
-Don't underestimate him. He holds a full licence in Hokushin Ittō-ryū.
+Jangan meremehkannya. Ia memegang lisensi penuh Hokushin Ittō-ryū.
 
 @88
 Sanosuke.
 
 @89
-I know, I know. I'll go and be back in no time.
+Aku tahu, aku tahu. Aku pergi dan segera kembali.
 
 @90
-Take some of the men.
+Bawa beberapa orang.
 
 @91
-No need.
+Tak perlu.
 
 @92
-Don't underestimate him. He holds a full licence in Hokushin Ittō-ryū.
+Jangan meremehkannya. Ia memegang lisensi penuh Hokushin Ittō-ryū.
 
 @94
-Call Harada-kun for me.
+Panggilkan Harada-kun untukku.
 
 @95
 Yamanami-sensei!
@@ -230,67 +230,67 @@ Yamanami-sensei!
 Harada!
 
 @97
-Slipping out without a word is unkind. We've known each other long enough; you could at least have said something.
+Menyelinap pergi tanpa sepatah kata itu tak baik. Kita sudah saling kenal cukup lama; setidaknya kau bisa bilang sesuatu.
 
 @98
-If I'd said goodbye to you, we'd have been swinging swords on the spot.
+Bila aku berpamitan padamu, kita akan langsung beradu pedang di tempat.
 
 @99
-Heh heh. Well, it's only a matter of sooner or later.
+Heh heh. Yah, itu hanya soal cepat atau lambat.
 
 @100
-Sensei, prepare yourself!
+Sensei, siapkan dirimu!
 
 @101
 Guh!!
 
 @103
-I got him, but... it leaves a bad taste, doesn't it.
+Aku menghabisinya, tapi... rasanya tak enak.
 
 @104
-If you hadn't done it, someone else would have had to.
+Bila bukan kau yang melakukannya, orang lain harus melakukannya.
 
 @105
-Well, yes, that's true, but...
+Yah, itu benar, tapi...
 
 @106
-Well done. Take a good rest.
+Kerja bagus. Beristirahatlah dengan baik.
 
 @107
-Damn, he got away! What a mess!
+Sial, ia lolos! Kacau sekali!
 
 @108
-I'm sorry. He got away from me.
+Maafkan aku. Ia lolos dariku.
 
 @110
-Just as the Vice-Commander said, I underestimated him. So I'll cut my own belly for it, and let that settle things.
+Seperti kata Wakil Komandan, aku meremehkannya. Jadi akan kubelah perutku sendiri untuk itu, dan biar itu menyelesaikannya.
 
 @111
-No, there's no need. Yamanami-kun is dead.
+Tidak, tak perlu. Yamanami-kun sudah mati.
 
 @113
-If it got out that the Shinsengumi's Chief had deserted, we could never keep discipline, inside the corps or out. The deserter was cut down by you. That is how it stands. Understood?
+Bila tersiar bahwa Kepala Staf Shinsengumi melarikan diri, kita tak akan pernah bisa menjaga disiplin, di dalam maupun di luar korps. Si pembelot ditebas olehmu. Begitulah keadaannya. Mengerti?
 
 @117
-You and he trained at the same school. I'll leave it to you.
+Kau dan dia dilatih di aliran yang sama. Kuserahkan padamu.
 
 @118
-Understood. And if I can't find him?
+Mengerti. Dan bila aku tak menemukannya?
 
 @119
-Find him.
+Temukan dia.
 
 @123
-You and he trained at the same school. I'll leave it to you.
+Kau dan dia dilatih di aliran yang sama. Kuserahkan padamu.
 
 @124
-Understood. And if I can't find him?
+Mengerti. Dan bila aku tak menemukannya?
 
 @125
-Find him.
+Temukan dia.
 
 @127
-Call Tōdō-kun for me.
+Panggilkan Tōdō-kun untukku.
 
 @128
 Yamanami-dono!
@@ -299,94 +299,94 @@ Yamanami-dono!
 Oh, Tōdō-kun.
 
 @130
-Why did you do something so rash?
+Kenapa kau melakukan hal nekat begitu?
 
 @131
-...I could not bear it one more day.
+...Aku tak bisa menahannya sehari lagi.
 
 @132
-Radical shishi they may be, but most of them are capable men who grieve for the country. Some were even fellow students of Hokushin. And day after day we cut them down without a hearing...
+Mungkin mereka shishi radikal, tapi sebagian besar dari mereka orang cakap yang berduka untuk negeri. Sebagian bahkan sesama murid Hokushin. Dan hari demi hari kita menebas mereka tanpa pemeriksaan...
 
 @134
-This is not the Shinsengumi I dreamed of. To be the vanguard of jōi for the nation, and to guard the Emperor's capital from mobs that borrow the name of jōi...
+Ini bukan Shinsengumi yang kumimpikan. Menjadi barisan depan jōi bagi bangsa, dan menjaga ibu kota Kaisar dari gerombolan yang meminjam nama jōi...
 
 @135
-No. It is useless to say so now.
+Tidak. Sia-sia mengatakannya sekarang.
 
 @137
-If I am to be caught, I am glad it is by you. Do with me as you will.
+Bila aku harus tertangkap, aku senang itu olehmu. Lakukan padaku sesukamu.
 
 @139
 Tōdō-kun.
 
 @140
-...I have seen nothing.
+...Aku tidak melihat apa-apa.
 
 @142
-Yamanami-sensei. Take care of yourself.
+Yamanami-sensei. Jaga dirimu.
 
 @143
-W-wait! You will be punished for this!
+T-tunggu! Kau akan dihukum karena ini!
 
 @144
-I'll be fine. Worry about yourself instead.
+Aku akan baik-baik saja. Khawatirkan dirimu sendiri.
 
 @145
 Tōdō-kun...
 
 @146
-I thank you!
+Aku berterima kasih!
 
 @147
-I'm sorry. He got away.
+Maafkan aku. Ia lolos.
 
 @150
-Heisuke. Surely you didn't go easy on him?
+Heisuke. Kau pasti tidak berlaku lunak padanya?
 
 @151
-N-no. Nothing of the sort...
+T-tidak. Sama sekali tidak...
 
 @153
-No, never mind. Yamanami-kun is dead.
+Tidak, sudahlah. Yamanami-kun sudah mati.
 
 @155
-If it got out that the Shinsengumi's Chief had deserted, we could never keep discipline, inside the corps or out. The deserter was cut down by you. That is how it stands. Understood?
+Bila tersiar bahwa Kepala Staf Shinsengumi melarikan diri, kita tak akan pernah bisa menjaga disiplin, di dalam maupun di luar korps. Si pembelot ditebas olehmu. Begitulah keadaannya. Mengerti?
 
 @156
-...Yes, sir!
+...Ya, Tuan!
 
 @157
 Okita.
 
 @159
-If you go after him, Yamanami-san will accept it.
+Bila kau mengejarnya, Yamanami-san akan menerimanya.
 
 @161
-If you don't want to, I won't force you.
+Bila kau tak mau, aku tak akan memaksa.
 
 @162
-No, I'll go.
+Tidak, aku pergi.
 
 @163
-You're sure?
+Kau yakin?
 
 @165
 Okita.
 
 @167
-If you go after him, Yamanami-san will accept it.
+Bila kau mengejarnya, Yamanami-san akan menerimanya.
 
 @169
-If you don't want to, I won't force you.
+Bila kau tak mau, aku tak akan memaksa.
 
 @170
-No, I'll go.
+Tidak, aku pergi.
 
 @171
-You're sure?
+Kau yakin?
 
 @173
-Call Okita for me.
+Panggilkan Okita untukku.
 
 @174
 Hm? Okita-kun.
@@ -395,28 +395,28 @@ Hm? Okita-kun.
 Oh, Yamanami-san.
 
 @176
-You came?
+Kau datang?
 
 @178
-Ha ha ha, I give up! When I saw the pursuer, I meant to go out in a blaze of sword-fighting, but against you, Okita-kun, I haven't the heart to fight.
+Ha ha ha, aku menyerah! Saat kulihat pengejarnya, aku berniat pergi dalam ledakan adu pedang, tapi melawan kau, Okita-kun, aku tak punya hati untuk bertarung.
 
 @179
-Please, cut me down if you like. I won't draw.
+Silakan, tebas aku bila kau mau. Aku tak akan menghunus.
 
 @180
-That is exactly why I can't cut you down. Well, never mind. If it is you who catches me, I can resign myself to it.
+Justru karena itu aku tak bisa menebasmu. Yah, sudahlah. Bila kau yang menangkapku, aku bisa pasrah.
 
 @181
 Yamanami-san...
 
 @182
-Okita-kun, may I ask you to act as my second when I commit seppuku?
+Okita-kun, bolehkah kuminta kau menjadi pendampingku saat aku melakukan seppuku?
 
 @184
-And one more thing. There is a woman in Gion called Akesato. I wish to see her once more at the end. Call it lingering attachment, but could you arrange it for me?
+Dan satu hal lagi. Ada seorang perempuan di Gion bernama Akesato. Aku ingin menemuinya sekali lagi pada akhirnya. Sebutlah itu keterikatan, tapi bisakah kau mengaturnya untukku?
 
 @185
-Akesato-san, is it? Understood.
+Akesato-san, ya? Mengerti.
 
 @186
 Yamanami-han!
@@ -431,29 +431,29 @@ Yamanami-han...
 Akesato...
 
 @191
-Gentlemen, I have an announcement.
+Tuan-tuan, ada pengumuman.
 
 @192
-A new headquarters has been established within the grounds of Nishi-Hongan-ji in Shimabara. From now on it will be the base of our Shinsengumi.
+Markas baru telah didirikan di lingkungan Nishi-Hongan-ji di Shimabara. Mulai sekarang itu akan menjadi pangkalan Shinsengumi kita.
 
 @193
-And one more thing...
+Dan satu hal lagi...
 
 @194
-Yamanami-kun's death is truly regrettable.
+Kematian Yamanami-kun benar-benar disesalkan.
 
 @195
-But we cannot grieve forever.\nWe have grave duties.
+Tapi kita tak bisa berduka selamanya.\nKita punya tugas berat.
 
 @196
-Itō Kashitarō-kun will take the post of Chief and Staff Officer. Each of you is to devote yourself still more to your duties.
+Itō Kashitarō-kun akan mengambil jabatan Kepala Staf dan Perwira Staf. Kalian masing-masing harus mengabdikan diri lebih lagi pada tugas.
 
 @197
-The Shinsengumi's strength rose by 8!
+Kekuatan Shinsengumi naik 8!
 
 @200
-North of the water, south of the hills... the spring moon.
+Di utara air, di selatan bukit... bulan musim semi.
 
 @201
-Yamanami-san... why?
+Yamanami-san... kenapa?
 
