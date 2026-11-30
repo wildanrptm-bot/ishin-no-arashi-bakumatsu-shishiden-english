@@ -1,264 +1,264 @@
 @0
-Say, Toshi-san. Don't you think Sōji's been acting odd lately?
+Katakan, Toshi-san. Bukankah Sōji aneh belakangan ini?
 
 @2
-He just slips away without telling anyone where he's going.
+Ia menyelinap pergi tanpa memberi tahu siapa pun ke mana ia pergi.
 
 @3
-...A woman?
+...Perempuan?
 
 @4
-Toshi-san, could you look into it quietly for me?
+Toshi-san, bisakah kau menyelidikinya diam-diam untukku?
 
 @7
-He's not a child. Let him be.
+Ia bukan anak kecil. Biarkan dia.
 
 @8
-His sister Omitsu-dono asked me most particularly to look after Sōji. I can't have some bad influence attach itself to him.
+Kakaknya, Omitsu-dono, sangat memintaku menjaga Sōji. Aku tak bisa membiarkan pengaruh buruk menempel padanya.
 
 @9
-That's...
+Itu...
 
 @11
-Where do you think you're going?
+Kau mau ke mana menurutmu?
 
 @12
-Call out to him\nFollow him
+Tegur dia\nIkuti dia
 
 @13
 Sōji.
 
 @16
-Hijikata-san... what is it?
+Hijikata-san... ada apa?
 
 @17
-Nothing, I'm just passing by on duty.
+Tidak, aku hanya lewat karena tugas.
 
 @18
-I was thinking of going to the doctor...
+Aku sedang berpikir untuk ke dokter...
 
 @22
-What business could he have in a place like this... hm?
+Urusan apa yang ia punya di tempat seperti ini... hm?
 
 @23
-Oh, so that's the woman.
+Oh, jadi itu perempuannya.
 
 @24
-Okita with a woman...
+Okita dengan seorang perempuan...
 
 @25
-Call out to him\nLeave quietly
+Tegur dia\nPergi diam-diam
 
 @26
 Sōji.
 
 @27
-H-Hijikata-san... what is it?
+H-Hijikata-san... ada apa?
 
 @28
-Nothing, I'm just passing by on duty.
+Tidak, aku hanya lewat karena tugas.
 
 @29
-I-I'm...
+A-aku...
 
 @30
-You needn't say. I already know.
+Tak perlu kau katakan. Aku sudah tahu.
 
 @31
-N-no... well, that is...
+T-tidak... yah, itu...
 
 @33
-It isn't like that. Really.
+Bukan begitu. Sungguh.
 
 @34
-I'll get out of your way. See you. Good luck.
+Aku akan menyingkir. Sampai jumpa. Semoga berhasil.
 
 @37
-(Surely she isn't a woman from the enemy camp?)
+(Jangan-jangan ia perempuan dari kubu musuh?)
 
 @38
-Patrol and gather information.\n(Priority areas: Kawaramachi, Nakagyō, Shimabara, Kiyomizu)
+Patroli dan kumpulkan informasi.\n(Area prioritas: Kawaramachi, Nakagyō, Shimabara, Kiyomizu)
 
 @39
-The Shinsengumi has come to count for something in Kyōto, but for the weight of our duties we are now running short of men.
+Shinsengumi mulai diperhitungkan di Kyōto, tapi dengan beratnya tugas kita, kita kini kekurangan orang.
 
 @40
-We'll have to recruit new members.
+Kita harus merekrut anggota baru.
 
 @41
-The western provinces tend to sympathise with Chōshū and the sonnō-jōi faction. If we're gathering men, Kantō warriors would be best.
+Provinsi barat cenderung bersimpati pada Chōshū dan faksi sonnō-jōi. Bila kita mengumpulkan orang, prajurit Kantō yang terbaik.
 
 @42
-As it happens I must go down to Edo on business. I'll do the recruiting there.
+Kebetulan aku harus turun ke Edo untuk urusan. Akan kulakukan perekrutan di sana.
 
 @43
-Kondō-san, I know a few swordsmen in Edo.
+Kondō-san, aku kenal beberapa pendekar di Edo.
 
 @44
-Is that so? Then go ahead and lay the groundwork for the recruiting.
+Begitukah? Kalau begitu lanjutkan dan siapkan landasan perekrutannya.
 
 @46
-Shinsengumi! We're searching the place!
+Shinsengumi! Kami menyisir tempat ini!
 
 @47
-Come now, submit quietly!
+Ayo, menyerahlah dengan tenang!
 
 @48
-You've got the wrong man! I'm a samurai of Tosa!
+Kalian salah orang! Aku samurai Tosa!
 
 @49
-Cut him down\nSheathe the sword
+Tebas dia\nSarungkan pedang
 
 @50
-Never mind, cut him down!
+Sudahlah, tebas dia!
 
 @51
-It was our mistake. Forgive us.
+Itu kesalahan kami. Maafkan kami.
 
 @52
-You think a mistake settles it?!
+Kau kira kesalahan selesai begitu saja?!
 
 @53
-It was our mistake. Forgive us.
+Itu kesalahan kami. Maafkan kami.
 
 @54
-Yaah! Official inspection!
+Yaah! Pemeriksaan resmi!
 
 @56
-It's the Shinsengumi! Run!
+Itu Shinsengumi! Lari!
 
 @60
-Er... is something the matter?
+Eh... ada apa?
 
 @61
-Huh? Did we guess wrong?
+Hah? Kita salah tebak?
 
 @62
-No... the mistake was ours.
+Tidak... kesalahannya pada kami.
 
 @63
-A false tip?
+Laporan palsu?
 
 @64
 Hm, Sōji?
 
 @69
-(That's... Sakamoto Ryōma!)
+(Itu... Sakamoto Ryōma!)
 
 @74
-Stop him\nLet him pass
+Hentikan dia\nBiarkan lewat
 
 @77
-Hm? Who might you be?
+Hm? Kau siapa?
 
 @78
-Vice-Commander of the Shinsengumi, Hijikata Toshizō!
+Wakil Komandan Shinsengumi, Hijikata Toshizō!
 
 @80
-Sōji. He's no longer with the shogunate's Naval Training Institute. He's just a rōnin who fled his domain.
+Sōji. Ia bukan lagi anggota Institut Pelatihan Angkatan Laut keshogunan. Ia hanya rōnin yang melarikan diri dari hannya.
 
 @82
-Now, now, Okita-kun, was it?\nDraw in front of a lady and there'll be no undoing it.
+Nah, nah, Okita-kun, ya?\nMenghunus pedang di depan seorang perempuan dan itu tak bisa ditarik kembali.
 
 @83
 Okita-han...
 
 @85
-Hijikata-san, let's leave it.
+Hijikata-san, biarkan saja.
 
 @86
 Sōji!
 
 @87
-Are we done?\nI'll be getting along, then.
+Sudah selesai?\nKalau begitu aku pergi dulu.
 
 @90
-Sōji. Why didn't you draw?
+Sōji. Kenapa kau tidak menghunus?
 
 @91
-I couldn't cut that man. His killing intent just gets turned aside, somehow. And besides...
+Aku tak bisa menebas orang itu. Niat membunuhnya entah bagaimana selalu teralihkan. Dan lagi...
 
 @93
-With his hand tucked inside his kimono like that, he may well have been gripping a pistol.
+Dengan tangannya terselip di dalam kimono begitu, ia mungkin sedang menggenggam pistol.
 
 @95
-More to the point, what's up? Did you want me for something?
+Yang lebih penting, ada apa? Kau membutuhkanku?
 
 @96
-No, I was just passing by on duty.
+Tidak, aku hanya lewat karena tugas.
 
 @97
-Um... please don't tell Kondō-san.
+Um... tolong jangan beri tahu Kondō-san.
 
 @100
-It's nice that he worries about me, but sometimes he's a bit of a busybody.
+Baik ia mengkhawatirkanku, tapi kadang ia agak terlalu ikut campur.
 
 @105
-Now, how shall we spend the corps' budget?
+Nah, bagaimana kita pakai anggaran korps?
 
 @108
-The Shinsengumi's strength rose by 2!
+Kekuatan Shinsengumi naik 2!
 
 @113
-Toshi-san, I'm off to recruit in Edo. I'll take Nagakura-kun, Takeda-kun and the others, so I leave things to you.
+Toshi-san, aku berangkat merekrut di Edo. Akan kubawa Nagakura-kun, Takeda-kun, dan yang lain, jadi urusan di sini kuserahkan padamu.
 
 @114
-"Understood."\n"I'm coming too."
+"Mengerti."\n"Aku ikut."
 
 @116
-I'm coming too.
+Aku ikut.
 
 @117
-What about the corps' duties?
+Bagaimana dengan tugas korps?
 
 @118
-Chief Yamanami can handle them.
+Kepala Staf Yamanami bisa menanganinya.
 
 @119
-Toshi-san, I'm back.
+Toshi-san, aku kembali.
 
 @120
-Kondō-san. How did it go?
+Kondō-san. Bagaimana hasilnya?
 
 @121
-Toshi-san, I'm back.
+Toshi-san, aku kembali.
 
 @122
-Kondō-san. How did it go?
+Kondō-san. Bagaimana hasilnya?
 
 @123
-Let me introduce him. Itō-kun, who has now become one of us.
+Biar kuperkenalkan. Itō-kun, yang kini menjadi salah satu dari kita.
 
 @126
-And with him, his whole group has agreed to join us.
+Dan bersamanya, seluruh kelompoknya setuju bergabung dengan kita.
 
 @127
 Shinohara Tainoshin.
 
 @128
-Hattori Takeo, at your service.
+Hattori Takeo, siap melayani.
 
 @129
-Sano Shimenosuke, at your service.
+Sano Shimenosuke, siap melayani.
 
 @130
 Suzuki Mikisaburō.
 
 @131
-Nakajima Nobori, at your service.
+Nakajima Nobori, siap melayani.
 
 @132
-The Shinsengumi's strength rose by 20!
+Kekuatan Shinsengumi naik 20!
 
 @133
-Toshi-san. Have you found out anything about that business of Sōji's?
+Toshi-san. Kau sudah menemukan sesuatu soal perkara Sōji itu?
 
 @134
-Report to Kondō\nStay silent
+Lapor pada Kondō\nDiam saja
 
 @137
-So that's how it was.
+Jadi begitu keadaannya.
 
 @138
-No, nothing.
+Tidak, tidak ada apa-apa.
 
