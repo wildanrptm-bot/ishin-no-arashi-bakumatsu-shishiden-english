@@ -1,428 +1,428 @@
 @1
-Waiting for an opportunity in Kyōto
+Menunggu kesempatan di Kyōto
 
 @5
-Who are you?
+Siapa kau?
 
 @6
-Okada Izō of the Loyalist Party.
+Okada Izō dari Partai Loyalis.
 
 @7
-Takechi-sensei says he wants to see you at the Tantora in Kawaramachi.
+Takechi-sensei bilang ia ingin menemuimu di Tantora di Kawaramachi.
 
 @11
-He's gone...
+Ia sudah pergi...
 
 @12
-Meet Takechi Hanpeita at the Tantora in Kawaramachi
+Temui Takechi Hanpeita di Tantora, Kawaramachi
 
 @18
-We of the Loyalist Party now hold Tosa completely. Even the upper samurai can no longer say a word to me, now that I am the Kyōto liaison officer.
+Kami dari Partai Loyalis kini menguasai Tosa sepenuhnya. Bahkan para samurai atas tak bisa berkata apa-apa padaku lagi, sekarang aku pejabat penghubung Kyōto.
 
 @19
-So you finally did it.
+Jadi akhirnya kau melakukannya.
 
 @20
-That leaves Lord Yōdō... but in time His Lordship will come to understand.
+Tinggal Tuan Yōdō... tapi pada waktunya Yang Mulia akan mengerti.
 
 @21
-I hope so.
+Kuharap begitu.
 
 @22
-All Kyōto is for sonnō jōi now. Ryōma, let's do it! We will save this country!
+Seluruh Kyōto kini mendukung sonnō jōi. Ryōma, ayo lakukan! Kita akan menyelamatkan negeri ini!
 
 @23
-Hm... As for me, I tried to cut down Katsu and botched it.
+Hm... Kalau soal aku, aku sudah mencoba menebas Katsu dan gagal.
 
 @24
-Well, no need to rush. And I'll see what I can do about your crime of leaving the domain.
+Yah, tak perlu terburu-buru. Dan akan kulihat apa yang bisa kulakukan soal kejahatanmu meninggalkan han.
 
 @25
-Thanks, I owe you.
+Terima kasih, aku berutang budi.
 
 @36
-(Yoshimura said as much too... Shall I make this my base?)
+(Yoshimura pun bilang begitu... Sebaiknya kubuat ini pangkalanku?)
 
 @46
-I owe it to Hanpeita.
+Aku berutang budi pada Hanpeita.
 
 @47
-Takechi-sama has become quite the famous man in Kyōto.
+Takechi-sama sudah menjadi orang terkenal di Kyōto.
 
 @48
-He looks busy.
+Ia tampak sibuk.
 
 @49
-Yes, everyone is working for jōi. The Sanjō house is the leader of the jōi faction among the court nobles, so shishi come in great numbers.
+Ya, semua orang bekerja untuk jōi. Wangsa Sanjō adalah pemimpin faksi jōi di antara para bangsawan istana, jadi shishi datang dalam jumlah besar.
 
 @52
-When Tosa gōshi in particular come to us for help, I cannot possibly turn them away. I want to do all I can for the imperial cause too.
+Terutama bila gōshi Tosa datang meminta bantuan, mustahil kumenolak mereka. Aku pun ingin berbuat sebisa mungkin untuk perkara kaisar.
 
 @54
-Sakamoto-sama, if you don't work as hard as they do, you will be left behind by the others.
+Sakamoto-sama, bila kau tidak bekerja sekeras mereka, kau akan ditinggalkan yang lain.
 
 @63
-What do you want?
+Apa maumu?
 
 @74
-I'll probably be busy, so we may not meet often.
+Aku mungkin akan sibuk, jadi kita tak sering bertemu.
 
 @84
-Hold Kaho close\nPlay hanafuda\nThen I'll go home
+Dekap Kaho\nMain hanafuda\nLalu aku pulang
 
 @97
-Ryōma, you were in Kyōto?
+Ryōma, kau di Kyōto?
 
 @98
 Oh, Yoshimura!
 
 @99
-Say, won't you join us?
+Katakan, maukah kau bergabung dengan kami?
 
 @100
-Comrades?
+Kawan?
 
 @101
-We intend to raise a righteous army for jōi.
+Kami berniat mengangkat pasukan kebenaran untuk jōi.
 
 @103
-Well, I'll introduce my comrades to you in time.
+Yah, akan kuperkenalkan kawan-kawanku padamu nanti.
 
 @104
-By the way, where are you staying now, Ryōma?
+Ngomong-ngomong, kau menginap di mana sekarang, Ryōma?
 
 @105
-No, I haven't settled anywhere in particular.
+Tidak, aku belum menetap di tempat tertentu.
 
 @106
-Then you should lodge at the Teradaya in Fushimi. They treat us imperial loyalists well there.
+Kalau begitu kau sebaiknya menginap di Teradaya di Fushimi. Mereka memperlakukan kami para loyalis istana dengan baik di sana.
 
 @108
-Ryōma, are you in?
+Ryōma, kau di dalam?
 
 @109
 Oh, Yoshimura.
 
 @110
-Lord Nakayama has come up to Kyōto. I want you to meet him too.
+Tuan Nakayama sudah naik ke Kyōto. Aku ingin kau bertemu dengannya juga.
 
 @111
-Oh, you've come.
+Oh, kau datang.
 
 @112
-So Ike is with you too.
+Jadi Ike pun bersamamu.
 
 @113
 Kurata!
 
 @114
-Ryōma-san! You came!
+Ryōma-san! Kau datang!
 
 @115
-Did you leave the domain too?
+Kau pun meninggalkan han?
 
 @116
-Yes, I was in Chōshū. Anyway, come on in.
+Ya, aku di Chōshū. Bagaimanapun, masuklah.
 
 @117
-It has been a long time. How was Chōshū?
+Sudah lama tak bertemu. Bagaimana Chōshū?
 
 @118
-Oh, I boarded a Chōshū ship at Shimonoseki and bombarded the foreigners' ships. Isn't that right, Kurata?
+Oh, aku ikut naik kapal Chōshū di Shimonoseki dan menembaki kapal orang asing. Benar, Kurata?
 
 @120
-Yes, sir! I watched from the shore, and Your Lordship's gallant fighting amazed me!
+Ya, Tuan! Aku menyaksikannya dari pantai, dan pertempuran gagah Yang Mulia membuatku kagum!
 
 @121
-Nonsense. I can't hold a candle to your recklessness.
+Omong kosong. Aku tak ada apa-apanya dibanding kecerobohanmu.
 
 @122
-...Your Excellency went out on the ship in person?
+...Yang Mulia ikut naik kapal sendiri?
 
 @123
-It was fun.
+Menyenangkan.
 
 @124
-Your person is precious. Please be more careful.
+Diri Yang Mulia berharga. Mohon lebih berhati-hati.
 
 @125
-Ha ha ha, what an amusing noble!
+Ha ha ha, bangsawan yang lucu!
 
 @126
-Hm? Who is this man?
+Hm? Siapa orang ini?
 
 @127
-Sakamoto Ryōma of Tosa, my lord.
+Sakamoto Ryōma dari Tosa, Tuanku.
 
 @128
-Oh, so you are Takechi's friend? A true Tosa igossō, even beyond what I heard. Will you fight beside me?
+Oh, jadi kau kawan Takechi? Igossō Tosa sejati, bahkan melebihi yang kudengar. Maukah kau bertempur di sisiku?
 
 @131
-I am counting on you.
+Kusandarkan harapan padamu.
 
 @132
-I fear that rising in arms at this time is premature.
+Aku khawatir bangkit bersenjata saat ini terlalu dini.
 
 @134
-Ryōma-san, what are you saying!
+Ryōma-san, apa yang kau katakan!
 
 @135
-If not now, then when are we to rise?
+Bila bukan sekarang, kapan kita harus bangkit?
 
 @136
-There is the precedent of the Teradaya Incident, after all.
+Lagipula ada preseden Insiden Teradaya.
 
 @137
-The shogunate has certainly weakened, but the unseen pressure of the Tokugawa house still lurks in the corners of the lords' hearts.
+Keshogunan memang sudah melemah, tapi tekanan tak terlihat dari wangsa Tokugawa masih mengintai di sudut hati para tuan.
 
 @138
-One misstep, and the Tenchūgumi will be left a force with no allies and no support.
+Satu langkah salah, Tenchūgumi akan menjadi pasukan tanpa sekutu dan tanpa dukungan.
 
 @139
-What are you saying at a time like this? Don't you know the lords west of Kyōto are already leaning towards the sonnō-jōi faction?
+Apa yang kau katakan di saat seperti ini? Tidakkah kau tahu para tuan di barat Kyōto sudah condong ke faksi sonnō-jōi?
 
 @140
-...Enough! We don't need a man who loses his nerve at the critical moment in the Tenchūgumi!
+...Cukup! Kami tak butuh orang yang kehilangan nyali di saat kritis dalam Tenchūgumi!
 
 @143
-Hmm. A pity.
+Hmm. Sayang sekali.
 
 @144
-All of you... don't die.
+Kalian semua... jangan mati.
 
 @145
-Ryōma, let me introduce my comrades. Come with me.
+Ryōma, biar kuperkenalkan kawan-kawanku. Ikutlah.
 
 @146
-Oh, isn't that Ryōma?
+Oh, bukankah itu Ryōma?
 
 @147
-Shingo, you too?
+Shingo, kau juga?
 
 @148
-I am Fujimoto Tesseki.
+Aku Fujimoto Tesseki.
 
 @149
-I am Matsumoto Keidō.
+Aku Matsumoto Keidō.
 
 @150
-We are founding a righteous army. Its name is the "Tenchūgumi"!
+Kami mendirikan pasukan kebenaran. Namanya "Tenchūgumi"!
 
 @151
-The "Tenchūgumi"... a brave name.
+"Tenchūgumi"... nama yang gagah.
 
 @152
-We hold Lord Nakayama as our leader, and mean to be the vanguard for jōi and, beyond that, for overthrowing the shogunate.
+Kami mengangkat Tuan Nakayama sebagai pemimpin, dan berniat menjadi barisan depan bagi jōi dan, lebih dari itu, bagi peruntuhan keshogunan.
 
 @153
-Lord Nakayama?
+Tuan Nakayama?
 
 @154
-Nakayama Tadamitsu. He is the sharpest spearhead of the sonnō-jōi nobles.
+Nakayama Tadamitsu. Ia ujung tombak paling tajam di antara para bangsawan sonnō-jōi.
 
 @155
-Only 18 years old, and a brilliant man who spares no effort to carry out jōi.
+Baru 18 tahun, dan orang cemerlang yang tak menyisakan tenaga untuk menjalankan jōi.
 
 @157
-He is canvassing in Chōshū now, but he will appear in Kyōto soon. I'll introduce you then.
+Ia sedang berkampanye di Chōshū sekarang, tapi akan muncul di Kyōto segera. Akan kuperkenalkan saat itu.
 
 @158
-Wait in Kyōto for the Tenchūgumi to rise
+Tunggu di Kyōto sampai Tenchūgumi bangkit
 
 @159
-What do you want?!
+Apa maumu?!
 
 @196
-Oh dear!
+Astaga!
 
 @213
-See! You as good as said so yourself!
+Nah! Kau sendiri yang pada dasarnya mengatakannya!
 
 @227
-What?! You're friends with the great Katsura-san?! I envy you!
+Apa?! Kau berteman dengan Katsura-san yang agung?! Aku iri!
 
 @229
-To Sakamoto Ryōma-dono
+Kepada Sakamoto Ryōma-dono
 
 @237
-Katsu was right. Jōi will only succeed if we carry it out after Japan has gathered more strength.
+Katsu benar. Jōi hanya akan berhasil bila kita menjalankannya setelah Jepang mengumpulkan lebih banyak kekuatan.
 
 @246
-Oh, Ryōma, you're here too! This is terrible!
+Oh, Ryōma, kau juga di sini! Ini buruk sekali!
 
 @264
-Who can tell?! Ah, is the Tosa loyalist cause to founder right here, after coming this far?
+Siapa yang tahu?! Ah, apakah perkara loyalis Tosa akan kandas di sini, setelah sampai sejauh ini?
 
 @265
-Gh... Shūjirō... Shūjirō is dead?! Why?! Why did Shūjirō have to be killed?!
+Gh... Shūjirō... Shūjirō mati?! Kenapa?! Kenapa Shūjirō harus dibunuh?!
 
 @266
-Oh, Sakamoto-sama! My brother! My brother!
+Oh, Sakamoto-sama! Kakakku! Kakakku!
 
 @272
-Hm? Aren't you...
+Hm? Bukankah kau...
 
 @273
-Oh, the rōnin who came to cut me down! What, have you changed your mind and want to become my pupil?
+Oh, rōnin yang datang menebasku! Apa, kau berubah pikiran dan ingin menjadi muridku?
 
 @274
-"Yes"\n"No"
+"Ya"\n"Tidak"
 
 @276
-Oh, good, good! Looks like you understand. Welcome aboard.
+Oh, bagus, bagus! Tampaknya kau sudah paham. Selamat datang.
 
 @277
-Sakamoto-san, do you mean it?
+Sakamoto-san, kau sungguh-sungguh?
 
 @278
-Yes, I mean it.
+Ya, sungguh-sungguh.
 
 @279
-Okaken. You're in too, aren't you?
+Okaken. Kau pun ikut, bukan?
 
 @281
-I'm building the Naval Training Institute in Kōbe right now. I'll send for you when it's ready, so wait a while.
+Aku sedang membangun Institut Pelatihan Angkatan Laut di Kōbe sekarang. Akan kupanggil kau bila sudah siap, jadi tunggulah sebentar.
 
 @282
-...No, I can't do that.
+...Tidak, aku tak bisa.
 
 @283
-Because I'm a shogunate retainer?
+Karena aku pengikut keshogunan?
 
 @284
-"That's right"\n"No"
+"Benar"\n"Bukan"
 
 @285
-The shogunate is our enemy.
+Keshogunan adalah musuh kami.
 
 @286
-I see. I won't press the point. Well, do your best.
+Begitu. Aku tak akan memaksa. Yah, lakukan yang terbaik.
 
 @287
-I'm a jōi patriot, so I can't be the pupil of an open-country man.
+Aku patriot jōi, jadi aku tak bisa menjadi murid orang pendukung buka negeri.
 
 @288
-Pity. But look after yourself.
+Sayang. Tapi jaga dirimu.
 
 @289
-The Emperor's personal expedition for jōi has been decided! At last we rise!
+Ekspedisi langsung Kaisar untuk jōi sudah diputuskan! Akhirnya kita bangkit!
 
 @290
-The Emperor takes the field? With what army?
+Kaisar turun ke medan? Dengan pasukan apa?
 
 @291
-It will be an allied army of the powerful domains that champion sonnō jōi, Chōshū first among them. First His Majesty will make a progress to Yamato and proclaim this to the realm and the world.
+Itu akan menjadi pasukan gabungan han-han kuat yang membela sonnō jōi, Chōshū yang pertama. Pertama Yang Mulia akan berkunjung ke Yamato dan mengumumkannya pada negeri dan dunia.
 
 @292
-That's quite something.
+Luar biasa.
 
 @293
-Yamato it is! You come too!
+Yamato, ya! Kau pun ikut!
 
 @294
-The time has come for us to rise! We shall clear the way for the Emperor's progress to Yamato!
+Telah tiba waktunya kita bangkit! Kita akan membuka jalan bagi kunjungan Kaisar ke Yamato!
 
 @295
-Let us offer the whole province of Yamato to the Imperial Court as its direct domain!
+Mari kita persembahkan seluruh provinsi Yamato kepada Istana Kaisar sebagai wilayah langsungnya!
 
 @296
-First we attack the magistrate's office at Gojō in Yamato. We will raise the signal fire to overthrow the shogunate!
+Pertama kita serang kantor magistrat di Gojō, Yamato. Kita akan menyalakan api isyarat untuk meruntuhkan keshogunan!
 
 @297
-Ryōma, let's go!
+Ryōma, ayo!
 
 @298
-Raised as the most extreme of the sonnō-jōi bands, the Tenchūgumi was destroyed in Yamato without ever showing its cause to the world...
+Bangkit sebagai yang paling ekstrem di antara kawanan sonnō-jōi, Tenchūgumi dihancurkan di Yamato tanpa pernah memperlihatkan perkaranya pada dunia...
 
 @299
-Two days later --
+Dua hari kemudian --
 
 @300
-Terrible news!
+Kabar buruk!
 
 @301
-Matsumoto-dono, what is it?
+Matsumoto-dono, ada apa?
 
 @302
-There's been a coup in Kyōto! Satsuma joined hands with Aizu and drove Chōshū and the radical sonnō-jōi faction out of the Kinai!
+Terjadi kudeta di Kyōto! Satsuma bergandengan tangan dengan Aizu dan mengusir Chōshū serta faksi sonnō-jōi radikal dari Kinai!
 
 @304
-Satsuma? Weren't they on the sonnō-jōi side until yesterday?
+Satsuma? Bukankah mereka di pihak sonnō-jōi sampai kemarin?
 
 @305
-It seems they felt alarmed when they saw Chōshū about to take control of the Court.
+Tampaknya mereka merasa waspada melihat Chōshū hendak menguasai Istana.
 
 @307
-I... I can't believe it.
+A-aku tak bisa percaya.
 
 @308
-They say the seven sonnō-jōi nobles were driven from Kyōto as well, and fled to Chōshū...
+Kata mereka tujuh bangsawan sonnō-jōi pun diusir dari Kyōto, dan melarikan diri ke Chōshū...
 
 @310
-Then... the Emperor's progress to Yamato...?
+Kalau begitu... kunjungan Kaisar ke Yamato...?
 
 @311
-It is cancelled... We have been made out as rebels who raised the standard against the shogunate on our own.
+Dibatalkan... Kita dijadikan pemberontak yang mengangkat panji melawan keshogunan atas kemauan sendiri.
 
 @312
-That's absurd! How can that be?!
+Keterlaluan! Bagaimana bisa begitu?!
 
 @314
-Grrr, those Satsuma potato samurai!
+Grrr, para samurai ubi Satsuma itu!
 
 @315
-There is no use resenting Satsuma here... We have already raised our troops.
+Tak ada gunanya membenci Satsuma di sini... Kita sudah mengangkat pasukan.
 
 @316
-What are we to do now?
+Apa yang harus kita lakukan sekarang?
 
 @317
-What's there to discuss?! Now we can only hold Yamato by ourselves and wait for the grassroots shishi of the provinces to answer our call!
+Apa yang perlu dibicarakan?! Sekarang kita hanya bisa mempertahankan Yamato sendiri dan menunggu shishi akar rumput dari provinsi-provinsi menjawab seruan kita!
 
 @318
-Right! There's no turning back now!
+Benar! Tak ada jalan mundur sekarang!
 
 @319
-Good, let's ride the momentum of taking Gojō and carve out the whole region!
+Bagus, mari kita tunggangi momentum penguasaan Gojō dan kuasai seluruh wilayah!
 
 @320
-The Tenchūgumi, swollen at one time to over a thousand with Totsukawa gōshi, rōnin and peasants from the neighbourhood, was mostly made up of common soldiers with no conviction at all.
+Tenchūgumi, yang sempat membengkak melewati seribu orang dengan gōshi Totsukawa, rōnin, dan petani dari sekitar, sebagian besar terdiri dari prajurit biasa tanpa keyakinan sama sekali.
 
 @321
-When the order to hunt them down came from the shogunate and the Court, they learned that everyone around them was now an enemy, and most of them deserted.
+Ketika perintah untuk memburu mereka datang dari keshogunan dan Istana, mereka mengetahui bahwa semua orang di sekitar mereka kini musuh, dan sebagian besar meninggalkan barisan.
 
 @322
-Nakayama Tadamitsu, commander of the remaining troops, knew nothing of the art of war. But as he loved battle by temperament, he wanted to command at the front.
+Nakayama Tadamitsu, komandan pasukan yang tersisa, tak tahu apa-apa soal ilmu perang. Tapi karena ia menyukai pertempuran secara watak, ia ingin memimpin di garis depan.
 
 @323
-It may be said that the battle was lost before it was fought.
+Boleh dikatakan pertempuran itu sudah kalah sebelum dimulai.
 
 @324
-The Tenchūgumi suffered one defeat after another and fled towards Totsukawa.
+Tenchūgumi menderita kekalahan demi kekalahan dan melarikan diri ke arah Totsukawa.
 
 @325
-This is bad... we're surrounded.
+Ini buruk... kita terkepung.
 
 @326
-Is this the end...?
+Inikah akhirnya...?
 
 @327
-In that case, Lord Nakayama must escape to Chōshū at all costs. We shall lay down our lives to cover him.
+Bila begitu, Tuan Nakayama harus kabur ke Chōshū bagaimanapun caranya. Kami akan menyerahkan nyawa untuk menutupinya.
 
 @328
-Yes. Let's die fighting gloriously at the last.
+Ya. Mari kita mati bertempur dengan gemilang pada akhirnya.
 
 @329
-Here they come.
+Mereka datang.
 
 @330
 Waaaah!!
 
 @331
-There's no end to them!
+Tak ada habisnya!
 
 @332
-Where are Yoshimura and the others?
+Di mana Yoshimura dan yang lain?
 
 @333
 Guh!!
@@ -437,7 +437,7 @@ Gwaaaah!!
 Yoshimura!?
 
 @338
-"The maple leaves the wind scatters on Mount Yoshino: take them for the spray of blood from my sword."
+"Daun maple yang diserakkan angin di Gunung Yoshino: terimalah sebagai cipratan darah pedangku."
 
 @339
 ...Ngh!
@@ -446,47 +446,47 @@ Yoshimura!?
 Waaaah! Shingo! Yoshimura!!
 
 @341
-Ike-kun, Sakamoto-kun! Protect Lord Nakayama and make for Chōshū!
+Ike-kun, Sakamoto-kun! Lindungi Tuan Nakayama dan berangkatlah ke Chōshū!
 
 @342
-What are you saying! Run with us, all of you!
+Apa yang kau katakan! Larilah bersama kami, kalian semua!
 
 @343
-That it has come to this is entirely our fault, for choosing the wrong time to rise.
+Sampai begini semuanya salah kami, karena memilih waktu yang keliru untuk bangkit.
 
 @344
-We will hold the enemy here... Look after Lord Nakayama! Bide your time until the day comes!
+Kami akan menahan musuh di sini... Jagalah Tuan Nakayama! Tunggulah saatnya sampai hari itu tiba!
 
 @345
 Raaaah!
 
 @346
-Cu... curse it...!
+Ku... kutukan...!
 
 @347
-Tesseki-dono! You devils!
+Tesseki-dono! Dasar setan!
 
 @348
 Gah!
 
 @349
-Stop it!
+Hentikan!
 
 @350
-I... w-whoa...
+A-aku... w-wah...
 
 @351
-Gh, Kurata! You must not die here! Run!
+Gh, Kurata! Kau tak boleh mati di sini! Lari!
 
 @352
-Run away!?
+Lari!?
 
 @353
-We protect the one they gave their lives to save!
+Kita lindungi orang yang mereka serahkan nyawanya untuk selamatkan!
 
 @354
-Damn, damn it all!
+Sial, sialan semuanya!
 
 @355
-Lord Nakayama! This way!
+Tuan Nakayama! Lewat sini!
 
