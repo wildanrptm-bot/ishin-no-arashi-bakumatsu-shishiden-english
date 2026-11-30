@@ -1,204 +1,204 @@
 # system messages (map, load/save) and debate topics, part A (description string first, then its title)
-PROG:800101d0	Town Map
-PROG:80010398	Town Details
-PROG:800103ec	Talk to People Nearby
-PROG:80010420	{C5}Name
-PROG:80010524	Area Map
-PROG:80010540	{c7}Initialising data...
-PROG:80010558	Cannot get object: %d.
-PROG:8001057c	%s:%d failed to initialise.
-PROG:800105c0	Loading data.\nUntil this window disappears, do not remove the %s or %s, and do not switch off the power.
-PROG:80010628	Failed to load the data.
-PROG:80010648	%s:%d failed to load.
-PROG:80010668	This save data is corrupt.
-PROG:8001068c	%s:%d failed to write.
-PROG:800106ac	Saving data.\nUntil this window disappears, do not remove the %s or %s, and do not switch off the power.
-PROG:80010714	Failed to save.
-PROG:8001072c	Save complete.
-PROG:80010bf4	Solution
-PROG:80010c20	%s%s's %s is now %s.\n
-PROG:80010c3c	Whether to overthrow the shogunate by force or by peaceful means.
-PROG:80010c6c	Restoration and Return of Rule
-PROG:80010c80	On the sudden death of the 14th shōgun Iemochi, Hitotsubashi Yoshinobu became the 15th shōgun.
+PROG:800101d0	Peta Kota
+PROG:80010398	Rincian Kota
+PROG:800103ec	Bicara dengan Orang di Sekitar
+PROG:80010420	{C5}Nama
+PROG:80010524	Peta Wilayah
+PROG:80010540	{c7}Menyiapkan data...
+PROG:80010558	Tak bisa mengambil objek: %d.
+PROG:8001057c	%s:%d gagal disiapkan.
+PROG:800105c0	Memuat data.\nSampai jendela ini hilang, jangan cabut %s atau %s, dan jangan matikan daya.
+PROG:80010628	Gagal memuat data.
+PROG:80010648	%s:%d gagal dimuat.
+PROG:80010668	Data simpanan ini rusak.
+PROG:8001068c	%s:%d gagal ditulis.
+PROG:800106ac	Menyimpan data.\nSampai jendela ini hilang, jangan cabut %s atau %s, dan jangan matikan daya.
+PROG:80010714	Gagal menyimpan.
+PROG:8001072c	Penyimpanan selesai.
+PROG:80010bf4	Pemecahan
+PROG:80010c20	%s%s %s kini %s.\n
+PROG:80010c3c	Apakah keshogunan hendak digulingkan dengan kekuatan atau dengan jalan damai.
+PROG:80010c6c	Restorasi dan Pengembalian Pemerintahan
+PROG:80010c80	Setelah wafatnya shōgun ke-14, Iemochi, Hitotsubashi Yoshinobu menjadi shōgun ke-15.
 PROG:80010cbc	Shōgun Tokugawa Yoshinobu
-PROG:80010ccc	If Satsuma and Chōshū, the two champions of the anti-shogunate cause, join hands, the way is open to overthrow the shogunate.
-PROG:80010d10	The Satchō Alliance Movement
-PROG:80010d20	Britain drew closer to the anti-shogunate forces, while France moved to support the shogunate.
-PROG:80010d68	Foreign Demands and Overtures
-PROG:80010d7c	Satsuma held the key between Chōshū, now moving to overthrow the shogunate, and the shogunate, which sought to crush Chōshū.
-PROG:80010ddc	Anti-Shogunate Faction Moves
-PROG:80010dec	The shogunate issued an order to subdue Chōshū after a series of reckless acts by the domain.
-PROG:80010e1c	The Chōshū Expedition Problem
-PROG:80010e2c	Satsuma and Chōshū carried out jōi and attacked foreign ships.
-PROG:80010e5c	Satsuma, Chōshū Carry Out Jōi
-PROG:80010e6c	Part of the Rōshigumi that went up to Kyōto became the Shinsengumi in the service of Aizu and cracked down on the rampant rōnin to keep order.
-PROG:80010ecc	The Shinsengumi in Action
-PROG:80010edc	Chōshū shishi worked behind the scenes over the shōgun's successor and the imperial sanction for the treaties.
-PROG:80010f18	Political Manoeuvring in Kyōto
-PROG:80010f2c	Foreigners were murdered again and again by radical sonnō-jōi shishi and others.
-PROG:80010f5c	Jōi Attacks Everywhere
-PROG:80010f70	Sonnō-jōi shishi rose to prominence in many regions.
-PROG:80010f98	Rise of the Sonnō-Jōi Faction
-PROG:80010fa8	Measures were adopted to parry attacks from the sonnō-jōi faction, and naval strength was built up.
-PROG:80010ff4	Shogunate Reforms
-PROG:80011000	Jōi shishi, backed by the power of their domains, began to carry out open political activity.
-PROG:8001103c	Mediation in National Affairs
-PROG:8001104c	A trade treaty with America meant opening ports to foreign countries and carrying on trade.
-PROG:80011094	Open
-PROG:8001109c	The Western powers, which had been expanding overseas, were reaching out toward Asia, and Japan was no exception.
-PROG:800110f4	Foreign Affairs
-PROG:80011100	A policy of uniting the shogunate and the Court to stabilise the government and resist the pressure of the Western powers.
-PROG:80011154	Union of Court and Shogunate
-PROG:80011164	The 13th shōgun Iesada was sickly and seemed unlikely to produce an heir, so the question of his successor arose during his term.
-PROG:800111cc	The Shōgun's Succession
-PROG:800111dc	To deal with the hopelessly confused political situation, Ii Naosuke, lord of Hikone, was appointed Tairō.
-PROG:80011228	Enter Ii Naosuke
-PROG:80011238	To prepare for the approaching Western powers, the shogunate and the domains set about domestic reforms.
-PROG:80011278	Shogunate and Domain Reforms
-PROG:8001128c	Pressed to conclude a treaty, the weakened shogunate could not cope alone and sought the help of the Imperial Court.
-PROG:800112d8	The Treaty and Imperial Sanction
-PROG:800112ec	Within the domains too, there were struggles between the sonnō and sabaku factions, and between the open-country and jōi factions.
-PROG:80011328	Strife Within the Domains
-PROG:80011338	The Western powers, backed by mighty naval strength, pressed Japan, which still kept its seclusion, to open the country.
-PROG:80011384	Arrival of the Black Ships
-PROG:80011390	Usable when sake has been served, to hold a drinking party. It settles the contest, so beware when your opponent plays it.
-PROG:80011400	Start a Drinking Party
-PROG:80011410	Lets you have sake prepared. Take care if you cannot hold your drink.
-PROG:80011448	Prepare Sake
-PROG:80011458	Ii Naosuke's actions bred anti-shogunate forces, and his assassination also damaged the shogunate's authority.
-PROG:800114c4	The Death of Ii Naosuke
-PROG:800114d4	The assassins' manifesto condemned the treaty signed against the imperial will and the repression of shishi, but did not yet reject the shogunate.
-PROG:80011534	Why the Tairō Was Attacked
-PROG:80011544	Sonnō-jōi shishi of Satsuma and Mito attacked Ii Naosuke outside the Sakuradamon Gate as he went to the castle, and cut him down.
-PROG:8001158c	The Sakuradamon Incident
-PROG:8001159c	Saigō fled the shogunate's men in Kyōto for Satsuma, but was ordered to hand over the priest Gesshō, and the two tried to drown themselves.
-PROG:800115fc	Gesshō and Saigō Takamori
-PROG:8001160c	Hashimoto Sanai, a trusted aide of Matsudaira Yoshinaga of Fukui, was executed. No one had thought he would receive a heavy sentence.
-PROG:80011668	Hashimoto Sanai Beheaded
-PROG:80011678	Shishi arrested in Kyōto and Edo received harsh sentences: death, seppuku, exile to remote islands, banishment and so on.
-PROG:800116c8	Crackdown on Sonnō-Jōi Men
-PROG:800116dc	On Tairō Ii's orders, Manabe Akikatsu decided and carried out punishments of the court nobles.
-PROG:80011724	Punishment of the Court Nobles
-PROG:80011730	He entered the palace to explain the treaty signed against the imperial will. The Emperor refused approval, but gave way once the arrests reached the Court.
-PROG:800117ac	Rōjū Manabe at the Palace
-PROG:800117c0	Retainers of the nobles who had backed the Hitotsubashi faction, and shishi close to them, were hunted down too, and those nobles lost heart.
-PROG:80011824	Nobles' Retainers Arrested Too
-PROG:80011838	The crackdown on the sonnō-jōi faction began with the arrest of Umeda Unpin. At the news, most of the domains' shishi in Kyōto fled the city.
-PROG:800118a8	The Arrest of Umeda Unpin
-PROG:800118b8	To sweep the thriving sonnō-jōi faction out of Kyōto, Ii Naosuke sent a new Shoshidai to his post and Rōjū Manabe Akikatsu to the capital.
-PROG:80011918	The Shoshidai Goes to Kyōto
-PROG:8001192c	The imperial edict to Mito and the move to oust the Kampaku were grave matters for the shogunate, and the shishi behind them were arrested one by one.
-PROG:8001198c	Edict and Move to Oust Kampaku
-PROG:800119a0	Opponents of Tairō Ii were suppressed, with the crackdown on the sonnō-jōi faction and the house arrest of the Hitotsubashi faction.
-PROG:800119f4	The Ansei Purge Begins
-PROG:80011a08	Ii Naosuke persuaded Harris to extend the deadline for negotiations, and had his men work in Kyōto to obtain imperial sanction once more.
-PROG:80011a60	Handling the Trade Treaty
-PROG:80011a70	Through the manoeuvres of the Nanki faction, Ii Naosuke was suddenly appointed Tairō.
-PROG:80011aac	Ii Naosuke Becomes Tairō
-PROG:80011ac0	Sufu Masanosuke and others took control of the domain government, and Chōshū's policy turned to sonnō-jōi.
-PROG:80011afc	Chōshū Turns to Sonnō-Jōi
-PROG:80011b10	Ii Naosuke's scheme at the Court underestimated the court nobles and was defeated by the manoeuvres of the sonnō faction.
-PROG:80011b6c	Ii Naosuke's Failure
-PROG:80011b7c	Goaded by the anti-shogunate faction, the shogunate fought the imperial army.\nYoshinobu was thus branded an enemy of the Court.
-PROG:80011bcc	The Battle of Toba-Fushimi
-PROG:80011be0	The anti-shogunate faction proclaimed the Restoration of Imperial Rule, giving birth to a new regime to replace the shogunate.
-PROG:80011c38	The Restoration Proclamation
-PROG:80011c4c	Sakamoto Ryōma and Nakaoka Shintarō were assassinated by unknown men at the Ōmiya in Kyōto.
-PROG:80011c84	As Shōgun Yoshinobu's side pressed a counterattack, the anti-shogunate forces massed in Kyōto and Ōsaka and readied for a decisive battle.
-PROG:80011ce0	Anti-Shogunate Forces Assemble
-PROG:80011cf4	The daimyō were ordered to Kyōto to settle the political order after the Return of Rule, but only the great domains answered.
-PROG:80011d48	Daimyō Ordered to Kyōto
-PROG:80011d5c	The return of rule threw the shogunate's retainers into uproar: some blamed Yoshinobu, others burned to fight Satsuma and Chōshū.
-PROG:80011db0	The Retainers' Confusion
-PROG:80011dbc	Believing that a Return of Rule in name alone would change nothing, they discussed concrete measures to overthrow the shogunate.
-PROG:80011e00	The shogunate's retainers complained, and the anti-shogunate hardliners felt forestalled; both sides sought to turn the tables.
-PROG:80011e74	Politics After the Return of Rule
-PROG:80011e88	The 15th shōgun, Tokugawa Yoshinobu, petitioned the Court to return rule to the Emperor, ending 260 years of Tokugawa shogunate rule.
-PROG:80011ee8	The Return of Rule Is Achieved
-PROG:80011ef8	Even after the Return of Rule he meant to keep strong power, and to win command of the armed forces in time as well.
-PROG:80011f40	Yoshinobu's New Regime Plan
-PROG:80011f54	Through the manoeuvres of Iwakura Tomomi and others, a secret imperial order to strike down the shogunate was issued.
-PROG:80011f90	Secret Order Against Shogunate
-PROG:80011fa0	Geishū joined the Satsuma-Chōshū anti-shogunate forces, and a military alliance of the three domains was concluded.
-PROG:80011fe0	Satsuma-Chōshū-Aki Alliance
-PROG:80011ff4	While planning to overthrow the shogunate by force, Saigō, Ōkubo and others of Satsuma made a pact with Tosa, which sought the Return of Rule.
-PROG:80012054	The Satsuma-Tosa Pact Is Made
-PROG:80012064	For Satsuma and Chōshū, bent on overthrowing the shogunate by force, the Return of Rule was a move that forestalled them.
-PROG:800120a4	Anti-Shogunate Unrest
-PROG:800120b4	Britain welcomed a peaceful transfer of power, while France stubbornly wanted a government centred on the shōgun, and their intentions clashed.
-PROG:80012130	The British and French Aims
-PROG:80012140	With criticism of the shogunate mounting, he felt the need to take a bold step.
-PROG:80012184	Shōgun Yoshinobu's Thinking
-PROG:80012194	The idea was for the shōgun to return rule voluntarily, avoiding armed conflict within the country and building a new political system.
-PROG:800121f0	The Return of Rule Movement
-PROG:80012200	An eight-point plan for a new state, with a two-house assembly and a constitution, which Sakamoto Ryōma presented to Gotō Shōjirō of Tosa.
-PROG:8001226c	The Eight-Point Plan
-PROG:80012278	The four lords were wholly out of step and disbanded without result, making it clear that overthrowing the shogunate by peaceful means would be difficult.
-PROG:800122f0	The Four Lords' Council Disbands
-PROG:80012300	The aim of this gathering was to strip the shōgun of his office and return the Tokugawa house to the rank of an ordinary daimyō.
-PROG:8001234c	Aim of the Four Lords' Council
-PROG:8001235c	With Satsuma at its centre, a council of four lords was planned: Shimazu Hisamitsu, Yamauchi Yōdō, Matsudaira Yoshinaga and Date Munenari.
-PROG:800123b4	The Four Lords' Council Meets
-PROG:800123c4	Because Emperor Kōmei favoured the shogunate, Iwakura Tomomi and others working for the Restoration were driven away from him.
-PROG:80012420	The Restoration Faction Falls
-PROG:80012434	Iwakura Tomomi plotted the Restoration, and first sought to suppress the court nobles who supported the shogunate.
-PROG:80012474	The Restoration Plan
-PROG:80012484	Exports grew regardless of domestic demand, so controls on distribution were attempted.\nThe controls were quite effective for a time.
-PROG:800124e4	Trade Controls
-PROG:800124f0	To avoid opening Edo, Ōsaka and Hyōgo, envoys were sent to negotiate, and the opening was postponed on conditions.
-PROG:80012544	Talks to Delay Opening Ports
-PROG:80012558	Because the value of gold and silver in Japan differed greatly from abroad, foreign merchants and soldiers exported gold and silver in large quantities.
-PROG:800125b4	Outflow of Gold and Silver
-PROG:800125c0	Trade with foreign countries left domestic demand unmet, and soaring prices began to squeeze samurai and commoners alike.
-PROG:80012620	Soaring Prices
-PROG:8001262c	Silkworm disease cut raw silk output in Europe, so Japan's fine raw silk was exported in ever greater amounts.
-PROG:80012690	Growth in Exports
-PROG:8001269c	The shogunate let merchants trade freely with foreigners, but banned the sale of law books, armour, swords and goods with the hollyhock crest.
-PROG:800126f8	Shogunate Proclamation
-PROG:80012704	To keep ordinary people from meeting foreigners through trade, the port was moved to Yokohama, away from the Tōkaidō road.
-PROG:8001276c	Why Yokohama Was Opened
-PROG:8001277c	The treaty provided for opening Kanagawa, but Yokohama, a better harbour, was opened instead.
-PROG:800127d4	The Opening of Yokohama
-PROG:800127e0	On Tsushima, the lowest-ranking samurai and farmers rose up and kept resisting the Russians to defend their own land.
-PROG:80012840	Resistance of the Lowest Ranks
-PROG:80012850	Harried by the Russian warship, Tsushima's leaders weakly asked the shogunate to take the island as its own land and grant them territory elsewhere.
-PROG:800128c0	Attitude of the Domain Leaders
-PROG:800128d0	The ship had moored for repairs, but its crew landed, began building permanent facilities and even demanded a land lease.
-PROG:80012930	Actions of the Russian Warship
-PROG:80012944	Russia wished to secure the sea route from the Sea of Japan to the East China Sea, and even considered obstructing trade between Europe and Japan and Qing.
-PROG:800129a4	Russia's Strategy
-PROG:800129b4	Tsushima is a vital point with shipping lanes on both sides, rich in good harbours and good timber.
-PROG:800129f8	Tsushima's Strategic Position
-PROG:80012a0c	A Russian warship anchored at Imozaki Bay on Tsushima and refused to leave.
-PROG:80012a44	Russian Warship at Tsushima
-PROG:80012a58	It became clear that Christianity is by no means the evil creed it is said to be at home.
-PROG:80012aa0	On Christianity
-PROG:80012ab4	Americans were aboard the Kanrin-maru, nominally as passengers, but in the end it was they who sailed the ship across.
-PROG:80012b14	Crossing the Pacific
-PROG:80012b24	Meeting the Americans, I realised that my former views of foreigners had been mistaken.
-PROG:80012b78	Mistaken Views of the Barbarians
-PROG:80012b88	In America women are treated with great care, far better than Japanese women are. It is astonishing.
-PROG:80012be8	Treatment of Women
-PROG:80012bf4	The president has dignity, yet dresses like a merchant, without any ornament. There is no social rank, and no manners at all.
-PROG:80012c50	Barbarians Have No Manners
-PROG:80012c60	In America things called steam locomotives run on railways, as swift as an arrow.
-PROG:80012cb0	On the Railway
-PROG:80012cc0	American politics is decided in a congress, and its members and the president are chosen from the common people by election.
-PROG:80012d0c	The American Congress
-PROG:80012d18	To make the final confirmation of the Treaty of Amity and Commerce, the shogunate sent an embassy of about 70 men to America.
-PROG:80012d60	Embassy to America
-PROG:80012d70	The foreigners have over a hundred Western warships; Japan is no match for them.
-PROG:80012db8	The Foreigners' True Strength
-PROG:80012dcc	Shanghai has become a colony of the powers, and the Qing people live in misery under Western rule.
-PROG:80012e20	The Plight of the Qing People
-PROG:80012e30	Striking Western-style buildings line Shanghai, and Western warships come and go constantly.
-PROG:80012e74	Scene at Shanghai Harbour
-PROG:80012e84	The Qing government stalled in diplomacy over foreign demands for trade, so Britain took military action.
-PROG:80012ee0	Qing Attitude to Foreign Powers
-PROG:80012ef4	The Arrow Incident was a scheme of the powers to open new commercial markets.
-PROG:80012f34	Britain's Market-Seeking Aim
-PROG:80012f48	War broke out between the Anglo-French allies and Qing.
-PROG:80012f80	The Arrow Incident in Qing
-PROG:80012f94	The open-country advocate Sakuma Shōzan is assassinated.
-PROG:80012fb4	Sakuma Shōzan Assassinated
-PROG:80012fc8	With no clear charge, Takechi Hanpeita, leader of the Tosa Loyalist Party, was ordered to commit seppuku.
+PROG:80010ccc	Bila Satsuma dan Chōshū, dua pembela utama anti-keshogunan, bergandengan tangan, jalan untuk menggulingkan keshogunan pun terbuka.
+PROG:80010d10	Gerakan Aliansi Satchō
+PROG:80010d20	Britania mendekat ke pihak anti-keshogunan, sementara Prancis bergerak mendukung keshogunan.
+PROG:80010d68	Tuntutan dan Pendekatan Asing
+PROG:80010d7c	Satsuma memegang kunci antara Chōshū, yang kini bergerak menggulingkan keshogunan, dan keshogunan, yang hendak menghancurkan Chōshū.
+PROG:80010ddc	Gerak Faksi Anti-Keshogunan
+PROG:80010dec	Keshogunan mengeluarkan perintah penaklukan Chōshū setelah serangkaian tindakan nekat dari han itu.
+PROG:80010e1c	Persoalan Ekspedisi Chōshū
+PROG:80010e2c	Satsuma dan Chōshū menjalankan jōi dan menyerang kapal-kapal asing.
+PROG:80010e5c	Satsuma dan Chōshū Menjalankan Jōi
+PROG:80010e6c	Sebagian Rōshigumi yang naik ke Kyōto menjadi Shinsengumi di bawah Aizu dan menindak rōnin yang merajalela demi menjaga ketertiban.
+PROG:80010ecc	Shinsengumi Beraksi
+PROG:80010edc	Shishi Chōshū bergerak di balik layar soal pengganti shōgun dan sanksi kaisar atas perjanjian.
+PROG:80010f18	Intrik Politik di Kyōto
+PROG:80010f2c	Orang-orang asing dibunuh berulang kali oleh shishi sonnō-jōi yang radikal dan pihak lain.
+PROG:80010f5c	Serangan Jōi di Mana-mana
+PROG:80010f70	Shishi sonnō-jōi bangkit menonjol di banyak daerah.
+PROG:80010f98	Kebangkitan Faksi Sonnō-Jōi
+PROG:80010fa8	Diambil langkah untuk menangkis serangan faksi sonnō-jōi, dan kekuatan laut dibangun.
+PROG:80010ff4	Pembaruan Keshogunan
+PROG:80011000	Shishi jōi, dengan dukungan kekuatan han masing-masing, mulai berkiprah secara terbuka dalam politik.
+PROG:8001103c	Perantaraan dalam Urusan Negara
+PROG:8001104c	Perjanjian dagang dengan Amerika berarti membuka pelabuhan bagi negeri asing dan menjalankan perdagangan.
+PROG:80011094	Buka
+PROG:8001109c	Kekuatan Barat, yang telah meluaskan diri ke seberang lautan, mulai menjangkau Asia, dan Jepang pun tak terkecuali.
+PROG:800110f4	Urusan Luar Negeri
+PROG:80011100	Kebijakan menyatukan keshogunan dan Istana agar pemerintahan stabil dan mampu menahan tekanan kekuatan Barat.
+PROG:80011154	Persatuan Istana dan Keshogunan
+PROG:80011164	Shōgun ke-13, Iesada, berbadan lemah dan tampaknya tak akan beroleh keturunan, sehingga soal penggantinya muncul di masa pemerintahannya.
+PROG:800111cc	Pewaris Shōgun
+PROG:800111dc	Untuk menangani keadaan politik yang kacau, Ii Naosuke, tuan Hikone, diangkat menjadi Tairō.
+PROG:80011228	Ii Naosuke Pun Masuk
+PROG:80011238	Untuk bersiap menghadapi kekuatan Barat yang mendekat, keshogunan dan han-han menjalankan pembaruan dalam negeri.
+PROG:80011278	Pembaruan Keshogunan dan Han
+PROG:8001128c	Terdesak untuk menandatangani perjanjian, keshogunan yang lemah tak mampu menghadapinya sendiri dan meminta bantuan Istana.
+PROG:800112d8	Perjanjian dan Sanksi Kaisar
+PROG:800112ec	Di dalam han pun terjadi pergulatan antara faksi sonnō dan sabaku, serta antara faksi pro-buka negeri dan jōi.
+PROG:80011328	Perpecahan dalam Han
+PROG:80011338	Kekuatan Barat, dengan kekuatan laut yang perkasa, mendesak Jepang yang masih menutup diri agar membuka negeri.
+PROG:80011384	Kedatangan Kapal Hitam
+PROG:80011390	Bisa dipakai bila sake telah disajikan, untuk menggelar pesta minum. Ini memutus pertarungan, jadi waspadalah bila lawan memainkannya.
+PROG:80011400	Mulai Pesta Minum
+PROG:80011410	Memungkinkanmu menyiapkan sake. Hati-hati bila kau tak tahan minum.
+PROG:80011448	Siapkan Sake
+PROG:80011458	Tindakan Ii Naosuke melahirkan kekuatan anti-keshogunan, dan pembunuhannya pun merusak wibawa keshogunan.
+PROG:800114c4	Wafatnya Ii Naosuke
+PROG:800114d4	Manifes para pembunuh mengecam perjanjian yang ditandatangani tanpa kehendak kaisar dan penindasan terhadap shishi, namun belum menolak keshogunan.
+PROG:80011534	Alasan Tairō Diserang
+PROG:80011544	Shishi sonnō-jōi dari Satsuma dan Mito menyerang Ii Naosuke di luar Gerbang Sakuradamon saat ia menuju kastil, lalu menebasnya.
+PROG:8001158c	Peristiwa Sakuradamon
+PROG:8001159c	Saigō melarikan diri dari kaki tangan keshogunan di Kyōto ke Satsuma, namun diperintahkan menyerahkan pendeta Gesshō, dan keduanya mencoba menenggelamkan diri.
+PROG:800115fc	Gesshō dan Saigō Takamori
+PROG:8001160c	Hashimoto Sanai, tangan kanan Matsudaira Yoshinaga dari Fukui, dihukum mati. Tak ada yang menduga ia akan menerima hukuman seberat itu.
+PROG:80011668	Hashimoto Sanai Dipenggal
+PROG:80011678	Shishi yang ditangkap di Kyōto dan Edo menerima hukuman berat: mati, seppuku, pembuangan ke pulau terpencil, pengasingan, dan sebagainya.
+PROG:800116c8	Tindakan Keras pada Kaum Sonnō-Jōi
+PROG:800116dc	Atas perintah Tairō Ii, Manabe Akikatsu memutuskan dan menjalankan hukuman bagi para bangsawan istana.
+PROG:80011724	Hukuman bagi Bangsawan Istana
+PROG:80011730	Ia masuk ke istana untuk menjelaskan perjanjian yang ditandatangani tanpa kehendak kaisar. Kaisar menolak menyetujui, tapi menyerah setelah penangkapan sampai ke Istana.
+PROG:800117ac	Rōjū Manabe di Istana
+PROG:800117c0	Pengikut para bangsawan yang mendukung faksi Hitotsubashi, serta shishi yang dekat dengan mereka, ikut diburu, dan para bangsawan itu pun kehilangan semangat.
+PROG:80011824	Pengikut Bangsawan Ikut Ditangkap
+PROG:80011838	Tindakan keras terhadap faksi sonnō-jōi dimulai dengan penangkapan Umeda Unpin. Mendengar kabar itu, sebagian besar shishi han di Kyōto melarikan diri dari kota.
+PROG:800118a8	Penangkapan Umeda Unpin
+PROG:800118b8	Untuk menyapu faksi sonnō-jōi yang berkembang dari Kyōto, Ii Naosuke mengirim Shoshidai baru ke jabatannya dan Rōjū Manabe Akikatsu ke ibu kota.
+PROG:80011918	Shoshidai Pergi ke Kyōto
+PROG:8001192c	Maklumat kaisar untuk Mito dan upaya menyingkirkan Kampaku adalah perkara berat bagi keshogunan, dan shishi di belakangnya ditangkap satu per satu.
+PROG:8001198c	Maklumat dan Upaya Menyingkirkan Kampaku
+PROG:800119a0	Penentang Tairō Ii ditindas, melalui tindakan keras terhadap faksi sonnō-jōi dan tahanan rumah bagi faksi Hitotsubashi.
+PROG:800119f4	Dimulainya Pembersihan Ansei
+PROG:80011a08	Ii Naosuke membujuk Harris agar memperpanjang tenggat perundingan, dan menyuruh orangnya bekerja di Kyōto untuk kembali memperoleh sanksi kaisar.
+PROG:80011a60	Menangani Perjanjian Dagang
+PROG:80011a70	Melalui intrik faksi Nanki, Ii Naosuke tiba-tiba diangkat menjadi Tairō.
+PROG:80011aac	Ii Naosuke Menjadi Tairō
+PROG:80011ac0	Sufu Masanosuke dan kawan-kawan menguasai pemerintahan han, dan politik Chōshū berbalik ke sonnō-jōi.
+PROG:80011afc	Chōshū Berbalik ke Sonnō-Jōi
+PROG:80011b10	Siasat Ii Naosuke di Istana meremehkan para bangsawan, dan dikalahkan oleh intrik faksi sonnō.
+PROG:80011b6c	Kegagalan Ii Naosuke
+PROG:80011b7c	Dipancing faksi anti-keshogunan, keshogunan bertempur melawan tentara kaisar.\nYoshinobu pun dicap musuh Istana.
+PROG:80011bcc	Pertempuran Toba-Fushimi
+PROG:80011be0	Faksi anti-keshogunan memaklumkan Restorasi Pemerintahan Kaisar, melahirkan rezim baru pengganti keshogunan.
+PROG:80011c38	Maklumat Restorasi
+PROG:80011c4c	Sakamoto Ryōma dan Nakaoka Shintarō dibunuh oleh orang tak dikenal di Ōmiya, Kyōto.
+PROG:80011c84	Saat pihak Shōgun Yoshinobu melancarkan serangan balik, pasukan anti-keshogunan berkumpul di Kyōto dan Ōsaka serta bersiap untuk pertempuran penentu.
+PROG:80011ce0	Pasukan Anti-Keshogunan Berkumpul
+PROG:80011cf4	Para daimyō diperintahkan ke Kyōto untuk menata tatanan politik setelah Pengembalian Pemerintahan, tapi hanya han-han besar yang menyahut.
+PROG:80011d48	Daimyō Diperintahkan ke Kyōto
+PROG:80011d5c	Pengembalian pemerintahan membuat pengikut keshogunan gempar: sebagian menyalahkan Yoshinobu, sebagian lagi membara ingin melawan Satsuma dan Chōshū.
+PROG:80011db0	Kegemparan Para Pengikut
+PROG:80011dbc	Meyakini bahwa Pengembalian Pemerintahan yang hanya nama tak akan mengubah apa pun, mereka membahas langkah nyata untuk menggulingkan keshogunan.
+PROG:80011e00	Para pengikut keshogunan mengeluh, dan kaum keras anti-keshogunan merasa didahului; kedua pihak berusaha membalik keadaan.
+PROG:80011e74	Politik Setelah Pengembalian Pemerintahan
+PROG:80011e88	Shōgun ke-15, Tokugawa Yoshinobu, memohon kepada Istana agar pemerintahan dikembalikan kepada Kaisar, mengakhiri 260 tahun kekuasaan Keshogunan Tokugawa.
+PROG:80011ee8	Pengembalian Pemerintahan Terwujud
+PROG:80011ef8	Bahkan setelah Pengembalian Pemerintahan ia berniat tetap memegang kekuasaan besar, dan kelak memenangkan pula pimpinan angkatan bersenjata.
+PROG:80011f40	Rencana Rezim Baru Yoshinobu
+PROG:80011f54	Melalui intrik Iwakura Tomomi dan kawan-kawan, dikeluarkan perintah rahasia kaisar untuk merobohkan keshogunan.
+PROG:80011f90	Perintah Rahasia Melawan Keshogunan
+PROG:80011fa0	Geishū bergabung dengan kekuatan anti-keshogunan Satsuma-Chōshū, dan tercapailah aliansi militer tiga han.
+PROG:80011fe0	Aliansi Satsuma-Chōshū-Aki
+PROG:80011ff4	Sambil merencanakan penggulingan keshogunan dengan kekuatan, Saigō, Ōkubo, dan kawan-kawan dari Satsuma bersepakat dengan Tosa, yang menginginkan Pengembalian Pemerintahan.
+PROG:80012054	Paksi Satsuma-Tosa Terjalin
+PROG:80012064	Bagi Satsuma dan Chōshū yang bertekad menggulingkan keshogunan dengan kekuatan, Pengembalian Pemerintahan adalah langkah yang mendahului mereka.
+PROG:800120a4	Kegelisahan Anti-Keshogunan
+PROG:800120b4	Britania menyambut baik peralihan kekuasaan secara damai, sementara Prancis bersikeras menginginkan pemerintahan yang berpusat pada shōgun, dan maksud keduanya pun berbenturan.
+PROG:80012130	Maksud Britania dan Prancis
+PROG:80012140	Dengan kecaman terhadap keshogunan yang memuncak, ia merasa perlu mengambil langkah berani.
+PROG:80012184	Pikiran Shōgun Yoshinobu
+PROG:80012194	Gagasannya adalah shōgun mengembalikan pemerintahan dengan kesadaran sendiri, menghindari bentrokan bersenjata di dalam negeri, dan membangun tatanan politik baru.
+PROG:800121f0	Gerakan Pengembalian Pemerintahan
+PROG:80012200	Rancangan delapan pasal bagi negara baru, dengan majelis dua kamar dan konstitusi, yang disampaikan Sakamoto Ryōma kepada Gotō Shōjirō dari Tosa.
+PROG:8001226c	Rancangan Delapan Pasal
+PROG:80012278	Keempat tuan itu sama sekali tak sejalan dan bubar tanpa hasil, memperjelas bahwa menggulingkan keshogunan secara damai akan sulit.
+PROG:800122f0	Majelis Empat Tuan Bubar
+PROG:80012300	Tujuan pertemuan ini adalah mencabut jabatan shōgun dan mengembalikan keluarga Tokugawa ke derajat daimyō biasa.
+PROG:8001234c	Tujuan Majelis Empat Tuan
+PROG:8001235c	Dengan Satsuma sebagai pusat, direncanakan majelis empat tuan: Shimazu Hisamitsu, Yamauchi Yōdō, Matsudaira Yoshinaga, dan Date Munenari.
+PROG:800123b4	Majelis Empat Tuan Bersidang
+PROG:800123c4	Karena Kaisar Kōmei berpihak pada keshogunan, Iwakura Tomomi dan kawan-kawan yang bekerja untuk Restorasi tersingkir dari sisinya.
+PROG:80012420	Faksi Restorasi Tersingkir
+PROG:80012434	Iwakura Tomomi merancang Restorasi, dan mula-mula berupaya menyingkirkan para bangsawan istana yang mendukung keshogunan.
+PROG:80012474	Rencana Restorasi
+PROG:80012484	Ekspor tumbuh tanpa memandang kebutuhan dalam negeri, sehingga diupayakan pengendalian distribusi.\nPengendalian itu cukup ampuh untuk sementara.
+PROG:800124e4	Pengendalian Dagang
+PROG:800124f0	Untuk menghindari pembukaan Edo, Ōsaka, dan Hyōgo, utusan dikirim berunding, dan pembukaan ditunda dengan syarat.
+PROG:80012544	Perundingan Menunda Pembukaan Pelabuhan
+PROG:80012558	Karena nilai emas dan perak di Jepang sangat berbeda dengan di luar negeri, pedagang dan serdadu asing mengekspor emas dan perak dalam jumlah besar.
+PROG:800125b4	Arus Keluar Emas dan Perak
+PROG:800125c0	Perdagangan dengan negeri asing membuat kebutuhan dalam negeri tak terpenuhi, dan harga melonjak mulai menghimpit samurai maupun rakyat biasa.
+PROG:80012620	Harga Melonjak
+PROG:8001262c	Penyakit ulat sutra menekan produksi sutra mentah di Eropa, sehingga sutra mentah Jepang yang bermutu diekspor makin banyak.
+PROG:80012690	Pertumbuhan Ekspor
+PROG:8001269c	Keshogunan membiarkan pedagang berdagang bebas dengan orang asing, tapi melarang penjualan kitab hukum, zirah, pedang, dan barang berlambang bunga malwa.
+PROG:800126f8	Maklumat Keshogunan
+PROG:80012704	Agar rakyat biasa tak bertemu orang asing melalui perdagangan, pelabuhan dipindah ke Yokohama, jauh dari jalan Tōkaidō.
+PROG:8001276c	Alasan Yokohama Dibuka
+PROG:8001277c	Perjanjian mengatur pembukaan Kanagawa, tapi Yokohama yang pelabuhannya lebih baik justru dibuka.
+PROG:800127d4	Pembukaan Yokohama
+PROG:800127e0	Di Tsushima, samurai berpangkat terendah dan para petani bangkit serta terus melawan Rusia demi membela tanah mereka sendiri.
+PROG:80012840	Perlawanan Kaum Berpangkat Rendah
+PROG:80012850	Terhimpit kapal perang Rusia, para pemimpin Tsushima dengan lemah meminta keshogunan mengambil pulau itu sebagai tanahnya sendiri dan memberi mereka wilayah di tempat lain.
+PROG:800128c0	Sikap Para Pemimpin Han
+PROG:800128d0	Kapal itu bersandar untuk diperbaiki, tapi awaknya mendarat, mulai membangun bangunan tetap, bahkan menuntut sewa tanah.
+PROG:80012930	Tindakan Kapal Perang Rusia
+PROG:80012944	Rusia ingin mengamankan jalur laut dari Laut Jepang ke Laut Cina Timur, bahkan mempertimbangkan menghalangi perdagangan antara Eropa dengan Jepang dan Qing.
+PROG:800129a4	Strategi Rusia
+PROG:800129b4	Tsushima titik vital dengan jalur pelayaran di kedua sisinya, kaya pelabuhan bagus dan kayu bermutu.
+PROG:800129f8	Posisi Strategis Tsushima
+PROG:80012a0c	Sebuah kapal perang Rusia berlabuh di Teluk Imozaki di Tsushima dan menolak pergi.
+PROG:80012a44	Kapal Perang Rusia di Tsushima
+PROG:80012a58	Terbukti bahwa Kekristenan sama sekali bukan ajaran jahat seperti yang dikatakan di negeri sendiri.
+PROG:80012aa0	Tentang Kekristenan
+PROG:80012ab4	Orang Amerika ikut menumpang di Kanrin-maru dengan dalih penumpang, tapi akhirnya merekalah yang melayarkan kapal itu menyeberang.
+PROG:80012b14	Menyeberangi Pasifik
+PROG:80012b24	Bertemu orang Amerika, aku sadar pandanganku yang dahulu tentang orang asing itu keliru.
+PROG:80012b78	Pandangan Keliru tentang Orang Barbar
+PROG:80012b88	Di Amerika perempuan diperlakukan dengan sangat hati-hati, jauh lebih baik daripada perempuan Jepang. Menakjubkan.
+PROG:80012be8	Perlakuan pada Perempuan
+PROG:80012bf4	Presiden punya wibawa, namun berpakaian seperti pedagang, tanpa hiasan apa pun. Tak ada derajat sosial, dan sama sekali tak ada tata krama.
+PROG:80012c50	Orang Barbar Tak Bertata Krama
+PROG:80012c60	Di Amerika ada yang namanya lokomotif uap yang berjalan di rel, secepat anak panah.
+PROG:80012cb0	Tentang Kereta Api
+PROG:80012cc0	Politik Amerika diputuskan dalam kongres, dan anggotanya serta presiden dipilih dari rakyat biasa melalui pemilihan.
+PROG:80012d0c	Kongres Amerika
+PROG:80012d18	Untuk memperoleh pengesahan akhir Perjanjian Persahabatan dan Perdagangan, keshogunan mengirim utusan sekitar 70 orang ke Amerika.
+PROG:80012d60	Utusan ke Amerika
+PROG:80012d70	Orang asing punya lebih dari seratus kapal perang Barat; Jepang tak sebanding dengan mereka.
+PROG:80012db8	Kekuatan Sejati Orang Asing
+PROG:80012dcc	Shanghai telah menjadi jajahan kekuatan asing, dan rakyat Qing hidup sengsara di bawah kekuasaan Barat.
+PROG:80012e20	Penderitaan Rakyat Qing
+PROG:80012e30	Bangunan bergaya Barat yang mencolok berjajar di Shanghai, dan kapal perang Barat hilir mudik terus.
+PROG:80012e74	Pemandangan Pelabuhan Shanghai
+PROG:80012e84	Pemerintah Qing berdalih dalam diplomasi atas tuntutan dagang asing, sehingga Britania mengambil tindakan militer.
+PROG:80012ee0	Sikap Qing terhadap Kekuatan Asing
+PROG:80012ef4	Peristiwa Arrow adalah siasat kekuatan asing untuk membuka pasar dagang baru.
+PROG:80012f34	Upaya Britania Mencari Pasar
+PROG:80012f48	Perang pecah antara sekutu Inggris-Prancis dan Qing.
+PROG:80012f80	Peristiwa Arrow di Qing
+PROG:80012f94	Pendukung buka negeri, Sakuma Shōzan, dibunuh.
+PROG:80012fb4	Sakuma Shōzan Dibunuh
+PROG:80012fc8	Tanpa tuduhan yang jelas, Takechi Hanpeita, pemimpin Partai Loyalis Tosa, diperintahkan melakukan seppuku.
