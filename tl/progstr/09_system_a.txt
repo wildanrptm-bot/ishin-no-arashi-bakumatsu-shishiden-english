@@ -46,7 +46,7 @@ PROG:800206b0	Penginapan Hakata
 PROG:800206bc	Kastil Kokura
 PROG:800206c4	Penginapan Kokura
 PROG:800206d0	Penginapan Pemandian Ibusuki
-PROG:800206dc	Mt. Takachiho
+PROG:800206dc	Gunung Takachiho
 PROG:800206e8	Penginapan Pemandian Kirishima
 PROG:800206f4	Penginapan Pemandian Aso
 PROG:80020700	Dazaifu Tenmangū
@@ -100,7 +100,7 @@ PROG:800208fc	Saifū-tei
 PROG:80020904	Warung Sotomachi
 PROG:80020910	Zaitsuya
 PROG:80020918	Kantor Magistrat Nagasaki
-PROG:80020924	Nagasaki Gaol
+PROG:80020924	Penjara Nagasaki
 PROG:80020930	Orandaya
 PROG:8002093c	Kediaman Ozone
 PROG:80020948	Aritaya
@@ -120,7 +120,7 @@ PROG:800209d8	Penginapan Takamatsu
 PROG:800209e4	Kediaman Iwasaki
 PROG:800209ec	Kediaman Okanoue
 PROG:800209f4	Jembatan Harimaya
-PROG:80020a00	Yamadachō Gaol
+PROG:80020a00	Penjara Yamadachō
 PROG:80020a0c	Kediaman Mazaki
 PROG:80020a14	Kediaman Kawada Shōryū
 PROG:80020a20	Dōjō Takechi
@@ -204,7 +204,7 @@ PROG:80020d14	Kediaman Shiji
 PROG:80020d1c	Kediaman Kusaka
 PROG:80020d24	Kedai Kota Selatan
 PROG:80020d30	Gudang Perahu
-PROG:80020d38	Noyama Gaol
+PROG:80020d38	Penjara Noyama
 PROG:80020d40	Kediaman Tsuboi
 PROG:80020d48	Kediaman Katsura
 PROG:80020d50	Kediaman Hirosawa
@@ -240,7 +240,7 @@ PROG:80020e64	Penginapan Hikone
 PROG:80020e70	Kediaman Mitsuoka
 PROG:80020e78	Kastil Fukui
 PROG:80020e80	Warung Fukui
-PROG:80020e8c	Tobacconist
+PROG:80020e8c	Toko Tembakau
 PROG:80020e98	Kenroku-en
 PROG:80020ea0	Kastil Kanazawa
 PROG:80020ea8	Kedai Teh Taman
@@ -258,7 +258,7 @@ PROG:80020f10	Sakura Tenjin
 PROG:80020f18	Kameo Tennō
 PROG:80020f24	Sōken-ji
 PROG:80020f2c	Igakukan
-PROG:80020f34	Teahouse
+PROG:80020f34	Kedai Teh
 PROG:80020f3c	Eirakuya
 PROG:80020f44	Pemandian Umum Ume
 PROG:80020f4c	Kedai Teh Jingū

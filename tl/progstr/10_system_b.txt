@@ -109,7 +109,7 @@ PROG:8002145c	Kelontong Shinsaibashi
 PROG:8002146c	Rumah Utama Kōnoike
 PROG:80021478	Hakkenya
 PROG:80021480	Satsuman
-PROG:80021488	Barracks
+PROG:80021488	Barak
 PROG:80021490	Kediaman Jōdai Lower
 PROG:8002149c	Kastil Ōsaka
 PROG:800214a4	Kantor Magistrat Fushimi
@@ -163,7 +163,7 @@ PROG:8002166c	Warung Mibu
 PROG:80021678	Kantor Magistrat Kota
 PROG:80021684	Kantor Shoshidai
 PROG:80021690	Jin'ya Nijō
-PROG:8002169c	Rokkaku Gaol
+PROG:8002169c	Penjara Rokkaku
 PROG:800216ac	Ōgakiya
 PROG:800216b4	Pos Mimawarigumi
 PROG:800216c0	Kediaman Sendai
@@ -174,7 +174,7 @@ PROG:800216ec	Yamatoya
 PROG:800216f4	Kedai Teh Kinkaku-ji
 PROG:80021704	Kedai Chōjamachi
 PROG:80021714	Shōbai-an
-PROG:8002171c	Restaurant Horikawa
+PROG:8002171c	Restoran Horikawa
 PROG:80021728	Tepi Sungai Shijō
 PROG:80021734	Tepi Sungai Sanjō
 PROG:80021740	Kediaman Rai
@@ -221,7 +221,7 @@ PROG:800218cc	Kedai Teh Horikawa
 PROG:800218d8	Kedai Minum Shijō
 PROG:800218e4	Warung Teramachi
 PROG:800218f4	Yoshidaya
-PROG:800218fc	Restaurant Koiyama
+PROG:800218fc	Restoran Koiyama
 PROG:80021908	Penginapan Shinoya
 PROG:80021914	Kediaman Tokudaiji
 PROG:80021920	Kediaman Reizei
@@ -286,7 +286,7 @@ PROG:80021b50	Restoran Yoshiwara
 PROG:80021b5c	Penginapan Asakusa
 PROG:80021b68	Kolam Shinobazu
 PROG:80021b70	Akademi Shōheizaka
-PROG:80021b80	Medical Institute
+PROG:80021b80	Lembaga Kedokteran
 PROG:80021b8c	Kediaman Amano
 PROG:80021b94	Rumah Sakai Ryōsa
 PROG:80021ba0	Kediaman Kurimoto
@@ -369,7 +369,7 @@ PROG:80021e98	Kuil Hie
 PROG:80021ea4	Shirokiya
 PROG:80021eac	Warung Uoya
 PROG:80021eb8	Kinza
-PROG:80021ec0	Denmachō Gaol
+PROG:80021ec0	Penjara Denmachō
 PROG:80021ed0	Sekolah Konfusian Nihonbashi
 PROG:80021edc	Akademi Bunbu
 PROG:80021ee8	Genbukan

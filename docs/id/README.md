@@ -99,8 +99,12 @@ Alur kerja satu file:
    `20_com` (layar info, tujuan, hubungan, barang, status kota), `21_gate_hana` (pos jaga dan
    seluruh hanafuda), `22_init_march` (judul, pemilihan tokoh, pembuatan tokoh), `23_kaiwa`
    (obrolan dan kabar warga kota), `29_padding`, `90_columns`, `gfx/labels`, `stackstr`.
-2. **UI lanjutan** — `24`–`28` (MP/PERS/MP2: perang, daftar orang, staf), `face_titles`
-   (judul pendek kartu debat).
+2. **UI lanjutan** — selesai: `24_mp_a`, `25_mp_b` (obrolan markas, patroli), `26_pers_a`,
+   `27_pers_b` (perkenalan, reaksi debat, kartu pendapat), `28_mp2_staff_war` (akademi, dōjō, kuil,
+   pelabuhan, dokter, kerja, kredit), `face_titles` (291 judul pendek kartu debat, ≤115 px),
+   `03`–`06` (judul dan uraian topik debat), `07`–`08` (label rute, bab, barang, layar status).
+   Sisa "still English" di berkas UI hampir semuanya nama diri: nama tempat, han, kuil, toko,
+   pedang, buku, dan pola gelar (`%s-san`).
 3. **Cerita** — `tl/ev/SEVAK` (Ryōma), `HEVIJ` (Hijikata), `FEVRE` (tokoh bebas), lalu `HEVIS`,
    `WEVAR`, `MEVAP`.
 

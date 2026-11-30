@@ -25,15 +25,15 @@ hana_val.2	 6 Ronde
 hana_val.3	 9 Ronde
 hana_val.4	 12 Ronde
 hana_val.5	 Lemah 
-hana_val.6	 Normal
+hana_val.6	 Sedang
 hana_val.7	 Kuat
 hana_val.10	 Penakut
-hana_val.11	 Normal
+hana_val.11	 Biasa
 hana_val.12	 Berani 
 hana_val.15	 Kamu  
 hana_val.16	 Lawan
 hana_val.17	 Tentukan Undian
-hana_val.20	 Normal
+hana_val.20	 Biasa
 hana_val.21	 Semua Terbuka
 hana_val.25	 Sakamoto Ryōma
 hana_val.26	 Hijikata Toshizō
