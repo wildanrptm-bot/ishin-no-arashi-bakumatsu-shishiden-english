@@ -1,156 +1,156 @@
 @0
-Inspecting Hiroshima with Kondō Isami.
+Memeriksa Hiroshima bersama Kondō Isami.
 
 @1
-Persuade the Geishū Domain.
+Bujuk Han Geishū.
 
 @2
-You are of the Shinsengumi, I take it?
+Kau dari Shinsengumi, kurasa?
 
 @3
-I am Tsuji Shōsō, a retainer of the Geishū Domain.
+Aku Tsuji Shōsō, pengikut Han Geishū.
 
 @4
-I have something to submit regarding the recent situation in Chōshū.
+Ada yang ingin kusampaikan soal keadaan Chōshū belakangan ini.
 
 @5
-Hm. Let us hear it.
+Hm. Mari kita dengar.
 
 @6
-We of Geishū saw at close quarters the troops of the various domains gathered for the last expedition, and they were quite unfit to fight, I assure you.
+Kami dari Geishū melihat dari dekat pasukan berbagai han yang berkumpul untuk ekspedisi terakhir, dan mereka cukup tak layak bertempur, kujamin.
 
 @7
-The morale of officers and men was low; none of them could think of anything but going home. There was not one who would throw away his life in battle.
+Semangat perwira dan prajurit rendah; tak ada yang bisa memikirkan apa pun selain pulang. Tak ada satu pun yang mau membuang nyawa dalam pertempuran.
 
 @9
-The Chōshū forces, on the other hand, were like a wounded beast driven into a corner. High and low were of one mind for the domain's survival, and ready to fight to the last without regard for their lives.
+Sebaliknya, pasukan Chōshū seperti binatang terluka yang terdesak ke sudut. Atas dan bawah bersatu pikiran demi kelangsungan han, dan siap bertempur sampai akhir tanpa mempedulikan nyawa.
 
 @10
 Hmm...
 
 @11
-Fortunately the pro-shogunate faction seized power in Chōshū, so the shogunate won without a fight. But it appears the sonnō faction now holds the domain again.
+Untungnya faksi pro-keshogunan merebut kekuasaan di Chōshū, jadi keshogunan menang tanpa pertempuran. Tapi tampaknya faksi sonnō kini menguasai han itu lagi.
 
 @12
-If we raise another great army now and should it happen to be defeated, I fear the shogunate's prestige would fall to the ground.
+Bila kita mengangkat pasukan besar lagi sekarang dan kebetulan kalah, aku khawatir wibawa keshogunan akan jatuh ke tanah.
 
 @13
-Agree\nDisagree
+Setuju\nTidak setuju
 
 @14
-...So it would seem.
+...Tampaknya begitu.
 
 @15
-You speak very much on Chōshū's behalf.
+Kau bicara sangat membela Chōshū.
 
 @16
-Not at all. Please take it as counsel offered from my poor wits, for the shogunate's sake.
+Sama sekali tidak. Mohon terima ini sebagai nasihat dari akal picikku, demi keshogunan.
 
 @18
-It seems the loyalists already run the government of Chōshū.
+Tampaknya kaum loyalis sudah menjalankan pemerintahan Chōshū.
 
 @19
-That domain is, in the end, a den of ruffians. We will have to crush them thoroughly.
+Han itu, pada akhirnya, sarang bajingan. Kita harus menghancurkan mereka tuntas.
 
 @20
-"We should try conciliation"\n"We should crush them, no question"
+"Kita sebaiknya mencoba perdamaian"\n"Kita harus menghancurkan mereka, tak perlu diragukan"
 
 @21
-Kondō-san, what matters is using the carrot and the stick in turn.\nWhy not try conciliation first?
+Kondō-san, yang penting adalah bergantian memakai wortel dan tongkat.\nKenapa tidak mencoba perdamaian dulu?
 
 @22
-Toshi-san, what's this soft talk at this late hour?
+Toshi-san, bicara lunak apa ini pada jam selarut ini?
 
 @23
-Won't pressing them any further only harden Chōshū's attitude?
+Bukankah menekan mereka lebih jauh hanya akan mengeraskan sikap Chōshū?
 
 @24
-No, Hijikata-dono may well be right. The wealth of the shogunate and the lords is long since exhausted. Raising another expedition is quite out of the question.
+Tidak, Hijikata-dono mungkin benar. Kekayaan keshogunan dan para tuan sudah lama terkuras. Mengangkat ekspedisi lagi sama sekali di luar kemampuan.
 
 @25
-And unlike last time, this Chōshū expedition has no reason that would satisfy the domains.
+Dan tidak seperti terakhir, ekspedisi Chōshū kali ini tak punya alasan yang memuaskan han-han.
 
 @26
-Let us watch how Chōshū responds. If it still keeps its contempt for the shogunate, we can punish them on that ground.
+Mari kita lihat bagaimana Chōshū menjawab. Bila ia tetap meremehkan keshogunan, kita bisa menghukum mereka atas dasar itu.
 
 @27
-That's far too slow.
+Itu terlalu lambat.
 
 @28
-Hm. I shall do everything I can.
+Hm. Akan kulakukan segala yang bisa kulakukan.
 
 @30
-Better to stamp out the spark now.
+Lebih baik memadamkan percikan api sekarang.
 
 @31
-Chōshū should be abolished, or reduced to a petty daimyō of some 50,000 koku and moved to the east.
+Chōshū sebaiknya dihapuskan, atau dikurangi menjadi daimyō kecil sekitar 50.000 koku dan dipindahkan ke timur.
 
 @32
-Hmm... the wealth of the shogunate and the lords is long since exhausted. Raising another expedition is quite out of the question.
+Hmm... kekayaan keshogunan dan para tuan sudah lama terkuras. Mengangkat ekspedisi lagi sama sekali di luar kemampuan.
 
 @33
-And unlike last time, this Chōshū expedition has no reason that would satisfy the domains.
+Dan tidak seperti terakhir, ekspedisi Chōshū kali ini tak punya alasan yang memuaskan han-han.
 
 @34
-Money and reasons can be arranged somehow. But leaving Chōshū unchecked will leave a root of trouble for later.
+Uang dan alasan bisa diusahakan entah bagaimana. Tapi membiarkan Chōshū tanpa tindakan akan meninggalkan akar masalah di kemudian hari.
 
 @35
-Exactly so.
+Tepat sekali.
 
 @37
-...So it cannot be avoided.
+...Jadi tak bisa dihindari.
 
 @39
-We had better wait and see for a while.
+Sebaiknya kita tunggu dan lihat dulu untuk sementara.
 
 @41
-Toshi-san, it's about time we went back to Kyōto.
+Toshi-san, sudah waktunya kita kembali ke Kyōto.
 
 @42
-Now I'm going to ask the lord of Geishū to join the Chōshū expedition. Will you come along?
+Sekarang aku akan meminta tuan Geishū bergabung dengan ekspedisi Chōshū. Mau ikut?
 
 @46
-You are Nagai-dono's companions. Please, come in.
+Kalian rombongan Nagai-dono. Silakan masuk.
 
 @47
-So this is the famed Kondō-dono of the Shinsengumi.
+Jadi ini Kondō-dono dari Shinsengumi yang termasyhur itu.
 
 @49
-For this Chōshū expedition, Geishū's strength is absolutely required.
+Untuk ekspedisi Chōshū ini, kekuatan Geishū mutlak diperlukan.
 
 @50
-But once it comes to battle, our domain will have to be the vanguard, because of the geography, will it not?
+Tapi begitu sampai pertempuran, han kami harus menjadi barisan depan, karena geografinya, bukan?
 
 @51
-"Of course"\n"That won't be necessary"
+"Tentu saja"\n"Itu tak perlu"
 
 @52
-To clear the suspicion that Geishū is anti-shogunate, the quickest way is to show it by fighting at the front.
+Untuk menghapus kecurigaan bahwa Geishū anti-keshogunan, cara tercepat adalah menunjukkannya dengan bertempur di garis depan.
 
 @53
-When Chōshū is abolished, your domain may be granted more land as you wish.
+Bila Chōshū dihapuskan, han Tuan mungkin diberi tanah tambahan sesuai keinginan.
 
 @54
-No, it is enough that you stand in reserve behind us and apply silent pressure.
+Tidak, cukup kalian berdiri di cadangan di belakang kami dan memberi tekanan diam-diam.
 
 @55
-If Chōshū's will to fight can be broken without a battle, nothing could be better.
+Bila kehendak bertempur Chōshū bisa dipatahkan tanpa pertempuran, tak ada yang lebih baik.
 
 @56
 Hmmm...
 
 @57
-Understood. Geishū will spare no cooperation, so rest assured.
+Mengerti. Geishū akan memberi kerja sama sepenuhnya, jadi tenanglah.
 
 @60
-I would gladly help, but Chōshū is a neighbouring province and many of our retainers sympathise with them.
+Aku dengan senang hati akan membantu, tapi Chōshū adalah provinsi tetangga dan banyak pengikut kami bersimpati pada mereka.
 
 @61
-I believe the best course is to seek a settlement through political negotiation.
+Kurasa jalan terbaik adalah mencari penyelesaian melalui perundingan politik.
 
 @63
-Stay in Hiroshima.
+Tinggal di Hiroshima.
 
 @64
-Toshi-san, it's about time we went back to Kyōto.
+Toshi-san, sudah waktunya kita kembali ke Kyōto.
 
