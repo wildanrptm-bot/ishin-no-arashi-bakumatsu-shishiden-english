@@ -1,26 +1,26 @@
 @0
-There's a reason I brought you to Nagasaki. I figure this town will become our base for foreign trade one day, so I came to look it over.
+Ada alasan kubawa kau ke Nagasaki. Kurasa kota ini suatu hari akan menjadi pangkalan perdagangan luar negeri kita, jadi aku datang meninjaunya.
 
 @1
-A trading base?
+Pangkalan perdagangan?
 
 @2
-That's right. From here it's easy to get to Shanghai, Korea and the islands of the south. Besides, everything about this town feels new, the buildings and the people alike.
+Benar. Dari sini mudah mencapai Shanghai, Korea, dan pulau-pulau selatan. Lagipula, segala hal di kota ini terasa baru, bangunan maupun orang-orangnya.
 
 @3
-It's overflowing with goods from the Qing, the Dutch, and lately Britain and America. Stay here and your eyes open to every sea in the world.
+Kota ini meluap dengan barang dari Qing, Belanda, dan belakangan Britania serta Amerika. Tinggallah di sini dan matamu akan terbuka pada setiap laut di dunia.
 
 @4
-The seas of the world...!
+Laut-laut dunia...!
 
 @5
-Well, take your time and look around the town. I'll go and finish my business.
+Nah, lihat-lihatlah kota ini dengan tenang. Aku akan menyelesaikan urusanku.
 
 @6
-Away in Kyūshū, accompanying Katsu Kaishū
+Jauh di Kyūshū, menemani Katsu Kaishū
 
 @7
-Stroll around Nagasaki
+Berjalan-jalan di Nagasaki
 
 @8
 
@@ -29,179 +29,179 @@ Stroll around Nagasaki
 Oh, Sakamoto-sama!
 
 @10
-Well now, Omoto! Do you remember me?
+Nah, Omoto! Kau ingat aku?
 
 @11
-Hee hee, as if I could forget!
+Hee hee, bagaimana mungkin aku lupa!
 
 @12
-Right, bring the sake!
+Benar, bawakan sake!
 
 @13
-Coming!
+Siap!
 
 @14
-Hm? Is nobody here?
+Hm? Tak ada orang?
 
 @16
-Whoops, are you all right?
+Ups, kau tak apa-apa?
 
 @21
-...I've gone and fallen for this man.
+...Aku sudah jatuh hati pada lelaki ini.
 
 @22
-For me?
+Padaku?
 
 @23
-I'm Omoto. Pleased to know you.
+Aku Omoto. Senang berkenalan.
 
 @25
-Please, do come in. The master will be back soon.
+Silakan masuk. Tuan rumah akan segera kembali.
 
 @26
-Visit Yokoi Shōnan in Kumamoto
+Kunjungi Yokoi Shōnan di Kumamoto
 
 @27
-Ryō-san, I'm afraid this is going to take a while.
+Ryō-san, sepertinya ini akan makan waktu agak lama.
 
 @29
-So, to pass the time, why not pop down to Kumamoto?
+Jadi, untuk mengisi waktu, kenapa tidak mampir ke Kumamoto?
 
 @30
 Kumamoto...?
 
 @31
-Yokoi Shōnan-dono lives there.
+Yokoi Shōnan-dono tinggal di sana.
 
 @32
-So Shōnan-dono has come back to Kumamoto from Echizen.
+Jadi Shōnan-dono sudah kembali ke Kumamoto dari Echizen.
 
 @34
-Though a Kumamoto man, he was invited by Lord Shungaku of Echizen and rebuilt that domain's finances. A sharp one. Here, my letter of introduction.
+Walau orang Kumamoto, ia diundang Tuan Shungaku dari Echizen dan membangun kembali keuangan han itu. Cerdas. Ini, surat pengantarku.
 
 @35
-He's back in Kumamoto, is he?
+Ia sudah kembali ke Kumamoto, ya?
 
 @36
-Yes. He wants to realise what he agreed with Lord Shungaku, a "politics of republican unity for all Japan", now that Echizen's finances are fully restored.
+Ya. Ia ingin mewujudkan apa yang disepakatinya dengan Tuan Shungaku, "politik persatuan republik untuk seluruh Jepang", sekarang keuangan Echizen telah pulih sepenuhnya.
 
 @37
-A politics of republican unity?
+Politik persatuan republik?
 
 @38
-Well, he can tell you the details himself.
+Yah, ia sendiri bisa menjelaskan detailnya.
 
 @39
-But the conservatives of his domain fiercely opposed him. That plan collapsed with the coup in Kyōto, and now, on trumped-up charges, he's confined to his house, they say.
+Tapi kaum konservatif hannya menentangnya keras. Rencana itu runtuh bersama kudeta di Kyōto, dan sekarang katanya ia ditahan di rumah atas tuduhan palsu.
 
 @40
-...That's complicated.
+...Itu rumit.
 
 @41
-He must be bored, so go and hear him out. It should teach you a thing or two.
+Ia pasti bosan, jadi datanglah dan dengarkan dia. Kau akan belajar satu dua hal.
 
 @42
-A ship home leaves early next month, so be back in Nagasaki before then.
+Kapal pulang berangkat awal bulan depan, jadi kembalilah ke Nagasaki sebelum itu.
 
 @43
-Wait in Nagasaki
+Menunggu di Nagasaki
 
 @44
-Oh my, what a rare visitor!
+Astaga, tamu yang langka!
 
 @45
-Are you well?
+Apa kau sehat?
 
 @46
-I'm dreadfully bored. My body is going soft, and shut up in a place like this, even one's high ambition grows dull.
+Aku bosan sekali. Tubuhku melembek, dan terkurung di tempat seperti ini, ambisi tinggi pun ikut tumpul.
 
 @47
-To ease your boredom, would you give me a taste of your fine views, sensei?
+Untuk mengusir kebosananmu, maukah sensei menceritakan pandangan-pandangan hebatmu?
 
 @48
-Ha ha, fine views, is it? Very well, I'll tell you how this country can be saved from here on.
+Ha ha, pandangan hebat, ya? Baiklah, akan kuceritakan bagaimana negeri ini bisa diselamatkan mulai sekarang.
 
 @50
-I come on Katsu-sensei's introduction. My name is Sakamoto.
+Aku datang dengan pengantar Katsu-sensei. Namaku Sakamoto.
 
 @51
-Oh? From Katsu-dono? Come in.
+Oh? Dari Katsu-dono? Masuklah.
 
 @52
-Sensei, please teach me what I should do to save Japan from now on.
+Sensei, tolong ajari aku apa yang harus kulakukan untuk menyelamatkan Jepang mulai sekarang.
 
 @53
-Well, well. Very well.
+Nah, nah. Baiklah.
 
 @54
-To survive this national crisis, we must first scrap the unequal treaties forced on us by the threats of Perry and Harris, prepared to go to war if need be.
+Untuk bertahan dari krisis negeri ini, pertama kita harus membatalkan perjanjian tak setara yang dipaksakan pada kita dengan ancaman Perry dan Harris, bersiap berperang bila perlu.
 
 @55
-Up to there I agree with the jōi theorists, but beyond it we part ways. After that, our country must conclude treaties free of inequality and aim for a "true opening of the country".
+Sampai di situ aku setuju dengan para pemikir jōi, tapi setelah itu jalan kita berbeda. Setelahnya, negeri kita harus menutup perjanjian tanpa ketidaksetaraan dan menuju "pembukaan negeri sejati".
 
 @56
-To begin with, such wretched treaties were signed because the shogunate runs the government on its own authority.
+Pertama, perjanjian menyedihkan itu ditandatangani karena keshogunan menjalankan pemerintahan atas kewenangannya sendiri.
 
 @57
-I believe we need a place where all the lords of the land, the Tokugawa included, debate as equals and settle every national question by discussion.
+Aku percaya kita butuh tempat di mana semua tuan di negeri ini, termasuk Tokugawa, berdebat setara dan menyelesaikan setiap persoalan nasional melalui diskusi.
 
 @58
-In short, a republic like those seen in the Western nations. For Japan, with its many lords, I think it is the form of government easiest to accept.
+Singkatnya, republik seperti yang terlihat di negeri-negeri Barat. Bagi Jepang yang punya banyak tuan, kurasa itu bentuk pemerintahan yang paling mudah diterima.
 
 @59
-...I see.
+...Begitu.
 
 @62
-Thank you very much.
+Terima kasih banyak.
 
 @63
-Mm. Do not become a rebel and a traitor.
+Mm. Jangan menjadi pemberontak dan pengkhianat.
 
 @64
-Above all, never become the kind of man who plots to overthrow the shogunate for his own lust for power.
+Terutama, jangan pernah menjadi orang yang merencanakan meruntuhkan keshogunan demi hawa nafsu kekuasaannya sendiri.
 
 @65
-Always think how our country can stand shoulder to shoulder with the Western powers, and work for the good of all under heaven.
+Selalu pikirkan bagaimana negeri kita bisa berdiri sejajar dengan kekuatan Barat, dan bekerjalah untuk kebaikan seluruh alam.
 
 @66
-Ryō-san, the ship home is leaving.
+Ryō-san, kapal pulang akan berangkat.
 
 @67
-Impressive. The merchant houses of Nagasaki hold their own against Ōsaka and Edo.
+Mengesankan. Rumah-rumah dagang Nagasaki tak kalah dari Ōsaka dan Edo.
 
 @68
-Can I help you with something, sir?
+Ada yang bisa saya bantu, Tuan?
 
 @69
-No, no, I was just admiring your fine house.
+Tidak, tidak, aku hanya mengagumi rumahmu yang bagus.
 
 @70
-Pardon my asking, but what do the merchants of Nagasaki deal in?
+Maaf bertanya, tapi apa yang diperdagangkan para pedagang Nagasaki?
 
 @71
-...Is this an official inquiry? We have never engaged in any suspicious dealings...
+...Apakah ini pemeriksaan resmi? Kami tak pernah melakukan transaksi mencurigakan...
 
 @72
-Ha ha, don't worry. I'm only a penniless rōnin. I'm just doing a little research for the day I go into business myself.
+Ha ha, jangan khawatir. Aku hanya rōnin tanpa uang. Aku hanya meneliti sedikit untuk hari ketika aku sendiri berdagang.
 
 @73
-A samurai, going into trade?
+Seorang samurai, berdagang?
 
 @74
-Is that strange?
+Anehkah?
 
 @75
-N-not at all! But what an amusing gentleman you are... Oh, forgive me.
+S-sama sekali tidak! Tapi Tuan lelaki yang lucu... Oh, maafkan saya.
 
 @76
-Ha ha, no offence taken. More to the point, won't you lecture me on the knack of trade?
+Ha ha, tak tersinggung. Lebih tepatnya, maukah kau mengajariku seluk-beluk perdagangan?
 
 @77
-Gladly. But be warned, what I have to say is a bit heavy going.
+Dengan senang hati. Tapi awas, yang akan kukatakan agak berat.
 
 @78
-Domestic Insight rose by 1!
+Wawasan Dalam Negeri naik 1!
 
 @79
-Foreign Insight rose by 2!
+Wawasan Luar Negeri naik 2!
 
