@@ -1,270 +1,270 @@
 @0
-Pardon me. Is Kusaka Genzui-dono at home?
+Permisi. Apa Kusaka Genzui-dono ada di rumah?
 
 @1
-I am Genzui... Hm? You are... if I remember rightly...
+Aku Genzui... Hm? Kau... kalau tak salah ingat...
 
 @2
-It's been a long time.
+Sudah lama tak bertemu.
 
 @3
 Ah, Sakamoto-kun!
 
 @4
-Do you remember me?
+Kau ingat aku?
 
 @5
-That big frame and that frizzy hair, I couldn't forget them if I tried. What brings you here?
+Tubuh besar dan rambut kribo itu, tak mungkin kulupakan. Ada apa kau ke sini?
 
 @6
-I'm Hanpeita's messenger.
+Aku utusan Hanpeita.
 
 @7
-I am Genzui... and you are?
+Aku Genzui... dan kau?
 
 @8
-Sakamoto of Tosa. I have come today as Takechi Hanpeita's messenger.
+Sakamoto dari Tosa. Hari ini aku datang sebagai utusan Takechi Hanpeita.
 
 @9
-Oh, Takechi-kun's messenger! Well, let's skip the formalities. Do come in.
+Oh, utusan Takechi-kun! Nah, kita lewati saja formalitas. Silakan masuk.
 
 @10
-Here is a letter from Jaw... I mean, from Takechi.
+Ini surat dari Si Rahang... maksudku, dari Takechi.
 
 @11
 Hmm...
 
 @12
-...So even the Tosa Loyalist Party, so newly raised, has already run into an obstacle.
+...Jadi bahkan Partai Loyalis Tosa yang baru berdiri pun sudah menabrak rintangan.
 
 @13
-You mean Tōyō.
+Maksudmu Tōyō.
 
 @14
-Chōshū has its own troublemaker. A house elder named Nagai Uta, a hopeless advocate of supporting the shogunate and opening the country.
+Chōshū punya perusuh sendiri. Seorang tetua rumah bernama Nagai Uta, pendukung keshogunan dan pembukaan negeri yang tak ada harapan.
 
 @15
-Thanks to him, our lord's mind has been turned right around.
+Karena dia, pikiran tuan kami berbalik sepenuhnya.
 
 @17
-Here is what Nagai says.
+Ini yang Nagai katakan.
 
 @18
-The shogunate should keep opening the country and promote trade; through trade we should enrich the country and strengthen the army, learn all we can of Western civilisation, and build Black Ships one after another.
+Keshogunan sebaiknya terus membuka negeri dan memajukan perdagangan; melalui perdagangan kita memperkaya negeri dan memperkuat angkatan perang, mempelajari segala yang bisa dari peradaban Barat, dan membuat Kapal Hitam satu demi satu.
 
 @19
-Then we could stand up to the foreign powers, he says. That is the tune he sings.
+Lalu kita bisa melawan kekuatan asing, katanya. Itu lagu yang dinyanyikannya.
 
 @20
-"That's unforgivable"\n"What's wrong with that?"
+"Itu tak termaafkan"\n"Apa salahnya?"
 
 @21
-Unforgivable.
+Tak termaafkan.
 
 @22
-(Nagai's argument seems sound to me, though...)
+(Argumen Nagai tampak masuk akal bagiku, sih...)
 
 @23
-Why is opening the country so bad? Won't you explain it to me?
+Kenapa membuka negeri begitu buruk? Maukah kau menjelaskannya padaku?
 
 @24
-To defile the divine land of Japan with the stench of barbarians is out of the question!
+Mengotori tanah suci Jepang dengan bau barbar sama sekali tak boleh!
 
 @25
-For one thing, Japan has few products to sell abroad. If trade grows, our gold and silver will only drain away.
+Pertama, Jepang hanya punya sedikit barang untuk dijual ke luar negeri. Bila perdagangan tumbuh, emas dan perak kita hanya akan terkuras.
 
 @26
-Domestic Insight rose by 2!
+Wawasan Dalam Negeri naik 2!
 
 @27
-Foreign Insight rose by 4!
+Wawasan Luar Negeri naik 4!
 
 @28
-The foreigners preach the profits of trade, but the only one who grows fat on it is the shogunate.
+Orang asing mengkhotbahkan untungnya perdagangan, tapi yang menggemuk hanyalah keshogunan.
 
 @29
-And those fool officials of the shogunate have been tricked in the end, forced to accept treaties that profit only the foreigners.
+Dan para pejabat bodoh keshogunan itu akhirnya tertipu, terpaksa menerima perjanjian yang hanya menguntungkan orang asing.
 
 @31
-Look at it now! Opening the country has sent prices soaring, and the common people groan in misery. On top of that, the foreigners have brought us the cholera. At this rate Japan will perish!
+Lihat sekarang! Membuka negeri membuat harga melonjak, dan rakyat jelata mengerang sengsara. Lebih dari itu, orang asing membawa kolera. Kalau begini terus Jepang akan binasa!
 
 @32
-"Exactly"\n"Is that so?"
+"Tepat sekali"\n"Begitukah?"
 
 @33
-(Arguing jōi against opening the country any further is pointless. I'll just go along with him.)
+(Berdebat soal jōi menentang pembukaan negeri lebih jauh tak ada gunanya. Aku ikuti saja dia.)
 
 @35
-It galls me, but neither the Tengu Party of Mito nor the Seichūgumi of Satsuma is getting anywhere. In both domains policy is in the hands of philistines, and a domain rising for the Emperor is a distant dream.
+Menyebalkan, tapi baik Partai Tengu dari Mito maupun Seichūgumi dari Satsuma tak berhasil apa-apa. Di kedua han kebijakan ada di tangan orang-orang picik, dan han yang bangkit demi Kaisar masih mimpi jauh.
 
 @36
-So what on earth are we to do?
+Jadi apa yang harus kita lakukan?
 
 @37
-There is nothing for it but to leave our domains.
+Tak ada jalan lain selain meninggalkan han kita.
 
 @38
-...Leave the domain?
+...Meninggalkan han?
 
 @39
-From now on there is no such thing as a domain. We gather volunteers from all over the country and raise an army of rōnin. After that we carve out a small domain.
+Mulai sekarang tak ada lagi yang namanya han. Kita kumpulkan sukarelawan dari seluruh negeri dan bangun pasukan rōnin. Setelah itu kita ukir han kecil.
 
 @40
-There we build up military strength while travelling the whole country to preach, and wait for the times to change.
+Di sana kita membangun kekuatan militer sambil berkeliling seluruh negeri untuk berkhotbah, dan menunggu zaman berubah.
 
 @41
-(What an outrageous thing to say!)
+(Ucapan yang keterlaluan!)
 
 @42
-"Rise up, gathering the strength of the grassroots shishi." Those were the words our late Shōin-sensei always spoke.
+"Bangkitlah, kumpulkan kekuatan shishi dari akar rumput." Itulah kata-kata almarhum Shōin-sensei kami.
 
 @43
-I shall leave my domain! If you too despair of Tosa, then leave it. Together with comrades from all over the country, we will stand against the shogunate!
+Aku akan meninggalkan hanku! Bila kau pun putus asa pada Tosa, tinggalkanlah. Bersama kawan-kawan dari seluruh negeri, kita akan melawan keshogunan!
 
 @44
-An army of rōnin, eh... That sounds interesting.
+Pasukan rōnin, ya... Kedengarannya menarik.
 
 @45
-Please give my regards to Takechi-kun.
+Sampaikan salamku pada Takechi-kun.
 
 @47
-I'd better be getting back to Kōchi soon.
+Sebaiknya aku segera kembali ke Kōchi.
 
 @48
-Return to Kōchi
+Kembali ke Kōchi
 
 @50
-Damn, the new year has already begun!\nI have to get Kusaka-san's reply quickly!
+Sial, tahun baru sudah dimulai!\nAku harus cepat mendapat balasan Kusaka-san!
 
 @52
-You there! You're Sakamoto Ryōma, a Tosa samurai, aren't you?
+Kau di sana! Kau Sakamoto Ryōma, samurai Tosa, bukan?
 
 @53
-Ah, I've overrun the deadline!
+Ah, aku melewati tenggat!
 
 @54
-Seize him!
+Tangkap dia!
 
 @55
-Go quietly\nLeave the domain
+Menyerah dengan tenang\nMeninggalkan han
 
 @56
-I clean forgot.
+Aku benar-benar lupa.
 
 @57
-Stop grumbling and walk!
+Berhenti menggerutu dan jalan!
 
 @58
-Ryōma, what have you been doing all this time? As for the errand to Chōshū, I already asked somebody else.
+Ryōma, apa yang kau lakukan selama ini? Soal tugas ke Chōshū, aku sudah meminta orang lain.
 
 @59
-Oh! You're back!
+Oh! Kau sudah pulang!
 
 @60
-You came to meet me?
+Kau datang menjemputku?
 
 @61
-Ha ha ha, I'm more worried about the letter than about you!
+Ha ha ha, aku lebih khawatir soal suratnya daripada kau!
 
 @62
-Well, thanks a lot!
+Yah, terima kasih banyak!
 
 @64
-...So Chōshū is no good either.
+...Jadi Chōshū pun tak berhasil.
 
 @65
-"..."\n"Let's leave the domain"
+"..."\n"Ayo tinggalkan han"
 
 @67
-Hanpeita, let's flee the domain. Let's turn our backs on this rotten place.
+Hanpeita, ayo lari dari han. Mari kita balikkan punggung pada tempat busuk ini.
 
 @68
-What are you saying!
+Apa katamu!
 
 @69
-Let's leave and raise an army of rōnin! I'll get ships and build a navy, so you build an army!
+Ayo pergi dan bangun pasukan rōnin! Aku akan dapatkan kapal dan membangun angkatan laut, jadi kau bangun pasukannya!
 
 @70
-Dreamer's talk... Besides, it's quicker to make Tosa loyalist and confront the shogunate from there.
+Mimpi kosong... Lagipula, lebih cepat membuat Tosa loyalis lalu menghadapi keshogunan dari sana.
 
 @71
-It's impossible...
+Itu mustahil...
 
 @72
-It isn't impossible! I have already won the support of the senior elders and the old families. Once Tōyō is out of the way...
+Bukan mustahil! Aku sudah memperoleh dukungan para tetua senior dan keluarga-keluarga lama. Begitu Tōyō tersingkir...
 
 @73
-An alliance with such rigid conservatives will crumble sooner or later! You are only being used by them!
+Aliansi dengan kaum konservatif kaku seperti itu cepat atau lambat akan runtuh! Kau hanya dimanfaatkan mereka!
 
 @74
-I won't be used! ...Let's stop. However much we debate, neither of us will change his mind.
+Aku tak akan dimanfaatkan! ...Sudahlah. Sebanyak apa pun kita berdebat, tak ada yang akan berubah pikiran.
 
 @76
-Thanks for your trouble.
+Terima kasih atas kerja kerasmu.
 
 @77
-I'll take this chance and leave the domain.
+Aku akan memanfaatkan kesempatan ini dan meninggalkan han.
 
 @78
-Hey, you! Are you running away?!
+Hei, kau! Kau mau lari?!
 
 @79
-Yes, I'm running!
+Ya, aku lari!
 
 @80
-Ryōma, what have you been doing all this time? As for the errand to Chōshū, I already asked somebody else.
+Ryōma, apa yang kau lakukan selama ini? Soal tugas ke Chōshū, aku sudah meminta orang lain.
 
 @83
-Oh! You're back!
+Oh! Kau sudah pulang!
 
 @84
-You came to meet me?
+Kau datang menjemputku?
 
 @85
-Ha ha ha, I'm more worried about the letter than about you!
+Ha ha ha, aku lebih khawatir soal suratnya daripada kau!
 
 @86
-Well, thanks a lot!
+Yah, terima kasih banyak!
 
 @88
-...So Chōshū is no good either.
+...Jadi Chōshū pun tak berhasil.
 
 @89
-"..."\n"Let's leave the domain"
+"..."\n"Ayo tinggalkan han"
 
 @91
-Hanpeita, let's flee the domain. Let's turn our backs on this rotten place.
+Hanpeita, ayo lari dari han. Mari kita balikkan punggung pada tempat busuk ini.
 
 @92
-What are you saying!
+Apa katamu!
 
 @93
-Let's leave and raise an army of rōnin! I'll get ships and build a navy, so you build an army!
+Ayo pergi dan bangun pasukan rōnin! Aku akan dapatkan kapal dan membangun angkatan laut, jadi kau bangun pasukannya!
 
 @94
-Dreamer's talk... Besides, it's quicker to make Tosa loyalist and confront the shogunate from there.
+Mimpi kosong... Lagipula, lebih cepat membuat Tosa loyalis lalu menghadapi keshogunan dari sana.
 
 @95
-It's impossible...
+Itu mustahil...
 
 @96
-It isn't impossible! I have already won the support of the senior elders and the old families. Once Tōyō is out of the way...
+Bukan mustahil! Aku sudah memperoleh dukungan para tetua senior dan keluarga-keluarga lama. Begitu Tōyō tersingkir...
 
 @97
-An alliance with such rigid conservatives will crumble sooner or later! You are only being used by them!
+Aliansi dengan kaum konservatif kaku seperti itu cepat atau lambat akan runtuh! Kau hanya dimanfaatkan mereka!
 
 @98
-I won't be used! ...Let's stop. However much we debate, neither of us will change his mind.
+Aku tak akan dimanfaatkan! ...Sudahlah. Sebanyak apa pun kita berdebat, tak ada yang akan berubah pikiran.
 
 @100
-Thanks for your trouble.
+Terima kasih atas kerja kerasmu.
 
 @101
-Halt! Who are you?
+Berhenti! Kau siapa?
 
 @102
-Sakamoto Ryōma, a Tosa samurai.
+Sakamoto Ryōma, samurai Tosa.
 
 @103
-A Tosa samurai? With this pass I cannot let you into Edo. Be on your way.
+Samurai Tosa? Dengan surat izin ini aku tak bisa membiarkanmu masuk Edo. Pergilah.
 
