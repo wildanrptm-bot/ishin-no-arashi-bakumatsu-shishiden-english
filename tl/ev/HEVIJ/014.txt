@@ -1,447 +1,447 @@
 @0
-Patrol and gather intelligence\n(Priority: Nakagyō, Shimogyō, Gion, Kiyomizu)
+Patroli dan kumpulkan informasi\n(Prioritas: Nakagyō, Shimogyō, Gion, Kiyomizu)
 
 @2
-Surrender quietly!
+Menyerahlah dengan tenang!
 
 @3
-R-run!
+L-lari!
 
 @4
-You won't escape!
+Kau tak akan lolos!
 
 @7
-Hijikata-san, the Vice-Commander, is it not? I am Tomiyama Yahei, a new member.
+Hijikata-san, Wakil Komandan, bukan? Aku Tomiyama Yahei, anggota baru.
 
 @10
-Ha ha, surprised? Itō-kun brought him in.
+Ha ha, kaget? Itō-kun yang membawanya masuk.
 
 @11
-A Satsuma man?
+Orang Satsuma?
 
 @12
-Yes. A simple fellow, but silent and brave. He shows real promise.
+Ya. Orang sederhana, tapi pendiam dan berani. Ia menunjukkan harapan nyata.
 
 @13
-He isn't a spy, I hope?
+Kuharap ia bukan mata-mata?
 
 @14
-No, he was driven from his domain after a bloody quarrel. He bears a grudge against Satsuma.
+Tidak, ia diusir dari hannya setelah perkelahian berdarah. Ia menyimpan dendam pada Satsuma.
 
 @15
-Besides, he isn't clever enough to be a spy. Anyway, if he acts suspiciously, we'll deal with it then.
+Lagipula, ia tak cukup cerdik untuk jadi mata-mata. Bagaimanapun, bila ia bertindak mencurigakan, kita tangani saat itu.
 
 @18
-You took us for poor rōnin and made fools of us at every turn.
+Kalian menganggap kami rōnin miskin dan mempermainkan kami terus.
 
 @19
-That's because you have no manners!
+Itu karena kalian tak punya tata krama!
 
 @20
-Is that how you treat a customer, eh?
+Begitukah kalian memperlakukan pelanggan, hah?
 
 @21
-A customer who won't pay a single sen? Shameless!
+Pelanggan yang tak mau membayar satu sen pun? Tak tahu malu!
 
 @22
-Quite the mouth on that woman. Shut her up!
+Mulut perempuan itu tajam. Bungkam dia!
 
 @24
-"Cut the rōnin down"\n"Look the other way"
+"Tebas para rōnin itu"\n"Berpura-pura tak melihat"
 
 @25
-And who are you?
+Dan kau siapa?
 
 @26
-Hijikata, Vice-Commander of the Shinsengumi. I cut down vagrants who disturb the Imperial capital.
+Hijikata, Wakil Komandan Shinsengumi. Aku menebas gelandangan yang mengganggu ibu kota kaisar.
 
 @27
 !! S-Shinsengumi?!
 
 @29
-Hijikata Toshizō's renown rose by 10!
+Nama besar Hijikata Toshizō naik 10!
 
 @30
-This won't do.
+Ini tak bisa dibiarkan.
 
 @31
-Hah, the Shinsengumi aren't all they're said to be. Wait!
+Hah, Shinsengumi tak sehebat kata orang. Tunggu!
 
 @32
-Sorry for the disturbance.
+Maaf atas keributannya.
 
 @34
-Right, we're pulling out.
+Baik, kita mundur.
 
 @35
-He's gone... Oh! I couldn't even thank him.
+Ia sudah pergi... Oh! Aku bahkan belum sempat berterima kasih.
 
 @36
-Oh, something dropped?
+Oh, ada yang jatuh?
 
 @37
-"Hōgyoku's Collected Haiku"... what is this?
+"Kumpulan Haiku Hōgyoku"... apa ini?
 
 @38
-"On official business, the road I take: a spring moon."
+"Dalam tugas resmi, jalan yang kutempuh: bulan musim semi."
 
 @39
-Goodness! The demon Vice-Commander of the Shinsengumi writes haiku!
+Astaga! Wakil Komandan iblis Shinsengumi menulis haiku!
 
 @41
-Hm?\nSomething seems to be going on out there...
+Hm?\nTampaknya ada sesuatu di luar...
 
 @42
-Hijikata-san, you have a visitor.
+Hijikata-san, kau ada tamu.
 
 @44
-Heh heh, she says she came to return something you forgot.
+Heh heh, katanya ia datang mengembalikan sesuatu yang kau lupakan.
 
 @46
-Thank you very much for the other day.
+Terima kasih banyak atas bantuan hari itu.
 
 @48
-You dropped this, didn't you?
+Kau yang menjatuhkan ini, bukan?
 
 @49
-You... looked inside?
+Kau... membacanya?
 
 @50
-Yes, I'm fond of writing verse myself. I knew it was rude, but I couldn't help reading it.
+Ya, aku sendiri gemar menulis puisi. Aku tahu itu kurang ajar, tapi aku tak bisa menahan diri membacanya.
 
 @53
-Did I offend you?
+Apakah aku menyinggungmu?
 
 @54
-...How was it?
+...Bagaimana hasilnya?
 
 @56
-As a fellow haiku poet, I'm asking how the verses turned out.
+Sebagai sesama penyair haiku, aku bertanya bagaimana puisi-puisi itu jadinya.
 
 @57
-Oh, how lovely. Then I shall tell you.
+Oh, bagus sekali. Kalau begitu akan kuceritakan.
 
 @59
-They are wonderful. Not the sort of verse the petty wits of Kyōto and Ōsaka could ever write. They quite opened my eyes.
+Itu luar biasa. Bukan puisi yang bisa ditulis orang-orang berwawasan sempit di Kyōto dan Ōsaka. Sungguh membuka mataku.
 
 @60
-Well! I've never seen anyone praise Hijikata-san's verse before.
+Wah! Aku belum pernah melihat siapa pun memuji puisi Hijikata-san.
 
 @61
-Sōji. Go away.
+Sōji. Pergi.
 
 @63
-When you have a new piece, please let me hear it.
+Bila kau punya karya baru, tolong bacakan padaku.
 
 @64
-I'd like to see your own verses too.
+Aku ingin melihat puisimu sendiri juga.
 
 @65
-Yes. Perhaps another time.
+Ya. Mungkin lain kali.
 
 @66
-How can I meet you?
+Bagaimana aku bisa bertemu denganmu?
 
 @67
-I work at the Tachibana in Gion. If you like, please come by.
+Aku bekerja di Tachibana di Gion. Bila kau mau, silakan mampir.
 
 @68
-The Tachibana, is it...
+Tachibana, ya...
 
 @69
-Oh, Hijikata-sama. You came after all.
+Oh, Hijikata-sama. Kau benar-benar datang.
 
 @70
-Kotsuru, wasn't it? Were you born in the Kantō?
+Kotsuru, bukan? Kau lahir di Kantō?
 
 @71
-Yes, from Sagami... but if you'd prefer Kyōto speech, I can talk that way.
+Ya, dari Sagami... tapi bila kau lebih suka logat Kyōto, aku bisa bicara begitu.
 
 @72
-No, there's no need.
+Tidak, tak perlu.
 
 @73
-...Why did you come to Kyōto?
+...Kenapa kau datang ke Kyōto?
 
 @74
-It's rude to ask a woman about her past.
+Kurang ajar menanyakan masa lalu seorang perempuan.
 
 @75
-If you don't want to say, fine.
+Bila kau tak ingin bicara, tak apa.
 
 @76
-So sorry, Kotsuru isn't in today.
+Maaf sekali, Kotsuru tidak ada hari ini.
 
 @77
-She isn't always here?
+Ia tak selalu ada?
 
 @78
-Well, she has her reasons, it seems. She should be back next month, I think.
+Yah, tampaknya ia punya alasan. Ia seharusnya kembali bulan depan, kurasa.
 
 @80
-Hijikata-sama! You came again!
+Hijikata-sama! Kau datang lagi!
 
 @81
-I forgot all about it the other day. I came to see your verses.
+Aku lupa sama sekali hari itu. Aku datang melihat puisimu.
 
 @82
-How embarrassing. I've never shown them to anyone.
+Memalukan sekali. Aku belum pernah menunjukkannya pada siapa pun.
 
 @83
-All the better, then.
+Justru lebih baik begitu.
 
 @85
-That makes me the first, doesn't it?
+Berarti aku yang pertama, bukan?
 
 @86
 Oh, hee hee.
 
 @87
-So sorry, Kotsuru isn't in today.
+Maaf sekali, Kotsuru tidak ada hari ini.
 
 @88
-Her day off, then.
+Hari liburnya, kalau begitu.
 
 @89
-Welcome.
+Selamat datang.
 
 @90
-Lately I can hardly wait for the days I see you.
+Belakangan aku hampir tak sabar menunggu hari-hari bertemu denganmu.
 
 @91
-I won't fall for that.
+Aku tak akan termakan itu.
 
 @94
-You think it's just easy shop talk, don't you?
+Kau kira itu hanya omongan toko yang manis, kan?
 
 @96
-That's cruel.
+Kejam sekali.
 
 @97
-It isn't that.
+Bukan begitu.
 
 @99
-I was only a little uneasy whether you truly meant it.
+Aku hanya sedikit gelisah apakah kau benar-benar bersungguh-sungguh.
 
 @100
-...Hee hee, I was lying.
+...Hee hee, aku berbohong.
 
 @101
-I just wanted to tease you a little.
+Aku hanya ingin menggodamu sedikit.
 
 @103
-Oh, are you angry?
+Oh, kau marah?
 
 @105
-I'm sorry, I didn't mean it that way.
+Maafkan aku, aku tak bermaksud begitu.
 
 @106
-...That's my revenge.
+...Itu balasanku.
 
 @107
-What? ...Honestly!
+Apa? ...Sungguh!
 
 @109
-So sorry, Kotsuru isn't in today.
+Maaf sekali, Kotsuru tidak ada hari ini.
 
 @110
-Off again today.
+Libur lagi hari ini.
 
 @111
 Hijikata-sama!
 
 @112
-You seem to take days off from the shop fairly often.
+Kau tampaknya cukup sering mengambil hari libur dari toko.
 
 @114
-Do you have other work?
+Kau punya pekerjaan lain?
 
 @115
-Hee hee, it's a secret.
+Hee hee, itu rahasia.
 
 @117
-Do you want to know?
+Kau ingin tahu?
 
 @118
-Never mind. So long as you're mine alone when you're with me.
+Sudahlah. Asalkan kau milikku seorang saat bersamaku.
 
 @119
-Oh, you flatter me... If they knew those were the words of the Shinsengumi's demon Vice-Commander, everyone would faint.
+Oh, kau menjilatku... Bila mereka tahu itu kata-kata Wakil Komandan iblis Shinsengumi, semua orang akan pingsan.
 
 @121
-I'm sorry... it's just... I'm so happy...
+Maafkan aku... hanya saja... aku sangat bahagia...
 
 @124
 ...
 
 @125
-So sorry.
+Maaf sekali.
 
 @126
-Yes, I'll come again.
+Ya, aku akan datang lagi.
 
 @127
-Is the money ready?
+Uangnya sudah siap?
 
 @128
-Y-yes. Right away.
+Y-ya. Segera.
 
 @130
-Ah! The Shinsengumi!
+Ah! Shinsengumi!
 
 @133
-Th-thank you.
+Ter-terima kasih.
 
 @134
-Fujii Randen. You are suspected of plotting rebellion against the shogunate. You will accompany me to headquarters.
+Fujii Randen. Kau dicurigai merancang pemberontakan melawan keshogunan. Kau akan menemaniku ke markas.
 
 @135
-That's groundless!
+Itu tak berdasar!
 
 @136
-You deny any knowledge of it? Then show me what you are writing now.
+Kau menyangkal tahu apa-apa? Kalau begitu tunjukkan apa yang kau tulis sekarang.
 
 @142
-By decree of the Imperial Court. Prepare at once.
+Atas titah Istana Kaisar. Bersiap segera.
 
 @143
-Y-yes, sir.
+Y-ya, Tuan.
 
 @144
-Prepare what?
+Bersiap untuk apa?
 
 @145
-!! Vi... Vice-- Ah, no... D-damn you!
+!! Wa... Wakil-- Ah, bukan... S-sialan kau!
 
 @146
-Do you think you can escape?
+Kau kira bisa kabur?
 
 @148
-The Shinsengumi's morale rose by 1!
+Semangat Shinsengumi naik 1!
 
 @149
-Toshi-san. What shall we do about the corps' budget?
+Toshi-san. Apa yang harus kita lakukan dengan anggaran korps?
 
 @157
-Oh, Hijikata-san!\nJust in time.\nCome and join the talk.
+Oh, Hijikata-san!\nTepat pada waktunya.\nAyo ikut bicara.
 
 @158
-Yes, that's right.\nLet's settle this once and for all.
+Ya, benar.\nMari kita selesaikan sekali untuk selamanya.
 
 @159
-What is it? What's going on?
+Ada apa? Apa yang terjadi?
 
 @160
-Well, this fellow says Kyōto women are better. Hijikata-san, surely you think Edo women are better?
+Nah, orang ini bilang perempuan Kyōto lebih baik. Hijikata-san, kau pasti berpikir perempuan Edo lebih baik?
 
 @161
-What are you talking about?\nEdo women are loud and have no charm.
+Apa yang kalian bicarakan?\nPerempuan Edo berisik dan tak menarik.
 
 @162
-No, Kyōto women are dreary and no good.\nIn the end, good-natured Edo women are the best.
+Tidak, perempuan Kyōto membosankan dan tak bagus.\nPada akhirnya, perempuan Edo yang baik hati yang terbaik.
 
 @163
-Honestly, why can't you see it?\nI suppose men who aren't popular never will.
+Sungguh, kenapa kalian tak melihatnya?\nKurasa lelaki yang tak populer tak akan pernah melihatnya.
 
 @164
-Oh? Are you picking a fight with me?\nI'll take you on right now.
+Oh? Kau mencari gara-gara denganku?\nAkan kuhadapi kau sekarang juga.
 
 @165
-Yeah, bring it on!\nStep outside!
+Ya, ayo!\nKeluar!
 
 @166
-Hey, stop it.\nYou're both a disgrace...
+Hei, hentikan.\nKalian berdua memalukan...
 
 @167
-Well, what's all the racket?\nI can't get on with my calligraphy.
+Nah, apa keributan ini?\nAku tak bisa melanjutkan kaligrafiku.
 
 @168
-Oh, Kondō-san.\nIt's like this...
+Oh, Kondō-san.\nBegini keadaannya...
 
 @169
-Ha ha ha ha!\nQuarrelling over something that stupid.
+Ha ha ha ha!\nBertengkar soal hal sebodoh itu.
 
 @170
-By the way, how about you, Toshi-san?
+Ngomong-ngomong, kau bagaimana, Toshi-san?
 
 @171
-"Good nature and looks are enough"\n"No, Edo women for me"\n"No, Kyōto women are better"
+"Baik hati dan cantik sudah cukup"\n"Tidak, perempuan Edo untukku"\n"Tidak, perempuan Kyōto lebih baik"
 
 @172
-As long as she's good-natured and pretty, I don't care where she lives.
+Asal ia baik hati dan cantik, tak kupedulikan di mana ia tinggal.
 
 @173
-No, I still say Edo women.\nKyōto women just don't suit me.
+Tidak, aku tetap bilang perempuan Edo.\nPerempuan Kyōto tak cocok denganku.
 
 @174
-No, I prefer Kyōto women.\nThere's a certain refinement about them.
+Tidak, aku lebih suka perempuan Kyōto.\nAda keanggunan tertentu pada mereka.
 
 @175
-Oh, is that so?\nAs for me, there's no woman like my own wife.
+Oh, begitukah?\nBagiku, tak ada perempuan seperti istriku sendiri.
 
 @176
-Urk... (That wife of his?)\nI-is that so.
+Urk... (Istri dia?)\nB-begitukah.
 
 @177
-W-well, it's good that you get along so well...\n(H-he can't be serious...)
+Y-yah, bagus kalian begitu akur...\n(Dia tak mungkin sungguh-sungguh...)
 
 @178
-Y-yeah, that's right.\nTsune-san is a fine woman...\n(Well, she is Kondō-san's wife, after all...)
+Y-ya, benar.\nTsune-san perempuan yang baik...\n(Yah, ia memang istri Kondō-san...)
 
 @179
-W-well, I'd better get my work done...
+Y-yah, sebaiknya aku menyelesaikan pekerjaanku...
 
 @180
-Y-yes, me too.\nIf you'll excuse me...
+Y-ya, aku juga.\nKalau kau izinkan...
 
 @181
-Hey, won't you stay and hear about my wife?\nIt'd do you good... Hey!
+Hei, maukah kalian tinggal mendengar soal istriku?\nIni akan berguna untukmu... Hei!
 
 @182
-Ah, Hijikata-san.\nFine weather today.
+Ah, Hijikata-san.\nCuaca bagus hari ini.
 
 @183
-Yes, a day like this makes one want to take it easy.
+Ya, hari seperti ini membuat orang ingin bersantai.
 
 @184
-Indeed. I thought I'd tend to my sword; would you join me, Hijikata-san? And let me feast my eyes on your prized Nosada.
+Memang. Aku sedang berpikir merawat pedangku; maukah kau bergabung, Hijikata-san? Dan biarkan aku memandang Nosada kesayanganmu.
 
 @185
-Oh, this one?\nYes, why not.
+Oh, yang ini?\nYa, kenapa tidak.
 
 @186
-Then, if you'll permit me...
+Kalau begitu, izinkan aku...
 
 @187
-Saitō examined Hijikata's beloved sword, the second-generation Izumi-no-kami Kanesada, known as Nosada, at some length...
+Saitō memeriksa pedang kesayangan Hijikata, Kanesada generasi kedua dari Izumi-no-kami, yang dikenal sebagai Nosada, cukup lama...
 
 @188
-Truly a splendid piece.\nIt has the bearing proper to a great blade.
+Benar-benar bilah yang luar biasa.\nIa memiliki wibawa yang pantas bagi bilah agung.
 
 @189
-Yes, it does.\nBut holding it, somehow it doesn't feel as if I got it only yesterday.
+Ya, memang.\nTapi saat kupegang, entah kenapa tak terasa seolah baru kemarin kudapatkan.
 
 @190
-Ah, they say a sword has a will to choose its wielder. It must have come to fight alongside you, Hijikata-san.
+Ah, kata mereka pedang punya kehendak memilih pemakainya. Ia pasti datang untuk bertempur di sisimu, Hijikata-san.
 
 @191
-That sword was born three hundred years ago.\nIt must have passed through the battles of the Sengoku age and drifted down to us.
+Pedang itu lahir tiga ratus tahun lalu.\nIa pasti melewati pertempuran zaman Sengoku dan terhanyut sampai pada kita.
 
 @192
-Fighting on since the Sengoku age...
+Bertempur sejak zaman Sengoku...
 
 @193
-Yet I may be the last it fights for.\nA new age will soon come.
+Namun mungkin akulah yang terakhir ia bela.\nZaman baru akan segera datang.
 
 @194
-Yes, this sword too must have come in search of a place for its last fight.\nTo open a new age...
+Ya, pedang ini pun pasti datang mencari tempat untuk pertempuran terakhirnya.\nUntuk membuka zaman baru...
 
 @195
-Or to burn out...
+Atau untuk habis terbakar...
 
 @196
-Heh...\nBut I will fight until the end comes.\nI'll let this sword have its last service.
+Heh...\nTapi aku akan bertempur sampai akhirnya tiba.\nAkan kubiarkan pedang ini melakukan pengabdian terakhirnya.
 
 @197
-Yes, I'll go with you to the end.\nWell then, shall we get to work?
+Ya, aku akan bersamamu sampai akhir.\nNah, maukah kita mulai bekerja?
 
