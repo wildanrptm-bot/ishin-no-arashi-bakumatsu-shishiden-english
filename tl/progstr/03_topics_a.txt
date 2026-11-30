@@ -67,23 +67,23 @@ PROG:80011410	Memungkinkanmu menyiapkan sake. Hati-hati bila kau tak tahan minum
 PROG:80011448	Siapkan Sake
 PROG:80011458	Tindakan Ii Naosuke melahirkan kekuatan anti-keshogunan, dan pembunuhannya pun merusak wibawa keshogunan.
 PROG:800114c4	Wafatnya Ii Naosuke
-PROG:800114d4	Manifes para pembunuh mengecam perjanjian yang ditandatangani tanpa kehendak kaisar dan penindasan terhadap shishi, namun belum menolak keshogunan.
+PROG:800114d4	Manifes pembunuh mengecam perjanjian tanpa kehendak kaisar dan penindasan shishi, tapi belum menolak keshogunan.
 PROG:80011534	Alasan Tairō Diserang
 PROG:80011544	Shishi sonnō-jōi dari Satsuma dan Mito menyerang Ii Naosuke di luar Gerbang Sakuradamon saat ia menuju kastil, lalu menebasnya.
 PROG:8001158c	Peristiwa Sakuradamon
-PROG:8001159c	Saigō melarikan diri dari kaki tangan keshogunan di Kyōto ke Satsuma, namun diperintahkan menyerahkan pendeta Gesshō, dan keduanya mencoba menenggelamkan diri.
+PROG:8001159c	Saigō kabur dari kaki tangan keshogunan di Kyōto ke Satsuma, tapi diperintahkan menyerahkan pendeta Gesshō; keduanya mencoba menenggelamkan diri.
 PROG:800115fc	Gesshō dan Saigō Takamori
 PROG:8001160c	Hashimoto Sanai, tangan kanan Matsudaira Yoshinaga dari Fukui, dihukum mati. Tak ada yang menduga ia akan menerima hukuman seberat itu.
 PROG:80011668	Hashimoto Sanai Dipenggal
-PROG:80011678	Shishi yang ditangkap di Kyōto dan Edo menerima hukuman berat: mati, seppuku, pembuangan ke pulau terpencil, pengasingan, dan sebagainya.
+PROG:80011678	Shishi yang ditangkap di Kyōto dan Edo dihukum berat: mati, seppuku, dibuang ke pulau terpencil, diasingkan, dan lain-lain.
 PROG:800116c8	Tindakan Keras pada Kaum Sonnō-Jōi
 PROG:800116dc	Atas perintah Tairō Ii, Manabe Akikatsu memutuskan dan menjalankan hukuman bagi para bangsawan istana.
 PROG:80011724	Hukuman bagi Bangsawan Istana
-PROG:80011730	Ia masuk ke istana untuk menjelaskan perjanjian yang ditandatangani tanpa kehendak kaisar. Kaisar menolak menyetujui, tapi menyerah setelah penangkapan sampai ke Istana.
+PROG:80011730	Ia masuk istana menjelaskan perjanjian tanpa kehendak kaisar. Kaisar menolak, tapi menyerah setelah penangkapan sampai ke Istana.
 PROG:800117ac	Rōjū Manabe di Istana
-PROG:800117c0	Pengikut para bangsawan yang mendukung faksi Hitotsubashi, serta shishi yang dekat dengan mereka, ikut diburu, dan para bangsawan itu pun kehilangan semangat.
+PROG:800117c0	Pengikut bangsawan pendukung faksi Hitotsubashi dan shishi dekat mereka ikut diburu; para bangsawan itu pun kehilangan semangat.
 PROG:80011824	Pengikut Bangsawan Ikut Ditangkap
-PROG:80011838	Tindakan keras terhadap faksi sonnō-jōi dimulai dengan penangkapan Umeda Unpin. Mendengar kabar itu, sebagian besar shishi han di Kyōto melarikan diri dari kota.
+PROG:80011838	Tindakan keras pada faksi sonnō-jōi dimulai dengan penangkapan Umeda Unpin. Mendengarnya, sebagian besar shishi han di Kyōto melarikan diri.
 PROG:800118a8	Penangkapan Umeda Unpin
 PROG:800118b8	Untuk menyapu faksi sonnō-jōi yang berkembang dari Kyōto, Ii Naosuke mengirim Shoshidai baru ke jabatannya dan Rōjū Manabe Akikatsu ke ibu kota.
 PROG:80011918	Shoshidai Pergi ke Kyōto
@@ -104,16 +104,16 @@ PROG:80011bcc	Pertempuran Toba-Fushimi
 PROG:80011be0	Faksi anti-keshogunan memaklumkan Restorasi Pemerintahan Kaisar, melahirkan rezim baru pengganti keshogunan.
 PROG:80011c38	Maklumat Restorasi
 PROG:80011c4c	Sakamoto Ryōma dan Nakaoka Shintarō dibunuh oleh orang tak dikenal di Ōmiya, Kyōto.
-PROG:80011c84	Saat pihak Shōgun Yoshinobu melancarkan serangan balik, pasukan anti-keshogunan berkumpul di Kyōto dan Ōsaka serta bersiap untuk pertempuran penentu.
+PROG:80011c84	Saat pihak Shōgun Yoshinobu menyerang balik, pasukan anti-keshogunan berkumpul di Kyōto dan Ōsaka untuk pertempuran penentu.
 PROG:80011ce0	Pasukan Anti-Keshogunan Berkumpul
 PROG:80011cf4	Para daimyō diperintahkan ke Kyōto untuk menata tatanan politik setelah Pengembalian Pemerintahan, tapi hanya han-han besar yang menyahut.
 PROG:80011d48	Daimyō Diperintahkan ke Kyōto
-PROG:80011d5c	Pengembalian pemerintahan membuat pengikut keshogunan gempar: sebagian menyalahkan Yoshinobu, sebagian lagi membara ingin melawan Satsuma dan Chōshū.
+PROG:80011d5c	Pengikut keshogunan gempar oleh Pengembalian Pemerintahan: sebagian menyalahkan Yoshinobu, sebagian ingin melawan Satsuma dan Chōshū.
 PROG:80011db0	Kegemparan Para Pengikut
-PROG:80011dbc	Meyakini bahwa Pengembalian Pemerintahan yang hanya nama tak akan mengubah apa pun, mereka membahas langkah nyata untuk menggulingkan keshogunan.
+PROG:80011dbc	Yakin Pengembalian Pemerintahan hanya nama dan tak mengubah apa pun, mereka membahas langkah nyata menggulingkan keshogunan.
 PROG:80011e00	Para pengikut keshogunan mengeluh, dan kaum keras anti-keshogunan merasa didahului; kedua pihak berusaha membalik keadaan.
 PROG:80011e74	Politik Setelah Pengembalian Pemerintahan
-PROG:80011e88	Shōgun ke-15, Tokugawa Yoshinobu, memohon kepada Istana agar pemerintahan dikembalikan kepada Kaisar, mengakhiri 260 tahun kekuasaan Keshogunan Tokugawa.
+PROG:80011e88	Shōgun ke-15 Tokugawa Yoshinobu memohon Istana agar pemerintahan dikembalikan kepada Kaisar, mengakhiri 260 tahun Keshogunan Tokugawa.
 PROG:80011ee8	Pengembalian Pemerintahan Terwujud
 PROG:80011ef8	Bahkan setelah Pengembalian Pemerintahan ia berniat tetap memegang kekuasaan besar, dan kelak memenangkan pula pimpinan angkatan bersenjata.
 PROG:80011f40	Rencana Rezim Baru Yoshinobu
@@ -121,15 +121,15 @@ PROG:80011f54	Melalui intrik Iwakura Tomomi dan kawan-kawan, dikeluarkan perinta
 PROG:80011f90	Perintah Rahasia Melawan Keshogunan
 PROG:80011fa0	Geishū bergabung dengan kekuatan anti-keshogunan Satsuma-Chōshū, dan tercapailah aliansi militer tiga han.
 PROG:80011fe0	Aliansi Satsuma-Chōshū-Aki
-PROG:80011ff4	Sambil merencanakan penggulingan keshogunan dengan kekuatan, Saigō, Ōkubo, dan kawan-kawan dari Satsuma bersepakat dengan Tosa, yang menginginkan Pengembalian Pemerintahan.
+PROG:80011ff4	Sambil merencanakan penggulingan keshogunan, Saigō, Ōkubo, dan kawan-kawan bersepakat dengan Tosa yang ingin Pengembalian Pemerintahan.
 PROG:80012054	Paksi Satsuma-Tosa Terjalin
-PROG:80012064	Bagi Satsuma dan Chōshū yang bertekad menggulingkan keshogunan dengan kekuatan, Pengembalian Pemerintahan adalah langkah yang mendahului mereka.
+PROG:80012064	Bagi Satsuma dan Chōshū yang bertekad menggulingkan keshogunan, Pengembalian Pemerintahan adalah langkah yang mendahului mereka.
 PROG:800120a4	Kegelisahan Anti-Keshogunan
-PROG:800120b4	Britania menyambut baik peralihan kekuasaan secara damai, sementara Prancis bersikeras menginginkan pemerintahan yang berpusat pada shōgun, dan maksud keduanya pun berbenturan.
+PROG:800120b4	Britania menyambut peralihan damai, sementara Prancis bersikeras ingin pemerintahan berpusat pada shōgun; maksud keduanya pun bentrok.
 PROG:80012130	Maksud Britania dan Prancis
 PROG:80012140	Dengan kecaman terhadap keshogunan yang memuncak, ia merasa perlu mengambil langkah berani.
 PROG:80012184	Pikiran Shōgun Yoshinobu
-PROG:80012194	Gagasannya adalah shōgun mengembalikan pemerintahan dengan kesadaran sendiri, menghindari bentrokan bersenjata di dalam negeri, dan membangun tatanan politik baru.
+PROG:80012194	Gagasan: shōgun mengembalikan pemerintahan atas kehendak sendiri, menghindari bentrokan senjata, dan membangun tatanan baru.
 PROG:800121f0	Gerakan Pengembalian Pemerintahan
 PROG:80012200	Rancangan delapan pasal bagi negara baru, dengan majelis dua kamar dan konstitusi, yang disampaikan Sakamoto Ryōma kepada Gotō Shōjirō dari Tosa.
 PROG:8001226c	Rancangan Delapan Pasal
@@ -143,7 +143,7 @@ PROG:800123c4	Karena Kaisar Kōmei berpihak pada keshogunan, Iwakura Tomomi dan 
 PROG:80012420	Faksi Restorasi Tersingkir
 PROG:80012434	Iwakura Tomomi merancang Restorasi, dan mula-mula berupaya menyingkirkan para bangsawan istana yang mendukung keshogunan.
 PROG:80012474	Rencana Restorasi
-PROG:80012484	Ekspor tumbuh tanpa memandang kebutuhan dalam negeri, sehingga diupayakan pengendalian distribusi.\nPengendalian itu cukup ampuh untuk sementara.
+PROG:80012484	Ekspor tumbuh tanpa memandang kebutuhan dalam negeri, sehingga distribusi dikendalikan.\nPengendalian itu cukup ampuh.
 PROG:800124e4	Pengendalian Dagang
 PROG:800124f0	Untuk menghindari pembukaan Edo, Ōsaka, dan Hyōgo, utusan dikirim berunding, dan pembukaan ditunda dengan syarat.
 PROG:80012544	Perundingan Menunda Pembukaan Pelabuhan
@@ -153,7 +153,7 @@ PROG:800125c0	Perdagangan dengan negeri asing membuat kebutuhan dalam negeri tak
 PROG:80012620	Harga Melonjak
 PROG:8001262c	Penyakit ulat sutra menekan produksi sutra mentah di Eropa, sehingga sutra mentah Jepang yang bermutu diekspor makin banyak.
 PROG:80012690	Pertumbuhan Ekspor
-PROG:8001269c	Keshogunan membiarkan pedagang berdagang bebas dengan orang asing, tapi melarang penjualan kitab hukum, zirah, pedang, dan barang berlambang bunga malwa.
+PROG:8001269c	Keshogunan membiarkan pedagang bebas berdagang dengan asing, tapi melarang jual kitab hukum, zirah, pedang, dan barang berlambang bunga malwa.
 PROG:800126f8	Maklumat Keshogunan
 PROG:80012704	Agar rakyat biasa tak bertemu orang asing melalui perdagangan, pelabuhan dipindah ke Yokohama, jauh dari jalan Tōkaidō.
 PROG:8001276c	Alasan Yokohama Dibuka
@@ -161,11 +161,11 @@ PROG:8001277c	Perjanjian mengatur pembukaan Kanagawa, tapi Yokohama yang pelabuh
 PROG:800127d4	Pembukaan Yokohama
 PROG:800127e0	Di Tsushima, samurai berpangkat terendah dan para petani bangkit serta terus melawan Rusia demi membela tanah mereka sendiri.
 PROG:80012840	Perlawanan Kaum Berpangkat Rendah
-PROG:80012850	Terhimpit kapal perang Rusia, para pemimpin Tsushima dengan lemah meminta keshogunan mengambil pulau itu sebagai tanahnya sendiri dan memberi mereka wilayah di tempat lain.
+PROG:80012850	Terhimpit kapal perang Rusia, pemimpin Tsushima meminta keshogunan mengambil pulau itu dan memberi mereka wilayah lain.
 PROG:800128c0	Sikap Para Pemimpin Han
 PROG:800128d0	Kapal itu bersandar untuk diperbaiki, tapi awaknya mendarat, mulai membangun bangunan tetap, bahkan menuntut sewa tanah.
 PROG:80012930	Tindakan Kapal Perang Rusia
-PROG:80012944	Rusia ingin mengamankan jalur laut dari Laut Jepang ke Laut Cina Timur, bahkan mempertimbangkan menghalangi perdagangan antara Eropa dengan Jepang dan Qing.
+PROG:80012944	Rusia ingin mengamankan jalur laut dari Laut Jepang ke Laut Cina Timur, bahkan menghalangi dagang Eropa dengan Jepang dan Qing.
 PROG:800129a4	Strategi Rusia
 PROG:800129b4	Tsushima titik vital dengan jalur pelayaran di kedua sisinya, kaya pelabuhan bagus dan kayu bermutu.
 PROG:800129f8	Posisi Strategis Tsushima

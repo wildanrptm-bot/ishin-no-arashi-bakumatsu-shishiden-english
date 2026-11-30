@@ -21,8 +21,8 @@ PROG:8001c3b8	Negeri dalam bahaya, namun kebanyakan han tak bisa diandalkan. Unt
 PROG:8001c41c	Pentingnya Chōshū
 PROG:8001c42c	Majelis Sanyo runtuh saat Yōdō pulang. Persatuan Istana dan keshogunan yang kini didukung Satsuma tak mampu menyelesaikan perkara
 PROG:8001c490	Sia-sianya Kōbu Gattai
-PROG:8001c4a4	Kelompok Oguri, yang memegang pemerintahan keshogunan, berniat menghukum Chōshū, lalu menghancurkan Satsuma pula, dan membangun diktatur Tokugawa
-PROG:8001c504	Untuk meminjam dana perang, keshogunan mungkin telah menggadaikan Ezo atau suatu pelabuhan sebagai jaminan. Ia bisa menjual Jepang kepada orang barbar
+PROG:8001c4a4	Kelompok Oguri, pemegang pemerintahan, berniat menghukum Chōshū, lalu Satsuma pula, dan membangun diktatur Tokugawa
+PROG:8001c504	Untuk meminjam dana perang, keshogunan mungkin menggadaikan Ezo atau sebuah pelabuhan. Ia bisa menjual Jepang kepada orang barbar
 PROG:8001c568	Keshogunan yang Menjual Jepang
 PROG:8001c57c	Roches dari Prancis membantu keshogunan secara militer dan ia makin kuat setiap hari. Tak lama lagi Satsuma pun tak akan sebanding
 PROG:8001c5e0	Serangan Keshogunan pada Han
@@ -32,7 +32,7 @@ PROG:8001c664	Ekspedisi Chōshū terakhir terjadi karena Satsuma menghasut kesho
 PROG:8001c6a0	Satsuma dalam Ekspedisi Chōshū
 PROG:8001c6b4	Dalam Peristiwa Kinmon, tentara Chōshū diserang Satsuma dan menderita kerugian besar
 PROG:8001c6f8	Dendam dari Peristiwa Kinmon
-PROG:8001c70c	Satsuma mengkhotbahkan hormat kepada Kaisar, namun bersekutu dengan Aizu dan keshogunan serta mengusir para bangsawan loyalis dari Kyōto. Itu tercela
+PROG:8001c70c	Satsuma mengkhotbahkan hormat pada Kaisar, tapi bersekutu dengan Aizu dan keshogunan serta mengusir bangsawan loyalis dari Kyōto. Itu tercela
 PROG:8001c768	Pengkhianatan Satsuma
 PROG:8001c774	Penindasan kaum loyalis menyebar ke mana-mana. Chōshū adalah benteng terakhir mereka; jatuhnya Chōshū berarti akhir perjuangan loyalis
 PROG:8001c7d8	Chōshū, Pembela Takhta

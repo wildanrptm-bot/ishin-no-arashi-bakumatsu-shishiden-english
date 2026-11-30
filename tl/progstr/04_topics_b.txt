@@ -70,7 +70,7 @@ PROG:80013bfc	Kabar Peristiwa Ikedaya memurkakan faksi garis depan, dan akhirnya
 PROG:80013c38	Kabar Peristiwa Ikedaya
 PROG:80013c48	Seruan untuk bergerak ke Kyōto merebut kembali keadaan populer, tapi pendapat di han sama sekali tak bulat.
 PROG:80013cb0	Chōshū Terbelah
-PROG:80013cc4	Chōshū dan sekutunya mengerahkan tentara untuk naik ke Kyōto merebut kembali keadaan, dan berbenturan dengan Aizu, Satsuma, dan lain-lain di luar kota.
+PROG:80013cc4	Chōshū dan sekutunya mengerahkan tentara ke Kyōto, lalu berbenturan dengan Aizu, Satsuma, dan lain-lain di luar kota.
 PROG:80013d18	Peristiwa Kinmon Meletus
 PROG:80013d2c	Karena tak sepakat, masing-masing mengundurkan diri sebagai Sanyo dan pulang ke han masing-masing.
 PROG:80013d70	Akhir Majelis Sanyo
@@ -80,7 +80,7 @@ PROG:80013dc8	Mereka berpikir menutup pelabuhan pada tahap ini akan membuat pera
 PROG:80013e04	Argumen Hisamitsu
 PROG:80013e18	Keshogunan tahu menutup Yokohama itu mustahil, tapi tetap bertahan, takut berpihak pada han-han kuat akan membuat mereka merebut inisiatif politik.
 PROG:80013e78	Motif di Balik Penutupan Yokohama
-PROG:80013e88	Mengikuti kehendak Istana akan jōi, keshogunan mengusulkan penutupan Yokohama, tapi Shimazu Hisamitsu dan lain-lain mendesak pelabuhan tetap buka.
+PROG:80013e88	Mengikuti kehendak Istana akan jōi, keshogunan mengusulkan menutup Yokohama, tapi Shimazu Hisamitsu mendesak pelabuhan tetap buka.
 PROG:80013ee4	Para Sanyo Tak Sepakat
 PROG:80013ef8	Maksudnya menunjukkan kepada Istana upaya keshogunan dalam jōi, tapi kekuatan asing tak akan pernah menerimanya dan menentang keras.
 PROG:80013f58	Masalah Penutupan Yokohama
@@ -96,9 +96,9 @@ PROG:800140ac	Para daimyō faksi Istana-Keshogunan, yang kini menguasai politik,
 PROG:800140e0	Faksi Persatuan Masuk Kyōto
 PROG:800140f4	Mereka bangkit membalas Tenchūgumi, tapi pecah karena perpecahan dalam, dan pemimpinnya Hirano Kuniomi dipenjara di Penjara Rokkaku.
 PROG:80014154	Pemberontakan Ikuno Dihancurkan
-PROG:80014168	Hirano Kuniomi mencoba menghentikan pemberontakan nekat Tenchūgumi tapi terlambat; lalu, murka oleh kabar kudeta di Kyōto, ia mengerahkan tentara di Ikuno.
+PROG:80014168	Hirano Kuniomi mencoba menghentikan Tenchūgumi tapi terlambat; murka oleh kudeta di Kyōto, ia mengerahkan tentara di Ikuno.
 PROG:800141d4	Pemberontakan Ikuno
-PROG:800141e8	Mereka merebut kantor magistrat keshogunan di Gojō, Yamato, sebagai pangkalan, tapi kudeta Kyōto dan serangan pasukan Hikone serta Kishū menghancurkan mereka.
+PROG:800141e8	Mereka merebut kantor magistrat di Gojō, Yamato sebagai pangkalan, tapi kudeta Kyōto dan serangan Hikone serta Kishū menghancurkan mereka.
 PROG:80014248	Tenchūgumi Dihancurkan
 PROG:80014258	Rōnin bangkit di Yamato untuk menjadi pemantik pemberontakan melawan keshogunan.
 PROG:80014298	Pemantik Pemberontakan
@@ -130,7 +130,7 @@ PROG:8001472c	Rōshigumi meninggalkan tujuan semula, dan sebagian besar anggotan
 PROG:80014770	Rōshigumi Kembali ke Edo
 PROG:80014784	Atas usul Kiyokawa Hachirō, dibentuk Rōshigumi yang disetujui keshogunan dari rōnin di sekitar Edo.
 PROG:800147d0	Rōshigumi Dibentuk
-PROG:800147e4	Berbahaya bagi pasukan keshogunan memasuki Kyōto saat itu, sehingga atas perintah shōgun Ogasawara Nagamichi dan orang-orangnya ditahan di luar.
+PROG:800147e4	Berbahaya bila pasukan keshogunan masuk Kyōto, jadi atas perintah shōgun Ogasawara Nagamichi dan orangnya ditahan di luar.
 PROG:80014840	Pasukan Keshogunan Gagal Masuk
 PROG:80014854	Kapal perang akan dikirim menyerang Satsuma dan Chōshū, dan ada pula rencana menyerang Kyōto.
 PROG:800148a0	Serang Satsuma dan Chōshū
@@ -140,7 +140,7 @@ PROG:80014914	Patahkan kebijakan jōi dan desak pembukaan pelabuhan; bila tak di
 PROG:8001496c	Mendesak Buka Negeri
 PROG:80014980	Kendalikan para bangsawan istana dengan kekuatan; seribu infanteri disebut sudah di jalan.
 PROG:800149c4	Menahan Bangsawan Radikal
-PROG:800149d8	Jengkel oleh peristiwa di Kyōto, majelis keshogunan yang tertinggal di Edo merencanakan bergerak ke Istana dengan dukungan senjata dan memaksanya meninggalkan kebijakan jōi.
+PROG:800149d8	Jengkel oleh peristiwa di Kyōto, majelis keshogunan di Edo berencana bergerak ke Istana dengan senjata dan memaksanya meninggalkan jōi.
 PROG:80014a40	Tentara Keshogunan Bergerak ke Barat
 PROG:80014a50	Menilai tinggal lama di Kyōto akan membuat posisinya makin sempit, shōgun menetapkan tanggal jōi dan melarikan diri kembali ke Edo.
 PROG:80014aa4	Tenggat Jōi Ditetapkan
@@ -152,7 +152,7 @@ PROG:80014b8c	Melihat faksi sonnō-jōi terlalu kuat bagi persatuan Istana-Kesho
 PROG:80014bf8	Hisamitsu dan Lain-lain Tinggalkan Kyōto
 PROG:80014c0c	Para tuan faksi Istana-Keshogunan seperti Shimazu Hisamitsu berkumpul dan sepakat menghindari jōi nekat serta menahan rōnin yang kejam.
 PROG:80014c70	Kebangkitan Kembali Hisamitsu
-PROG:80014c84	Perintah kaisar mendelegasikan pemerintahan kepada shōgun dikeluarkan, tapi ditarik keesokan harinya, dan disebut Istana mungkin memberi perintah langsung kepada han-han.
+PROG:80014c84	Perintah kaisar menyerahkan pemerintahan kepada shōgun, tapi ditarik besoknya; Istana pun mungkin memberi perintah langsung ke han-han.
 PROG:80014cec	Perintah Delegasi Pemerintahan
 PROG:80014cfc	Shōgun Iemochi harus naik ke Kyōto dan menjelaskan cara serta tenggat jōi.
 PROG:80014d40	Shōgun Pergi ke Kyōto
@@ -170,7 +170,7 @@ PROG:80014ef4	Kaum sonnō-jōi Satsuma yang berkumpul untuk pemberontakan anti-k
 PROG:80014f3c	Peristiwa Teradaya
 PROG:80014f48	Kaum sonnō-jōi radikal mengandalkan kekuatan militer Satsuma, tapi Shimazu Hisamitsu justru condong ke keshogunan.
 PROG:80014fa4	Maksud Sejati Shimazu Hisamitsu
-PROG:80014fb4	Mendengar Shimazu Hisamitsu akan datang ke timur, shishi sonnō dari seluruh negeri berkumpul di Kyōto, berharap mengerahkan tentara di sekitar pasukan Satsuma.
+PROG:80014fb4	Mendengar Shimazu Hisamitsu akan ke timur, shishi sonnō dari seluruh negeri berkumpul di Kyōto, berharap mengerahkan tentara di sekitar Satsuma.
 PROG:8001501c	Para Shishi Bangkit
 PROG:80015030	Shimazu Hisamitsu dari Satsuma memimpin tentara ke timur untuk mendesak pembaruan keshogunan.
 PROG:8001506c	Hisamitsu Pergi ke Timur
@@ -178,31 +178,31 @@ PROG:80015080	Shimazu Hisamitsu menumpas shishi sonnō-jōi radikal yang berkump
 PROG:800150e0	Faksi Makin Kuat
 PROG:800150f4	Matsudaira Yoshinaga dan Hitotsubashi Yoshinobu, yang tersingkir dari politik karena Pembersihan Ansei, diberi jabatan penting keshogunan.
 PROG:80015148	Pembaruan Jabatan Keshogunan
-PROG:80015158	Shimazu Hisamitsu meminta Istana mengirim utusan ke Edo untuk memajukan persatuan Istana-Keshogunan, dan ia sendiri pergi ke Edo mengawalnya.
+PROG:80015158	Shimazu Hisamitsu meminta Istana mengirim utusan ke Edo demi persatuan Istana-Keshogunan; ia sendiri pergi ke Edo mengawalnya.
 PROG:800151b8	Rencana Persatuan Hisamitsu
 PROG:800151d0	Salah satu langkah persatuan yang diniatkan keshogunan berhasil.
 PROG:800151fc	Pernikahan Shōgun dengan Kazu
 PROG:80015210	Membatalkan perjanjian dan mengusir orang asing tak mungkin dilakukan; itu janji kosong demi pernikahan Putri Kazu.
 PROG:80015268	Janji Nekat Keshogunan
-PROG:8001527c	Keshogunan berjanji kepada Istana bahwa bila pernikahan Putri Kazu terwujud, ia akan membatalkan perjanjian asing dan menjalankan jōi dalam beberapa tahun.
+PROG:8001527c	Keshogunan berjanji bila pernikahan Putri Kazu terwujud, ia akan membatalkan perjanjian asing dan menjalankan jōi dalam beberapa tahun.
 PROG:800152e0	Janji Menjalankan Jōi
 PROG:800152f0	Sebagai syarat pernikahan, keshogunan akan berunding dengan Istana soal urusan dalam negeri penting: jalan bagi Istana merebut kekuasaan nyata.
 PROG:80015350	Nasihat Iwakura Tomomi
 PROG:80015360	Kaisar Kōmei menolaknya, karena adiknya, Putri Kazu, sudah bertunangan dengan Pangeran Arisugawa.
 PROG:800153a8	Kaisar Kōmei Menolak
-PROG:800153b8	Seiring gerakan sonnō-jōi makin ganas, satu-satunya jalan yang tersisa adalah mengajukan kebijakan bernuansa sonnō melalui persatuan Istana-Keshogunan.
+PROG:800153b8	Seiring gerakan sonnō-jōi makin ganas, satu-satunya jalan adalah kebijakan bernuansa sonnō lewat persatuan Istana-Keshogunan.
 PROG:8001540c	Tujuan Kebijakan Persatuan
 PROG:80015420	Pinjam wibawa Istana untuk memperkuat kekuasaan keshogunan, lalu bekerja sama dengan Istana.
 PROG:80015468	Pikiran Andō Nobumasa
 PROG:8001547c	Pernikahan Putri Kazu adalah pernikahan politik yang dengannya keshogunan mengendalikan Istana.
 PROG:800154b4	Pikiran Ii Naosuke
-PROG:800154c4	Kedudukannya makin genting, keshogunan menyiasati merebut kembali kekuasaan dengan menikahkan adik Kaisar Kōmei, Putri Kazu, dengan Shōgun Iemochi.
+PROG:800154c4	Kedudukannya genting, keshogunan menyiasati merebut kekuasaan dengan menikahkan adik Kaisar Kōmei, Putri Kazu, dengan Shōgun Iemochi.
 PROG:80015534	Pernikahan Putri Kazu
 PROG:80015540	Rencana Perluasan Maritim dikecam kaum shishi jōi sebagai pengecut, gerakan pemakzulan muncul di Chōshū, dan Nagai pun jatuh dari kekuasaan.
 PROG:8001559c	Pemakzulan Nagai Uta
-PROG:800155b0	Gagasan bahwa Istana dan keshogunan harus bersatu, mula-mula membuka negeri dan membangun kekuatan lewat dagang, lalu kelak menunjukkan kekuatan itu kepada dunia.
+PROG:800155b0	Gagasan bahwa Istana dan keshogunan harus bersatu: buka negeri dan bangun kekuatan lewat dagang, lalu menunjukkannya kepada dunia.
 PROG:80015614	Rencana Perluasan Maritim Chōshū
-PROG:80015628	"Perantaraan dalam urusan negara": kegiatan politik daimyō tozama dengan dukungan han mereka. Karena dilarang, ia tumbuh seiring merosotnya wibawa keshogunan.
+PROG:80015628	"Perantaraan urusan negara": kegiatan politik daimyō tozama dengan dukungan han. Dilarang, ia tumbuh seiring merosotnya wibawa keshogunan.
 PROG:800156a4	Perantaraan Makin Ramai
 PROG:800156b8	Setelah wafatnya Shimazu Nariakira, Shimazu Hisamitsu memegang kendali nyata Satsuma, dan akibatnya politik han itu berbalik ke sonnō jōi.
 PROG:8001571c	Satsuma Berbalik ke Sonnō Jōi
@@ -228,28 +228,28 @@ PROG:80015a6c	Lambungnya berlapis besi hitam, dan membawa 30 sampai 40 meriam ku
 PROG:80015aa8	Daya Tembak Kapal Hitam
 PROG:80015abc	Kapal besi dicat hitam, bersenjata puluhan meriam: benar-benar benteng di atas laut.
 PROG:80015b08	Kekuatan Kapal Hitam
-PROG:80015b14	Belanda telah memperingatkan kedatangan armada Amerika dan menyarankan perubahan politik luar negeri, tapi majelis keshogunan tak berbuat apa-apa.
+PROG:80015b14	Belanda memperingatkan kedatangan armada Amerika dan menyarankan perubahan politik luar negeri, tapi majelis keshogunan diam saja.
 PROG:80015b80	Kapal Hitam Sudah Diduga
 PROG:80015b94	Perry bertekad bulat agar surat Presiden diterima bagaimanapun caranya.
 PROG:80015bd4	Sikap Keras Perry
 PROG:80015be8	Magistrat Uraga pergi ke kapal bendera dan meminta mereka menuju Nagasaki, tapi tak ada tanda mereka mau mendengar sama sekali.
 PROG:80015c48	Magistrat Diabaikan
-PROG:80015c5c	Seperti pantun jenaka, "Jōkisen, pembelah tidur kami yang damai; baru empat cangkir, semalam tak berkedip," Kapal Hitam menimbulkan kegemparan besar.
+PROG:80015c5c	Seperti pantun jenaka, "Jōkisen, pembelah tidur damai kami; baru empat cangkir, semalam tak berkedip," Kapal Hitam menggemparkan.
 PROG:80015cd4	Empat Kapal Hitam
 PROG:80015ce0	Perry datang ke Uraga memimpin empat Kapal Hitam.
 PROG:80015d0c	Perry Tiba
 PROG:80015d18	Utusan Amerika pergi dengan tenang setelah menerima jawaban keshogunan, karena tugas mereka hanya memastikan maksudnya.
 PROG:80015d80	Peringatan akan Kemajuan Kekuatan Asing
-PROG:80015d90	Keshogunan mengumumkan tak akan memulai korespondensi atau perdagangan asing baru, tapi diam-diam merasa terancam Kapal Hitam di Uraga.
+PROG:80015d90	Keshogunan mengumumkan tak akan memulai korespondensi atau dagang asing baru, tapi diam-diam cemas akan Kapal Hitam di Uraga.
 PROG:80015df8	Keshogunan Menolak Dagang
 PROG:80015e0c	Tujuh tahun sebelum Perry, utusan Biddle telah datang ke Jepang untuk menjajaki dagang dengan Amerika.
 PROG:80015e54	Kunjungan Utusan Amerika
-PROG:80015e68	Menyebut nasihat Raja Belanda "campur tangan tak diminta", ia menyuarakan garis keras, bahkan hendak menghidupkan kembali perintah mengusir kapal asing.
+PROG:80015e68	Menyebut nasihat Raja Belanda "campur tangan tak diminta", ia bersuara keras, bahkan hendak menghidupkan lagi perintah mengusir kapal asing.
 PROG:80015ec8	Garis Keras Tokugawa Nariaki
 PROG:80015edc	Keshogunan tak berbuat apa-apa bahkan atas peringatan Belanda yang begitu baik.
 PROG:80015f18	Keshogunan yang Tak Berbuat Apa-apa
-PROG:80015f28	Belanda memperingatkan bahwa Britania, yang menang dalam Perang Candu, akan memanfaatkan momentumnya untuk mendesak Jepang membuka negeri.
+PROG:80015f28	Belanda memperingatkan bahwa Britania, pemenang Perang Candu, akan memanfaatkan momentum untuk mendesak Jepang membuka negeri.
 PROG:80015f80	Peringatan dari Belanda
-PROG:80015f94	Syarat-syarat tak setara ditambahkan pada perjanjian, seperti tarif merugikan atas impor dan ekspor serta yurisdiksi konsuler yang memberikan ekstrateritorialitas.
+PROG:80015f94	Syarat tak setara ditambahkan: tarif merugikan atas impor-ekspor serta yurisdiksi konsuler yang memberi ekstrateritorialitas.
 PROG:80015fe4	Syarat Tak Setara Ditambahkan
 PROG:80015ff8	Perjanjian Nanjing menjadikan Hong Kong jajahan Britania.\nSetelah memperoleh pangkalan depan, Britania pun segera maju ke Jepang.

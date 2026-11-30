@@ -18,7 +18,7 @@ PROG:80019370	Terdesak oleh desakan Harris, keshogunan membiarkannya masuk ke Ka
 PROG:800193c8	Harris Masuk Kastil Edo
 PROG:800193dc	Perundingan perjanjian dagang AS-Jepang dimulai antara Konsul Jenderal Amerika Harris dan keshogunan.
 PROG:80019424	Perundingan Perjanjian Dagang Dimulai
-PROG:80019438	Wafatnya Rōjū Abe Masahiro secara mendadak membuat Tokugawa Nariaki, Shimazu Nariakira, dan orang-orang dekatnya kurang berpengaruh dalam kebijakan keshogunan.
+PROG:80019438	Wafatnya Rōjū Abe Masahiro mendadak melemahkan pengaruh Tokugawa Nariaki, Shimazu Nariakira, dan orang dekatnya dalam kebijakan keshogunan.
 PROG:800194a8	Abe Masahiro Wafat Mendadak
 PROG:800194bc	Dengan menjadikan Hotta yang pro-buka negeri sebagai Rōjū, ia hendak melemahkan hubungan Abe dengan Tokugawa Nariaki dan para tuan tozama.
 PROG:80019530	Tujuan Ii Naosuke
@@ -42,7 +42,7 @@ PROG:800198a4	Dengan perjanjian Amerika, keshogunan tak bisa lagi menolak tuntut
 PROG:80019904	Kekuatan Asing Mendesak Perjanjian
 PROG:80019918	Selama perundingan, Amerika memberikan peralatan telegraf dan model lokomotif, secuil budaya Barat.
 PROG:80019974	Budaya Kekuatan Asing
-PROG:80019980	Perjanjian itu membuka Shimoda dan Hakodate, menyediakan perbekalan, menempatkan diplomat di Shimoda, dan memberikan status negara paling diuntungkan.
+PROG:80019980	Perjanjian itu membuka Shimoda dan Hakodate, menyediakan perbekalan, menempatkan diplomat, dan memberi status negara paling diuntungkan.
 PROG:800199e0	Isi Perjanjian
 PROG:800199f0	Sikap mengulur-ulur dan menolak memberi jawaban tegas dari keshogunan tak mempan pada Perry.
 PROG:80019a60	Keshogunan Mengulur Waktu
@@ -113,7 +113,7 @@ PROG:8001a670	Mengandalkan bantuan Prancis, keshogunan memulai Ekspedisi Chōsh�
 PROG:8001a6a8	Ekspedisi dengan Bantuan Prancis
 PROG:8001a6bc	Kaum konservatif mengambil pemerintahan Chōshū dan memerintahkan Kiheitai dibubarkan.
 PROG:8001a704	Pasukan Chōshū Dibubarkan
-PROG:8001a718	Untuk menunjukkan ketundukan, Chōshū harus menghukum tiga sesepuh rumah di balik Peristiwa Kinmon dan memindahkan Sanjō Sanetomi serta empat bangsawan lain ke Dazaifu.
+PROG:8001a718	Demi ketundukan, Chōshū harus menghukum tiga sesepuh Peristiwa Kinmon dan memindahkan Sanjō Sanetomi serta empat bangsawan.
 PROG:8001a790	Syarat bagi Chōshū
 PROG:8001a7a0	Pemerintahan konservatif Chōshū tunduk kepada keshogunan, mengakhiri ekspedisi Chōshū.
 PROG:8001a7f4	Ekspedisi Chōshū Berakhir
@@ -182,7 +182,7 @@ PROG:8001b470	Dengan nama perawat, keshogunan menyewa perempuan untuk melayani H
 PROG:8001b4e0	Tōjin Okichi
 PROG:8001b4ec	Pertahanan pesisir diperkuat dengan berani, tapi keluarga-keluarga tua di puncak dan kaum pembaru terbelah dalam.
 PROG:8001b534	Pembaruan di Mito
-PROG:8001b544	Di bawah sesepuh han Yoshida Tōyō, Tosa memodernkan diri dengan ilmu tembak Barat, pengecoran meriam, dan pembuatan kapal, serta meraih untung dari monopoli setempat.
+PROG:8001b544	Di bawah Yoshida Tōyō, Tosa memodernkan diri dengan ilmu tembak Barat, pengecoran meriam, dan pembuatan kapal, serta untung dari monopoli.
 PROG:8001b5bc	Pembaruan di Tosa
 PROG:8001b5cc	Satsuma membangun persenjataan, mengimpor budaya Barat, dan mulai menjalankan Shūseikan, pabrik modern perintis.
 PROG:8001b624	Pembaruan di Satsuma
@@ -208,7 +208,7 @@ PROG:8001b95c	Untuk menghadapi kekuatan militer asing yang besar, tujuannya memb
 PROG:8001b9b4	Langkah Keshogunan
 PROG:8001b9c4	Banyak rōnin radikal tampaknya bersembunyi di Izutsuya, toko perlengkapan jahit di Nakagyō.
 PROG:8001ba00	Rōnin Bersembunyi di Izutsuya
-PROG:8001ba14	Ada laporan bahwa seorang anggota bawahan Mimawarigumi, Ōsawa, merencanakan pengkhianatan bersama rōnin sonnō-jōi di penginapan Shimizu.
+PROG:8001ba14	Ada laporan bahwa bawahan Mimawarigumi, Ōsawa, merencanakan pengkhianatan bersama rōnin sonnō-jōi di penginapan Shimizu.
 PROG:8001ba70	Pengkhianat di Mimawarigumi
 PROG:8001ba80	Seorang anggota bawahan yang melarikan diri tampaknya lari ke Shimogyō.
 PROG:8001bab4	Anggota Melarikan Diri

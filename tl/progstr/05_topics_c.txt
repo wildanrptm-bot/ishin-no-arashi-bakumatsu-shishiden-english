@@ -2,7 +2,7 @@
 PROG:80016060	Perebutan Hong Kong
 PROG:8001606c	Perjanjian yang disepakati antara Qing Tiongkok dan Britania di akhir Perang Candu.
 PROG:800160a8	Perjanjian Nanking
-PROG:800160b4	Qing Tiongkok, yang dianggap perkasa, telah dikalahkan, sehingga orang-orang berwawasan menyerukan perlunya pertahanan pesisir terhadap kekuatan asing.
+PROG:800160b4	Qing Tiongkok yang dianggap perkasa telah dikalahkan, sehingga orang berwawasan menyerukan pertahanan pesisir terhadap kekuatan asing.
 PROG:80016108	Kekuatan Asing yang Menakutkan
 PROG:8001611c	Candu adalah obat mengerikan yang mengubah manusia menjadi bangkai hidup. Merebaknya pecandu adalah salah satu sebab Qing Tiongkok kalah.
 PROG:80016180	Dahsyatnya Candu
@@ -28,9 +28,9 @@ PROG:8001650c	Chōshū dan keempat negeri sepakat melarang serangan atas kapal a
 PROG:80016574	Perundingan Damai Selesai
 PROG:80016584	Chōshū kehilangan seluruh baterai utamanya dan kehilangan daya tempurnya.
 PROG:800165c4	Kekalahan Telak Chōshū
-PROG:800165d0	Inoue Kaoru dan kawan-kawan, yang belajar di Britania dari Chōshū, mendengar serangan itu dan pulang, tapi perundingan mereka mencegah perang sia-sia.
+PROG:800165d0	Inoue Kaoru dan kawan-kawan yang belajar di Britania mendengar serangan itu dan pulang, tapi perundingan mereka mencegah perang sia-sia.
 PROG:80016640	Perundingan Gencatan Inoue Kaoru
-PROG:80016654	Keshogunan bukan hanya tak berdaya menghadapi armada sekutu; sebagian penasihat bahkan melihatnya sebagai kesempatan menghukum Chōshū yang anti-keshogunan.
+PROG:80016654	Keshogunan tak berdaya menghadapi armada sekutu; sebagian penasihat bahkan melihatnya sebagai kesempatan menghukum Chōshū.
 PROG:800166c0	Tanggapan Memalukan Keshogunan
 PROG:800166d4	Kekuatan harus dipakai untuk menghukum para perusuh dan menunjukkan kekuatan bangsa beradab.
 PROG:80016724	Pandangan Menteri Britania
@@ -68,7 +68,7 @@ PROG:80016d74	Pada tanggal jōi yang disepakati keshogunan dan Istana, Chōshū 
 PROG:80016dd8	Chōshū Menjalankan Jōi
 PROG:80016dec	Melalui bujukan Shōgun Yoshinobu, sanksi kaisar untuk membuka Hyōgo diberikan.
 PROG:80016e20	Sanksi Hyōgo Diberikan
-PROG:80016e34	Mereka berusaha menghalangi sanksi pembukaan Hyōgo, dengan tujuan mengalahkan kebijakan Tokugawa Yoshinobu yang memperkuat kekuasaan shōgun.
+PROG:80016e34	Mereka berusaha menghalangi sanksi pembukaan Hyōgo, demi mengalahkan kebijakan Yoshinobu yang memperkuat kekuasaan shōgun.
 PROG:80016e84	Tujuan Pihak Anti-Keshogunan
 PROG:80016e94	Ketika keshogunan memperoleh sanksi untuk perjanjian, Istana menegaskan tak akan membiarkan Hyōgo dibuka.
 PROG:80016edc	Maksud Istana
@@ -94,7 +94,7 @@ PROG:80017258	Menteri Britania, Parkes, mengunjungi Satsuma, dan hubungan Satsum
 PROG:800172a4	Parkes Mengunjungi Satsuma
 PROG:800172b8	Terbitan itu mengecam keshogunan dengan jelas, tapi tak ada penindasan atau penyitaan menyusul.
 PROG:8001730c	Tak Ada Tanggapan atas Politik Inggris
-PROG:80017320	Faksi Oguri, yang memegang tampuk pemerintahan, berencana menaklukkan Chōshū, lalu menghancurkan Satsuma dan lainnya, dan membangun otokrasi Tokugawa.
+PROG:80017320	Faksi Oguri, pemegang pemerintahan, berencana menaklukkan Chōshū, lalu Satsuma dan lainnya, dan membangun otokrasi Tokugawa.
 PROG:80017390	Rencana Oguri Menghancurkan Han
 PROG:800173a4	Satow dari kedutaan Britania menerbitkan buku yang merangkum persoalan politik Jepang.
 PROG:800173e8	Politik Inggris Satow
@@ -116,11 +116,11 @@ PROG:800176c8	Hitotsubashi Yoshinobu mendesak Istana melihat bahaya yang menganc
 PROG:80017710	Sanksi Perjanjian Diberikan
 PROG:80017720	Hitotsubashi Yoshinobu bersusah payah mencegah Shōgun Iemochi mengundurkan diri.
 PROG:80017760	Mendesak Shōgun Agar Tak Mundur
-PROG:80017774	Setelah Istana memerintahkan para Rōjū mundur, perdebatan berkobar di keshogunan dan Shōgun Iemochi menawarkan pengunduran diri.
+PROG:80017774	Setelah Istana memerintahkan Rōjū mundur, perdebatan berkobar di keshogunan dan Shōgun Iemochi menawarkan mundur.
 PROG:800177d0	Pengunduran Diri Shōgun Iemochi
 PROG:800177e4	Hitotsubashi Yoshinobu membuat para Rōjū garis keras yang menghalanginya diberhentikan atas perintah Istana.
 PROG:80017838	Pembersihan Rōjū Garis Keras
-PROG:8001784c	Hitotsubashi Yoshinobu membuat para menteri empat negeri memperpanjang tenggat, sementara mendesak shōgun pergi ke Kyōto untuk sanksi.
+PROG:8001784c	Hitotsubashi Yoshinobu membuat menteri empat negeri memperpanjang tenggat, sambil mendesak shōgun ke Kyōto untuk sanksi.
 PROG:800178b8	Penundaan dan Perjalanan Shōgun
 PROG:800178cc	Hanya dia yang menahan para penasihat garis keras Edo, membujuk Istana, dan menyelesaikan persoalan Hyōgo.
 PROG:80017920	Jasa Hitotsubashi Yoshinobu
@@ -130,17 +130,17 @@ PROG:800179a0	Kebijakan pemerintah Britania adalah membuat Jepang membayar ganti
 PROG:800179fc	Kebijakan Pemerintah Britania
 PROG:80017a10	Parkes memangku jabatan menteri Britania untuk Jepang.
 PROG:80017a3c	Menteri Parkes Tiba
-PROG:80017a50	Menilai utusan itu melampaui wewenangnya dan kesepakatan itu melanggar persahabatan dengan Prancis, keshogunan membatalkannya bersama menteri Prancis.
+PROG:80017a50	Menilai utusan itu melampaui wewenang dan melanggar persahabatan dengan Prancis, keshogunan membatalkannya bersama menteri Prancis.
 PROG:80017ac4	Konvensi Paris Dibatalkan
-PROG:80017ad0	Sekembalinya, utusan untuk Prancis mendesak pengiriman menteri ke luar negeri, penguatan angkatan darat dan laut, serta pengembangan industri demi negeri yang makmur.
+PROG:80017ad0	Sekembalinya, utusan untuk Prancis mendesak pengiriman menteri ke luar negeri, penguatan angkatan darat-laut, dan pengembangan industri.
 PROG:80017b34	Memorial Utusan
-PROG:80017b44	Utusan ke Prancis menandatangani kesepakatan soal pembayaran ganti rugi, lalu lintas aman Selat Shimonoseki, tarif impor lebih rendah, dan lain-lain.
+PROG:80017b44	Utusan ke Prancis menandatangani kesepakatan soal ganti rugi, lalu lintas aman Selat Shimonoseki, tarif impor lebih rendah, dan lain-lain.
 PROG:80017ba4	Kesepakatan Ditandatangani
 PROG:80017bb8	Utusan yang dikirim ke Prancis tak mungkin memperoleh persetujuan atas tuntutan seperti menutup Yokohama; harapan itu sia-sia.
 PROG:80017c18	Perundingan Penutupan Yokohama
 PROG:80017c28	Untuk menyelesaikan tewasnya orang Prancis dan pengeboman Shimonoseki, keshogunan mengirim utusan ke Prancis.
 PROG:80017c78	Perundingan Ganti Rugi dengan Prancis
-PROG:80017c8c	Perang saudara Chōshū antara konservatif dan kaum pembaru berakhir dengan kemenangan telak kaum pembaru Takasugi Shinsaku, yang mengambil alih han.
+PROG:80017c8c	Perang saudara Chōshū antara konservatif dan pembaru berakhir dengan kemenangan telak Takasugi Shinsaku, yang mengambil alih han.
 PROG:80017cec	Kaum Pembaru Mengambil Kekuasaan
 PROG:80017d00	Takasugi Shinsaku dan kawan-kawan memimpin pasukan dari rakyat biasa memberontak melawan kantor han konservatif.
 PROG:80017d54	Takasugi Shinsaku Bangkit
@@ -162,7 +162,7 @@ PROG:80018010	Tokugawa Iemochi, didukung faksi Nanki, menjadi shōgun.
 PROG:80018038	Iemochi Menjadi Shōgun
 PROG:8001804c	Maklumat dikeluarkan kepada keshogunan dan Mito agar menjalankan pemerintahan dengan berunding bersama Tiga Rumah dan para daimyō.
 PROG:800180a0	Buah Serangan Balik
-PROG:800180b4	Mereka mengupayakan agar Istana memerintahkan keshogunan memberhentikan Tairō Ii Naosuke, mencabut hukuman Tiga Rumah, dan membuka kembali pembahasan pewaris.
+PROG:800180b4	Mereka mengupayakan Istana memerintahkan keshogunan memecat Tairō Ii Naosuke, mencabut hukuman Tiga Rumah, dan membahas pewaris.
 PROG:80018118	Faksi Hitotsubashi Membalas
 PROG:8001812c	Untuk memperkuat kekuasaan shōgun, Ii Naosuke memensiunkan atau mengurung para daimyō faksi Hitotsubashi yang menjadi saingannya.
 PROG:80018184	Faksi Hitotsubashi Dihukum
@@ -170,18 +170,18 @@ PROG:80018198	Ii Naosuke menurunkan jabatan, satu per satu, orang-orang faksi Hi
 PROG:800181e0	Orang-orang Hitotsubashi Diturunkan
 PROG:800181f4	Melalui intrik faksi Nanki, diumumkan bahwa Tokugawa Yoshitomi akan menjadi pewaris shōgun.
 PROG:80018230	Persoalan Pewaris Selesai
-PROG:80018244	Hashimoto Sanai dan kawan-kawan melobi Istana agar mengeluarkan maklumat yang menguntungkan faksi Hitotsubashi, tapi faksi Nanki menghalangi dan mereka gagal.
+PROG:80018244	Hashimoto Sanai dan kawan-kawan melobi Istana agar mengeluarkan maklumat untuk faksi Hitotsubashi, tapi faksi Nanki menghalangi; mereka gagal.
 PROG:8001829c	Lobi Hitotsubashi Gagal
-PROG:800182b0	Kaum konservatif seperti Ii Naosuke dan para daimyō fudai berpendapat pewaris seharusnya yang sedarah terdekat dengan shōgun, dan mendukung Tokugawa Iemochi.
+PROG:800182b0	Kaum konservatif seperti Ii Naosuke dan daimyō fudai menilai pewaris harus yang sedarah terdekat, dan mendukung Tokugawa Iemochi.
 PROG:80018310	Tujuan Faksi Nanki
-PROG:80018320	Matsudaira Yoshinaga dan lain-lain mendukung Hitotsubashi Yoshinobu: di masa tak tenang mereka menginginkan tuan yang cakap, bukan yang sedarah terdekat.
+PROG:80018320	Matsudaira Yoshinaga dan lain-lain mendukung Hitotsubashi Yoshinobu: di masa tak tenang mereka ingin tuan cakap, bukan sedarah terdekat.
 PROG:8001837c	Tujuan Faksi Hitotsubashi
 PROG:8001838c	Tokugawa Iesada berbadan lemah, bahkan tak bisa duduk dengan pantas, dan tak ada harapan memperoleh keturunan.
 PROG:800183d0	Kegelisahan atas Shōgun Iesada
 PROG:800183e4	Shōgun saat ini, Iesada, berbadan lemah, sehingga persoalan pewaris muncul saat ia masih menjabat.
 PROG:80018430	Massa menari di jalanan sambil berseru "Ee ja nai ka" menyebar di seluruh negeri.
 PROG:80018474	Ee ja nai ka
-PROG:80018484	Tokugawa Yoshinobu menunjukkan kepada para menteri asing bahwa shōgun memegang kekuasaan pemerintahan atas Jepang dan mengumumkan pembukaan Hyōgo.
+PROG:80018484	Tokugawa Yoshinobu menunjukkan kepada menteri asing bahwa shōgun memegang kekuasaan atas Jepang dan mengumumkan pembukaan Hyōgo.
 PROG:800184e0	Bertemu Para Menteri Asing
 PROG:800184f4	Pembaruan Yoshinobu memperkuat kekuasaan shōgun, ancaman besar bagi faksi anti-keshogunan.
 PROG:80018548	Kekuasaan Keshogunan Diperkuat
@@ -209,7 +209,7 @@ PROG:80018918	Setelah perjanjian dagang dengan Amerika, perjanjian dengan kekuat
 PROG:80018958	Perjanjian dengan Negeri Lain
 PROG:8001896c	Kampaku Kujō, pusat faksi pro-keshogunan di Istana, dipaksa mundur oleh intrik faksi sonnō-jōi.
 PROG:800189c0	Kampanye Menyingkirkan Kampaku Kujō
-PROG:800189d4	Menanggapi maklumat itu, salah satu dari Tiga Rumah atau Tairō diperintahkan ke Kyōto, tapi dengan alasan tahanan rumah dan urusan mendesak, keshogunan mengirim seorang Rōjū.
+PROG:800189d4	Menanggapi maklumat itu, salah satu Tiga Rumah atau Tairō diminta ke Kyōto, tapi karena tahanan rumah dan urusan mendesak, keshogunan mengirim Rōjū.
 PROG:80018a34	Keshogunan Diperintahkan ke Kyōto
 PROG:80018a48	Kaisar Kōmei murka mendengar perjanjian telah ditandatangani, dan mengeluarkan maklumat yang memutuskan jōi.
 PROG:80018aa0	Kaisar Murka atas Penandatanganan
@@ -219,17 +219,17 @@ PROG:80018b28	Dibanding perjanjian Qing Tiongkok, dengan ekspor candu dan pembat
 PROG:80018b88	Perjanjian Tak Setara di Tiongkok
 PROG:80018b9c	Perjanjian itu tak setara: Jepang tak punya otonomi tarif dan harus menerima yurisdiksi konsuler serta permukiman asing.
 PROG:80018bf0	Perjanjian Tak Setara
-PROG:80018c00	Perjanjian ditandatangani yang mengizinkan perdagangan bebas, membuka Kanagawa, Nagasaki, dan pelabuhan lain, serta Edo dan Ōsaka untuk berdagang, dan menetapkan tarif.
+PROG:80018c00	Perjanjian ditandatangani: perdagangan bebas, pembukaan Kanagawa, Nagasaki, dan pelabuhan lain, serta Edo dan Ōsaka untuk berdagang, plus tarif.
 PROG:80018c60	Isi Perjanjian Dagang
-PROG:80018c70	Harris memperingatkan keshogunan bahwa Britania dan Prancis, yang menang atas Tiongkok, akan mengirim armada angkuh mereka untuk memaksa penandatanganan.
+PROG:80018c70	Harris memperingatkan bahwa Britania dan Prancis, pemenang atas Tiongkok, akan mengirim armada angkuh untuk memaksa penandatanganan.
 PROG:80018ce8	Peringatan Harris
 PROG:80018cf8	Akhirnya, Ii Naosuke memutuskan sendiri menandatangani perjanjian dagang dengan Amerika tanpa menunggu sanksi.
 PROG:80018d4c	Perjanjian Dagang Ditandatangani
 PROG:80018d60	Meski keshogunan membujuk, sanksi untuk perjanjian ditolak: di baliknya, Tokugawa Nariaki dan faksi jōi yang bekerja.
 PROG:80018dc0	Kaisar Menolak Perjanjian
-PROG:80018dd4	Qing Tiongkok juga mengalami gerakan jōi, Pemberontakan Taiping, tapi pemerintahnya dengan mudah menumpasnya dengan bantuan kekuatan asing.
+PROG:80018dd4	Qing Tiongkok juga mengalami gerakan jōi, Pemberontakan Taiping, tapi pemerintahnya mudah menumpasnya dengan bantuan asing.
 PROG:80018e40	Pemberontakan Taiping
-PROG:80018e50	Tokugawa Nariaki, Umeda Unpin yang berilmu Konfusianisme, Yanagawa Seigan, dan lain-lain menanamkan paham jōi pada para bangsawan istana dan memenangkan mereka.
+PROG:80018e50	Tokugawa Nariaki, Umeda Unpin, Yanagawa Seigan, dan lain-lain menanamkan paham jōi pada bangsawan istana dan memenangkan mereka.
 PROG:80018ea4	Intrik Tokugawa Nariaki
 PROG:80018eb8	Sebagian besar penghuni Istana adalah pendukung jōi yang berkata "Menerima tuntutan asing adalah aib bagi tanah dewa" dan "Mereka harus diusir".
 PROG:80018f18	Bangsawan Istana Kebanyakan Jōi
@@ -237,4 +237,4 @@ PROG:80018f28	Kaisar Kōmei membenci orang asing dan tak tahan mereka mendekati 
 PROG:80018f70	Pandangan Jōi Garis Keras Kaisar
 PROG:80018f84	Uang suap yang disiapkan keshogunan ditawarkan kepada Kaisar, para sesepuh, Kampaku, dan Buke Tensō, tapi tak ada yang menerimanya.
 PROG:80018fe4	Intrik untuk Sanksi Perjanjian
-PROG:80018ff8	Lobi keshogunan untuk sanksi perjanjian gagal, menemui perlawanan tak terduga sengit dari para bangsawan istana yang dihasut kekuatan anti-keshogunan.
+PROG:80018ff8	Lobi keshogunan untuk sanksi perjanjian gagal, menemui perlawanan sengit bangsawan istana yang dihasut kekuatan anti-keshogunan.

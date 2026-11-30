@@ -43,7 +43,7 @@ PROG:8003c3e8	Muat
 PROG:8003c3f0	Simpan
 PROG:8003c3f8	data
 PROG:8003c40c	 %d. %s  %4d/%2d/%2d
-PROG:8003c428	 %d. Simpanan Baru
+PROG:8003c428	 %d. Simpanan
 PROG:8003c454	 %d. Tanpa Data
 PROG:8003c46c	{M0} Pilih  {M3} Kembali ke Menu
 PROG:8003c48c	Timpa data?

@@ -327,7 +327,7 @@ PERS:8016289c	Buka
 PERS:801628a4	Jōi
 PERS:801628ac	Sonnō
 PERS:801628b4	Sabaku
-PERS:801628bc	%s milik %s berubah menjadi {B}%s{B}!\n
+PERS:801628bc	%s milik %s kini {B}%s{B}!\n
 PERS:801628d8	%s kini %s %s.\n
 PERS:801628ec	Lewat
 PERS:801628f4	Kartu di Tangan
