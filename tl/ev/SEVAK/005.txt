@@ -1,648 +1,648 @@
 @0
-There won't be many more chances to leave Tosa openly like this. I might as well take my time and see the provinces during the year before the deadline.
+Tak akan banyak lagi kesempatan meninggalkan Tosa secara terbuka seperti ini. Sebaiknya kunikmati waktu dan melihat-lihat provinsi selama setahun sebelum tenggat.
 
 @1
-On the road to Kōchi in Tosa\nDeadline: 30th of the 12th month, 1859
+Di jalan menuju Kōchi, Tosa\nTenggat: 30 bulan 12, 1859
 
 @2
-See the provinces and broaden my outlook
+Melihat provinsi dan memperluas wawasan
 
 @3
-Damn... I have to get back to Tosa.
+Sial... aku harus kembali ke Tosa.
 
 @4
-Pardon me.
+Permisi.
 
 @6
-Forgive me, but... are you not Sakamoto-dono of Tosa?
+Maaf, tapi... bukankah kau Sakamoto-dono dari Tosa?
 
 @7
-"Indeed I am"\n"You have the wrong man"
+"Benar, aku"\n"Kau salah orang"
 
 @8
-Indeed I am. And you are?
+Benar, aku. Dan kau?
 
 @9
-I am Sumiya Toranosuke, a retainer of Mito Domain.
+Aku Sumiya Toranosuke, pengikut Han Mito.
 
 @10
-You're mistaken.
+Kau keliru.
 
 @11
-Ha ha ha, do not be alarmed. I mean you no harm. I am Sumiya Toranosuke, a retainer of Mito Domain.
+Ha ha ha, jangan khawatir. Aku tak berniat jahat. Aku Sumiya Toranosuke, pengikut Han Mito.
 
 @12
-Then I beg your pardon. Yes, I am indeed Sakamoto.
+Kalau begitu maafkan aku. Ya, aku memang Sakamoto.
 
 @13
-Is something the matter?
+Ada perlu apa?
 
 @14
-I too am heading for the western provinces, and before leaving Edo I heard of you from Takechi-dono.
+Aku pun menuju provinsi barat, dan sebelum meninggalkan Edo kudengar tentangmu dari Takechi-dono.
 
 @15
-You know Hanpeita?
+Kau kenal Hanpeita?
 
 @16
-Yes. I thought that travelling with Sakamoto-dono, said to be the finest of the Chiba pupils, would make the road safe, so I called out to you.
+Ya. Kupikir bepergian bersama Sakamoto-dono, yang disebut murid terbaik Chiba, akan membuat jalan lebih aman, jadi aku menyapamu.
 
 @17
-You think too highly of me. I might wander off the road here and there, you know.
+Kau menilaiku terlalu tinggi. Aku bisa saja menyimpang dari jalan sana-sini, tahu.
 
 @18
-I do not mind. What do you say? They do say a traveller is best with a companion...
+Tak mengapa. Bagaimana? Kata orang, musafir paling baik bila berteman...
 
 @19
-Go with him\nDecline
+Ikut dengannya\nTolak
 
 @20
-That would be fine.
+Tak masalah.
 
 @21
-Travelling alone is training too.
+Bepergian sendiri pun bagian dari latihan.
 
 @22
-I see. Then perhaps we shall meet again.
+Begitu. Kalau begitu semoga kita bertemu lagi.
 
 @23
-Halt, halt!
+Berhenti, berhenti!
 
 @24
-A brawl?
+Keributan?
 
 @25
-W-who are you people?
+S-siapa kalian?
 
 @26
-That man is...
+Orang itu adalah...
 
 @27
-You must be Sumiya Toranosuke of Mito.
+Kau pasti Sumiya Toranosuke dari Mito.
 
 @28
-We have come for your life.
+Kami datang untuk nyawamu.
 
 @29
-W-what are you doing! Stop!
+A-apa yang kalian lakukan! Hentikan!
 
 @30
-Dangerous business.
+Urusan berbahaya.
 
 @31
-Help him\nStay away
+Tolong dia\nJauhkan diri
 
 @33
-"A gentleman avoids danger"... that's the way.
+"Orang mulia menjauhi bahaya"... begitulah caranya.
 
 @34
-Who are you?! If you interfere, we will cut you down too!
+Kau siapa?! Kalau ikut campur, kami tebas kau juga!
 
 @35
-Take them on\nIntimidate them
+Lawan mereka\nTakuti mereka
 
 @36
-...Let me show you which of us gets cut.
+...Biar kutunjukkan siapa di antara kita yang tertebas.
 
 @37
-Die!
+Mati kau!
 
 @38
-Sumiya-san! ...He's gone.
+Sumiya-san! ...Ia pergi.
 
 @39
-Are you all right?
+Kau tak apa-apa?
 
 @40
-You are the man I took you for. I thank you for your help.
+Kau memang orang yang kuduga. Terima kasih atas bantuanmu.
 
 @41
-Damn, my own life is in danger too!
+Sial, nyawaku sendiri pun terancam!
 
 @43
-We have done what we came for. Leave him.
+Urusan kita sudah selesai. Tinggalkan dia.
 
 @44
-Sumiya-san! Our best move here is to run!
+Sumiya-san! Langkah terbaik kita sekarang lari!
 
 @45
-Understood!
+Mengerti!
 
 @46
-Hey, they're running!
+Hei, mereka lari!
 
 @47
-Halt!
+Hentikan!
 
 @48
-*pant* *pant*...
+*hah* *hah*...
 
 @49
-Somehow we shook them off.
+Entah bagaimana kita lolos dari mereka.
 
 @50
-That was a close call. I have put you to trouble.
+Hampir celaka. Aku merepotkanmu.
 
 @51
-Cut me down? Do you know who I am? Sakamoto Ryōma, head pupil of the Chiba Dōjō.
+Tebas aku? Kau tahu siapa aku? Sakamoto Ryōma, murid utama Dōjō Chiba.
 
 @52
-...Sakamoto of the Hokushin Ittō-ryū!
+...Sakamoto dari Hokushin Ittō-ryū!
 
 @53
-Tch, fall back!
+Cih, mundur!
 
 @54
-Pathetic.
+Menyedihkan.
 
 @55
-You have saved me...
+Kau telah menyelamatkanku...
 
 @56
-Who were those fellows?
+Siapa orang-orang tadi?
 
 @57
-Probably... Ii's private men.
+Mungkin... orang-orang pribadi Ii.
 
 @58
-The Tairō's?
+Milik Tairō?
 
 @59
-Yes. We Mito jōi men are a thorn in his side.
+Ya. Kami, kaum jōi Mito, menjadi duri dalam dagingnya.
 
 @60
-You've got yourself a fearsome enemy.
+Kau mendapat musuh yang menakutkan.
 
 @61
-We will not take this lying down. I mean to go west, make contact with sonnō jōi men of Chōshū, Tosa and Satsuma, and give Ii a nasty surprise.
+Kami tak akan diam saja. Aku hendak ke barat, menjalin hubungan dengan kaum sonnō jōi Chōshū, Tosa, dan Satsuma, lalu memberi Ii kejutan yang tak menyenangkan.
 
 @62
-"An interesting fellow. I'll take him to Tosa"\n"A dangerous fellow. Best keep away"
+"Orang menarik. Akan kubawa ke Tosa"\n"Orang berbahaya. Sebaiknya menjauh"
 
 @63
-Interesting! Why not come to Tosa with me?
+Menarik! Kenapa tak ikut ke Tosa denganku?
 
 @64
-Nothing would please me more. I shall go with you.
+Tak ada yang lebih kuharapkan. Aku ikut.
 
 @65
-You'd do better to give up such dangerous business.
+Sebaiknya kau hentikan urusan berbahaya itu.
 
 @66
-What are you saying?! What can a man who cares for his country achieve if he holds his own life dear?! It seems I misjudged you. Good day!
+Apa katamu?! Apa yang bisa dicapai orang yang menyayangi nyawanya sendiri?! Rupanya aku salah menilaimu. Selamat tinggal!
 
 @67
-A hot-blooded fellow...
+Orang berdarah panas...
 
 @68
-Sakamoto-dono, I am sorry to ask, but would you stop at Fushimi in Kyōto?
+Sakamoto-dono, maaf menanyakan ini, tapi maukah kau singgah di Fushimi, Kyōto?
 
 @69
 Fushimi?
 
 @70
-Yes. There is an inn there called the Teradaya. It is a place every sonnō-jōi patriot who travels the country is sure to stop at.
+Ya. Di sana ada penginapan bernama Teradaya. Tempat itu pasti disinggahi setiap patriot sonnō-jōi yang berkelana di negeri ini.
 
 @71
-Welcome. Oh, Sumiya-han!
+Selamat datang. Oh, Sumiya-han!
 
 @72
-Ah, Otose-dono, are you well?
+Ah, Otose-dono, apa kau sehat?
 
 @73
-Very well, thank you. ...Oh, what a handsome man.
+Baik-baik saja, terima kasih. ...Oh, tampan sekali orang ini.
 
 @74
-Me?
+Aku?
 
 @75
-Hee hee. When you come to Kyōto, please do stop at the Teradaya in Fushimi.
+Hee hee. Kalau kau ke Kyōto, singgahlah di Teradaya di Fushimi.
 
 @76
-Oh, yes. Sumiya-han, your companion is waiting.
+Oh, ya. Sumiya-han, temanmu sudah menunggu.
 
 @77
-Ah, he's here!
+Ah, ia sudah datang!
 
 @78
-Sumiya-dono, you are late.
+Sumiya-dono, kau terlambat.
 
 @79
-Forgive me. How did it go on your side?
+Maafkan aku. Bagaimana hasil di sisimu?
 
 @80
-...And who might this gentleman be?
+...Dan siapa gerangan orang ini?
 
 @81
-Forgive me, I forgot to introduce you. This is Sakamoto-dono of Tosa, who guarded me on the road.
+Maaf, aku lupa memperkenalkan. Ini Sakamoto-dono dari Tosa, yang menjagaku di jalan.
 
 @82
-Well, well. I am Ōgo Itsuzō, a retainer of Mito Domain. Tosa is a land of many loyalists, is it not?
+Wah, wah. Aku Ōgo Itsuzō, pengikut Han Mito. Tosa negeri yang banyak loyalisnya, bukan?
 
 @83
-Ōgo-dono. Is the item safe?
+Ōgo-dono. Apakah barangnya aman?
 
 @84
-Yes, it is.
+Ya, aman.
 
 @85
-"What item?"\n"If it's a secret, I'll stay out of it"
+"Barang apa?"\n"Kalau rahasia, aku tak ikut campur"
 
 @86
-What item?
+Barang apa?
 
 @88
-It is all right. This man can be trusted.
+Tak apa. Orang ini bisa dipercaya.
 
 @89
-I see... then I shall tell you.
+Begitu... kalau begitu akan kuceritakan.
 
 @90
-...Maybe I should leave you to it.
+...Mungkin sebaiknya kubiarkan kalian berdua.
 
 @91
-No, you are no stranger to us now. Please listen.
+Tidak, kau bukan orang asing bagi kami sekarang. Silakan dengar.
 
 @92
-The item is this: an imperial edict.
+Barangnya ini: maklumat kaisar.
 
 @93
-"An imperial edict??"\n"What does it say?"
+"Maklumat kaisar??"\n"Apa isinya?"
 
 @94
-An imperial edict??
+Maklumat kaisar??
 
 @95
-A letter from His Majesty the Emperor himself.
+Surat dari Yang Mulia Kaisar sendiri.
 
 @96
-Well! And what does it say?
+Wah! Dan apa isinya?
 
 @97
-You know, I trust, that the shogunate forced through the treaties without imperial sanction?
+Kau tentu tahu keshogunan memaksakan perjanjian tanpa sanksi kaisar?
 
 @99
-Yes. I heard something of the kind.
+Ya. Aku mendengar sesuatu semacam itu.
 
 @100
-Not a word.
+Tidak sepatah pun.
 
 @101
-...Well, never mind.
+...Yah, sudahlah.
 
 @102
-Furthermore, Tairō Ii placed the lords of Mito, Owari and Echizen, who had strongly opposed the treaties, under house arrest.
+Lebih jauh, Tairō Ii menahan di rumah para tuan Mito, Owari, dan Echizen, yang keras menentang perjanjian.
 
 @103
-Those who were punished are daimyō of the so-called Hitotsubashi faction. Lord Yōdō of Tosa belongs to it too, so he cannot rest easy either.
+Yang dihukum adalah para daimyō yang disebut faksi Hitotsubashi. Tuan Yōdō dari Tosa pun termasuk di dalamnya, jadi ia pun tak bisa tenang.
 
 @104
-"The Hitotsubashi faction?"\n"I see"
+"Faksi Hitotsubashi?"\n"Begitu"
 
 @105
-What's this "Hitotsubashi faction"?
+Apa itu "faksi Hitotsubashi"?
 
 @106
-Daimyō and shishi who campaigned to make the wise Lord Hitotsubashi Yoshinobu the next shōgun.
+Para daimyō dan shishi yang mengkampanyekan agar Tuan Hitotsubashi Yoshinobu yang bijak menjadi shōgun berikutnya.
 
 @107
-But Ii has already decided on his own that the shōgun will be Lord Iemochi of Kishū.
+Tapi Ii sudah memutuskan sendiri bahwa shōgun adalah Tuan Iemochi dari Kishū.
 
 @109
-The Emperor was displeased by the shogunate's tyranny and issued an edict condemning it.
+Kaisar tak senang atas kesewenangan keshogunan dan mengeluarkan maklumat yang mengecamnya.
 
 @110
-But why would such a grand thing end up with you?
+Tapi kenapa barang sebesar itu sampai ada padamu?
 
 @111
-In fact an edict identical to the one addressed to the shogunate was also delivered to our Mito Domain.
+Sebenarnya maklumat yang sama dengan yang ditujukan kepada keshogunan juga dikirim ke Han Mito kami.
 
 @112
-We are working to convey His Majesty's will to every domain and rally the forces against Ii.
+Kami bekerja menyampaikan kehendak Yang Mulia ke setiap han dan menggalang kekuatan melawan Ii.
 
 @113
-"..."\n"What are the prospects?"
+"..."\n"Bagaimana peluangnya?"
 
 @115
-What are the prospects?
+Bagaimana peluangnya?
 
 @116
-The most promising is Chōshū, where the jōi faction recently took real power.
+Yang paling menjanjikan adalah Chōshū, tempat faksi jōi baru saja merebut kekuasaan nyata.
 
 @117
-Then Satsuma, the greatest domain in the west. The loss of Lord Shimazu Nariakira, called the hero of the age, was a heavy blow, but the jōi faction there is as strong as ever.
+Lalu Satsuma, han terbesar di barat. Hilangnya Tuan Shimazu Nariakira, yang disebut pahlawan zaman ini, sangat berat, tapi faksi jōi di sana tetap kuat.
 
 @118
-And your own Tosa. They say Lord Yōdō, of the Hitotsubashi faction, is an enlightened ruler, gifted in martial arts, learning and courage.
+Dan Tosa-mu sendiri. Kata orang Tuan Yōdō, dari faksi Hitotsubashi, penguasa tercerahkan, berbakat dalam ilmu bela diri, ilmu, dan keberanian.
 
 @119
-That lord, eh?
+Tuan itu, ya?
 
 @120
-If we answer in concert with the loyalist shishi of Satsuma, Chōshū and Tosa, even the shogunate will find us hard to ignore.
+Bila kita menjawab bersama kaum shishi loyalis Satsuma, Chōshū, dan Tosa, bahkan keshogunan akan sulit mengabaikan kita.
 
 @121
-"Exactly"\n"That's naive"
+"Tepat"\n"Itu naif"
 
 @122
-A grand tale, I like it! I'm starting to enjoy this!
+Kisah yang hebat, aku suka! Aku mulai menikmati ini!
 
 @123
-Naive, so naive...
+Naif, naif sekali...
 
 @124
-What?!
+Apa?!
 
 @125
-From what you say, Ii is a man who ignores even the Emperor's wishes. He won't change his mind over a thing like this.
+Dari ceritamu, Ii orang yang mengabaikan bahkan kehendak Kaisar. Ia tak akan berubah pikiran karena hal seperti ini.
 
 @126
-Then... I will cut Ii down, though it cost me my life!
+Kalau begitu... akan kutabas Ii, walau nyawaku taruhannya!
 
 @127
-Dangerous talk.
+Ucapan berbahaya.
 
 @128
-Be that as it may, I intend to do all that can be done.
+Meski begitu, aku berniat melakukan segala yang bisa dilakukan.
 
 @129
-I will go to Tosa with Sakamoto-dono.
+Aku akan pergi ke Tosa bersama Sakamoto-dono.
 
 @130
-Then I shall go to Chōshū.
+Kalau begitu aku ke Chōshū.
 
 @131
-Welcome. ...Oh, what a handsome man.
+Selamat datang. ...Oh, tampan sekali orang ini.
 
 @133
-Hee hee. "Washi", is it? Are you from the western provinces?
+Hee hee. "Washi", begitu? Kau dari provinsi barat, ya?
 
 @134
-From Tosa...
+Dari Tosa...
 
 @135
-Tosa, then. You must be a loyalist.
+Jadi dari Tosa. Kau pasti loyalis.
 
 @137
-Something like that.
+Kurang lebih begitu.
 
 @138
-Not exactly... but is Tosa loyalist after all?
+Tidak juga... tapi memangnya Tosa loyalis?
 
 @139
-Satsuma, Chōshū and Tosa are the three loyalist domains of the west. The shishi gentlemen are always so good to us.
+Satsuma, Chōshū, dan Tosa adalah tiga han loyalis di barat. Para tuan shishi selalu baik pada kami.
 
 @140
-Is that so.
+Begitukah.
 
 @141
-Now, now, you must be tired. Do come in.
+Nah, nah, kau pasti lelah. Silakan masuk.
 
 @142
-...E-excuse me, sir.
+...P-permisi, Tuan.
 
 @144
-Food...
+Makanan...
 
 @145
-Collapsed on the road?
+Pingsan di jalan?
 
 @146
-Give him something\nIgnore him
+Beri dia sesuatu\nAbaikan
 
 @147
-Buy yourself something to eat with this.
+Belilah makanan dengan ini.
 
 @148
-Th-thank you... uh, uuu...
+Te-terima kasih... eh, uuu...
 
 @149
-? Hey, what are you doing? Let go of my leg.
+? Hei, kau sedang apa? Lepaskan kakiku.
 
 @150
-I-I can't move.
+A-aku tak bisa bergerak.
 
 @151
-What a helpless fellow. Here, hold on to my shoulder.
+Orang tak berdaya sekali. Ini, pegangi bahuku.
 
 @152
-Sorry, but I'm in a hurry.
+Maaf, aku sedang tergesa.
 
 @153
-W-wait...
+T-tunggu...
 
 @154
-Hey, don't grab my leg.
+Hei, jangan pegangi kakiku.
 
 @155
-Foooood...
+Makanaan...
 
 @156
-Whoa. All right, all right, let go!
+Wah. Baik, baik, lepaskan!
 
 @157
-*gulp gulp gulp*...
+*guk guk guk*...
 
 @158
-Eat more calmly! How many days has it been since you last ate?
+Makanlah dengan tenang! Sudah berapa hari kau tak makan?
 
 @159
-*munch* I forgot, *chomp* all about it, *munch*...
+*nyam* Aku lupa, *kriuk* semuanya, *nyam*...
 
 @160
-*slurp* Aaah! I've eaten my fill!
+*seruput* Aaah! Kenyang!
 
 @161
 Hm?! ...Oh!!
 
 @163
-You! Th-these are the rarest of features! One in ten thousand, no, rarer still!
+Kau! I-ini raut yang paling langka! Satu dari sepuluh ribu, bukan, lebih langka lagi!
 
 @164
-You're a fortune-teller, then.
+Jadi kau peramal.
 
 @165
-You're going to do something tremendous in the future, sir!
+Kau akan melakukan sesuatu yang luar biasa kelak, Tuan!
 
 @166
-You needn't flatter me so much over the price of a meal.
+Tak perlu memujiku berlebihan hanya karena harga sepiring makan.
 
 @167
-No, no, what are you saying! You will surely become a great man who shakes the whole land!
+Tidak, tidak, apa katamu! Kau pasti akan menjadi orang besar yang mengguncang seluruh negeri!
 
 @168
-Yes, yes.
+Ya, ya.
 
 @169
-Ah, I've met a most extraordinary man. Bless you, bless you!
+Ah, aku bertemu orang yang luar biasa. Berkah, berkah!
 
 @170
-...That's enough. I'm in a hurry.
+...Cukup. Aku sedang tergesa.
 
 @171
-Thank you. I will never forget your kindness.
+Terima kasih. Aku tak akan melupakan kebaikanmu.
 
 @172
-Shall we take a ship to Shikoku?
+Mau kita naik kapal ke Shikoku?
 
 @173
-Sakamoto-dono, an acquaintance of mine owns a merchant ship near here. Shall we take passage to Shikoku?
+Sakamoto-dono, kenalanku punya kapal dagang di dekat sini. Mau kita menumpang ke Shikoku?
 
 @174
-Shall we take the ship to Shikoku?
+Mau kita naik kapal ke Shikoku?
 
 @175
-Oh, there's a ship.
+Oh, ada kapal.
 
 @176
-Excuse me. Where is this ship bound?
+Permisi. Kapal ini menuju ke mana?
 
 @177
-We're going as far as Takamatsu in Shikoku.
+Kami sampai Takamatsu di Shikoku.
 
 @178
-(Just the thing. Shall I board?)
+(Pas sekali. Mau kunaiki?)
 
 @179
-Board the ship\nDo not board
+Naik kapal\nJangan naik
 
 @180
-I'd like to see a bit more first.
+Aku ingin melihat-lihat sedikit lagi dulu.
 
 @181
-I see. Then let us do it another time.
+Begitu. Kalau begitu lain waktu.
 
 @182
-Another time will do.
+Lain waktu pun boleh.
 
 @183
-Yes, let us take passage on that.
+Ya, mari kita menumpang kapal itu.
 
 @184
-Would you let me aboard?
+Bolehkah aku ikut naik?
 
 @185
-Certainly.
+Tentu.
 
 @186
-Ah, the sea is grand...
+Ah, laut itu agung...
 
 @187
-Do you like ships, samurai?
+Kau suka kapal, samurai?
 
 @188
-"I do"\n"No"
+"Suka"\n"Tidak"
 
 @189
-No.
+Tidak.
 
 @190
-You like the sea but not ships? That's a hard one.
+Suka laut tapi tak suka kapal? Itu sulit.
 
 @191
-I suppose so...
+Mungkin begitu...
 
 @192
-I do.
+Suka.
 
 @193
-You really do seem to like it.
+Kau tampak benar-benar menyukainya.
 
 @194
-"I'm tired"\n"Teach me to sail"
+"Aku lelah"\n"Ajari aku berlayar"
 
 @195
-I'll sleep. Wake me when we arrive.
+Aku tidur. Bangunkan aku kalau sudah sampai.
 
 @196
-Aye, aye.
+Baik, Tuan.
 
 @197
-Won't you teach me to sail the ship?
+Maukah kau mengajariku melayarkan kapal?
 
 @198
-What?! A samurai, sailing?
+Apa?! Seorang samurai, berlayar?
 
 @199
-Why not?
+Kenapa tidak?
 
 @200
-Well, all right... You're an odd one for a samurai, and no mistake.
+Yah, baiklah... Kau samurai yang aneh, sungguh.
 
 @201
-Hey, what's this? What do I do with it?
+Hei, apa ini? Apa yang harus kulakukan dengannya?
 
 @202
-Wait a moment, please. This is how it goes...
+Tunggu sebentar, Tuan. Begini caranya...
 
 @203
-What on earth is Sakamoto-dono doing? A truly odd gentleman.
+Apa yang sebenarnya dilakukan Sakamoto-dono? Sungguh orang yang aneh.
 
 @204
-There he is!
+Itu dia!
 
 @206
-Sakamoto Ryōma! Surrender quietly!
+Sakamoto Ryōma! Menyerahlah dengan tenang!
 
 @208
-Your deadline to return to Tosa passed long ago. We have orders to haul you back by force if need be.
+Tenggatmu kembali ke Tosa sudah lewat lama. Kami diperintahkan menyeretmu pulang dengan paksa bila perlu.
 
 @209
-"Understood"\n"Shut up"
+"Mengerti"\n"Diam kau"
 
 @210
-I'd forgotten.
+Aku lupa.
 
 @212
-Don't get so worked up over a little thing.
+Jangan begitu ribut hanya karena hal kecil.
 
 @213
-Insolent! Seize him!
+Kurang ajar! Tangkap dia!
 
 @214
-Once I'm back in Kōchi, I won't be able to leave again.
+Setelah kembali ke Kōchi, aku tak akan bisa pergi lagi.
 
 @215
-Enter Kōchi\nTravel a little longer
+Masuk Kōchi\nBepergian sedikit lagi
 
 @216
-I think I'll see the provinces until the deadline in the 12th month.
+Kurasa akan kulihat provinsi sampai tenggat bulan 12.
 
 @217
-Stuck in the backwoods of Kōchi, every day will be a bore...
+Terjebak di pelosok Kōchi, setiap hari akan membosankan...
 
 @218
-Enter Kōchi anyway\nTravel a little longer
+Tetap masuk Kōchi\nBepergian sedikit lagi
 
 @219
-I think I'll see the provinces until the deadline in the 12th month.
+Kurasa akan kulihat provinsi sampai tenggat bulan 12.
 
 @220
-Once I'm back in Kōchi, I won't be able to leave again.
+Setelah kembali ke Kōchi, aku tak akan bisa pergi lagi.
 
 @221
-Enter Kōchi\nTravel a little longer
+Masuk Kōchi\nBepergian sedikit lagi
 
 @222
-Return to Kōchi by the deadline
+Kembali ke Kōchi sebelum tenggat
 
 @223
-Sumiya-san, would you mind keeping me company a little longer?
+Sumiya-san, maukah kau menemaniku sedikit lebih lama?
 
 @224
-I do not mind at all.
+Sama sekali tak mengganggu.
 
 @229
-Then I shall go and canvass the senior officials of Tosa Domain.
+Kalau begitu aku akan pergi melobi para pejabat tinggi Han Tosa.
 
 @230
-I'm below the rank allowed an audience, so I can't go with you.
+Pangkatku di bawah yang diizinkan audiensi, jadi aku tak bisa ikut.
 
 @231
-Here we part, then. Thank you for your company on the long road.
+Kita berpisah di sini. Terima kasih atas kebersamaanmu di jalan panjang.
 
 @232
-Not at all.
+Sama sekali tidak.
 
 @233
-Then, if you will excuse me.
+Kalau begitu, permisi.
 
