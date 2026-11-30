@@ -1,572 +1,572 @@
 @0
-Persuade the sonnō domains to support the shogunate in the second Chōshū Expedition
+Bujuk han-han sonnō agar mendukung keshogunan dalam Ekspedisi Chōshū kedua
 
 @1
-Toshi-san. I hear you've been going to the Tachibana?
+Toshi-san. Kudengar kau sering ke Tachibana?
 
 @2
-Who told you that?
+Siapa yang bilang?
 
 @3
-I'll have you know it wasn't me.
+Ketahuilah, itu bukan aku.
 
 @4
-Come now, it's the talk of the girls of Kyōto. There isn't a man in the corps who doesn't know.
+Sudahlah, itu jadi buah bibir gadis-gadis Kyōto. Tak ada lelaki di korps yang tak tahu.
 
 @6
-Honestly, the man himself is always the last to know. You'd better stop going there. They say sonnō-jōi rōnin practically live in the place.
+Sungguh, orangnya sendiri selalu yang terakhir tahu. Sebaiknya kau berhenti ke sana. Kata mereka rōnin sonnō-jōi praktis tinggal di tempat itu.
 
 @7
-It's no concern of yours.
+Itu bukan urusanmu.
 
 @8
-What if that woman is in league with the loyalists?
+Bagaimana bila perempuan itu bersekutu dengan kaum loyalis?
 
 @9
-Baseless talk.
+Omongan tanpa dasar.
 
 @10
-That isn't like you, Toshi-san. A girl at a shop being a spy is common enough.
+Itu tak seperti kau, Toshi-san. Gadis toko menjadi mata-mata itu hal biasa.
 
 @11
-Is she, though? She didn't seem like that sort to me.
+Benarkah? Menurutku ia bukan tipe begitu.
 
 @12
-Sōji, be quiet. Listen, Toshi-san. It never hurts to be careful.
+Sōji, diam. Dengar, Toshi-san. Berhati-hati tak pernah merugikan.
 
 @13
-I know.
+Aku tahu.
 
 @15
-Knowing, I stray; not knowing, I would not stray: the road of love.
+Tahu, aku tersesat; tak tahu, aku tak akan tersesat: jalan cinta.
 
 @16
-Oh, Vice-Commander Hijikata.
+Oh, Wakil Komandan Hijikata.
 
 @17
 Matsubara-kun.
 
 @18
-Ha ha ha...\nWell, autumn is nearly here, isn't it.
+Ha ha ha...\nYah, musim gugur hampir tiba, ya.
 
 @20
-...He's gone.\nWhat on earth was he going on about?
+...Ia pergi.\nApa sebenarnya yang ia bicarakan?
 
 @22
-What's got Matsubara so giddy?
+Apa yang membuat Matsubara begitu girang?
 
 @23
-Well, it's quite a story. Matsubara-kun got into a quarrel over something trivial and cut a man down. Then he took condolence money to the man's house to apologise.
+Yah, ceritanya panjang. Matsubara-kun bertengkar karena hal sepele dan menebas seorang lelaki. Lalu ia membawa uang duka ke rumah lelaki itu untuk meminta maaf.
 
 @25
-And the widow turned out to be a great beauty. He couldn't bring himself to tell the truth, and said he had come to the man's aid but failed, and a rōnin cut him down.
+Dan jandanya ternyata sangat cantik. Ia tak sanggup mengatakan kebenaran, dan berkata ia datang menolong lelaki itu tapi gagal, dan seorang rōnin menebasnya.
 
 @26
-Then, as he went on looking after her one way and another, it seems they became lovers. Toshi-san, what do you think?
+Lalu, saat ia terus menjaganya dengan berbagai cara, tampaknya mereka menjadi sepasang kekasih. Toshi-san, bagaimana menurutmu?
 
 @27
-"Shameful"\n"I understand how he feels"
+"Memalukan"\n"Aku paham perasaannya"
 
 @28
-That... is no way for a samurai to behave.
+Itu... bukan cara samurai bersikap.
 
 @29
-Well, Matsubara-kun isn't made of wood or stone. She may be the widow of the man he killed, but a man can't help whom he falls for.
+Yah, Matsubara-kun bukan terbuat dari kayu atau batu. Ia mungkin janda lelaki yang ia bunuh, tapi orang tak bisa mengendalikan siapa yang dicintainya.
 
 @30
-But she doesn't know that.
+Tapi ia tak tahu itu.
 
 @31
-Never mind. That is for Matsubara-kun to decide.\nBesides, she is probably happier not knowing the truth.
+Sudahlah. Itu urusan Matsubara-kun.\nLagipula, ia mungkin lebih bahagia tak tahu kebenarannya.
 
 @32
 Matsubara-kun, Matsubara-kun.
 
 @34
-Suppose there were a man who killed another man's husband, then was kind to the ignorant widow and made her his own. What would you think of him?
+Andaikan ada lelaki yang membunuh suami orang lain, lalu bersikap baik pada janda yang tak tahu apa-apa dan menjadikannya miliknya. Bagaimana pendapatmu tentang dia?
 
 @36
-...Who are you talking about?! If you have something to say, say it plainly!
+...Siapa yang kau bicarakan?! Bila ada yang ingin kau katakan, katakan terus terang!
 
 @38
-Excuse me!
+Permisi!
 
 @39
-Terrible news! Matsubara-han has committed seppuku!
+Kabar buruk! Matsubara-han telah melakukan seppuku!
 
 @41
-It seems he died together with that woman!
+Tampaknya ia mati bersama perempuan itu!
 
 @43
-Matsubara-kun showed himself gravely unfit to be a samurai.
+Matsubara-kun menunjukkan dirinya sangat tak layak menjadi samurai.
 
 @44
-But the spirit with which he settled his own fate was admirable.\nWe have lost a good man, but there was no other way.
+Tapi semangat dengan mana ia menyelesaikan takdirnya patut dipuji.\nKita kehilangan orang baik, tapi tak ada jalan lain.
 
 @45
-I've come to Kyōto, as promised.
+Aku datang ke Kyōto, seperti yang kujanjikan.
 
 @46
 Oh, Matsumoto-sensei!
 
 @47
-Please gather the men in the dōjō. Since I'm here, I'll examine all of them.
+Kumpulkan orang-orang di dōjō. Karena aku sudah di sini, akan kuperiksa mereka semua.
 
 @48
-Thank you. They're all rough fellows, and many have never seen a doctor, even when slightly unwell.
+Terima kasih. Mereka semua orang kasar, dan banyak yang belum pernah ke dokter, bahkan saat agak sakit.
 
 @49
-Now that you mention it, where is Sōji?
+Nah, karena kau menyebutnya, di mana Sōji?
 
 @50
-Playing with the children in the temple grounds, I expect. I'll fetch him.
+Bermain dengan anak-anak di halaman kuil, kurasa. Akan kujemput.
 
 @51
-Girls, have you seen Okita?
+Gadis-gadis, kalian lihat Okita?
 
 @52
-Brother Sōji? We're playing hide and seek, and he's hidden somewhere.
+Kakak Sōji? Kami bermain sembunyi-sembunyian, dan ia bersembunyi di suatu tempat.
 
 @53
-Are you the seeker?
+Kau yang mencari?
 
 @54
-Yes.
+Ya.
 
 @55
-Hmm. That's a problem.
+Hmm. Itu masalah.
 
 @56
-It's all right. I know most of the places he hides.
+Tak apa. Aku tahu sebagian besar tempat ia bersembunyi.
 
 @57
-Oh? Where, then?
+Oh? Di mana?
 
 @58
-Behind that hall over there.
+Di belakang aula itu.
 
 @59
-...He's not here.
+...Ia tidak ada di sini.
 
 @60
-Under the veranda over there.
+Di bawah beranda sana.
 
 @61
-...It seems not.
+...Tampaknya tidak.
 
 @62
-Then behind the bell tower.
+Kalau begitu di belakang menara lonceng.
 
 @63
-*cough* *cough*
+*uhuk* *uhuk*
 
 @64
-There! Brother Sōji, found you!
+Itu dia! Kakak Sōji, ketemu!
 
 @65
-Sōji... is your cough bad?
+Sōji... batukmu parah?
 
 @66
-Hijikata-san. *cough* I'm fine.
+Hijikata-san. *uhuk* Aku baik-baik saja.
 
 @67
-A doctor Kondō-san knows from Edo has come. We'll have him look at you now.
+Dokter yang dikenal Kondō-san dari Edo sudah datang. Kami akan minta dia memeriksamu sekarang.
 
 @68
-I told you, I'm fine.
+Sudah kubilang, aku baik-baik saja.
 
 @69
-Brother, when your cold is better, let's play again.
+Kakak, bila masuk anginmu sembuh, ayo bermain lagi.
 
 @70
-Yes, see you.
+Ya, sampai jumpa.
 
 @73
-You can say it. I'm prepared.
+Katakan saja. Aku sudah siap.
 
 @75
-It is consumption, without a doubt.
+Itu TBC, tanpa diragukan.
 
 @78
-Rest is best.\nSword fights are out of the question, and training too.
+Istirahat yang terbaik.\nAdu pedang sama sekali tidak boleh, begitu juga latihan.
 
 @79
-I'm fine.
+Aku baik-baik saja.
 
 @80
-No.\nAt this rate you won't last a year.
+Tidak.\nBila begini terus kau tak akan bertahan setahun.
 
 @82
-No... with proper care you can live for years. For this illness, that matters above all.
+Tidak... dengan perawatan yang benar kau bisa hidup bertahun-tahun. Untuk penyakit ini, itu yang paling penting.
 
 @84
 Sōji...
 
 @86
-Official inspection!
+Pemeriksaan resmi!
 
 @87
-Yes, sir, one moment.
+Ya, Tuan, sebentar.
 
 @88
-I'm coming in.
+Aku masuk.
 
 @90
-They seem to have gone out.
+Tampaknya mereka sudah keluar.
 
 @91
-The tatami is still warm. They fled out the back.
+Tatami-nya masih hangat. Mereka kabur lewat belakang.
 
 @93
-Dogs of the shogunate!
+Anjing keshogunan!
 
 @95
-Hijikata Toshizō's renown rose by 15!
+Nama besar Hijikata Toshizō naik 15!
 
 @96
-Um... I'm very sorry.
+Um... aku sangat menyesal.
 
 @98
-Yes, welcome.
+Ya, selamat datang.
 
 @99
 Kotsuru.
 
 @101
-...I want to buy out your contract.
+...Aku ingin menebus kontrakmu.
 
 @103
-What is it? Why so surprised?
+Ada apa? Kenapa kau begitu terkejut?
 
 @104
-Um, well...
+Um, itu...
 
 @105
-Don't worry. I have the money.
+Jangan khawatir. Aku punya uangnya.
 
 @106
-No, it isn't that.
+Bukan itu.
 
 @107
-You're thinking of afterwards? I'll rent a house on the outskirts and you can live there. As my wife, not a mistress, of course.
+Kau memikirkan setelahnya? Akan kusewa rumah di pinggiran dan kau bisa tinggal di sana. Sebagai istriku, tentu bukan selir.
 
 @108
-No. ...I can't.
+Tidak. ...Aku tak bisa.
 
 @109
-...What?
+...Apa?
 
 @110
-I'm glad of your feelings. I want to answer your kindness. But I cannot.
+Aku senang atas perasaanmu. Aku ingin membalas kebaikanmu. Tapi aku tak bisa.
 
 @111
-Why?
+Kenapa?
 
 @113
-I'm asking the reason.
+Aku menanyakan alasannya.
 
 @114
-...I am a widow.
+...Aku seorang janda.
 
 @116
-I had a husband, back home. A year ago... right after the wedding he went to Ōsaka on business...
+Aku punya suami, di kampung halaman. Setahun lalu... tepat setelah pernikahan ia pergi ke Ōsaka untuk urusan...
 
 @117
-...and he was cut down by rōnin and died.
+...dan ia ditebas rōnin dan mati.
 
 @119
-I am not fit to be your woman. So...
+Aku tak layak menjadi perempuanmu. Jadi...
 
 @120
-Please forget about me.
+Tolong lupakan aku.
 
 @121
-"...I understand"\n"I can't do that"
+"...Aku mengerti"\n"Aku tak bisa begitu"
 
 @122
-...I understand. I'll forget.
+...Aku mengerti. Akan kulupakan.
 
 @123
-I'm sorry...
+Maafkan aku...
 
 @124
-No need to apologise. Think nothing of it.
+Tak perlu minta maaf. Jangan pikirkan.
 
 @126
-Forget me too. We won't meet again.
+Lupakan aku juga. Kita tak akan bertemu lagi.
 
 @129
-I don't mind.
+Aku tak keberatan.
 
 @131
-Whether you had a husband before is beside the point.\nI want to take you in, that's all.
+Apakah kau pernah punya suami tak ada hubungannya.\nAku ingin menerimamu, itu saja.
 
 @135
-What is it? Are you crying?
+Ada apa? Kau menangis?
 
 @136
-N-no, I'm sorry. But...
+T-tidak, maafkan aku. Tapi...
 
 @137
-I must refuse.
+Aku harus menolak.
 
 @140
-I'm truly... sorry.
+Aku benar-benar... maaf.
 
 @141
-It seems I was getting ahead of myself. Never mind.
+Tampaknya aku terlalu jauh mendahului. Sudahlah.
 
 @142
-No, about you, I...
+Tidak, soal dirimu, aku...
 
 @143
-Don't say it!
+Jangan katakan!
 
 @145
-Say nothing. I'm leaving.
+Jangan katakan apa-apa. Aku pergi.
 
 @146
 Hijikata-sama...
 
 @148
-Enough.\nI'm being pathetic.
+Cukup.\nAku menyedihkan.
 
 @150
-Yes, I'll come again another time.
+Ya, aku akan datang lagi lain kali.
 
 @152
-Kotsuru, are you sure?
+Kotsuru, kau yakin?
 
 @154
-I have something to give you today.
+Ada sesuatu untukmu hari ini.
 
 @156
 Oh!
 
 @157
-How lovely... may I really have it?
+Indah sekali... bolehkah aku benar-benar memilikinya?
 
 @159
-Is it too showy for me?
+Apakah terlalu mencolok untukku?
 
 @160
-Not at all.
+Sama sekali tidak.
 
 @161
-I'm so happy! Thank you. I'll treasure it.
+Aku sangat bahagia! Terima kasih. Akan kujaga baik-baik.
 
 @164
-No. It's nothing.
+Tidak. Bukan apa-apa.
 
 @166
-Toshi-san. I'm going to the western provinces with the shogunate's grandees.
+Toshi-san. Aku akan ke provinsi barat bersama para pembesar keshogunan.
 
 @167
 Chōshū?
 
 @168
-Yes. The imperial sanction for the second Chōshū Expedition has come down. We'll inspect conditions in the neighbouring lands.
+Ya. Titah kaisar untuk Ekspedisi Chōshū kedua telah turun. Kami akan memeriksa keadaan di negeri-negeri tetangga.
 
 @169
-I mean to take Itō-kun and Takeda-kun with me. Will you come too, Toshi-san?
+Aku berniat membawa Itō-kun dan Takeda-kun. Mau ikut juga, Toshi-san?
 
 @172
-I'll pass.
+Aku lewat.
 
 @173
-All right, then I leave the place to you.
+Baiklah, kalau begitu tempat ini kuserahkan padamu.
 
 @174
-Toshi-san. About the corps' budget, what should we do?
+Toshi-san. Soal anggaran korps, apa yang harus kita lakukan?
 
 @182
-Ah, Vice-Commander.\nWhat luck, meeting you here.
+Ah, Wakil Komandan.\nSungguh beruntung bertemu Tuan di sini.
 
 @183
-Luck?\nHow so?
+Beruntung?\nBagaimana bisa?
 
 @184
-Well, Saitō-han said his shoulders were stiff, so I did acupuncture for the first time in a while.
+Yah, Saitō-han bilang bahunya kaku, jadi aku melakukan akupunktur untuk pertama kalinya setelah sekian lama.
 
 @185
-I thought that if anyone else was feeling poorly, I'd give them needles too.
+Kupikir bila ada yang lain merasa kurang enak badan, aku akan menusuk mereka juga.
 
 @186
-Ah, that's right, Yamazaki-kun practises acupuncture.\nWell then, maybe you could do my lower back. It hasn't been right lately.
+Ah, benar, Yamazaki-kun praktik akupunktur.\nKalau begitu, mungkin kau bisa mengerjakan pinggang bawahku. Belakangan ini tak enak.
 
 @187
-You are popular with the ladies, Vice-Commander.
+Tuan sangat digemari para perempuan, Wakil Komandan.
 
 @188
-...No, my back just hurts.
+...Tidak, punggungku memang sakit.
 
 @189
-No, no, I was joking.\nThen shall I do it right now?
+Tidak, tidak, aku hanya bercanda.\nKalau begitu, mau kulakukan sekarang?
 
 @190
-Right, lie down there.\nThat's it, relax your body.\nIt'll get a little hot.
+Baik, berbaring di sana.\nBegitu, rilekskan tubuhmu.\nAkan terasa agak panas.
 
 @191
-Oh, you're good.\nAh, I can feel it deep inside...
+Oh, kau hebat.\nAh, aku bisa merasakannya jauh di dalam...
 
 @192
-How is it? Are you all right?
+Bagaimana? Kau tak apa-apa?
 
 @193
 Ah, ugh...\nY-Ya... Yamazaki-san...
 
 @194
-Oh, Saitō-han.\nWhat's the matter?
+Oh, Saitō-han.\nAda apa?
 
 @195
-M-my shoulder... it h-hurts... a lot.\nW-what is this...
+B-bahuku... s-sakit... sekali.\nA-apa ini...
 
 @196
-Odd, that's strange.\nThe after-ache shouldn't come so soon.
+Aneh, itu aneh.\nRasa nyusul seharusnya tak datang secepat ini.
 
 @197
-...\nH-hey...
+...\nH-hei...
 
 @198
-Strange... did I hit a forbidden pressure point?\nIt's been a while.
+Aneh... apa aku mengenai titik tekan terlarang?\nSudah lama sekali.
 
 @199
-...(P-pressure point?!)
+...(T-titik tekan?!)
 
 @200
-Saitō-han, just lie down.\nIt should ease soon.
+Saitō-han, berbaring saja.\nSeharusnya segera mereda.
 
 @201
 Ah... ah\nUgh... gah...
 
 @202
-Vice-Commander, what shall we do?\nShall I stop?
+Wakil Komandan, apa yang harus kita lakukan?\nHaruskah kuhentikan?
 
 @203
-"No, I'm fine"\n"Take them out, quick"
+"Tidak, aku baik-baik saja"\n"Cabut, cepat"
 
 @204
-...No.\nI'm fine...
+...Tidak.\nAku baik-baik saja...
 
 @205
-That's our Vice-Commander!\nYou trust me, then.
+Itulah Wakil Komandan kita!\nKalau begitu Tuan percaya padaku.
 
 @206
-Yes, naturally...
+Ya, tentu saja...
 
 @207
-Oh, my back is light!\nIt's as if a weight came off.
+Oh, punggungku ringan!\nSeperti ada beban yang terangkat.
 
 @208
-Phew, thank goodness.\nI wondered what I'd do if anything happened to you. Even seppuku crossed my mind.
+Fiuh, syukurlah.\nAku sempat berpikir apa yang harus kulakukan bila terjadi sesuatu padamu. Bahkan seppuku sempat terlintas.
 
 @209
-You really are good, Yamazaki-kun.\nThis will make fighting the rōnin easier.
+Kau benar-benar hebat, Yamazaki-kun.\nIni akan memudahkan melawan para rōnin.
 
 @210
-Then I'll do the Commander too.
+Kalau begitu akan kulakukan pada Komandan juga.
 
 @211
-No, I think you'd better not.
+Tidak, kurasa sebaiknya jangan.
 
 @212
-Ah, y-yes, take them out quickly.\nI can't afford to be laid up.
+Ah, y-ya, cabut cepat.\nAku tak boleh sampai terbaring sakit.
 
 @213
-Yes, sir.
+Ya, Tuan.
 
 @214
-That's all done now.
+Itu sudah selesai semua.
 
 @215
-Phew, that gave me a fright...
+Fiuh, itu membuatku kaget...
 
 @216
-Sorry about that.\nI didn't think I could make a mistake...
+Maaf soal itu.\nKupikir aku tak mungkin salah...
 
 @217
-Still, I'm worried about Saitō-kun...
+Tetap saja, aku khawatir soal Saitō-kun...
 
 @218
-And an hour later, Saitō Hajime was...
+Dan satu jam kemudian, Saitō Hajime...
 
 @219
-Yamazaki-san!\nMy shoulder is amazingly light!\nLook, even my thrusts are this nimble.
+Yamazaki-san!\nBahuku luar biasa ringan!\nLihat, bahkan seranganku selincah ini.
 
 @220
-Ah, so it was after-ache.\nBut it's good it didn't turn into something serious.
+Ah, jadi itu rasa nyusul.\nTapi bagus itu tak menjadi sesuatu yang serius.
 
 @221
-No, I'm sorry for making such a fuss.\nI'll be counting on you again.
+Tidak, maafkan aku karena begitu ribut.\nAku akan mengandalkanmu lagi.
 
 @222
-Oh, by the way, how is Hijikata-san?
+Oh, ngomong-ngomong, bagaimana dengan Hijikata-san?
 
 @223
-Well, I...
+Yah, aku...
 
 @224
-Ah, you got scared halfway.\nNo guts.
+Ah, kau takut di tengah jalan.\nTak punya nyali.
 
 @225
-...\n(Damn...)
+...\n(Sial...)
 
 @226
 Kyaaah!! Chesuto!!
 
 @227
-Hm, that battle cry... Jigen-ryū?
+Hm, teriakan itu... Jigen-ryū?
 
 @228
-Huff, huff...\nOh, it's Vice-Commander Hijikata.\nThat must have been noisy, I apologise.
+Hah, hah...\nOh, itu Wakil Komandan Hijikata.\nItu pasti berisik, maafkan aku.
 
 @229
-Ah, Tomiyama-kun.\nThat's right, you're from Satsuma.
+Ah, Tomiyama-kun.\nBenar, kau dari Satsuma.
 
 @230
-Say, Toshi-san.\nThat Jigen-ryū school is something.\nNo fancy tricks, but the speed of the stroke is unmatched.
+Katakan, Toshi-san.\nAliran Jigen-ryū itu luar biasa.\nTak ada akal-akalan, tapi kecepatan tebasannya tak tertandingi.
 
 @231
-It's truly a one-blow-kills sword.\nAgainst a strike like that, even if you block it you'd be cut down anyway...
+Itu benar-benar pedang satu tebasan mematikan.\nMelawan serangan begitu, bahkan bila kau menangkisnya kau tetap akan tertebas...
 
 @232
-In Jigen-ryū we are told to stake our life on the first stroke.
+Dalam Jigen-ryū kami diajarkan untuk mempertaruhkan nyawa pada tebasan pertama.
 
 @233
-In Satsuma, from boyhood we run through the woods striking and striking, to forge mind and technique.
+Di Satsuma, sejak kecil kami berlari di hutan menebas dan menebas, untuk menempa pikiran dan teknik.
 
 @234
-I see. Then show me that practice once more. I'd rather not end up in two pieces by the roadside.
+Begitu. Kalau begitu tunjukkan latihan itu sekali lagi. Aku tak ingin berakhir terbelah dua di pinggir jalan.
 
 @235
-Yes, gladly.\nThen...
+Ya, dengan senang hati.\nKalau begitu...
 
 @236
 Chesuuuuuto!!
 
 @237
-Tomiyama ran among the posts set up in the garden, striking them again and again...
+Tomiyama berlari di antara tiang-tiang yang dipasang di taman, menebasnya berulang kali...
 
 @238
-Hmm... this is certainly something...
+Hmm... ini memang luar biasa...
 
 @239
-Huff, huff...\nHow was that? Huff, huff...\nWill you try it, Vice-Commander?
+Hah, hah...\nBagaimana? Hah, hah...\nMau Tuan coba, Wakil Komandan?
 
 @240
-Why not, I'll try.\nStrike down from above, left and right, like this?
+Kenapa tidak, akan kucoba.\nTebas dari atas, kiri dan kanan, begini?
 
 @241
-Yes, simple, isn't it?
+Ya, sederhana, bukan?
 
 @242
-Hm! This wooden sword is heavy...\n(And he swung this around like that...)
+Hm! Pedang kayu ini berat...\n(Dan ia mengayunkannya seperti itu...)
 
 @243
-Right, here goes! Haaah!!
+Baik, ini dia! Haaah!!
 
 @244
-Ah! Wait!\nThe shout goes like this...
+Ah! Tunggu!\nTeriakannya begini...
 
 @245
 Chesuuuuuto!!
@@ -575,17 +575,17 @@ Chesuuuuuto!!
 Um, ah...\nChe, Chesuto...
 
 @247
-No, no, you lack spirit.\nLike this.
+Tidak, tidak, kau kurang semangat.\nBegini.
 
 @248
 Chesuuuuuuuto!!!
 
 @249
-Ch-Che...\nHmm, I'll stop.\nI can't put any strength into that shout.
+Ch-Che...\nHmm, kuhentikan.\nAku tak bisa memasukkan tenaga ke teriakan itu.
 
 @250
-Ah, I suppose so.\nHa ha ha ha!
+Ah, kurasa begitu.\nHa ha ha ha!
 
 @251
-Phew, Jigen-ryū...\nI hope I never meet it in town...
+Fiuh, Jigen-ryū...\nKuharap aku tak pernah bertemu dengannya di kota...
 
