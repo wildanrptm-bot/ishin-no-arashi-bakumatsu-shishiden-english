@@ -1,146 +1,146 @@
 @0
-Founding the Shachū in Nagasaki
+Mendirikan Shachū di Nagasaki
 
 @1
-Head for the Kameyama district
+Menuju distrik Kameyama
 
 @4
-Ah, Manjūya. Where's this company of ours?
+Ah, Manjūya. Di mana perusahaan kita ini?
 
 @5
-This way, this way!
+Lewat sini, lewat sini!
 
 @6
-Ah, Sakamoto-sama. It has been a long time.
+Ah, Sakamoto-sama. Sudah lama.
 
 @7
-Sakamoto-sama, I presume.
+Kau Sakamoto-sama, kurasa.
 
 @8
-Komatsu-dono has told me everything. The house is a little shabby, but please use it as you see fit.
+Komatsu-dono sudah menceritakan semuanya. Rumahnya agak kumal, tapi silakan pakai sesukamu.
 
 @9
-Not at all, it's more than enough.
+Sama sekali tidak, ini lebih dari cukup.
 
 @10
-And one more thing...\nI would like to invest in the company myself.
+Dan satu hal lagi...\nAku sendiri ingin menanam modal di perusahaan ini.
 
 @11
-Most welcome!
+Sangat diterima!
 
 @12
-This is our castle now!
+Ini kastil kita sekarang!
 
 @13
-Ryōma-san... I'm overcome.
+Ryōma-san... aku terharu.
 
 @14
-We'll build a navy that can stand up to the shogunate!
+Kita akan membangun angkatan laut yang bisa melawan keshogunan!
 
 @15
-Let us carry on Katsu-sensei's aims.
+Mari kita lanjutkan cita-cita Katsu-sensei.
 
 @16
-This is our castle now!
+Ini kastil kita sekarang!
 
 @17
-Ryōma-san... I'm overcome.
+Ryōma-san... aku terharu.
 
 @18
-We'll build a navy that can stand up to the shogunate!
+Kita akan membangun angkatan laut yang bisa melawan keshogunan!
 
 @19
-Let us carry on Katsu-sensei's aims.
+Mari kita lanjutkan cita-cita Katsu-sensei.
 
 @20
-Sakamoto-san, let's work together again.
+Sakamoto-san, mari kita bekerja sama lagi.
 
 @21
-This is our castle now!
+Ini kastil kita sekarang!
 
 @22
-Ryōma-san... I'm overcome.
+Ryōma-san... aku terharu.
 
 @23
-We'll build a navy that can stand up to the shogunate!
+Kita akan membangun angkatan laut yang bisa melawan keshogunan!
 
 @24
-Let us carry on Katsu-sensei's aims.
+Mari kita lanjutkan cita-cita Katsu-sensei.
 
 @25
-Sakamoto-san, please count me in as one of you.
+Sakamoto-san, hitunglah aku sebagai salah satu dari kalian.
 
 @26
-Sakamoto-san, take me in too!
+Sakamoto-san, terima aku juga!
 
 @27
-Let me join the Shachū too.
+Izinkan aku bergabung dengan Shachū juga.
 
 @28
-Ryōma-san, don't you forget about me.
+Ryōma-san, jangan lupakan aku.
 
 @29
-I'm following you too, Sakamoto-san.
+Aku pun mengikutimu, Sakamoto-san.
 
 @30
-You saved my life, Sakamoto-san. I'll work like a man with nothing left to lose.
+Kau menyelamatkan nyawaku, Sakamoto-san. Aku akan bekerja seperti orang yang tak punya apa-apa lagi untuk hilang.
 
 @31
-At last we can have a fleet of our own.
+Akhirnya kita bisa punya armada sendiri.
 
 @32
-...Everything is still ahead of us.
+...Semuanya masih di depan kita.
 
 @33
-Ryōma and his comrades named their naval society after this place: the Kameyama Shachū.
+Ryōma dan kawan-kawannya menamai perkumpulan angkatan laut mereka menurut tempat ini: Kameyama Shachū.
 
 @34
-Komatsu-don doesn't seem to have come yet. I'll wait in Nagasaki a while.
+Komatsu-don tampaknya belum datang. Aku akan menunggu di Nagasaki sebentar.
 
 @35
-Wait for Komatsu Tatewaki in Nagasaki
+Tunggu Komatsu Tatewaki di Nagasaki
 
 @36
-Omoto, are you there?
+Omoto, kau di situ?
 
 @37
 Sakamoto-sama!
 
 @38
-It's been a while.
+Sudah lama.
 
 @39
-Honestly, I was so lonely!
+Sudahlah, aku kesepian sekali!
 
 @41
-There!
+Nah!
 
 @42
-Hey, what are you doing?
+Hei, apa yang kau lakukan?
 
 @43
-I won't let go now!
+Aku tak akan melepaskan sekarang!
 
 @44
-Now, now.
+Nah, nah.
 
 @45
 Hee hee hee.
 
 @46
-Come on, come in.
+Ayo, masuklah.
 
 @48
-You! You were at Shōryō-sensei's place, weren't you... Nagaoka-san?!
+Kau! Kau ada di tempat Shōryō-sensei, bukan... Nagaoka-san?!
 
 @50
-Have you come to join us?
+Kau datang untuk bergabung?
 
 @51
-May I?
+Bolehkah?
 
 @52
-Of course! You're very welcome!
+Tentu! Kau sangat diterima!
 
 @53
 Sakamoto!
@@ -149,149 +149,149 @@ Sakamoto!
 Ah, Gotō!
 
 @56
-We already have proof that you are the man who assassinated my uncle, Tōyō-dono!
+Kami sudah punya bukti bahwa kau pembunuh pamanku, Tōyō-dono!
 
 @58
-By order of the domain, I will cut you down!!
+Atas perintah han, akan kutabas kau!!
 
 @59
-D-damn it! Remember this!
+S-sial! Ingat ini!
 
 @60
-I managed to get away.
+Aku berhasil kabur.
 
 @61
-Oh no, I promised to wait for Komatsu-don.
+Aduh, aku berjanji menunggu Komatsu-don.
 
 @62
-Sakamoto-san, are you having any trouble?
+Sakamoto-san, ada kesulitan?
 
 @63
-Komatsu-san. I'm managing somehow.
+Komatsu-san. Aku bertahan entah bagaimana.
 
 @64
-That is good to hear.
+Bagus mendengarnya.
 
 @65
-But the one thing we need, a ship, we haven't got.
+Tapi satu hal yang kita butuhkan, kapal, belum kita dapat.
 
 @66
-A Prussian merchant named Tolchi has come to Satsuma to sell a used ship.
+Seorang pedagang Prusia bernama Tolchi datang ke Satsuma untuk menjual kapal bekas.
 
 @67
-Ah, that's it!
+Ah, itu dia!
 
 @68
-But this ship, the Wild Wave, is a sailing ship.
+Tapi kapal ini, Wild Wave, kapal layar.
 
 @69
-What? Not a steamship?
+Apa? Bukan kapal uap?
 
 @70
-"I want it anyway"\n"Then I don't want it"
+"Aku tetap mau"\n"Kalau begitu aku tak mau"
 
 @71
-...Would you buy it for us all the same?
+...Maukah kau membelinya untuk kami juga?
 
 @72
-Very well.
+Baiklah.
 
 @73
-Re-really?!
+B-benarkah?!
 
 @74
-I am betting on you, Sakamoto-san. Satsuma will give you all the help it can.
+Aku bertaruh padamu, Sakamoto-san. Satsuma akan memberi seluruh bantuan yang bisa diberikan.
 
 @75
-Thank you! How long must I wait?
+Terima kasih! Berapa lama aku harus menunggu?
 
 @76
-About half a year, I expect.
+Sekitar setengah tahun, kurasa.
 
 @77
-Half a year... ah, I can hardly wait!
+Setengah tahun... ah, aku tak sabar!
 
 @78
-Still, I want a steamship. I'll wait until a suitable used one turns up.
+Tetap saja, aku ingin kapal uap. Aku akan menunggu sampai ada kapal bekas yang cocok.
 
 @79
-Without a ship the Shachū is idle for a while, so I'm going to persuade Chōshū now.
+Tanpa kapal Shachū menganggur untuk sementara, jadi aku akan membujuk Chōshū sekarang.
 
 @80
-I'm counting on you. If you run into trouble, you would do well to call on Yokoi Shōnan-don in Kumamoto.
+Aku mengandalkanmu. Bila kau menemui kesulitan, sebaiknya kau menemui Yokoi Shōnan-don di Kumamoto.
 
 @82
-You know Yokoi-san?
+Kau kenal Yokoi-san?
 
 @83
-You are acquainted?
+Kau pun mengenalnya?
 
 @84
-Understood. I'll stop by.
+Mengerti. Akan kumampir.
 
 @85
-Yokoi of Kumamoto...
+Yokoi dari Kumamoto...
 
 @86
-Oh yes, a letter has arrived for you at the Ōsaka residence.
+Oh ya, ada surat untukmu di kediaman Ōsaka.
 
 @87
-Sorry to have put you to the trouble.
+Maaf merepotkanmu.
 
 @88
-Well, I have business to attend to.
+Nah, aku ada urusan.
 
 @89
-Oh, it's from Sister Otome!
+Oh, dari Kak Otome!
 
 @91
-Steel yourself before you read this.
+Kuatkan hatimu sebelum membaca ini.
 
 @92
-The Tosa Loyalist Party has been wiped out.
+Partai Loyalis Tosa telah dimusnahkan.
 
 @94
-Gotō Shōjirō rounded up the loyalist gōshi one after another and had them cruelly tortured. They all held out bravely, but in the end Izō confessed to the many assassinations in Kyōto.
+Gotō Shōjirō menangkapi kaum gōshi loyalis satu demi satu dan menyiksa mereka dengan kejam. Mereka semua bertahan dengan gagah, tapi akhirnya Izō mengaku atas banyak pembunuhan di Kyōto.
 
 @95
-All were beheaded. They were not even given time to write their death poems, and their heads were struck off.
+Semuanya dipancung. Mereka bahkan tak diberi waktu menulis puisi kematian, dan kepala mereka dipenggal.
 
 @96
-What... Izō... is dead?!
+Apa... Izō... mati?!
 
 @97
-And Takechi-san, too, was ordered by Yōdō to commit seppuku.
+Dan Takechi-san pun diperintahkan seppuku oleh Yōdō.
 
 @98
-What?!
+Apa?!
 
 @99
-They say he cut his belly open in three strokes, an unheard-of and magnificent end.
+Kata mereka ia membelah perutnya dalam tiga tarikan, akhir yang tak pernah terdengar dan mengagumkan.
 
 @100
-When I think of Tomi-san, who thought of her husband Takechi-san in prison and slept on bare boards all along, using no mosquito net in summer and no futon in winter, I cannot stop my tears of blood.
+Bila kupikirkan Tomi-san, yang memikirkan suaminya Takechi-san di penjara dan tidur di papan telanjang selama itu, tanpa kelambu di musim panas dan tanpa futon di musim dingin, air mataku tak bisa berhenti menetes.
 
 @101
-Ryōma. Where are you now, and what are you doing?
+Ryōma. Kau sekarang di mana, dan sedang apa?
 
 @102
-Please, avenge the Tosa gōshi quickly. Kill every one of the upper samurai and avenge Takechi-san and Shūjirō-san.
+Kumohon, balaslah dendam kaum gōshi Tosa segera. Bunuh setiap samurai atas dan balas Takechi-san dan Shūjirō-san.
 
 @103
 Sakamoto Otome
 
 @104
-It's... it's a lie!!
+Itu... itu bohong!!
 
 @105
-Why?! Why the gōshi?! Damn it, damn it all!!
+Kenapa?! Kenapa gōshi?! Sial, sialan!!
 
 @107
-Gh... What a...
+Gh... Betapa...
 
 @108
-...I have to hurry... if the shogunate's might revives, the Tosa gōshi with me will be caught and slaughtered too!
+...Aku harus bergegas... bila kekuatan keshogunan pulih, kaum gōshi Tosa yang bersamaku pun akan tertangkap dan dibantai!
 
 @109
-It seems Komatsu-don can't come after all. It's time I started on persuading Chōshū. There's no time to lose.
+Tampaknya Komatsu-don tak bisa datang. Sudah waktunya aku mulai membujuk Chōshū. Tak boleh ada waktu terbuang.
 
