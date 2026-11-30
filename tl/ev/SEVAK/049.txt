@@ -1,90 +1,90 @@
 @0
-Shiraishi-san, I am terribly sorry to ask, but could you look after Oryō for a while?
+Shiraishi-san, aku sangat menyesal merepotkanmu, tapi bisakah kau menjaga Oryō untuk sementara?
 
 @7
-Shiraishi-san, I am terribly sorry to ask, but could you look after Sana for a while?
+Shiraishi-san, aku sangat menyesal merepotkanmu, tapi bisakah kau menjaga Sana untuk sementara?
 
 @15
-Shiraishi-san, I am terribly sorry to ask, but could you look after Kaho for a while?
+Shiraishi-san, aku sangat menyesal merepotkanmu, tapi bisakah kau menjaga Kaho untuk sementara?
 
 @24
-Busy with negotiations ahead of the second Chōshū Expedition
+Sibuk dengan perundingan menjelang Ekspedisi Chōshū kedua
 
 @28
 Nakaoka.
 
 @29
-Is your wound all right now?
+Lukamu sudah baik sekarang?
 
 @31
 Sakamoto-dono!
 
 @32
-Oh, Nakai-kun is here with you too.
+Oh, Nakai-kun pun ada bersamamu.
 
 @33
-Nakaoka-dono, who is this?
+Nakaoka-dono, siapa ini?
 
 @34
-This is Sakamoto Ryōma, a fellow Tosa man.
+Ini Sakamoto Ryōma, orang Tosa sepertiku.
 
 @35
-Oh, forgive my terrible rudeness! So you are Sakamoto-dono!
+Oh, maafkan kekasaran besar saya! Jadi kau Sakamoto-dono!
 
 @36
-You know me?
+Kau kenal aku?
 
 @37
-Know you? Sakamoto-dono is a pillar of the imperial loyalists!
+Kenal? Sakamoto-dono adalah tiang kaum loyalis kaisar!
 
 @38
-Don't flatter me.
+Jangan menjilat.
 
 @39
-Every soul in Totsukawa knows the tales of your valour with the Tenchūgumi.
+Setiap jiwa di Totsukawa tahu kisah keberanianmu bersama Tenchūgumi.
 
 @40
-This is Nakai Shōgorō-kun, a gōshi of Totsukawa and a master of iaijutsu.
+Ini Nakai Shōgorō-kun, gōshi dari Totsukawa dan ahli iaijutsu.
 
 @42
-Why not join the Yūgekitai?
+Kenapa tidak bergabung dengan Yūgekitai?
 
 @43
-What?! May I really?
+Apa?! Bolehkah aku sungguh-sungguh?
 
 @44
-The war with the shogunate is at hand. A fighter like you will be a great comfort to have.
+Perang dengan keshogunan sudah dekat. Petarung sepertimu akan sangat melegakan.
 
 @45
-Yes, gladly! I will rally comrades in Totsukawa and hurry to join you.
+Ya, dengan senang hati! Akan kukumpulkan kawan di Totsukawa dan bergegas bergabung dengan kalian.
 
 @49
-They've come! Right, let's head for Chōshū!
+Mereka datang! Baiklah, mari menuju Chōshū!
 
 @50
-On the remaining Sekishū and Geishū fronts too, the Kiheitai's extraordinarily high morale, the tremendous power of the new rifles and the genius of Ōmura Masujirō's military skill were on full display...
+Di front Sekishū dan Geishū yang tersisa pun, semangat Kiheitai yang luar biasa tinggi, kekuatan dahsyat senapan baru, dan kejeniusan siasat militer Ōmura Masujirō tampil dengan jelas...
 
 @51
-They won victory after victory against overwhelming numbers.
+Mereka meraih kemenangan demi kemenangan melawan jumlah yang jauh lebih besar.
 
 @52
-The shogunate-side domains, by contrast, did nothing but expose their antiquated equipment left over from the days of Sekigahara, their low morale after long years of peace, and their clumsy tactics.
+Sebaliknya, han-han pihak keshogunan hanya memperlihatkan perlengkapan kuno sisa zaman Sekigahara, semangat rendah setelah bertahun-tahun perdamaian, dan taktik yang canggung.
 
 @53
-They met stubborn resistance from the Higo Kumamoto Domain with its most modern equipment, but drove it back.
+Mereka menghadapi perlawanan keras dari Han Higo Kumamoto dengan perlengkapan paling modern, tapi berhasil memukul mundurnya.
 
 @54
-They met stubborn resistance from the Higo Kumamoto Domain with its most modern equipment, and the battle swayed back and forth.
+Mereka menghadapi perlawanan keras dari Han Higo Kumamoto dengan perlengkapan paling modern, dan pertempuran bergerak bolak-balik.
 
 @55
-The armies of the other pro-shogunate domains did nothing but expose their antiquated equipment left over from the days of Sekigahara, their low morale after long years of peace, and their clumsy tactics.
+Pasukan han-han pro-keshogunan lainnya hanya memperlihatkan perlengkapan kuno sisa zaman Sekigahara, semangat rendah setelah bertahun-tahun perdamaian, dan taktik yang canggung.
 
 @56
-On the Sekishū and Geishū fronts, the Chōshū forces displayed the Kiheitai's extraordinarily high morale, the tremendous power of the new rifles and the genius of Ōmura Masujirō's military skill...
+Di front Sekishū dan Geishū, pasukan Chōshū memperlihatkan semangat Kiheitai yang luar biasa tinggi, kekuatan dahsyat senapan baru, dan kejeniusan siasat militer Ōmura Masujirō...
 
 @59
-By narrowly snatching victory, the Yūgekitai managed to pin down the Kyūshū army at Kokura Castle.
+Dengan merampas kemenangan tipis, Yūgekitai berhasil menahan pasukan Kyūshū di Kastil Kokura.
 
 @61
-And so the luck of Ryōma and the anti-shogunate faction ran out entirely.
+Demikianlah nasib Ryōma dan faksi anti-keshogunan berakhir sia-sia.
 
