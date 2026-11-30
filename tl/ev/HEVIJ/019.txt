@@ -1,161 +1,161 @@
 @1
-Patrol and gather information.\n(Priority areas: Kamigyō, Nakagyō, Shimabara, Gion)
+Patroli dan kumpulkan informasi.\n(Area prioritas: Kamigyō, Nakagyō, Shimabara, Gion)
 
 @2
-Toshi-san, I need money. I'd like you to lend me some of the corps' funds.
+Toshi-san, aku butuh uang. Aku ingin kau meminjamkan sebagian dana korps.
 
 @3
-Money?
+Uang?
 
 @4
-Well... to buy out Miyuki-dayū. It takes a considerable sum.
+Yah... untuk menebus Miyuki-dayū. Butuh jumlah yang cukup besar.
 
 @6
-Kawai-kun. You are in charge of the accounts, are you not?
+Kawai-kun. Kau yang mengurus pembukuan, bukan?
 
 @7
-Ah... yes.
+Ah... ya.
 
 @8
-We need the corps' money. Bring it, please.
+Kami butuh uang korps. Bawa, kumohon.
 
 @9
-Eh? Um, well...
+Eh? Um, itu...
 
 @10
-Is something wrong?
+Ada masalah?
 
 @11
-N-no. H-here it is.
+T-tidak. I-ini.
 
 @12
-Hm... strange. It seems to be about fifty ryō short of the amount reported.
+Hm... aneh. Tampaknya kurang sekitar lima puluh ryō dari jumlah yang dilaporkan.
 
 @13
-I-I don't know anything about it! This morning I looked in the strongbox and exactly fifty ryō had vanished without a trace!
+A-aku tak tahu apa-apa soal itu! Pagi ini kuperiksa peti besinya dan tepat lima puluh ryō telah lenyap tanpa jejak!
 
 @14
-Oh, this morning? So it was there until yesterday?
+Oh, pagi ini? Jadi sampai kemarin uangnya masih ada?
 
 @15
-I-it's true!
+I-itu benar!
 
 @16
-But if the corps' money goes missing, who do you think bears the blame?
+Tapi bila uang korps hilang, kau kira siapa yang menanggung kesalahannya?
 
 @17
-P-please wait. Only a moment ago I sent a letter to my family home asking them to send money.
+T-tunggu. Beberapa saat lalu aku mengirim surat ke rumah keluarga meminta mereka mengirim uang.
 
 @19
-I will make up the missing sum myself! Please forgive me!
+Akan kuganti sendiri jumlah yang hilang! Mohon ampuni aku!
 
 @20
-We need the money now.
+Kami butuh uangnya sekarang.
 
 @21
-Wait just five days! The money will surely arrive from my family!
+Tunggu lima hari saja! Uangnya pasti datang dari keluargaku!
 
 @22
-...Very well, five days only. You know the Shinsengumi code?
+...Baiklah, lima hari saja. Kau tahu kode Shinsengumi?
 
 @24
-Has the money come from Kawai-kun's family?
+Apakah uang dari keluarga Kawai-kun sudah datang?
 
 @25
-No, it seems not yet.
+Tidak, tampaknya belum.
 
 @26
-Kawai-kun, it seems the deadline has passed.
+Kawai-kun, tampaknya tenggatnya sudah lewat.
 
 @27
-One more day, please wait just one more day!
+Satu hari lagi, tolong tunggu satu hari lagi!
 
 @28
-The date you named has already passed.
+Tanggal yang kau sebut sudah lewat.
 
 @29
-No, something must have gone wrong on their end! By tomorrow the money will certainly arrive!
+Tidak, pasti ada yang salah di pihak mereka! Besok uangnya pasti datang!
 
 @30
-I can't wait any longer\nWait a little more
+Aku tak bisa menunggu lagi\nTunggu sedikit lagi
 
 @31
-Shameful. Make your peace.
+Memalukan. Siapkan dirimu.
 
 @32
-Tomorrow without fail! H-h-help me!
+Besok pasti! T-tolong aku!
 
 @35
-Toshi-san, is that money not here yet?
+Toshi-san, uangnya belum datang juga?
 
 @36
-Give him one more day.
+Beri dia satu hari lagi.
 
 @37
-It's arrived! Fifty ryō, addressed to Kawai-san!
+Sudah datang! Lima puluh ryō, dialamatkan ke Kawai-san!
 
 @39
-Kawai-kun, I hear your money has arrived.
+Kawai-kun, kudengar uangmu sudah datang.
 
 @40
 !! Oh, oh, oh...
 
 @41
-Be more careful from now on.
+Lebih berhati-hati mulai sekarang.
 
 @42
-Oh... thank you...
+Oh... terima kasih...
 
 @43
-Ow, ow, ow!!
+Aduh, aduh, aduh!!
 
 @45
-He's been badly cut up.
+Ia terluka parah.
 
 @46
-Was somebody cut down?
+Ada yang ditebas?
 
 @47
-A rank-and-file man, Tauchi-kun.
+Prajurit biasa, Tauchi-kun.
 
 @48
-Who did it?
+Siapa yang melakukannya?
 
 @49
-It's a stupid story. He went to a woman's place, and her other man, a rōnin, was hiding in the closet and slashed him from behind.
+Cerita bodoh. Ia pergi ke rumah seorang perempuan, dan lelaki lain perempuan itu, seorang rōnin, bersembunyi di lemari dan menebasnya dari belakang.
 
 @51
-Seppuku\nOverlook it
+Seppuku\nAbaikan
 
 @52
-Unfit to be a samurai. Seppuku.
+Tak layak menjadi samurai. Seppuku.
 
 @53
-I suppose there's no other way.
+Kurasa tak ada jalan lain.
 
 @54
-Tani-san, I'll ask you to be his second.
+Tani-san, kuminta kau menjadi pendampingnya.
 
 @55
-Eh? Me?
+Eh? Aku?
 
 @56
-Yes, let's do that.
+Ya, mari lakukan itu.
 
 @58
-Tani-kun will be his second.
+Tani-kun akan menjadi pendampingnya.
 
 @59
-Yes, let's do that.
+Ya, mari lakukan itu.
 
 @60
-T-Tauchi-dono. Prepare yourself!
+T-Tauchi-dono. Siapkan dirimu!
 
 @62
-D-don't move. I can't cut you cleanly!
+J-jangan bergerak. Aku tak bisa menebasmu dengan bersih!
 
 @63
-Hmph. With that stance he will never make the cut.
+Hmph. Dengan sikap begitu ia tak akan pernah bisa memotong.
 
 @64
 Yaaaah!
@@ -164,112 +164,112 @@ Yaaaah!
 Aaagh!!
 
 @66
-What are you doing?
+Apa yang kau lakukan?
 
 @67
-...I can't watch this.
+...Aku tak tahan melihatnya.
 
 @69
-Saitō-kun! Cutting in from the side is rude, is it not?
+Saitō-kun! Menebas dari samping itu kurang ajar, bukan?
 
 @70
-Tauchi-kun was suffering.
+Tauchi-kun sedang menderita.
 
 @71
-Y-you said strange things, and that threw off my hand!
+K-kau mengatakan hal aneh, dan itu membuat tanganku meleset!
 
 @73
-Tani-kun, enough. Step back.
+Tani-kun, cukup. Mundur.
 
 @74
-Honestly, what pleasure does he get out of interfering with people? Mutter, mutter...
+Sungguh, apa kesenangannya mencampuri urusan orang? Gumam, gumam...
 
 @76
-Saitō-kun, never mind him. Leave him be.
+Saitō-kun, sudahlah. Biarkan dia.
 
 @77
-...I'll turn a blind eye.
+...Akan kututup mata.
 
 @78
-Are you sure?
+Kau yakin?
 
 @79
-At root, it's the other man and that faithless woman who are to blame. Just make him break with the woman for good.
+Pada dasarnya, lelaki lain dan perempuan tak setia itulah yang bersalah. Suruh dia saja memutus hubungan dengan perempuan itu untuk selamanya.
 
 @80
-Understood, we will let this matter pass.
+Mengerti, kami akan membiarkan perkara ini lewat.
 
 @81
-The Shinsengumi's morale fell by 2!
+Semangat Shinsengumi turun 2!
 
 @82
 Shinsengumi.
 
 @84
-I hear you've been looking after one of our men.
+Kudengar kau telah menjaga salah satu orang kami.
 
 @85
-I hear you've been looking after one of our men.
+Kudengar kau telah menjaga salah satu orang kami.
 
 @86
-Tch, cocky bastard!
+Cih, bajingan sombong!
 
 @90
-Lately Tani-kun keeps running down Saitō-kun to me.
+Belakangan Tani-kun terus menjelekkan Saitō-kun padaku.
 
 @91
-He seems to still bear a grudge over the other matter. Surely you don't believe Tani's story.
+Ia tampaknya masih menyimpan dendam soal perkara itu. Kau pasti tak mempercayai cerita Tani.
 
 @92
-Of course not, but it seems he's been spreading it among the men too. It leaves Saitō-kun with no standing. A troublesome fellow.
+Tentu tidak, tapi tampaknya ia menyebarkannya di antara pasukan juga. Itu membuat Saitō-kun kehilangan kedudukan. Orang yang merepotkan.
 
 @94
-Unforgivable\nLeave it alone
+Tak bisa dimaafkan\nBiarkan saja
 
 @95
-It's conduct unworthy of the way of the samurai. If we leave it, discipline will fall apart.
+Itu tingkah laku yang tak pantas bagi jalan samurai. Bila kita biarkan, disiplin akan runtuh.
 
 @97
-Saitō-kun! Are you there?
+Saitō-kun! Kau di situ?
 
 @99
-As for Tani-kun, I leave him to you.
+Soal Tani-kun, kuserahkan padamu.
 
 @101
-That man need no longer be counted a comrade. Whatever you do, the Shinsengumi will know nothing of it.
+Orang itu tak perlu lagi dihitung sebagai kawan. Apa pun yang kau lakukan, Shinsengumi tak akan tahu apa-apa.
 
 @102
-...You're sure?
+...Kau yakin?
 
 @103
-Do as you like.
+Lakukan sesukamu.
 
 @105
-It's a trifle. Leave it alone and it will quiet down.
+Itu hal sepele. Biarkan dan akan mereda sendiri.
 
 @107
-Kawase Dazai. We have questions for you.
+Kawase Dazai. Kami punya beberapa pertanyaan untukmu.
 
 @109
-Sensei, run!
+Sensei, lari!
 
 @110
-Not so fast!
+Jangan cepat-cepat!
 
 @111
-You won't escape!
+Kau tak akan lolos!
 
 @114
-Gentlemen, listen. From now on guns will be the main force in war. I mean to bring Western-style drill into the Shinsengumi too.
+Tuan-tuan, dengar. Mulai sekarang senapan akan menjadi kekuatan utama dalam perang. Aku berniat membawa latihan gaya Barat ke Shinsengumi juga.
 
 @116
-Well, well, no room left for the great Takeda-sensei.
+Nah, nah, tak ada tempat lagi bagi Takeda-sensei yang agung.
 
 @117
-I wonder, does Western drill also lay down in detail how to tie a helmet cord and how to take an enemy's head?
+Aku ingin tahu, apakah latihan gaya Barat juga mengatur secara rinci cara mengikat tali pelindung dan cara mengambil kepala musuh?
 
 @118
-Ha ha ha! Only Naganuma-ryū would teach such silly things!
+Ha ha ha! Hanya Naganuma-ryū yang mengajarkan hal bodoh begitu!
 
 @119
 ...Grr!
@@ -278,44 +278,44 @@ Ha ha ha! Only Naganuma-ryū would teach such silly things!
 Oh, Hijikata-san.
 
 @121
-Hm? Sōji. That's a sword I haven't seen before.
+Hm? Sōji. Itu pedang yang belum pernah kulihat.
 
 @122
-Oh, this? What do you think, isn't it splendid?
+Oh, ini? Bagaimana menurutmu, hebat bukan?
 
 @123
-This is...! Where did you get it?
+Ini...! Dari mana kau dapat?
 
 @124
-The master of the Harimaya let me have it cheap.
+Tuan Harimaya membiarkanku mengambilnya murah.
 
 @125
-Cheap? For how much?
+Murah? Berapa?
 
 @126
-He said 800 ryō would do...
+Katanya 800 ryō cukup...
 
 @127
-800!? Hmm... no, surely not.
+800!? Hmm... tidak, tak mungkin.
 
 @130
-Recruit members\nBuy rifles\nShare it among the members
+Rekrut anggota\nBeli senapan\nBagikan pada anggota
 
 @133
-Let's buy rifles. The Shinsengumi will need a gun corps too.
+Mari beli senapan. Shinsengumi juga akan butuh satuan senapan.
 
 @134
-The Shinsengumi's armament rose by 5!
+Persenjataan Shinsengumi naik 5!
 
 @136
-The Shinsengumi's morale rose by 4!
+Semangat Shinsengumi naik 4!
 
 @139
-Toshi-san, the army for the Chōshū expedition is finally on the move!
+Toshi-san, pasukan untuk ekspedisi Chōshū akhirnya bergerak!
 
 @140
-At last...
+Akhirnya...
 
 @141
-Yes, at last.\nWe'll be setting out soon too.\nHurry, Toshi-san!
+Ya, akhirnya.\nKami pun akan segera berangkat.\nCepat, Toshi-san!
 
