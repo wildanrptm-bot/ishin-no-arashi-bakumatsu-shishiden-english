@@ -1,159 +1,159 @@
 @0
-Seeking ties with Satsuma
+Mencari hubungan dengan Satsuma
 
 @11
-What's this?! A poor haul!
+Apa ini?! Hasil buruk!
 
 @13
-...Right, I have to go after Saigō-san, who went to Ōsaka.
+...Benar, aku harus menyusul Saigō-san, yang pergi ke Ōsaka.
 
 @15
-Nakaoka, and Hisamoto-san.
+Nakaoka, dan Hisamoto-san.
 
 @16
-How are things in Satsuma?
+Bagaimana keadaan di Satsuma?
 
 @17
-I met Saigō, but I couldn't get a straight answer out of him.
+Aku bertemu Saigō, tapi tak bisa mendapat jawaban jelas darinya.
 
 @19
-Nakamura-don. I would like to see Saigō-don once more.
+Nakamura-don. Aku ingin menemui Saigō-don sekali lagi.
 
 @20
-Ah, Nakaoka-san and Hijikata-san.
+Ah, Nakaoka-san dan Hijikata-san.
 
 @21
-Nakamura-don. I would like to see Saigō-don once more.
+Nakamura-don. Aku ingin menemui Saigō-don sekali lagi.
 
 @23
-My name is Sakamoto Ryōma.
+Namaku Sakamoto Ryōma.
 
 @24
-Ah, so you are the famous Sakamoto-san.
+Ah, jadi kau Sakamoto-san yang terkenal itu.
 
 @25
-So you are Sakamoto-san.
+Jadi kau Sakamoto-san.
 
 @26
-...Understood. This way, please.
+...Mengerti. Silakan lewat sini.
 
 @40
-...I will hear what you have to say.
+...Akan kudengar apa yang ingin kau katakan.
 
 @44
-...That coup was decided by some of the house elders and Lord Hisamitsu while I was away.
+...Kudeta itu diputuskan beberapa tetua rumah dan Tuan Hisamitsu saat aku pergi.
 
 @52
-And how would the foreign powers see a Japan like that?
+Dan bagaimana kekuatan asing akan memandang Jepang seperti itu?
 
 @61
-It seems Saigō is leaving for Satsuma right away.
+Tampaknya Saigō akan segera berangkat ke Satsuma.
 
 @62
-Are you going after him?
+Kau akan menyusulnya?
 
 @63
-We're going back to Chōshū now.
+Kami akan kembali ke Chōshū sekarang.
 
 @65
-The terms of the recent peace over the Chōshū Expedition include moving the Five Nobles to Dazaifu in Kyūshū. We must see that carried out.
+Ketentuan perdamaian baru-baru ini atas Ekspedisi Chōshū termasuk memindahkan Lima Bangsawan ke Dazaifu di Kyūshū. Kita harus memastikan itu terlaksana.
 
 @66
-Ryōma. Will you try persuading him once more? We'll persuade Chōshū to make peace with Satsuma.
+Ryōma. Maukah kau mencoba membujuknya sekali lagi? Kami akan membujuk Chōshū berdamai dengan Satsuma.
 
 @68
-Saigō should stop by the residence in Ōsaka. Sorry, but I leave the rest to you.
+Saigō seharusnya mampir ke kediaman di Ōsaka. Maaf, tapi sisanya kuserahkan padamu.
 
 @69
-Visit Saigō Takamori at the Satsuma residence in Ōsaka
+Temui Saigō Takamori di kediaman Satsuma di Ōsaka
 
 @70
 Oh, Sakamoto-san.
 
 @71
-A strange man asked me to give you this, so I've been holding on to it.
+Orang aneh meminta kusampaikan ini padamu, jadi kusimpan.
 
 @72
-Ah, my wallet!
+Ah, dompetku!
 
 @77
-I have heard from Saigō-don about your proposal of a Satsuma-Chōshū reconciliation.
+Aku telah mendengar dari Saigō-don tentang usulanmu untuk perdamaian Satsuma-Chōshū.
 
 @79
-Your argument is entirely sound. I should like to hear more of what you have to say, Sakamoto-san.
+Argumenmu sepenuhnya masuk akal. Aku ingin mendengar lebih banyak apa yang ingin kau katakan, Sakamoto-san.
 
 @80
-Do you really mean that?
+Kau benar-benar bersungguh-sungguh?
 
 @81
-I heard you are all returning to Kagoshima.
+Kudengar kalian semua akan kembali ke Kagoshima.
 
 @82
-Sakamoto-san, will you come to Kagoshima as well?
+Sakamoto-san, maukah kau ikut ke Kagoshima juga?
 
 @83
-May I? Of course I'll come.
+Bolehkah? Tentu aku ikut.
 
 @105
-Sakamoto-san is a pupil of the shogunate retainer Katsu Kaishū-don.
+Sakamoto-san adalah murid Katsu Kaishū-don, pengikut keshogunan.
 
 @116
-No.
+Tidak.
 
 @127
-I hear many Tosa rōnin who deserted the Naval Training Institute died in the Ikedaya Incident and the Kinmon Incident.
+Kudengar banyak rōnin Tosa yang meninggalkan Institut Pelatihan Angkatan Laut mati dalam Insiden Ikedaya dan Insiden Kinmon.
 
 @129
-Awa-dono (Katsu Kaishū) took responsibility, was dismissed as Navy Commissioner and went back to Edo...
+Awa-dono (Katsu Kaishū) mengambil tanggung jawab, diberhentikan sebagai Komisaris Angkatan Laut dan kembali ke Edo...
 
 @132
 Oguri?
 
 @144
-Visit Saigō Takamori at the Satsuma residence in Ōsaka
+Temui Saigō Takamori di kediaman Satsuma di Ōsaka
 
 @145
-That's it! Satsuma might put up the money to start a company. Maybe I'll talk it over with Komatsu-san, the house elder.
+Itu dia! Satsuma mungkin mau mengeluarkan uang untuk mendirikan perusahaan. Mungkin akan kubicarakan dengan Komatsu-san, tetua rumah.
 
 @150
-Ah, Sakamoto-san. Please, come in.
+Ah, Sakamoto-san. Silakan masuk.
 
 @174
-No, no. By the time you are grown, there will be no more domains and Japan will be one.
+Tidak, tidak. Saat kau sudah besar nanti, tak akan ada lagi han dan Jepang akan menjadi satu.
 
 @183
-Sakamoto-san, thank you!
+Sakamoto-san, terima kasih!
 
 @192
-I beg you, find a way.
+Kumohon, carikan jalan.
 
 @193
-...I'll give it a try.
+...Akan kucoba.
 
 @196
-It's hard going.
+Sulit sekali.
 
 @197
-Chōshū is having a hard time too. Their grudge against Satsuma runs deeper than I expected.
+Chōshū pun sedang susah. Dendam mereka pada Satsuma lebih dalam dari dugaanku.
 
 @198
-...I see.
+...Begitu.
 
 @199
-Let's switch.\nI'll persuade Satsuma, so you go to Chōshū.
+Mari bertukar.\nAku akan membujuk Satsuma, jadi kau pergi ke Chōshū.
 
 @200
-You're close to Katsura-san, so he'll listen to you.
+Kau dekat dengan Katsura-san, jadi ia akan mendengarmu.
 
 @201
-You are close to Takasugi-san, so you might be able to persuade Katsura-san.
+Kau dekat dengan Takasugi-san, jadi kau mungkin bisa membujuk Katsura-san.
 
 @202
-If you're ever in trouble, visit a man called Yokoi Shōnan in Kumamoto.
+Bila kau dalam kesulitan, kunjungi orang bernama Yokoi Shōnan di Kumamoto.
 
 @204
-Do you know Yokoi-san?
+Kau kenal Yokoi-san?
 
 @205
-Oh, you know him? Then that saves time.
+Oh, kau kenal dia? Kalau begitu menghemat waktu.
 
