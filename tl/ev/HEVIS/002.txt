@@ -1,15 +1,15 @@
 @0
-The Masuya has been closed.
+Masuya telah ditutup.
 
 @1
-The Ikedaya has been closed.
+Ikedaya telah ditutup.
 
 @3
-The Chōshū residence has been closed.
+Kediaman Chōshū telah ditutup.
 
 @5
-The Chōshū residence at Sakurada has been closed.
+Kediaman Chōshū di Sakurada telah ditutup.
 
 @7
-The Itō dōjō has been closed.
+Dōjō Itō telah ditutup.
 
