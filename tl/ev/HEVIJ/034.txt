@@ -1,122 +1,122 @@
 @0
-Rifles, forward!
+Pasukan senapan, maju!
 
 @2
-If Mt. Tengu falls, Hakodate falls! Hold it if it kills you!
+Bila Gunung Tengu jatuh, Hakodate jatuh! Tahan sampai mati bila perlu!
 
 @3
-The enemy reinforces too fast! The front can't hold!
+Bala bantuan musuh terlalu cepat! Front tak bisa bertahan!
 
 @5
-(Forgive me... it seems I cannot keep my promise.)
+(Ampuni aku... tampaknya aku tak bisa menepati janjiku.)
 
 @8
-Pull back the Denshūtai and the Shōhōtai! Lure the enemy into the woods in front! Stretch their formation out long!
+Tarik mundur Denshūtai dan Shōhōtai! Pancing musuh ke hutan di depan! Bentangkan barisan mereka memanjang!
 
 @9
-Shinsengumi, your turn! Follow me!
+Shinsengumi, giliran kalian! Ikuti aku!
 
 @10
-Strike the enemy's flank and rear! Finish them off in one blow!
+Hantam sisi dan belakang musuh! Habisi mereka dalam satu pukulan!
 
 @12
-Chaaarge!!
+Serang!!
 
 @13
-...Can an army that fierce really exist?\nNo, are those men even human?
+...Bisakah pasukan sebuas itu benar-benar ada?\nTidak, apakah orang-orang itu manusia?
 
 @14
-Scatter them! Teach them the terror of the Shinsengumi!
+Bubarkan mereka! Ajari mereka teror Shinsengumi!
 
 @15
-...Can an army that fierce really exist?\nNo, are those men even human?
+...Bisakah pasukan sebuas itu benar-benar ada?\nTidak, apakah orang-orang itu manusia?
 
 @16
-Scatter them! Teach them the terror of the Shinsengumi!
+Bubarkan mereka! Ajari mereka teror Shinsengumi!
 
 @17
-On this day Hijikata Toshizō met a glorious death in battle, never to see the fate of the Hakodate government in its hopeless plight...
+Pada hari ini Hijikata Toshizō menemui kematian gemilang dalam pertempuran, tanpa pernah melihat nasib pemerintahan Hakodate dalam keadaan tanpa harap...
 
 @18
-But however many victories Hijikata piled up, he could not overturn the course of the war.
+Tapi berapa pun kemenangan yang ditumpuk Hijikata, ia tak bisa membalikkan jalannya perang.
 
 @19
-So Hakodate town has finally fallen to the imperial army...
+Jadi kota Hakodate akhirnya jatuh ke pasukan kaisar...
 
 @20
-The imperial army is about to surround Goryōkaku itself.
+Pasukan kaisar akan mengepung Goryōkaku itu sendiri.
 
 @21
-In that case there is nothing for it but to hold the fort.
+Kalau begitu tak ada jalan lain selain bertahan di benteng.
 
 @22
-There is no other way...
+Tak ada jalan lain...
 
 @23
-(Holding the fort? Futile...)
+(Bertahan di benteng? Sia-sia...)
 
 @24
-(Even they must know that. They'll just surrender when it suits them.)
+(Bahkan mereka pasti tahu itu. Mereka hanya akan menyerah bila sudah sesuai.)
 
 @25
-What do you think, Hijikata-dono?
+Bagaimana pendapatmu, Hijikata-dono?
 
 @26
-(We can't win anyway, and they have no will to win...)
+(Kita tak mungkin menang, dan mereka tak punya kehendak untuk menang...)
 
 @27
-(What's the point of a council of war like this?)
+(Apa gunanya dewan perang seperti ini?)
 
 @28
 Hijikata-dono?
 
 @30
-A sortie.
+Serangan keluar.
 
 @32
-Absurd!\nA sortie would only wear us down for nothing.
+Keterlaluan!\nSerangan keluar hanya akan melemahkan kita tanpa hasil.
 
 @33
-Ōtori-dono, do you really think holding the fort to buy time will turn things around?
+Ōtori-dono, apakah kau benar-benar berpikir bertahan di benteng untuk mengulur waktu akan membalikkan keadaan?
 
 @34
-Ugh...\nBut...
+Ugh...\nTapi...
 
 @35
-I'm going out to fight.
+Aku akan keluar bertempur.
 
 @36
-Kotsuru-san. You have a visitor.
+Kotsuru-san. Kau ada tamu.
 
 @37
-A visitor?
+Tamu?
 
 @38
-Yes, I am Kotsuru.
+Ya, aku Kotsuru.
 
 @40
-Um... who are you?
+Um... siapa kau?
 
 @41
-My name is Fujita Gorō.
+Namaku Fujita Gorō.
 
 @42
-Fujita-san...? What is your business?
+Fujita-san...? Apa urusanmu?
 
 @43
-This is for you.
+Ini untukmu.
 
 @45
-! ...Th-this is...!
+! ...I-ini...!
 
 @46
-The "Second-Generation Kanesada"... the beloved sword of a man who was once my comrade.
+"Kanesada generasi kedua"... pedang kesayangan seorang lelaki yang dulu kawanku.
 
 @48
-He left it in my keeping, to be handed to you as a keepsake.
+Ia menitipkannya padaku, untuk diserahkan padamu sebagai kenang-kenangan.
 
 @49
-A keepsake...
+Kenang-kenangan...
 
 @51
 ...Ah!
@@ -125,17 +125,17 @@ A keepsake...
 Toshizō-sama!!
 
 @54
-(The imperial army... no, Satsuma and Chōshū...)
+(Pasukan kaisar... bukan, Satsuma dan Chōshū...)
 
 @55
-(Come to think of it, we've been at each other's throats since Kyōto. We go back a long way.)
+(Kalau dipikir-pikir, kita sudah saling mengancam sejak di Kyōto. Sudah lama sekali kita berselisih.)
 
 @56
-(Time to settle it, then...)
+(Saatnya menyelesaikannya, kalau begitu...)
 
 @57
-Gentlemen!
+Tuan-tuan!
 
 @58
-I am going to Hakodate!\nThose who want to die, follow me!
+Aku akan ke Hakodate!\nSiapa yang ingin mati, ikuti aku!
 
