@@ -1,342 +1,342 @@
 @2
-What is it, Kondō-san?
+Ada apa, Kondō-san?
 
 @3
-Tani-kun saddled me with a dud.
+Tani-kun menjejaliku dengan orang tak berguna.
 
 @5
-Shūhei, I mean. I took him to the Ikedaya to give him a chance to win some glory, and not only did he do nothing, he stood outside shaking.
+Maksudku Shūhei. Kubawa dia ke Ikedaya untuk memberinya kesempatan meraih nama, dan bukan hanya ia tak melakukan apa-apa, ia berdiri di luar sambil gemetar.
 
 @6
-To think that such a coward is a relative of mine. I can hardly bear it.
+Ternyata pengecut begitu kerabatku. Hampir tak bisa kutahan.
 
 @7
-You decided it yourself. There's no use grumbling over what's done.
+Kau sendiri yang memutuskan. Tak ada gunanya menggerutu atas yang sudah terjadi.
 
 @8
-That is true, but...
+Itu benar, tapi...
 
 @9
-Treat him as a rank-and-file man and pay him little mind. Sooner or later he and everyone else will forget it ever happened.
+Perlakukan dia sebagai prajurit biasa dan jangan terlalu dipikirkan. Cepat atau lambat ia dan semua orang akan melupakan kejadian itu.
 
 @10
-Yes...
+Ya...
 
 @12
-It's about Okita...\nCould he have consumption?
+Soal Okita...\nMungkinkah ia TBC?
 
 @13
-"I think so."\n"No, I don't."
+"Kurasa begitu."\n"Tidak, kurasa tidak."
 
 @14
-No doubt about it.
+Tak diragukan lagi.
 
 @15
-No, I doubt it.
+Tidak, aku meragukannya.
 
 @16
-Still, one can never be sure.
+Tetap saja, orang tak pernah bisa pasti.
 
 @17
-I hear there's a doctor in Nakagyō who is good with consumption. I mean to have Okita go to him.
+Kudengar ada dokter di Nakagyō yang pandai menangani TBC. Aku berniat menyuruh Okita menemuinya.
 
 @18
-Good idea.
+Ide bagus.
 
 @19
-Ow! Hey, watch where you're going!
+Aduh! Hei, lihat ke mana kau berjalan!
 
 @20
-Oh! Beg pardon, sir!
+Oh! Maafkan saya, Tuan!
 
 @21
-What, a beggar? Keep to the edge of the road. You're in the way of our duty.
+Apa, pengemis? Menepilah ke pinggir jalan. Kau menghalangi tugas kami.
 
 @22
-Yes, sir!
+Ya, Tuan!
 
 @23
-Come on, out of the way.
+Ayo, minggir.
 
 @25
-Let him pass\nStop him
+Biarkan lewat\nHentikan dia
 
 @29
-Let me see your face.
+Coba kulihat wajahmu.
 
 @30
-Ohh, mercy!
+Ohh, ampuni saya!
 
 @32
-Forgive me, please forgive me.
+Ampuni saya, tolong ampuni saya.
 
 @33
-...No, never mind.
+...Tidak, sudahlah.
 
 @34
-Ohh, please forgive me...
+Ohh, tolong ampuni saya...
 
 @35
-Just my imagination, then...
+Jadi hanya khayalanku...
 
 @37
-Stop, Sakuma!
+Berhenti, Sakuma!
 
 @39
-Scum who has sold his heart to the foreigners! Tenchū!
+Sampah yang menjual hati pada orang asing! Tenchū!
 
 @40
-You jōi idiots!
+Dasar orang bodoh jōi!
 
 @42
 Gaah!!
 
 @43
-Sakuma Shōzan has died!
+Sakuma Shōzan telah tewas!
 
 @44
-...Phew.
+...Fiuh.
 
 @45
-To think I would be saved by the Shinsengumi.
+Ternyata aku tertolong oleh Shinsengumi.
 
 @46
-Kawakami Gensai has died!
+Kawakami Gensai telah tewas!
 
 @47
-Don't think this is over!
+Jangan kira ini sudah selesai!
 
 @48
-The Shinsengumi's influence rose by 4!
+Pengaruh Shinsengumi naik 4!
 
 @49
-Hijikata Toshizō's renown rose by 80!
+Nama besar Hijikata Toshizō naik 80!
 
 @50
 Gaah!!
 
 @51
-Sakuma Shōzan has died!
+Sakuma Shōzan telah tewas!
 
 @54
-Toshi-san! A big job has come up!
+Toshi-san! Ada pekerjaan besar!
 
 @55
-Toshi-san! A big job has come up!\nCome back quickly.
+Toshi-san! Ada pekerjaan besar!\nCepat kembali.
 
 @56
-About half a month earlier, in Chōshū, where the news of the Ikedaya Incident had arrived...
+Sekitar setengah bulan sebelumnya, di Chōshū, tempat kabar Insiden Ikedaya telah tiba...
 
 @57
-What?! Yoshida-kun is dead?!
+Apa?! Yoshida-kun tewas?!
 
 @58
-M-Miyabe-dono too...!!
+M-Miyabe-dono juga...!!
 
 @59
-Graaah!! The Shinsengumi, those Aizu villains, I'll never forgive them! Prepare to march! We advance on Kyōto!!
+Graaah!! Shinsengumi, bajingan Aizu itu, tak akan pernah kuampuni! Bersiap bergerak! Kita maju ke Kyōto!!
 
 @62
-Kusaka, since when have you become such a coward?!\nNow is the time to remove the traitors around the throne, Satsuma and Aizu, and set the Emperor's seat at ease. What is there to hesitate over?!
+Kusaka, sejak kapan kau jadi pengecut begitu?!\nSekaranglah waktunya menyingkirkan para pengkhianat di sekitar takhta, Satsuma dan Aizu, dan menenangkan kedudukan Kaisar. Apa yang perlu diragukan?!
 
 @68
-If we sit with folded arms like this, we only decline.\nTo break this deadlock, whatever the outcome, we have no choice but to act.
+Bila kita duduk berlipat tangan begini, kita hanya merana.\nUntuk memecah kebuntuan ini, apa pun hasilnya, kita tak punya pilihan selain bertindak.
 
 @72
-Chōshū's forces, driven from Kyōto by the Satsuma-Aizu coup, were enraged by the grim news of the Ikedaya Incident. Aiming to avenge themselves on Aizu and restore the sonnō-jōi faction, they marched on the capital with an army.
+Pasukan Chōshū, yang terdesak dari Kyōto oleh kudeta Satsuma-Aizu, murka mendengar kabar muram Insiden Ikedaya. Berniat membalas Aizu dan memulihkan faksi sonnō-jōi, mereka bergerak ke ibu kota dengan pasukan.
 
 @73
-At this news the Shinsengumi, too, were ordered out and took position on the Fushimi side.
+Mendengar ini, Shinsengumi pun diperintahkan keluar dan mengambil posisi di sisi Fushimi.
 
 @74
-The Chōshū army approached the Imperial Palace to petition the Throne that it had no ill intent toward the Court, while the allied pro-shogunate forces moved to stop it. The first shots of battle were about to be fired.
+Pasukan Chōshū mendekati Istana Kaisar untuk memohon pada Takhta bahwa mereka tak berniat buruk pada Istana, sementara pasukan gabungan pro-keshogunan bergerak menghentikannya. Tembakan pertama pertempuran hampir dilepaskan.
 
 @75
-Now I shall announce the Shinsengumi's field code!
+Sekarang akan kuumumkan kode lapangan Shinsengumi!
 
 @76
-Let's see, let's see.
+Mari lihat, mari lihat.
 
 @77
-Hold your post, and advance or retreat on the order of your unit captain... Hm.
+Bertahan di pos, dan maju atau mundur atas perintah kapten satuanmu... Hm.
 
 @78
-If a captain is killed in battle... the whole unit must die fighting?!
+Bila kapten gugur dalam pertempuran... seluruh satuan harus mati bertempur?!
 
 @79
-Bodies of the fallen must not be carried off. Anyone who leaves the field on that pretext is to be beheaded...
+Jasad yang gugur tak boleh dibawa pergi. Siapa pun yang meninggalkan medan dengan alasan itu akan dipancung...
 
 @81
-In other words... no matter who falls, nobody leaves the field until we win. Is that it?
+Dengan kata lain... siapa pun yang gugur, tak ada yang meninggalkan medan sampai kita menang. Begitu?
 
 @84
-Kondō-dono, is the Shinsengumi ready?
+Kondō-dono, apakah Shinsengumi siap?
 
 @85
-Fully prepared.
+Siap sepenuhnya.
 
 @86
-The Senpōtai under Fukuhara Echigo, a house elder of Chōshū, is advancing on the Palace from the Fushimi side. It seems to be their main force, so we expect great things of the Shinsengumi.
+Senpōtai di bawah Fukuhara Echigo, tetua rumah Chōshū, maju ke Istana dari sisi Fushimi. Tampaknya itu kekuatan utama mereka, jadi kami sangat mengharapkan Shinsengumi.
 
 @87
-Yes, sir. Leave it to us.
+Ya, Tuan. Serahkan pada kami.
 
 @88
-(The main force coming at Fushimi?\nSomething smells wrong...)
+(Kekuatan utama datang ke Fushimi?\nAda yang tak beres...)
 
 @89
-Promise results\nComplain about the deployment
+Janjikan hasil\nKeluhkan penempatan
 
 @90
-We will surely drive Chōshū back.
+Kami pasti akan memukul mundur Chōshū.
 
 @91
-Most reassuring. Then, if you will excuse me...
+Sangat melegakan. Kalau begitu, permisi...
 
 @92
-Please wait.
+Mohon tunggu.
 
 @94
-The unit at Fushimi must be a decoy.
+Satuan di Fushimi pasti umpan.
 
 @95
-What are you saying? The Senpōtai is the elite corps of Chōshū's upper samurai.
+Apa maksudmu? Senpōtai adalah korps elit samurai atas Chōshū.
 
 @96
-Upper samurai who have lounged on fat stipends are no use at all once they are on a battlefield. The real main force is more likely the mixed army centred on the sonnō-jōi rōnin.
+Samurai atas yang bersantai dengan gaji gemuk tak berguna sama sekali begitu berada di medan perang. Kekuatan utama sebenarnya lebih mungkin pasukan campuran yang berpusat pada rōnin sonnō-jōi.
 
 @98
-(Toshi-san! That's not wise...)
+(Toshi-san! Itu tak bijak...)
 
 @99
-It is a decision of headquarters, in any case. I must ask you to put aside your doubts and comply.
+Bagaimanapun itu keputusan markas besar. Aku harus meminta kau mengesampingkan keraguanmu dan mematuhinya.
 
 @100
-Comply\nRefuse
+Patuhi\nTolak
 
 @102
-Then please convey what I have just said to headquarters.
+Kalau begitu tolong sampaikan apa yang baru kukatakan ke markas besar.
 
 @103
-Hijikata-kun, mind your tongue!
+Hijikata-kun, jaga mulutmu!
 
 @104
-Toshima-dono, this is a vital battle to defend the Emperor. Should a mistake occur, it could never be atoned for even if all of us cut open our bellies.
+Toshima-dono, ini pertempuran vital untuk membela Kaisar. Bila terjadi kesalahan, itu tak akan bisa ditebus bahkan bila kita semua membelah perut.
 
 @106
-Now that you put it that way...
+Bila kau bilang begitu...
 
 @107
-Indeed, Fushimi here is held by the finest warriors of Aizu, Hikone and Ōgaki, and the defences are complete. But the guard on the Tanba side is thin, and one could say His Majesty is in real danger.
+Memang, Fushimi di sini dijaga prajurit terbaik Aizu, Hikone, dan Ōgaki, dan pertahanannya lengkap. Tapi penjagaan di sisi Tanba tipis, dan bisa dikatakan Yang Mulia dalam bahaya nyata.
 
 @108
 Hmmm.
 
 @109
-...Very well. To be safe, I shall report this to headquarters.
+...Baiklah. Untuk amannya, akan kulaporkan ini ke markas besar.
 
 @110
-I spoke out of turn. Please forgive me.
+Aku bicara melampaui batas. Mohon maafkan aku.
 
 @111
-No, I will trust your strategic eye.
+Tidak, aku akan mempercayai mata siasatmu.
 
 @112
-Right, the Shinsengumi will now go to guard the San'indō side!
+Baik, Shinsengumi sekarang akan pergi menjaga sisi San'indō!
 
 @113
-Message, message! The rōnin unit under Kijima Matabei of Chōshū is closing on the Palace, at the Hamaguri Gate!
+Kabar, kabar! Satuan rōnin di bawah Kijima Matabei dari Chōshū mendekati Istana, di Gerbang Hamaguri!
 
 @114
-Damn!
+Sial!
 
 @115
-So the Fukuhara unit was a decoy after all!
+Jadi satuan Fukuhara memang umpan!
 
 @118
-It's begun! The Ōgaki army is engaging the Fukuhara unit!
+Sudah dimulai! Pasukan Ōgaki menyerang satuan Fukuhara!
 
 @119
-Right, we go to their aid.
+Baik, kita bantu mereka.
 
 @120
-Where's the enemy?!
+Di mana musuh?!
 
 @121
-Commander! The Fukuhara unit took a fierce attack from the Ōgaki army and was routed with hardly a fight.
+Komandan! Satuan Fukuhara mendapat serangan hebat dari pasukan Ōgaki dan kucar-kacir hampir tanpa perlawanan.
 
 @123
-Strange... too weak.
+Aneh... terlalu lemah.
 
 @124
-Message, message! The rōnin unit under Kijima Matabei of Chōshū is closing on the Palace, at the Hamaguri Gate!
+Kabar, kabar! Satuan rōnin di bawah Kijima Matabei dari Chōshū mendekati Istana, di Gerbang Hamaguri!
 
 @126
-So the Fukuhara unit was a decoy after all!
+Jadi satuan Fukuhara memang umpan!
 
 @127
-Toshi-san's hunch was right!
+Firasat Toshi-san benar!
 
 @128
-Hurry, to the Hamaguri Gate! I won't let Satsuma take the glory!
+Cepat, ke Gerbang Hamaguri! Aku tak akan membiarkan Satsuma mengambil kemuliaannya!
 
 @129
-The Chōshū army is being pushed back.
+Pasukan Chōshū sedang dipukul mundur.
 
 @130
-It's not too late even now! Cut down every last enemy!
+Bahkan sekarang belum terlambat! Tebas setiap musuh sampai habis!
 
 @131
-Toshi-san, take the right wing!
+Toshi-san, ambil sayap kanan!
 
 @132
-Understood! Okita, Heisuke, with me!
+Mengerti! Okita, Heisuke, ikut aku!
 
 @133
-Damn it! Cut a way out!
+Sialan! Bukalah jalan keluar!
 
 @134
-Hijikata-san, these are rōshi troops!
+Hijikata-san, ini pasukan rōshi!
 
 @135
-The Shinsengumi's influence rose by 25!
+Pengaruh Shinsengumi naik 25!
 
 @136
-Hijikata Toshizō's renown rose by 100!
+Nama besar Hijikata Toshizō naik 100!
 
 @143
-It ends here!
+Berakhir di sini!
 
 @145
-Furthermore, Nakaoka Shintarō, leader of the Tosa men who had fled their domain, was also struck down by the Shinsengumi.
+Lebih dari itu, Nakaoka Shintarō, pemimpin orang-orang Tosa yang melarikan diri dari han, pun ditebas Shinsengumi.
 
 @146
-After this battle, which ended in a great victory for the shogunate side, still harsher hardships were to fall on Chōshū.
+Setelah pertempuran ini, yang berakhir dengan kemenangan besar pihak keshogunan, cobaan yang lebih keras lagi akan menimpa Chōshū.
 
 @148
-The Court and the shogunate have granted a reward for the Shinsengumi's services at the Ikedaya and in the Kinmon Incident. I will share it out according to each man's work.
+Istana dan keshogunan telah memberikan imbalan atas jasa Shinsengumi di Ikedaya dan Insiden Kinmon. Akan kubagikan sesuai kerja masing-masing.
 
 @149
 Whoo!
 
 @150
-Let's celebrate in style tonight!
+Mari kita berpesta meriah malam ini!
 
 @152
-The Shinsengumi's wealth rose by 10!
+Kekayaan Shinsengumi naik 10!
 
 @153
-The Shinsengumi's wealth rose by 5!
+Kekayaan Shinsengumi naik 5!
 
 @154
-Lord Matsudaira heard that you were using a Kanesada, Toshi-san.
+Tuan Matsudaira mendengar kau memakai Kanesada, Toshi-san.
 
 @155
-Here.
+Ini.
 
 @156
-A Kanesada?!\nAnd an old blade, no less!
+Kanesada?!\nDan bilah tua pula!
 
 @157
-The second-generation smith, said to be the finest. It is a gift. Accept it gratefully.
+Pandai generasi kedua, kata mereka yang terbaik. Ini hadiah. Terimalah dengan syukur.
 
