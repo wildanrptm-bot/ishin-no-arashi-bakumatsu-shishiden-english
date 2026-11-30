@@ -1,645 +1,645 @@
 @0
-Ryōma, today there's someone I want you to meet.
+Ryōma, hari ini ada orang yang ingin kuperkenalkan padamu.
 
 @2
-Never mind that, just follow me.
+Sudahlah, ikuti aku.
 
 @3
-Sorry to keep you waiting.
+Maaf membuat kalian menunggu.
 
 @4
-Ah, Awa-dono! We started without you.
+Ah, Awa-dono! Kami sudah mulai tanpamu.
 
 @5
-Not at all, please don't mind me.
+Sama sekali tidak, jangan hiraukan aku.
 
 @6
-And who is this?
+Dan siapa ini?
 
 @7
-This is Sakamoto Ryōma-kun, who recently became my pupil.
+Ini Sakamoto Ryōma-kun, yang baru-baru ini menjadi muridku.
 
 @8
-Pleased to meet you... and who might you be, sir?
+Senang berkenalan... dan siapa gerangan Tuan?
 
 @9
-Matsudaira Yoshinaga, Lord Shungaku of Echizen.
+Matsudaira Yoshinaga, Tuan Shungaku dari Echizen.
 
 @10
-...What?!
+...Apa?!
 
 @11
-Lord Shungaku... one of the famed Four Wise Lords...
+Tuan Shungaku... salah satu dari Empat Tuan Bijak yang terkenal itu...
 
 @12
-The Chief Political Councillor of the shogunate? A lord of the shogun's own kin, with masterless rōnin like us...?
+Penasihat Politik Kepala keshogunan? Tuan dari kerabat shōgun sendiri, bersama rōnin tanpa tuan seperti kami...?
 
 @13
-Now, now, don't stiffen up. Lord Shungaku is a friend of mine.
+Nah, nah, jangan kaku. Tuan Shungaku adalah kawanku.
 
 @14
-Ha ha ha, pleased to meet you.
+Ha ha ha, senang berkenalan.
 
 @15
-The pleasure is mine... (What a friendly lord...)
+Senang berkenalan dengan Tuan... (Tuan yang ramah sekali...)
 
 @16
-Y-yes, my lord!
+Y-ya, Tuan!
 
 @17
-And this is Mitsuoka Hachirō. He is Lord Shungaku's right hand, and runs the finances of the Fukui Domain.
+Dan ini Mitsuoka Hachirō. Ia tangan kanan Tuan Shungaku, dan menjalankan keuangan Han Fukui.
 
 @18
-Pleased to meet you.
+Senang berkenalan.
 
 @19
-This Ryōma is quite a hero, I tell you. He's different from the common shishi who flood the streets.
+Ryōma ini sungguh pahlawan, tahu. Ia berbeda dari shishi biasa yang membanjiri jalanan.
 
 @20
-Oh ho, that is reassuring.
+Oh ho, itu melegakan.
 
 @21
-He understands that jōi cannot be done overnight.
+Ia memahami bahwa jōi tak bisa dilakukan dalam semalam.
 
 @22
-Then with what should we face the foreign powers? What do you think, Ryōma-kun?
+Lalu dengan apa kita menghadapi kekuatan asing? Apa pendapatmu, Ryōma-kun?
 
 @23
-"Swords"\n"Ships"\n"Money"
+"Pedang"\n"Kapal"\n"Uang"
 
 @24
-Swords... you say?
+Pedang... katamu?
 
 @25
-Ah yes, Sakamoto-kun is a master of the Hokushin Ittō-ryū. But I doubt swords can stand against foreign weapons.
+Ah ya, Sakamoto-kun memang ahli Hokushin Ittō-ryū. Tapi aku ragu pedang bisa menandingi senjata asing.
 
 @26
-"Indeed"\n"That's wrong"
+"Memang"\n"Itu salah"
 
 @27
-...You're right, sir.
+...Tuan benar.
 
 @28
-Ha ha, if you agree that meekly, I'm rather let down.
+Ha ha, bila kau setuju selembut itu, aku agak kecewa.
 
 @29
-That's not so. What matters is the spirit of the sword. Watch how the enemy moves and always seize the initiative. In war, speed is what counts.
+Bukan begitu. Yang penting adalah semangat pedang. Perhatikan gerak musuh dan selalu rebut inisiatif. Dalam perang, kecepatanlah yang menentukan.
 
 @30
-Ha ha. A lofty argument, I'm impressed.
+Ha ha. Argumen yang tinggi, aku terkesan.
 
 @31
-The Black Ship fleet, of course!
+Armada Kapal Hitam, tentu!
 
 @32
-Do you like ships, Sakamoto-kun?
+Kau suka kapal, Sakamoto-kun?
 
 @33
-"Yes"\n"No"
+"Ya"\n"Tidak"
 
 @34
-I love them!
+Aku mencintainya!
 
 @35
-Ha ha, following the path one loves to the end is a fine thing.
+Ha ha, menekuni jalan yang kau cintai sampai akhir itu baik.
 
 @36
-Not really... but the Black Ships are terribly strong!
+Tidak juga... tapi Kapal Hitam itu kuat sekali!
 
 @37
-Pfft! Ha ha, that's certainly true.
+Pfft! Ha ha, itu memang benar.
 
 @38
-The power of money. Making a profit through trade comes first.
+Kekuatan uang. Mencari untung lewat perdagangan lebih dulu.
 
 @39
-I'm astonished. You think like no samurai I know.
+Aku takjub. Kau berpikir seperti tak ada samurai yang kukenal.
 
 @40
-I'm only repeating what Katsu-sensei taught me.
+Aku hanya mengulang apa yang diajarkan Katsu-sensei.
 
 @41
-Ha ha, but I believe that's right too.
+Ha ha, tapi menurutku itu pun benar.
 
 @42
-In the world to come, no battle can be won without financial strength.
+Di dunia mendatang, tak ada pertempuran yang bisa dimenangi tanpa kekuatan finansial.
 
 @43
-Right now he is a rōnin who fled Tosa. Pursuers dog him every day.
+Saat ini ia rōnin yang lari dari Tosa. Pengejar memburunya setiap hari.
 
 @44
-That must be hard. I am on close terms with Lord Yōdō. When the chance comes, I'll ask him to pardon you for leaving the domain, Ryōma-kun.
+Itu pasti berat. Aku berhubungan dekat dengan Tuan Yōdō. Bila ada kesempatan, akan kuminta ia mengampunimu karena meninggalkan han, Ryōma-kun.
 
 @45
-You are too kind. Thank you.
+Tuan terlalu baik. Terima kasih.
 
 @46
-Come, Ryōma, let's drink!
+Ayo, Ryōma, mari minum!
 
 @47
-For Japan, surrounded by sea, to stand as a nation, expanding maritime trade and building a navy are essential.
+Agar Jepang yang dikelilingi laut berdiri sebagai bangsa, memperluas perdagangan maritim dan membangun angkatan laut itu mutlak.
 
 @48
-Hmm. Still, the shogunate alone will find it difficult. And right now the whole shogunate council is busy preparing for the journey to Kyōto.
+Hmm. Meski begitu, keshogunan sendirian akan sulit. Dan sekarang seluruh dewan keshogunan sibuk menyiapkan perjalanan ke Kyōto.
 
 @49
-I think we should build a navy apart from the shogunate, with funds from the domains.
+Kurasa kita sebaiknya membangun angkatan laut terpisah dari keshogunan, dengan dana dari han-han.
 
 @51
-In Kyōto, violent rōnin keep committing pointless Tenchū almost every day. I want to stop their outrages and train them into sailors who will defend Japan in the future.
+Di Kyōto, rōnin biadab terus melakukan Tenchū tanpa guna hampir setiap hari. Aku ingin menghentikan kebiadaban mereka dan melatih mereka menjadi pelaut yang akan mempertahankan Jepang kelak.
 
 @52
-"That's a fine idea!"\n"..."
+"Gagasan yang bagus!"\n"..."
 
 @53
-That's a fine idea! There are plenty of fools in Tosa too who have dirtied their hands with that worthless Tenchū. I want to save them from the path of carnage!
+Gagasan yang bagus! Di Tosa pun banyak orang bodoh yang mengotori tangan dengan Tenchū tak berguna itu. Aku ingin menyelamatkan mereka dari jalan pertumpahan darah!
 
 @54
-Let me join that navy too.
+Izinkan aku ikut angkatan laut itu juga.
 
 @55
-Of course, that's what I had in mind. You're my best pupil, so I expect you to become at least the captain of a Black Ship... no, a fleet commander.
+Tentu, memang itu maksudku. Kau murid terbaikku, jadi kuharap kau setidaknya menjadi kapten Kapal Hitam... tidak, komandan armada.
 
 @56
-Me?! Good heavens!
+Aku?! Astaga!
 
 @58
-Ryōma, you're my best pupil, so I'll have you captain one of those Black Ships... no, command a whole fleet.
+Ryōma, kau murid terbaikku, jadi kau akan kujadikan kapten salah satu Kapal Hitam itu... tidak, memimpin seluruh armada.
 
 @59
-Me?!
+Aku?!
 
 @60
-Ha ha ha! It will surely be a splendid fleet. My domain will gladly help.
+Ha ha ha! Pasti armada yang hebat. Hanku dengan senang hati akan membantu.
 
 @61
-I'm counting on you.
+Aku mengandalkanmu.
 
 @62
 Ryōma!
 
 @63
-Hanpeita! You came to Edo!
+Hanpeita! Kau datang ke Edo!
 
 @64
-I wanted to disbelieve the rumour, but I hear you've become Katsu's disciple.
+Aku ingin tak mempercayai desas-desus itu, tapi kudengar kau menjadi murid Katsu.
 
 @66
-Ryōma! What is the meaning of this?! Katsu is a shogunate retainer, and the standard-bearer of the open-country faction!
+Ryōma! Apa maksud semua ini?! Katsu itu pejabat keshogunan, dan pembawa panji faksi buka negeri!
 
 @67
-I changed my mind.
+Aku berubah pikiran.
 
 @68
-You changed your mind? Didn't you come to Edo to cut Katsu down?!
+Kau berubah pikiran? Bukankah kau datang ke Edo untuk menebas Katsu?!
 
 @69
-Listening to Katsu-sensei opened my eyes. I've seen the road to save Japan that I was searching for.
+Mendengar Katsu-sensei membuka mataku. Aku melihat jalan untuk menyelamatkan Jepang yang selama ini kucari.
 
 @70
-Katsu has fooled you! That man will sell Japan to the foreigners!
+Katsu telah memperdayamu! Orang itu akan menjual Jepang pada orang asing!
 
 @71
-Go and meet Katsu-sensei yourself. That misunderstanding will clear up at once.
+Temui sendiri Katsu-sensei. Salah paham itu akan langsung sirna.
 
 @72
-...It seems there's no use talking further. I was wrong to count on you...
+...Tampaknya tak ada gunanya bicara lebih jauh. Aku salah mengandalkanmu...
 
 @73
-Do as you please. But you'll soon see Katsu for what he is, and regret it!
+Lakukan sesukamu. Tapi kau akan segera melihat siapa Katsu sebenarnya, dan menyesal!
 
 @74
 Hanpeita...
 
 @75
-"Stop the Tenchū"\n"..."
+"Hentikan Tenchū"\n"..."
 
 @76
-It's your way that's wrong. Tenchū won't change the world.
+Cara kaulah yang salah. Tenchū tak akan mengubah dunia.
 
 @77
-No, it will. I'll make it change! As I made Tosa a loyalist domain!
+Tidak, itu akan mengubah. Akan kubuat berubah! Seperti aku menjadikan Tosa han loyalis!
 
 @78
-Tosa hasn't changed at all. Yōdō and most of the upper samurai are sabaku at heart.
+Tosa tak berubah sama sekali. Yōdō dan sebagian besar samurai atas pada dasarnya sabaku.
 
 @79
-...Enough. It seems we can come no closer.
+...Cukup. Tampaknya kita tak bisa lebih dekat lagi.
 
 @81
-Is Ryōma here?
+Apa Ryōma ada di sini?
 
 @82
 Sensei.
 
 @83
-The shōgun is going up to Kyōto, so I have to head for Kamigata. You come along too.
+Shōgun akan naik ke Kyōto, jadi aku harus berangkat ke Kamigata. Kau ikut juga.
 
 @84
-Kamigata... you mean Kyōto?
+Kamigata... maksudmu Kyōto?
 
 @85
-We go on a shogunate Black Ship. We should arrive in two or three days. I won't be back in Edo for a while, so bear that in mind.
+Kita naik Kapal Hitam keshogunan. Seharusnya sampai dalam dua atau tiga hari. Aku tak akan kembali ke Edo untuk sementara, jadi ingat itu.
 
 @86
-Go\nDon't go
+Pergi\nJangan pergi
 
 @87
-I'd like to stay in Edo, though...
+Aku ingin tetap di Edo, sih...
 
 @88
-Don't be selfish. Until now the Tosa officials turned a blind eye because you're my pupil. Once I'm gone, you'll be caught if you stay in Edo.
+Jangan egois. Sampai sekarang petugas Tosa menutup mata karena kau muridku. Begitu aku pergi, kau akan tertangkap bila tetap di Edo.
 
 @90
-I hear Lord Yōdō is in Kamigata, so I mean to ask him to pardon your leaving the domain. Come on, come with me.
+Kudengar Tuan Yōdō ada di Kamigata, jadi aku berniat memintanya mengampunimu karena meninggalkan han. Ayo, ikut aku.
 
 @91
-Go\nDon't go
+Pergi\nJangan pergi
 
 @92
-I have things to do in Edo for a while.
+Ada yang harus kukerjakan di Edo untuk sementara.
 
 @93
-I see. Then come later, but get to Kyōto before the domain officials catch you.
+Begitu. Kalau begitu datanglah nanti, tapi sampai di Kyōto sebelum petugas han menangkapmu.
 
 @94
-If you say you're my pupil, you should manage until you leave Edo.
+Bila kau bilang kau muridku, kau seharusnya bisa bertahan sampai meninggalkan Edo.
 
 @96
-Leave Edo
+Tinggalkan Edo
 
 @98
-I'm coming along too.
+Aku ikut juga.
 
 @99
-Can my companions ride with us as well?
+Bolehkah kawan-kawanku ikut menumpang juga?
 
 @100
-Yes, go ahead.
+Ya, silakan.
 
 @101
-At last we can work in Kyōto too!
+Akhirnya kita bisa bekerja di Kyōto juga!
 
 @102
-Um... me too...
+Ehm... aku juga...
 
 @103
-Invite Sana\nDon't invite her
+Ajak Sana\nJangan ajak dia
 
 @104
-Will you come too, Sana-san?
+Mau kau ikut juga, Sana-san?
 
 @105
-Ryōma. Don't take this the wrong way, but would you wait to take Sana along until you're properly ready for it?
+Ryōma. Jangan salah paham, tapi maukah kau menunggu membawa Sana sampai kau benar-benar siap?
 
 @106
-...You're quite right.
+...Kau benar sekali.
 
 @108
 Sana!
 
 @110
-Set off\nInvite Jūtarō
+Berangkat\nAjak Jūtarō
 
 @111
-Jū-san, won't you come too?
+Jū-san, mau ikut juga?
 
 @112
-Me?
+Aku?
 
 @113
-You'd get to ride a Black Ship, you know.
+Kau akan bisa naik Kapal Hitam, tahu.
 
 @114
-If you're going, Ryō-san, I'll come along.
+Kalau kau pergi, Ryō-san, aku ikut.
 
 @115
-No, I'll pass.
+Tidak, aku lewat.
 
 @116
-Now, we sail!
+Nah, kita berlayar!
 
 @117
-You look happy.
+Kau tampak bahagia.
 
 @118
-"Of course"\n"Not that much"
+"Tentu"\n"Tidak begitu"
 
 @119
-How could I not be glad!
+Bagaimana mungkin aku tak senang!
 
 @120
-Few grown men can be that openly happy.
+Sedikit orang dewasa yang bisa sebahagia itu tanpa malu.
 
 @121
-...Not that much.
+...Tidak begitu.
 
 @122
-Ha ha, don't be shy.
+Ha ha, jangan malu.
 
 @123
-Listen, Ryōma. During this voyage, watch the actual handling of the ship as much as you can.
+Dengar, Ryōma. Selama pelayaran ini, perhatikan sebanyak mungkin cara kapal ditangani.
 
 @124
 Katsu-dono.
 
 @125
-What is it? Later.
+Ada apa? Nanti.
 
 @126
-Are you really going to lodge this man in your cabin, Katsu-dono?
+Kau benar-benar akan menempatkan orang ini di kabinmu, Katsu-dono?
 
 @127
-Yes, he's my pupil.
+Ya, ia muridku.
 
 @128
-That's a problem. The cabins are full as it is, and even high shogunate officials have been put in the common quarters.
+Itu masalah. Kabin sudah penuh, bahkan pejabat tinggi keshogunan ditempatkan di ruang umum.
 
 @129
-What does it matter? Only I use it anyway. If cabins are short, all the better.
+Apa peduli? Lagipula hanya aku yang memakainya. Bila kabin kurang, malah bagus.
 
 @130
-Shogunate retainers are complaining: why is a rōnin in the officers' quarters?
+Para pejabat keshogunan mengeluh: kenapa seorang rōnin ada di perwira?
 
 @131
-Honestly, what petty things they say. I say it's fine, so it's fine! Give your attention to something more sensible!
+Ya ampun, hal-hal remeh apa yang mereka katakan. Aku bilang tak apa, jadi tak apa! Berikan perhatianmu pada hal yang lebih berguna!
 
 @132
-Y-yes, sir...
+Y-ya, Tuan...
 
 @133
-Leave the cabin\nStay put
+Keluar dari kabin\nTetap di sini
 
 @134
-I'll go out on deck.
+Aku akan keluar ke geladak.
 
 @135
-Is it all right if I stay here?
+Tak apa bila aku tetap di sini?
 
 @136
-Yes, don't mind them. Ignore them.
+Ya, jangan hiraukan mereka. Abaikan.
 
 @138
-That's shogunate retainers for you, always like this. All they value is rank and precedent; they're fools who never think about the substance of things.
+Begitulah pejabat keshogunan, selalu begitu. Yang mereka hargai hanya pangkat dan preseden; mereka bodoh yang tak pernah memikirkan inti persoalan.
 
 @139
-Ugh, b-bleargh!
+Ugh, b-buuuk!
 
 @140
-Sensei, are you all right?
+Sensei, kau tak apa-apa?
 
 @141
-I-I'm fine... bleaaargh!
+A-aku tak apa... buaaak!
 
 @142
-A Navy Commissioner who gets seasick...
+Komisaris Angkatan Laut yang mabuk laut...
 
 @143
-Th-this isn't even funny. Ha, ha, uuugh!
+I-ini bukan bahan tertawaan. Ha, ha, uuugh!
 
 @144
-We've arrived.
+Kita sudah sampai.
 
 @145
-T-thank goodness...!
+S-syukurlah...!
 
 @146
-First, we go and see Lord Yōdō at the Tosa residence.
+Pertama, kita menemui Tuan Yōdō di kediaman Tosa.
 
 @147
-Let's rest a little first.
+Kita istirahat sebentar dulu.
 
 @148
-No, I felt better the moment I stepped on dry land. We must get your crime of leaving the domain pardoned quickly.
+Tidak, aku merasa lebih baik begitu kakiku menginjak tanah kering. Kejahatanmu meninggalkan han harus segera diampuni.
 
 @149
 Sensei...
 
 @150
-Excuse me. I am Katsu, a shogunate retainer. I wish to see Lord Yōdō.
+Permisi. Aku Katsu, pejabat keshogunan. Aku ingin menemui Tuan Yōdō.
 
 @151
-Katsu-dono... pray wait a moment.
+Katsu-dono... mohon tunggu sebentar.
 
 @152
-You stay here. I'll arrange it.
+Kau tunggu di sini. Akan kuurus.
 
 @153
-Well, it seems Lord Shungaku already put in a word. They forgave you at once.
+Nah, tampaknya Tuan Shungaku sudah menyampaikan kata. Mereka mengampunimu seketika.
 
 @154
-Rejoice, Ryōma. You're forgiven. It went so easily that I was almost let down.
+Bersukacitalah, Ryōma. Kau diampuni. Semudah itu sampai aku hampir kecewa.
 
 @155
-Truly, thank you.
+Sungguh, terima kasih.
 
 @156
-But there's a catch.
+Tapi ada syaratnya.
 
 @158
-You're to be confined in this residence for 15 days.
+Kau akan ditahan di kediaman ini selama 15 hari.
 
 @159
-You're to be confined in this residence for 7 days.
+Kau akan ditahan di kediaman ini selama 7 hari.
 
 @161
-Don't complain. For a little patience, your grave crime of leaving the domain vanishes completely. And they've even granted you leave to travel freely in the Kinai!
+Jangan mengeluh. Dengan sedikit kesabaran, kejahatan besar meninggalkan han hilang sepenuhnya. Dan mereka bahkan memberimu izin bepergian bebas di Kinai!
 
 @163
-I'm heading to Kyōto at once. Come when your confinement is lifted.
+Aku segera menuju Kyōto. Datanglah bila masa tahananmu dicabut.
 
 @165
-Sakamoto Ryōma! You, a gōshi of this domain, abandoned your proper duty and fled the domain. Your crime is truly grave.
+Sakamoto Ryōma! Kau, gōshi han ini, meninggalkan tugas semestimu dan melarikan diri dari han. Kejahatanmu sungguh berat.
 
 @166
-By rights you would be ordered to commit seppuku, but through the retired lord's special consideration, this time...
+Seharusnya kau diperintahkan seppuku, tapi atas pertimbangan khusus tuan yang pensiun, kali ini...
 
 @167
-(Get on with it...)
+(Cepatlah...)
 
 @168
-...after discussion, you are sentenced to 15 days' confinement. Understood?
+...setelah dibahas, kau dijatuhi hukuman tahanan 15 hari. Mengerti?
 
 @169
-...after discussion, you are sentenced to 7 days' confinement. Understood?
+...setelah dibahas, kau dijatuhi hukuman tahanan 7 hari. Mengerti?
 
 @171
-So dull... I'm sorry for Katsu-sensei, who went to such trouble, but I might as well have stayed a rōnin.
+Membosankan sekali... Aku menyesal pada Katsu-sensei yang bersusah payah, tapi lebih baik aku tetap jadi rōnin.
 
 @172
-Sakamoto Ryōma, your confinement is lifted as of today. From now on, at the Kyōto residence, obey the domain's rules, keep to the true duty of a samurai, and in the spirit of Lord Yōdō's mercy...
+Sakamoto Ryōma, masa tahananmu dicabut hari ini. Mulai sekarang, di kediaman Kyōto, patuhi aturan han, pegang teguh tugas sejati samurai, dan dalam semangat kemurahan Tuan Yōdō...
 
 @173
 (Haa...)
 
 @174
-...in accordance with that attitude, devote yourself daily to improvement. Understood?
+...sesuai sikap itu, tekunlah memperbaiki diri setiap hari. Mengerti?
 
 @175
-"Yes, yes"\n"Shut up"
+"Ya, ya"\n"Diam kau"
 
 @178
-Be quiet!
+Diam!
 
 @179
-W-w-what?! What did you just say?!
+A-a-apa?! Apa katamu tadi?!
 
 @180
-Nothing. A horsefly has been buzzing around me this whole time. Ah, how annoying.
+Tidak ada. Ada lalat besar berdengung di sekitarku sejak tadi. Ah, menyebalkan.
 
 @181
 Grr...!
 
 @182
-Thank you for having me.
+Terima kasih atas penerimaannya.
 
 @183
-Hm? What's that crowd?
+Hm? Kerumunan apa itu?
 
 @184
-Quite a lot of rōnin have gathered.
+Cukup banyak rōnin berkumpul.
 
 @185
-Out of the way! Out of my way!!
+Minggir! Minggir!!
 
 @187
-Gah ha ha ha!! In the capital, I'll make the name of Serizawa Kamo ring out!
+Gah ha ha ha!! Di ibu kota, akan kugemakan nama Serizawa Kamo!
 
 @188
-What on earth was that...?
+Apa-apaan itu tadi...?
 
 @189
-Oh! Sakamoto-kun, is that you?
+Oh! Sakamoto-kun, itu kau?
 
 @190
 Kiyokawa-san!
 
 @191
-How do you like it? This is the Rōshigumi that will keep the peace in Kyōto. Impressive, isn't it?
+Bagaimana? Ini Rōshigumi yang akan menjaga ketertiban di Kyōto. Mengesankan, bukan?
 
 @192
-You're in the Rōshigumi too, Kiyokawa-san?
+Kau juga di Rōshigumi, Kiyokawa-san?
 
 @193
-Ha ha, this corps came about from my own proposal. I lobbied the high officials of the shogunate.
+Ha ha, korps ini lahir dari usulanku sendiri. Aku melobi para pejabat tinggi keshogunan.
 
 @195
-(Between us, the moment this corps reaches Kyōto it becomes a loyalist army.)
+(Di antara kita, begitu korps ini sampai di Kyōto, ia menjadi pasukan loyalis.)
 
 @196
-But the shogunate made this corps, didn't it?
+Tapi korps ini dibuat keshogunan, bukan?
 
 @197
-(Shh! ...Don't worry, I've been entrusted with steering things in Kyōto. I've got them to gather troops for overthrowing the shogunate with the shogunate's own money. A rather clever trick, don't you think?)
+(Ssst! ...Jangan khawatir, aku dipercaya mengarahkan keadaan di Kyōto. Kubuat mereka mengumpulkan pasukan untuk meruntuhkan keshogunan dengan uang keshogunan sendiri. Tipuan yang cukup cerdik, bukan?)
 
 @198
-(Will everyone go along with it?)
+(Apakah semua orang akan ikut?)
 
 @199
-(A bunch of provincial swordsmen? I'll talk them round with my glib tongue. Will you join too?)
+(Sekelompok pendekar dari daerah? Akan kubujuk mereka dengan lidahku yang fasih. Kau mau ikut juga?)
 
 @200
-Join\nDon't join
+Ikut\nJangan ikut
 
 @201
-(If it truly becomes a loyalist corps, I might join.)
+(Bila benar-benar menjadi korps loyalis, mungkin aku ikut.)
 
 @202
-(Well, just watch how I handle it.)
+(Yah, lihat saja bagaimana aku menanganinya.)
 
 @203
-(I can't entrust myself to something so dubious.)
+(Aku tak bisa mempercayakan diriku pada hal yang begitu meragukan.)
 
 @204
-(Well, just watch how I handle it.)
+(Yah, lihat saja bagaimana aku menanganinya.)
 
 @205
-Wa ha ha! I can't wait to get started, Toshi-san!
+Wa ha ha! Aku tak sabar memulainya, Toshi-san!
 
 @206
 ...Heh.
 
 @207
-Hm? Are you also hoping to join the Rōshigumi?
+Hm? Kau juga berharap ikut Rōshigumi?
 
 @209
-Eh? Ah, yes.
+Eh? Ah, ya.
 
 @210
-I hear you line up over there and write your name.
+Kudengar kau berbaris di sana dan menulis namamu.
 
 @211
-I see. Thank you.
+Begitu. Terima kasih.
 
 @212
-I only came to look.
+Aku hanya datang melihat.
 
 @213
-I see.
+Begitu.
 
 @214
-Now, we depart for Kyōto!
+Nah, kita berangkat ke Kyōto!
 
 @215
-(Wait. With this Rōshigumi, I could slip past the domain officials and enter Kyōto.)
+(Tunggu. Dengan Rōshigumi ini, aku bisa menyelinap melewati petugas han dan masuk Kyōto.)
 
 @216
-Slip in\nLeave
+Menyelinap\nPergi
 
 @217
-(I'll slip in.)
+(Aku akan menyelinap.)
 
 @218
-(It's too much trouble. I'll go up to Kyōto on my own.)
+(Terlalu merepotkan. Aku akan naik ke Kyōto sendiri.)
 
 @219
-Sakamoto Ryōma, deserter of Tosa!
+Sakamoto Ryōma, pembelot Tosa!
 
 @221
-You can't escape now!
+Kau tak bisa lolos sekarang!
 
 @222
-Pursuers from the domain!
+Pengejar dari han!
 
 @224
-Sana-san! Get back!
+Sana-san! Minggir!
 
 @225
-Ryō-san, run!
+Ryō-san, lari!
 
 @226
-You're under arrest for the murder of Tōyō!
+Kau ditangkap atas pembunuhan Tōyō!
 
 @227
-I won't die in a place like this!
+Aku tak akan mati di tempat seperti ini!
 
 @229
-Give up! Resist and you'll be cut down!
+Menyerahlah! Melawan dan kau akan ditebas!
 
 @230
-They mean business.
+Mereka sungguh-sungguh.
 
 @231
-Get him! Cut him down!
+Tangkap dia! Tebas dia!
 
 @232
-Damn it, don't flinch! All at once!
+Sial, jangan mundur! Sekaligus!
 
 @233
-Don't let him escape! Cut him down, cut him down!
+Jangan biarkan ia lolos! Tebas, tebas dia!
 
 @234
-What are you doing?! Hurry up and finish him!
+Apa yang kalian lakukan?! Cepat habisi dia!
 
 @235
-You think you can escape?!
+Kau kira bisa lolos?!
 
 @236
-That takes care of them.
+Itu beres dengan mereka.
 
 @237
-I managed to get away.
+Aku berhasil kabur.
 
 @238
-So the domain's hand has reached even Edo... I have no choice but to go to Katsu-sensei in Kyōto.
+Jadi tangan han telah mencapai bahkan Edo... Aku tak punya pilihan selain pergi ke Katsu-sensei di Kyōto.
 
