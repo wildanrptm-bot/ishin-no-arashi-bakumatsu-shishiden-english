@@ -1,107 +1,107 @@
 @0
-Well, if it isn't S2-san.
+Nah, ini bukan S2-san.
 
 @1
-Sakamoto-san! What are you doing in Tsukiji?
+Sakamoto-san! Apa yang kau lakukan di Tsukiji?
 
 @2
-Katsu-sensei put in a word for me, and now I'm studying the navy.
+Katsu-sensei membelaku, dan sekarang aku belajar ilmu kelautan.
 
 @3
-Katsu-dono, the Navy Commissioner?
+Katsu-dono, Komisaris Angkatan Laut?
 
 @4
-That's right.
+Benar.
 
 @5
-Who is Katsu-sensei?
+Siapa Katsu-sensei?
 
 @6
-The Navy Commissioner, Katsu Awa-no-kami.
+Komisaris Angkatan Laut, Katsu Awa-no-kami.
 
 @8
-My friends in Tosa all call him a traitor who's selling this country to the foreigners.
+Kawan-kawanku di Tosa menyebutnya pengkhianat yang menjual negeri ini pada orang asing.
 
 @9
-But it isn't true.
+Tapi itu tidak benar.
 
 @10
-He is a great man who studied the navy out of concern for this country.
+Ia orang besar yang mempelajari ilmu kelautan karena memikirkan negeri ini.
 
 @12
-Is studying the navy interesting?
+Apakah belajar ilmu kelautan menarik?
 
 @13
-Every day brings a new discovery!
+Setiap hari membawa penemuan baru!
 
 @14
-If you like, why not study the navy with me? I can introduce you to Katsu-sensei.
+Bila kau mau, kenapa tidak belajar ilmu kelautan bersamaku? Aku bisa memperkenalkanmu pada Katsu-sensei.
 
 @15
-Yes, please\nNo, thank you
+Ya, boleh\nTidak, terima kasih
 
 @16
-I will pass this time.
+Kali ini aku lewat.
 
 @17
-No need to hold back.
+Tak perlu menahan diri.
 
 @18
-The more friends the better, so why not study together?
+Makin banyak teman makin baik, jadi kenapa tidak belajar bersama?
 
 @19
-Yes, please\nNo, thank you
+Ya, boleh\nTidak, terima kasih
 
 @20
-Thank you, but...
+Terima kasih, tapi...
 
 @21
-Oh, what a shame.
+Oh, sayang sekali.
 
 @22
-Please invite me again some other time.
+Tolong undang aku lagi lain kali.
 
 @24
-Then I must go and talk to Katsu-sensei right away.
+Kalau begitu aku harus segera bicara dengan Katsu-sensei.
 
 @25
-Please do.
+Silakan.
 
 @26
-Leave it to me.
+Serahkan padaku.
 
 @27
-Wander around a little while you wait.
+Berkelilinglah sebentar sambil menunggu.
 
 @28
-Wait for Sakamoto's report
+Tunggu laporan Sakamoto
 
 @29
-I'm late, I'm late! Katsu-sensei will be angry!
+Aku terlambat, terlambat! Katsu-sensei akan marah!
 
 @30
-Oh, he has gone...
+Oh, ia sudah pergi...
 
 @31
-What was that about?
+Tadi soal apa?
 
 @32
-Sorry about this.
+Maaf soal ini.
 
 @33
-About the naval school: they say there are no seats left.
+Soal sekolah angkatan laut: kata mereka tak ada kursi tersisa.
 
 @34
-Katsu-sensei says so himself, so there's nothing I can do.
+Katsu-sensei sendiri yang bilang begitu, jadi aku tak bisa berbuat apa-apa.
 
 @35
-Oh well...
+Yah, sudahlah...
 
 @37
-Well, if it isn't S2-san.
+Nah, ini bukan S2-san.
 
 @38
-This is a shogunate facility! A good-for-nothing rōnin has no business here!
+Ini fasilitas keshogunan! Rōnin tak berguna tak punya urusan di sini!
 
 @40
 Ah, Ryō-san.
@@ -110,292 +110,292 @@ Ah, Ryō-san.
 Katsu-sensei.
 
 @42
-Thank you for your service, sir.
+Terima kasih atas pengabdian Tuan.
 
 @43
-Ah, S2-san, isn't it?
+Ah, S2-san, bukan?
 
 @44
-I have heard about you from Ryō-san.
+Aku sudah mendengar tentangmu dari Ryō-san.
 
 @45
-So this is the rōnin you told me about the other day.
+Jadi ini rōnin yang kau ceritakan beberapa hari lalu.
 
 @46
-That's right.
+Benar.
 
 @47
-I am S1 M1.
+Aku S1 M1.
 
 @48
-He looks like a fine samurai.
+Ia tampak seperti samurai yang baik.
 
 @49
-Well, no need to stand on ceremony. Come on in.
+Yah, tak perlu formal. Ayo masuk.
 
 @50
-But sir, there are rules...
+Tapi Tuan, ada aturannya...
 
 @51
-I'm the Navy Commissioner and I'm telling you, so it's fine!
+Aku Komisaris Angkatan Laut dan aku bilang boleh, jadi tak apa!
 
 @53
-Honestly, shogunate officials are far too fussy about rank and all sorts of petty things.
+Sungguh, pejabat keshogunan terlalu ribut soal pangkat dan segala hal sepele.
 
 @55
-Well, make yourself at home.
+Nah, anggap saja di rumah sendiri.
 
 @56
-Here's a sudden question: do you know why the foreigners grew strong enough to make the shogunate tremble?
+Pertanyaan mendadak: apakah kau tahu kenapa orang asing menjadi cukup kuat untuk membuat keshogunan gemetar?
 
 @57
-Well...
+Yah...
 
 @58
-Above all, it's the richness of their imagination, to think of building something like a Black Ship. And the industrial strength to actually pull it off.
+Terutama karena kaya daya khayal, sampai memikirkan membangun sesuatu seperti Kapal Hitam. Dan kekuatan industri untuk benar-benar mewujudkannya.
 
 @61
-Business...
+Dagang...
 
 @63
-A booger?
+Ingus?
 
 @64
-Their business is large-scale trade with other countries. Britain and France are both nations grown fat on trade.
+Dagang mereka adalah perdagangan besar dengan negeri lain. Inggris dan Prancis sama-sama negeri yang gemuk karena perdagangan.
 
 @67
-So Sensei keeps telling the shogunate to trade as much as it can.
+Jadi Sensei terus mendesak keshogunan berdagang sebanyak mungkin.
 
 @69
-Trade... I can't believe the shogunate would allow it...
+Dagang... Aku tak percaya keshogunan akan mengizinkannya...
 
 @70
-That's it, that's it! S2-san, you've hit the nail on the head!
+Itu dia, itu dia! S2-san, kau tepat sasaran!
 
 @72
-In a country with thriving industry, the political system lets anyone who wants to make money go and trade freely abroad.
+Di negeri dengan industri yang maju, sistem politiknya membiarkan siapa pun yang ingin mencari uang pergi berdagang dengan bebas di luar negeri.
 
 @76
-Greed is power...
+Ketamakan adalah kekuatan...
 
 @77
-Don't underestimate the power of greed. Even in swordsmanship, you improve precisely because you want to become stronger than anyone else. Don't you think?
+Jangan meremehkan kekuatan ketamakan. Bahkan dalam ilmu pedang, kau maju justru karena ingin menjadi lebih kuat dari siapa pun. Bukankah begitu?
 
 @79
-The shogunate and the daimyō of today are good for nothing but pressing down on the common people and squeezing them dry.
+Keshogunan dan para daimyō sekarang tak berguna selain menekan rakyat jelata dan memeras mereka sampai kering.
 
 @80
-...Then perhaps the shogunate is no good.
+...Kalau begitu mungkin keshogunan memang tak baik.
 
 @86
-Everyone?!
+Semua?!
 
 @93
-"Wonderful!"\n"..."
+"Luar biasa!"\n"..."
 
 @96
-Somehow we must reform the shogunate!
+Bagaimanapun kita harus mereformasi keshogunan!
 
 @97
-It's odd for a shogunate retainer to say so, but clinging to the shogunate alone is a mistake.
+Aneh bagi pengikut keshogunan mengatakannya, tapi berpegang pada keshogunan saja adalah kesalahan.
 
 @98
-If the shogunate truly isn't needed, then it should be smashed!
+Bila keshogunan benar-benar tak dibutuhkan, maka ia harus dihancurkan!
 
 @100
-If that's the best thing for this country, so be it.
+Bila itu yang terbaik bagi negeri ini, jadilah.
 
 @101
-We must overthrow the shogunate!
+Kita harus menumbangkan keshogunan!
 
 @103
-But if the shogunate truly isn't needed, then so be it!
+Tapi bila keshogunan benar-benar tak dibutuhkan, maka jadilah!
 
 @106
-Well, take what I've just said in your own way and look for what is best for this country.
+Nah, ambillah apa yang baru kukatakan menurut caramu sendiri dan carilah apa yang terbaik bagi negeri ini.
 
 @107
-Hey, is S2-kun here?
+Hei, apakah S2-kun ada di sini?
 
 @108
-Oh, if it isn't Takasugi-san.
+Oh, ini Takasugi-san.
 
 @109
-I happened to be nearby.
+Aku kebetulan lewat dekat sini.
 
 @110
-What brings you to Edo?
+Apa yang membawamu ke Edo?
 
 @111
-There's a secret plan I have...
+Ada rencana rahasia yang kupunya...
 
 @112
-A secret plan?
+Rencana rahasia?
 
 @113
-Will you keep it to yourself?
+Maukah kau menyimpannya sendiri?
 
 @114
-I will\nI'm not sure
+Aku akan menyimpannya\nAku tak yakin
 
 @115
-I can't promise...
+Aku tak bisa berjanji...
 
 @117
-I'll keep it, I swear.
+Akan kusimpan, aku bersumpah.
 
 @118
-If you don't, you won't get off lightly.
+Bila tidak, kau tak akan lolos dengan mudah.
 
 @119
-A samurai does not go back on his word!
+Samurai tak menarik kembali katanya!
 
 @120
-Good.
+Bagus.
 
 @121
 (Gulp.)
 
 @124
-We will burn down the foreigners' legation and cut down the minister!
+Kita akan membakar kedutaan orang asing dan menebas menterinya!
 
 @127
-It is a declaration of war. If you anger foreigners, they will surely retaliate.
+Itu pernyataan perang. Bila kau memancing orang asing, mereka pasti membalas.
 
 @128
-We will force the shogunate to carry out jōi!
+Kita akan memaksa keshogunan melaksanakan jōi!
 
 @130
-Splendid! We must show these arrogant foreigners that some Japanese have backbone.
+Luar biasa! Kita harus menunjukkan pada orang asing sombong itu bahwa ada orang Jepang yang punya nyali.
 
 @132
-That is reckless. Would the shogunate change its attitude over such a childish act?
+Itu nekat. Apakah keshogunan akan mengubah sikapnya karena tindakan kekanak-kanakan begitu?
 
 @135
-Well... All right, let's do it.
+Yah... Baiklah, ayo lakukan.
 
 @137
-Please look elsewhere.
+Silakan cari orang lain.
 
 @139
-I have some domain business...
+Ada urusan han...
 
 @140
-These days every domain seems busy with lobbying.
+Belakangan ini setiap han tampaknya sibuk melobi.
 
 @141
-Quite so.
+Memang begitu.
 
 @142
 Ha ha ha.
 
 @143
-I can't dawdle here, so I'll take my leave.
+Aku tak bisa berlama-lama di sini, jadi aku permisi.
 
 @144
-Good luck with your work.
+Semoga berhasil dengan pekerjaanmu.
 
 @145
-Yes.
+Ya.
 
 @146
-Right, then. I'll come for you on the 11th.
+Baiklah. Aku akan menjemputmu tanggal 11.
 
 @148
-Wait for Takasugi
+Tunggu Takasugi
 
 @149
-I've come to fetch you.
+Aku datang menjemputmu.
 
 @150
-At last.
+Akhirnya.
 
 @151
-I'm counting on you.
+Aku mengandalkanmu.
 
 @152
-It seems everyone is here. Let me introduce S2-kun.
+Tampaknya semua sudah datang. Izinkan aku memperkenalkan S2-kun.
 
 @158
-Is this all of us?
+Apakah hanya kita semua?
 
 @165
-You are well prepared.
+Kalian siap dengan baik.
 
 @168
-Shinagawa-kun, secure our line of retreat.
+Shinagawa-kun, amankan jalur mundur kita.
 
 @170
-Shunsuke, Monta, come! S2-kun, you know the sword, so you guard us.
+Shunsuke, Monta, ikut! S2-kun, kau tahu pedang, jadi kau jaga kami.
 
 @171
-Understood.
+Mengerti.
 
 @172
-(I'm not that good, really...)
+(Aku tak sehebat itu, sebenarnya...)
 
 @181
-Leave this side to me and keep working.
+Serahkan sisi ini padaku dan teruslah bekerja.
 
 @183
-Indeed.
+Memang.
 
 @189
-Monta! What have you been doing?!
+Monta! Apa yang kau lakukan?!
 
 @190
-I thought sawdust alone would be slow to burn, so I broke up a door and brought it for kindling.
+Kupikir serbuk kayu saja lambat terbakar, jadi kubongkar sebuah pintu dan kubawa untuk kayu bakar.
 
 @198
-And if it fails?
+Dan bila gagal?
 
 @199
-The shogunate is no longer needed.
+Keshogunan sudah tak dibutuhkan.
 
 @200
-No, for Japan it is nothing but an obstacle. Such a thing should simply be smashed.
+Tidak, bagi Jepang ia tak lebih dari penghalang. Hal semacam itu seharusnya dihancurkan saja.
 
 @201
 Grrraaah!
 
 @202
-Serizawa-sama, there are other guests...
+Serizawa-sama, ada tamu lain...
 
 @203
-Silence!
+Diam!
 
 @204
-Landlady, do you not know who I am?
+Pemilik penginapan, kau tak tahu siapa aku?
 
 @205
-Serizawa-sama, there are other guests... Aaah!
+Serizawa-sama, ada tamu lain... Aaah!
 
 @206
-Silence!
+Diam!
 
 @207
-Do you not know who I am?
+Kau tak tahu siapa aku?
 
 @208
-I am Serizawa Kamo of the Mito Tengu Party!
+Aku Serizawa Kamo dari Mito Tengu Party!
 
 @209
-I know, sir. Please, keep your voice down.
+Aku tahu, Tuan. Tolong pelankan suara Tuan.
 
 @210
-Stop him\nPretend not to see
+Hentikan dia\nBerpura-pura tak melihat
 
 @211
-(Best to keep away from danger.)
+(Sebaiknya menjauh dari bahaya.)
 
 @212
-(Best to keep away from danger.)
+(Sebaiknya menjauh dari bahaya.)
 
 @213
-Now, now. The landlady has apologised.
+Nah, nah. Pemilik penginapan sudah minta maaf.
 
 @214
-Now, now. The proprietor has apologised.
+Nah, nah. Pemilik penginapan sudah minta maaf.
 
 @215
 Are you making a fool of me too?!
